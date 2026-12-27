@@ -31,9 +31,9 @@
     </p>
     <p>
         L'integrale <xref ref="gram-1903-eq-I" text="custom">(I)</xref> n'a aucun sens que quand la partie réelle de <m>s</m> surpasse l'unité positive. Quand <m>0 \lt R(s) \lt 1</m> l'intégrale
-        <!-- The ink of this display is worn; the differential reads as a worn dx at 1200 dpi (its strokes cross; no closed bowl). -->
+        <!-- As printed: the differential is d alpha, though the variable is x. -->
         <md>
-            <mrow>\int_{0}^{1} \left(\frac{1}{e^{x} - 1} - \frac{1}{x}\right) x^{s-1}\, dx</mrow>
+            <mrow>\int_{0}^{1} \left(\frac{1}{e^{x} - 1} - \frac{1}{x}\right) x^{s-1}\, d\alpha</mrow>
         </md>
         reste finie et a la valeur <m>I_1 - \frac{1}{s-1}</m>. En même temps <m>I_2 + \frac{1}{s-1}</m> peut s'écrire
         <md>

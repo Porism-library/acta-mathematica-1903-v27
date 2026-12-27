@@ -1,0 +1,11 @@
+entry: gram-1903
+decisions:
+  - pdf_page: 302
+    where: "page 290, display after « Quand 0 < R(s) < 1 l'intégrale » (integral from 0 to 1), the differential"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: glyph
+    glyphs: ["x", "\\alpha"]
+    note: "The archive's full-size photograph (zooms dalpha-display, dalpha-close) shows a sharp, unbroken dα: a closed round bowl with a short tail at the right, set upright and wider than an x. The x's in the same display (x^{s-1}, 1/x; zoom x-power-same-display) and the dx of the next display (dx-next-display2) and of (I'') (dx-eqIIp) are all two crossed curves with no bowl. The clean α's on PDF 304 (α_1, α_2, α_3; zoom alpha-304-display3) have exactly the same bowl-and-tail shape. So the page prints dα, a misprint for dx (as with the dt printed in (I')). This rests on the photograph, not on the mathematics. Set as d\\alpha with an 'As printed' comment. The old comment saying the strokes cross at 1200 dpi was wrong and is taken out."
+summary: "One finding: the differential in the worn integral on PDF 302. The full-size photograph clearly shows a misprinted dα, the same shape as the book's α on PDF 304. It is now transcribed as printed with a misprint comment, and the decision is fixed. There were no other questions and nothing else changed."
