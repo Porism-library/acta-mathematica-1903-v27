@@ -1,8 +1,339 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="weber-1903" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- page 225 (PDF 237) -->
+    <!-- Title printed in capitals: "ÜBER ABEL'S SUMMATION ENDLICHER DIFFERENZENREIHEN." -->
     <title>Über Abel's Summation endlicher Differenzenreihen</title>
+    <!-- Byline as printed: "von Heinrich Weber in Strassburg." -->
     <author>Heinrich Weber</author>
-    <p>
-        Not yet transcribed (printed pages 225-234).
-    </p>
+    <!-- Proper names (Abel, Holmboe, Cauchy, Gauss, Dirichlet, Dedekind, Kronecker, Taylor, Bernoulli, Stirling, Hermite) are printed in small capitals; set in ordinary case. -->
+
+    <introduction>
+        <p>
+            In der Abhandlung <articletitle>L'intégrale finie <m>\sum^n \varphi(x)</m> exprimée par une intégrale définie simple</articletitle> (Bd II, N<degree/> VII der Holmboe'schen Ausgabe von Abel's Werken, Bd I, S. 34 der neuen Ausgabe)<!-- XREF: Abel, Œuvres complètes, not in this book --> giebt Abel einen häufig angewandten sehr eleganten Ausdruck für das Integral einer Differenzengleichung. Er benutzt bei der Ableitung dieser Formel gewisse bestimmte Integrale über reelle Variable. Aber schon die äussere Form des Resultates weisst uns auf die Integration über complexe Variable hin, und in der That erhält man auf diesem Wege die Abel'sche Formel fast unmittelbar. Dieser Weg soll hier eingeschlagen und dann noch einige Anwendungen des Resultates hinzugefügt werden.
+        </p>
+    </introduction>
+
+    <!-- Original: I. (centred Roman numeral, no title); PreTeXt numbers it 1 -->
+    <section xml:id="weber-1903-part-1">
+        <title/>
+        <p>
+            Die Aufgabe, um die es sich handelt, lässt sich so aussprechen:
+        </p>
+        <!-- Original: unnumbered italic statement, page 225 (PDF 237) -->
+        <problem xml:id="weber-1903-problem-differenzengleichung">
+            <statement>
+                <p>
+                    <em>Es soll eine Function <m>f(x)</m> der Variablen <m>x</m> gefunden werden, die, wenn <m>\varphi(x)</m> eine gegebene Function derselben Variablen ist, der Gleichung</em>
+                    <!-- Original: (1) -->
+                    <md>
+                        <mrow xml:id="weber-1903-eq-1" number="yes">f(x + 1) - f(x) = \varphi(x)</mrow>
+                    </md>
+                    <em>genügt.</em>
+                </p>
+            </statement>
+        </problem>
+        <!-- page 226 (PDF 238) -->
+        <p>
+            Wenn man <m>x</m> durch <m>x + 1 , x + 2 , \ldots , x + n - 1</m> ersetzt und dann die Summe aller so gebildeten Gleichungen nimmt, so erhält man aus <xref ref="weber-1903-eq-1"/>
+            <!-- Original: (2) -->
+            <md>
+                <mrow xml:id="weber-1903-eq-2" number="yes">f(x + n) - f(x) = \sum_{\nu=0}^{n-1} \varphi(x + \nu).</mrow>
+            </md>
+        </p>
+        <p>
+            Jede der Bedingung <xref ref="weber-1903-eq-1"/> genügende Function <m>f(x)</m> heisst ein <em>Integral der Differenzengleichung</em> <xref ref="weber-1903-eq-1"/>. Ist <m>f(x)</m> ein solches Integral, und <m>P(x)</m> eine willkürliche <em>periodische Function</em> mit der Periode <m>1</m>, so ist <m>f(x) + P(x)</m> das allgemeinste Integral dieser Gleichung.
+        </p>
+        <p>
+            Mit Hilfe des Cauchy'schen Satzes über die Integration auf einem geschlossenen Wege lässt sich nun ein solches Integral <m>f(x)</m> leicht bilden.
+        </p>
+        <p>
+            Man markire in der Ebene einer complexen Variablen <m>z</m> den Punkt, der dem Werthe <m>x</m>, der auch complex sein kann, entspricht, und die Punkte <m>x \pm 1 , x \pm 2 , x \pm 3 , \ldots</m>, die alle auf einer zur reellen Axe parallelen Geraden liegen, die ich die Linie <m>X</m> nennen will. Durch diese Linie <m>X</m> wird die Ebene <m>z</m> in zwei Halbebenen getheilt, die ich die negative und die positive nennen will, jenachdem sie die negativ oder die positiv unendlichen imaginären Werthe von <m>z</m> enthält.
+        </p>
+        <p>
+            Nun kann man auf folgende Weise ein Integral <m>f(x)</m> bilden: Man nehme einen Punkt <m>a</m> auf der negativen, einen Punkt <m>b</m> auf der positiven Seite von <m>X</m> an, und verbinde diese beiden Punkte durch irgend einen Weg, der die Linie <m>X</m> in einem Punkt <m>c</m> schneidet, der zwischen <m>x</m> und <m>x - 1</m> liegt. Dann ist
+            <!-- Original: (3) -->
+            <!-- UNREADABLE: PDF page 238, equation (3): the print is very faint; the equals sign and the exponent of e (only a "2" shows) cannot be read. Supplied from the same integrand in (4), PDF 239, and the residue phi(x) stated in the next paragraph. -->
+            <md>
+                <mrow xml:id="weber-1903-eq-3" number="yes">f(x) = \int_a^b \frac{\varphi(z) dz}{1 - e^{2\pi i(x - z)}}.</mrow>
+            </md>
+        </p>
+        <p>
+            Man erhält daraus <m>f(x + 1)</m> wenn man denselben Integranden auf einem anderen Weg nimmt, der die Linie <m>X</m> in einem zwischen <m>x</m> und <m>x + 1</m> gelegenen Punkt <m>c'</m> schneidet, und für <m>f(x + 1) - f(x)</m> erhält man dann ein Integral, über einen geschlossenen Weg, der von den Polen des Integranden nur den einen, <m>x</m>, umschliesst, das also nach dem Cauchy'schen Satze den Werth <m>\varphi(x)</m> hat, vorausgesetzt natürlich, dass man sich auf ein Gebiet der <m>z</m>-Ebene beschränkt, in dem <m>\varphi(x)</m> stetig ist.
+        </p>
+        <p>
+            Wenn man in der Formel <xref ref="weber-1903-eq-3"/> die Punkte <m>a , b</m> verändert, ohne sie die Linie <m>X</m> überschreiten zu lassen, so ändert sich die Function <xref ref="weber-1903-eq-3"/> nur um eine periodische Function <m>P(x)</m>.
+        </p>
+    </section>
+
+    <!-- page 227 (PDF 239) -->
+    <!-- Original: II. (centred Roman numeral, no title); PreTeXt numbers it 2 -->
+    <section xml:id="weber-1903-part-2">
+        <title/>
+        <p>
+            Von dem gewonnenen Resultat soll zunächst eine Anwendung auf die Bestimmung der <em>Gauss'schen Summen</em> aus der Kreistheilungstheorie gemacht werden, die sich daraus in sehr einfacher Weise ableiten lässt.
+        </p>
+        <p>
+            Wenn es die Convergenz des Integrals gestattet, so können wir in <xref ref="weber-1903-eq-3"/> die Grenzen <m>a</m> und <m>b</m> nach der negativen und positiven Seite ins Unendliche hinaus rücken lassen, und erhalten
+            <!-- Original: (4) -->
+            <md>
+                <mrow xml:id="weber-1903-eq-4" number="yes">f(x) = \int_{-i\infty}^{+i\infty} \frac{\varphi(z) dz}{1 - e^{2\pi i(x - z)}},</mrow>
+            </md>
+            worin der Integrationsweg immer noch zwischen den Punkten <m>x</m> und <m>x - 1</m> hindurchgehen muss, während <m>z</m>, mit endlichem reellem Theil nach der Seite des positiven und negativen Imaginären ins Unendliche geht. Für <m>f(x + 1)</m> erhält man dieselbe Form, nur dass der Integrationsweg zwischen <m>x</m> und <m>x + 1</m> hindurchgeht.
+        </p>
+        <p>
+            Macht man in dem Integral für <m>f(x)</m> die Substitution
+            <md>
+                <mrow>x - z = - it</mrow>
+            </md>
+            und in dem für <m>f(x + 1)</m> die Substitution
+            <!-- UNREADABLE: PDF page 239: this display is very faint; only "x - z = it" in outline shows. Read as x - z = it, which the second line of the next display requires. -->
+            <md>
+                <mrow>x - z = it</mrow>
+            </md>
+            so erhält man
+            <!-- Original: (4), printed a second time, for the pair below, which is set with a vertical rule at its left and one label; hand-tagged so that the article's run continues with (5) as printed. The text's "aus (4)" on PDF 240 refers to this pair. -->
+            <!-- UNREADABLE: PDF page 239, first line of the pair: the print is almost gone; the equals sign, the limits of the integral, e^{-pi t} in the numerator and the denominator e^{-pi t} - e^{pi t} show only in fragments. Supplied from the substitution x - z = -it in (4), from the second line, and from (5) on PDF 240. The limits of the second line are faint too (+infinity, -infinity). -->
+            <md>
+                <mrow xml:id="weber-1903-eq-4-pair">\left|\begin{aligned} f(x) \amp = i \int_{-\infty}^{+\infty} \frac{e^{-\pi t} \varphi(x + it) dt}{e^{-\pi t} - e^{\pi t}} , \\ f(x + 1) \amp = - i \int_{-\infty}^{+\infty} \frac{e^{\pi t} \varphi(x - it) dt}{e^{-\pi t} - e^{\pi t}} , \end{aligned}\right. \tag{4}</mrow>
+            </md>
+            wobei aber die Integration nach <m>t</m> nicht auf reellem Wege genommen werden darf, weil sie sonst über den Pol <m>t = 0</m> führen würde, sondern sie geht über eine Linie in der <m>t</m>-Ebene, die mit endlichem imaginärem
+            <!-- page 228 (PDF 240) -->
+            Theil von negativ unendlichen zu positiv unendlichen reellen Werthen führt, und dabei dem Nullpunkt nach der Seite der <em>positiv imaginären Werthe</em> ausweicht.
+        </p>
+        <p>
+            Nun ist aber nach <xref ref="weber-1903-eq-1"/>
+            <md>
+                <mrow>2f(x) = f(x) + f(x + 1) - \varphi(x),</mrow>
+            </md>
+            und man erhält also aus <xref ref="weber-1903-eq-4-pair" text="custom">(4)</xref>:
+            <!-- Original: (5) -->
+            <md>
+                <mrow xml:id="weber-1903-eq-5" number="yes">f(x) = - \frac{1}{2} \varphi(x) + \frac{i}{2} \int_{-\infty}^{+\infty} \frac{e^{-\pi t} \varphi(x + it) - e^{\pi t} \varphi(x - it)}{e^{-\pi t} - e^{\pi t}} dt,</mrow>
+            </md>
+            und da hierin der Punkt <m>t = 0</m> nicht mehr Pol des Integranden ist, <em>so darf die Integration jetzt auf reellem Wege von <m>-\infty</m> nach <m>+\infty</m> gehen.</em>
+        </p>
+        <p>
+            Die Anwendung von <xref ref="weber-1903-eq-2"/> ergiebt, wenn <m>n</m> eine ganze Zahl ist:
+            <!-- Original: (6) -->
+            <!-- PDF page 240: the numerator of the integrand and the lower limit are faint; read e^{-pi t}(phi(n + it) - phi(it)) - e^{pi t}(phi(n - it) - phi(-it)) over e^{-pi t} - e^{pi t}, from -infinity, as (2) applied to (5) gives, the fragments agreeing. The upper limit of the sum (n - 1) is faint too. -->
+            <md>
+                <mrow xml:id="weber-1903-eq-6" number="yes">\sum_{\nu=0}^{n-1} \varphi(\nu) = - \frac{1}{2} (\varphi(n) - \varphi(0))</mrow>
+                <mrow>\qquad + \frac{i}{2} \int_{-\infty}^{+\infty} \frac{e^{-\pi t}(\varphi(n + it) - \varphi(it)) - e^{\pi t}(\varphi(n - it) - \varphi(-it))}{e^{-\pi t} - e^{\pi t}} dt.</mrow>
+            </md>
+        </p>
+        <p>
+            Setzen wir hierin
+            <!-- UNREADABLE: PDF page 240: the exponent of e is almost gone; only the denominator n and a trace of the numerator show. Supplied as -pi i x^2 over n, from the sum in the next display. -->
+            <md>
+                <mrow>\varphi(x) = e^{\frac{-\pi i x^2}{n}} ,</mrow>
+            </md>
+            so folgt unter der Voraussetzung dass <m>n</m> eine <em>gerade Zahl</em> ist:
+            <!-- The lower limit of the integral is faint (PDF 240); read -infinity. -->
+            <md>
+                <mrow>\sum_{\nu=0}^{n-1} e^{\frac{-\pi i \nu^2}{n}} = - i \int_{-\infty}^{+\infty} e^{\frac{\pi i t^2}{n}} dt,</mrow>
+            </md>
+            und durch die Substitution von <m>\sqrt{n} t</m> für <m>t</m>:
+            <!-- Original: (7) -->
+            <md>
+                <mrow xml:id="weber-1903-eq-7" number="yes">\sum_{\nu=0}^{n-1} e^{\frac{-\pi i \nu^2}{n}} = - i\sqrt{n} \int_{-\infty}^{+\infty} e^{\pi i t^2} dt,</mrow>
+            </md>
+            worin <m>\sqrt{n}</m> positiv zu nehmen ist.
+        </p>
+        <p>
+            Um das Integral, was hier noch steht, zu bestimmen, brauchen wir nur <m>n = 2</m> zu nehmen, und erhalten
+            <!-- The lower limit is faint (PDF 240); read -infinity. -->
+            <md>
+                <mrow>\int_{-\infty}^{+\infty} e^{\pi i t^2} dt = \frac{1 + i}{\sqrt{2}} ,</mrow>
+            </md>
+            <!-- page 229 (PDF 241) -->
+            woraus sich also
+            <!-- Original: (8) -->
+            <!-- UNREADABLE: PDF page 241, equation (8): the left side is almost gone; only the sign of summation, its upper limit's final "1", e and the denominator n of the exponent show. Supplied as in (7), with the same summation limits and exponent. -->
+            <md>
+                <mrow xml:id="weber-1903-eq-8" number="yes">\sum_{\nu=0}^{n-1} e^{\frac{-\pi i \nu^2}{n}} = \frac{1 - i}{2} \sqrt{2n}</mrow>
+            </md>
+            ergiebt.
+        </p>
+        <p>
+            Aus diesem speciellen Fall lässt sich der allgemeine Fall der <em>Gauss'schen Summe</em>
+            <!-- UNREADABLE: PDF page 241: of this inline sum only "2h pi i" over "n" in the exponent and the letter e show; the sign of summation and s^2 are supplied (the text says s runs through a complete system of residues). -->
+            <m>\sum e^{\frac{2h\pi i s^2}{n}}</m>, in der <m>s</m> ein volles Restsystem nach dem Modul <m>n</m> durchläuft und <m>n</m> eine beliebige gerade oder ungerade Zahl ist, wie Dirichlet gezeigt hat, durch elementare Hilfsmittel ableiten (Dirichlet's Werke, Bd I, S. 477, Dirichlet-Dedekind, <pubtitle>Vorlesungen über Zahlentheorie</pubtitle>, Supplement I)<!-- XREF: Dirichlet's Werke and Dirichlet-Dedekind, not in this book -->. Zu bemerken ist noch, dass sich schon Kronecker der Integration auf complexem Wege bedient hat, um den Werth der Gauss'schen Summe zu ermitteln (<pubtitle>Crelle's Journal</pubtitle>, Bd 105, S. 167)<!-- XREF: Crelle's Journal 105, not in this book -->.
+        </p>
+    </section>
+
+    <!-- Original: III. (centred Roman numeral, no title); PreTeXt numbers it 3 -->
+    <section xml:id="weber-1903-part-3">
+        <title/>
+        <p>
+            Der Übergang zu unendlichen Grenzen, von dem im Vorhergehenden Gebrauch gemacht ist, ist in der Formel <xref ref="weber-1903-eq-3"/> nur unter ganz besonderen Voraussetzungen über die Function <m>\varphi(x)</m> gestattet, die in dem vorigen Beispiel erfüllt sind. Zu einer viel allgemeineren Anwendbarkeit dieses Verfahrens gelangt man aber durch eine kleine Umformung.
+        </p>
+        <p>
+            Ist wie früher <m>c</m> der Durchschnittspunkt des Integrationsweges mit der Linie <m>X</m>, so können wir den Ausdruck <xref ref="weber-1903-eq-3"/> so zerlegen:
+            <!-- The numerator of the third integral is printed phi(x)dz, not phi(z)dz (PDF 241, confirmed at 600 dpi); kept as printed. -->
+            <md>
+                <mrow>f(x) = \int_a^c \varphi(z) dz - \int_a^c \frac{\varphi(z) dz}{1 - e^{-2\pi i(x - z)}} + \int_c^b \frac{\varphi(x) dz}{1 - e^{2\pi i(x - z)}} ,</mrow>
+            </md>
+            und wir ändern nun <m>f(x)</m> nur um eine additive Constante, wenn wir in dem ersten dieser drei Integrale die untere Grenze <m>a</m> durch einen beliebigen anderen festen Werth ersetzen. Dann können wir in den beiden anderen Integralen <m>a</m> nach <m>-i\infty</m>, <m>b</m> nach <m>+i\infty</m> wachsen lassen, selbst dann noch wenn die Function <m>\varphi(z)</m> mit unendlich wachsendem <m>z</m> wie irgend eine Potenz von <m>z</m> unendlich wird. Wir erhalten dann, wenn wir in dem ersten
+            <!-- page 230 (PDF 242) -->
+            Integral die untere Grenze, als ganz beliebig, in der Bezeichnung weglassen:
+            <!-- UNREADABLE: PDF page 242: the limits of the third integral are faint; the upper shows as a trace of "+i infinity", the lower not at all. Supplied as c and +i infinity, from the decomposition above with b moved to +i infinity. The f of f(x) is broken. -->
+            <md>
+                <mrow>f(x) = \int^c \varphi(z) dz - \int_{-i\infty}^c \frac{\varphi(z) dz}{1 - e^{-2\pi i(x - z)}} + \int_c^{+i\infty} \frac{\varphi(z) dz}{1 - e^{2\pi i(x - z)}} ,</mrow>
+            </md>
+            oder wenn wir im zweiten und dritten Integral <m>z - x = - it</m> und <m>z - x = it</m> substituieren:
+            <!-- Original: (9) -->
+            <!-- The upper limit of the third integral is faint (PDF 242); read infinity, as in the second. -->
+            <md>
+                <mrow xml:id="weber-1903-eq-9" number="yes">f(x) = \int^c \varphi(z) dz - i \int_{i(c - x)}^{\infty} \frac{\varphi(x - it) dt}{1 - e^{2\pi t}} + i \int_{-i(c - x)}^{\infty} \frac{\varphi(x + it) dt}{1 - e^{2\pi t}} .</mrow>
+            </md>
+        </p>
+        <p>
+            Um <m>f(x + 1)</m> zu erhalten, haben wir den Punkt <m>c</m> durch den Punkt <m>c'</m> zu ersetzen, der zwischen <m>x</m> und <m>x + 1</m> liegt. Es hindert uns aber nichts, <m>c - x = x - c'</m> d. h. <m>c</m> und <m>c'</m> gleich weit von <m>x</m> entfernt anzunehmen. Dadurch ergiebt sich
+            <!-- Original: (10) -->
+            <md>
+                <mrow xml:id="weber-1903-eq-10" number="yes">f(x + 1) = \int^{c'} \varphi(z) dz - i \int_{-i(c - x)}^{\infty} \frac{\varphi(x - it) dt}{1 - e^{2\pi t}} + i \int_{i(c - x)}^{\infty} \frac{\varphi(x + it) dt}{1 - e^{2\pi t}} ,</mrow>
+            </md>
+            und wenn man wieder <m>f(x + 1) + f(x) = 2f(x) + \varphi(x)</m> setzt, so ergiebt sich
+            <md>
+                <mrow>2f(x) = - \varphi(x) + \int^c \varphi(z) dz + \int^{c'} \varphi(z) dz</mrow>
+                <mrow>\qquad + i \int_{i(c - x)}^{\infty} \frac{\varphi(x + it) - \varphi(x - it)}{1 - e^{2\pi t}} dt + i \int_{-i(c - x)}^{\infty} \frac{\varphi(x + it) - \varphi(x - it)}{1 - e^{2\pi t}} dt,</mrow>
+            </md>
+            und hierin kann man nun, da <m>t = 0</m> wieder kein Pol der Integranden ist, <m>c</m> und folglich auch <m>c'</m> mit <m>x</m> zusammenfallen lassen. So erhält man
+            <!-- Original: (11) -->
+            <!-- The upper limit of the second integral is faint (PDF 242); read infinity. -->
+            <md>
+                <mrow xml:id="weber-1903-eq-11" number="yes">f(x) = - \frac{1}{2} \varphi(x) + \int \varphi(x) dx + i \int_0^{\infty} \frac{\varphi(x + it) - \varphi(x - it)}{1 - e^{2\pi t}} dt.</mrow>
+            </md>
+        </p>
+        <p>
+            Dies ist die von Abel gegebene Formel. Von ihren zahlreichen Anwendungen sollen nur einige hier angeführt werden.
+        </p>
+        <!-- page 231 (PDF 243) -->
+        <p>
+            Macht man die Annahme <m>\varphi(x) = e^{vx}</m>, so wird nach <xref ref="weber-1903-eq-2"/>
+            <!-- The small letter in the exponents is read v (not r), as in "sin vt" and 2v below (PDF 243). -->
+            <md>
+                <mrow>f(x + n) - f(x) = e^{vx} \frac{e^{nv} - 1}{e^v - 1} ,</mrow>
+            </md>
+            und aus <xref ref="weber-1903-eq-11"/> folgt:
+            <!-- The upper limit is faint (PDF 243); read infinity. -->
+            <md>
+                <mrow>\int_0^{\infty} \frac{\sin vt dt}{e^{2\pi t} - 1} = \frac{1}{4} \frac{e^v + 1}{e^v - 1} - \frac{1}{2} \frac{1}{v} .</mrow>
+            </md>
+            Dieses von Cauchy auf anderem Wege abgeleitete Integral ist für Abel der Ausgangspunkt des Beweises.
+        </p>
+        <p>
+            Die Entwicklung nach dem Taylor'schen Lehrsatz ergiebt:
+            <md>
+                <mrow>i\bigl(\varphi(x + it) - \varphi(x - it)\bigr) = 2 \sum (- 1)^n \frac{\varphi^{(2n-1)}(x) t^{2n-1}}{\Pi(2n - 1)} ,</mrow>
+            </md>
+            <!-- No full stop shows after "durchläuft" (PDF 243, at 400 dpi); kept as printed. -->
+            worin <m>n</m> die Reihe der natürlichen Zahlen <m>1 , 2 , 3 , 4 , \ldots</m> durchläuft Wenn man also noch
+            <!-- Original: (12) -->
+            <!-- The upper limit is faint (PDF 243); read infinity. -->
+            <md>
+                <mrow xml:id="weber-1903-eq-12" number="yes">\int_0^{\infty} \frac{t^{2n-1} dt}{e^{2\pi t} - 1} = \frac{B_n}{4n}</mrow>
+            </md>
+            setzt, so folgt aus <xref ref="weber-1903-eq-11"/>
+            <!-- Original: (13) -->
+            <md>
+                <mrow xml:id="weber-1903-eq-13" number="yes">f(x) = - \frac{1}{2} \varphi(x) + \int \varphi(x) dx + \sum (- 1)^{n-1} B_n \frac{\varphi^{(2n-1)}(x)}{\Pi(2n)} .</mrow>
+            </md>
+        </p>
+        <p>
+            Diese Reihe ist freilich im allgemeinen divergent, da die <em>Bernoulli'schen Zahlen <m>B_n</m></em>, für die man aus <xref ref="weber-1903-eq-12"/> auch den Ausdruck
+            <md>
+                <mrow>B_n = \frac{2\Pi(2n)}{(2\pi)^{2n}} \sum_{h=1}^{\infty} \frac{1}{h^{2n}}</mrow>
+            </md>
+            findet, mit unendlich wachsenden <m>n</m> wie <m>2\Pi(2n)(2\pi)^{-2n}</m> unendlich werden. Will man also die Reihe <xref ref="weber-1903-eq-13"/> benutzen, so muss man sich auf eine endliche Anzahl von Gliedern beschränken und den dabei begangenen Fehler abschätzen, was für jede Function <m>\varphi(x)</m> besonders geschehen muss.
+        </p>
+        <p>
+            In dem besonderen Fall aber, wenn <m>\varphi(x)</m> eine ganze rationale Function von <m>x</m> ist, ist die Formel <xref ref="weber-1903-eq-13"/> genau richtig, denn die Reihe bricht dann, wenn <m>m</m> der Grad von <m>\varphi(x)</m> ist, ab, sobald <m>2n - 1 \gt m</m> wird.
+        </p>
+        <!-- page 232 (PDF 244) -->
+        <p>
+            Setzt man <m>\varphi(x) = x^m</m>, so ergiebt sich aus <xref ref="weber-1903-eq-11"/> und <xref ref="weber-1903-eq-13"/> ein Polynom <m>(m + 1)^{\text{ten}}</m> Grades <m>S_m(x)</m>, das nach <xref ref="weber-1903-eq-2"/> für ein ganzzahliges <m>x</m> den Werth
+            <md>
+                <mrow>S_m(x) = 1^m + 2^m + 3^m + \ldots + (x - 1)^m + S_m(0)</mrow>
+            </md>
+            darstellt:
+            <!-- Original: (14), two lines, the label on the first -->
+            <!-- The upper limit of the integral is faint (PDF 244); read infinity. The sum in the second line has n printed above the sign of summation. -->
+            <md>
+                <mrow xml:id="weber-1903-eq-14" number="yes">S_m(x) = - \frac{1}{2} x^m + \frac{x^{m+1}}{m + 1} + i \int_0^{\infty} \frac{(x + it)^m - (x - it)^m}{1 - e^{2\pi t}} dt</mrow>
+                <mrow>\qquad = - \frac{1}{2} x^m + \frac{x^{m+1}}{m + 1} + \sum^{n} (- 1)^{n-1} \frac{\Pi(m)}{\Pi(2n)\Pi(m - 2n + 1)} B_n x^{m-2n+1} ,</mrow>
+            </md>
+            worin die Summe so weit fortzusetzen ist, als <m>m - 2n + 1</m> nicht negativ wird. Es ist daher
+            <!-- Original: the second line is (15) -->
+            <!-- UNREADABLE: PDF page 244, (15): the exponent of (-1) is faint; "m" and "1" show, the minus sign, the fraction bar and the 2 do not. Supplied as (m - 1)/2, which (14) gives at x = 0. -->
+            <md>
+                <mrow>S_m(0) = 0 \quad \text{für ein gerades } m</mrow>
+                <mrow xml:id="weber-1903-eq-15" number="yes">S_m(0) = \frac{(- 1)^{\frac{m-1}{2}}}{m + 1} B_{\frac{m+1}{2}} \quad \text{für ein ungerades } m.</mrow>
+            </md>
+        </p>
+        <p>
+            Aus der Formel
+            <md>
+                <mrow>S_m(x + 1) - S_m(x) = x^m</mrow>
+            </md>
+            <!-- "für x = 1." is faint (PDF 244); read so. -->
+            ergiebt sich, wenn man <m>x = 0</m> setzt, <m>S_m(1) = S_m(0)</m> und folglich aus <xref ref="weber-1903-eq-14"/> für <m>x = 1</m>.
+            <!-- Original: (16) -->
+            <md>
+                <mrow xml:id="weber-1903-eq-16" number="yes">\sum (- 1)^{n-1} \frac{\Pi(m)}{\Pi(2n)\Pi(m - 2n + 1)} B_n = \frac{1}{2} - \frac{1}{m + 1} ,</mrow>
+            </md>
+            worin aber die Summe nur so weit auszudehnen ist, als <m>m - 2n + 1</m> positiv bleibt, also im Falle eines ungerades <m>m</m> das Glied <m>2n = m + 1</m> wegzulassen ist.
+        </p>
+        <p>
+            Hieraus ergeben sich, wenn man <m>m = 2n</m> oder <m>= 2n + 1</m> annimmt, für jedes <m>n</m> zwei lineare Relationen zwischen den Bernoulli'schen Zahlen
+            <md>
+                <mrow>B_1 , B_2 , \ldots , B_n ,</mrow>
+            </md>
+            aus denen man diese Zahlen successive berechnen kann, und zwar jedesmal zwei neue aus den schon gefundenen. Beispielsweise für <m>m = 4</m><!-- The lower bar of this equals sign is worn (PDF 244); read =, as in "m = 5". --> und <m>m = 5</m>:
+            <md>
+                <mrow>2B_1 - B_2 = \frac{3}{10} , \qquad B_1 - B_2 = \frac{2}{15} ,</mrow>
+            </md>
+            <!-- page 233 (PDF 245) -->
+            woraus man erhält:
+            <md>
+                <mrow>B_1 = \frac{1}{6} , \qquad B_2 = \frac{1}{30} .</mrow>
+            </md>
+        </p>
+        <p>
+            Wenn man in der Formel <xref ref="weber-1903-eq-13"/> <m>\varphi(x) = \log x</m> setzt, so erhält man die Stirling'sche Reihe
+            <!-- Original: (17) -->
+            <md>
+                <mrow xml:id="weber-1903-eq-17" number="yes">\log \Gamma(x) = - \frac{1}{2} \log \frac{x}{2\pi} + x(\log x - 1) + \sum (- 1)^{n-1} \frac{B_n}{2n(2n - 1)} \frac{1}{x^{2n-1}} ,</mrow>
+            </md>
+            worin die additive periodische Function aus dem Verhalten von <m>\Gamma(x)</m> im Unendlichen bestimmt wird.
+        </p>
+        <p>
+            Eine allgemeinere Entwicklung erhält man aus <xref ref="weber-1903-eq-11"/>, wenn man <m>\varphi(x) = \log (x + c)</m> setzt, worin <m>c</m> eine willkürliche Constante bedeutet, und dann nach fallenden Potenzen von <m>x</m> entwickelt.
+        </p>
+        <p>
+            Man erhält so zunächst
+            <!-- PDF 245: no sign is printed before the i that begins the second line (checked at 600 dpi); kept as printed. The upper limit of the integral is faint; read infinity. The sum has n printed above the sign of summation, as in (14). -->
+            <md>
+                <mrow>f(x) = - \frac{1}{2} \log (x + c) + (x + c)\bigl(\log (x + c) - 1\bigr)</mrow>
+                <mrow>\qquad i \sum^{n} \frac{(- 1)^n}{n x^n} \int_0^{\infty} \frac{dt}{1 - e^{2\pi t}} \bigl((c + it)^n - (c - it)^n\bigr)</mrow>
+            </md>
+            und dies giebt nach <xref ref="weber-1903-eq-14"/>
+            <md>
+                <mrow>f(x) = - \frac{1}{2} \log (x + c) + (x + c)\bigl(\log (x + c) - 1\bigr)</mrow>
+                <mrow>\qquad - \sum \frac{(- 1)^n}{n x^n} \Bigl(S_n(c) + \frac{c^n}{2} - \frac{c^{n+1}}{n + 1}\Bigr).</mrow>
+            </md>
+            Wenn man aber noch <m>\log (x + c)</m> nach fallenden Potenzen von <m>x</m> entwickelt und ein additive Constante aus <m>x = \infty</m> bestimmt, so folgt endlich:
+            <!-- Original: (18) -->
+            <md>
+                <mrow xml:id="weber-1903-eq-18" number="yes">\log \Gamma(x + c) = - \log \sqrt{\frac{x}{2\pi}} + (x + c) \log x - x - \sum \frac{(- 1)^n}{n x^n} S_n(c).</mrow>
+            </md>
+        </p>
+        <p>
+            Die Abschätzung des Restes dieser Entwicklung, wenn man bei irgend einem Gliede abbricht, ist von Hermite gegeben (<pubtitle>Crelle's Journal</pubtitle>, Bd. 115)<!-- XREF: Crelle's Journal 115, not in this book -->.
+        </p>
+        <p>
+            Strassburg, Weihnachten 1901.
+        </p>
+        <!-- PDF 246 (p. 234) is blank. -->
+    </section>
 </chapter>
