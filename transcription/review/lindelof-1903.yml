@@ -1,0 +1,10 @@
+entry: lindelof-1903
+decisions:
+  - pdf_page: 321
+    where: "§ 3, display of the Bernoulli polynomial P_{2k+2}(τ), superscript of the second C"
+    reviewers: [claude]
+    severity: meaning
+    verdict: rejected
+    cause: already-right
+    note: "The 400 dpi photograph (zoom p321-second-C-close) clearly shows C^{(4)}_{2k+2}. The digit has a diagonal stroke, a horizontal crossbar and an upright stem, the same shape as the 4 of the equation label (4) on the same page (zoom p321-label-4-wide). The printed 1s in τ^{2k+1} and B_1 (zoom p321-first-C-B1) are a thin flagged stem with no crossbar. The entry's (4) was right; this rests on the photograph, not on the mathematics. Removed the READING 1 mark, the reader note and the comment calling the superscript faint."
+summary: "The one open question (the superscript of the second C on PDF 321, (4) or (1)) is settled by the 400 dpi photograph: the page prints (4), as the entry already had. The reader-note marker and the comment about a faint superscript were removed; nothing else in the entry changed."
