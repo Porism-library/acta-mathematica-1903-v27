@@ -41,7 +41,7 @@
                 Entre toutes ces propositions il y en a une qu'il est intéressant de mettre hors de doute d'une manière rigoureuse et complète. Rapportons nous aux méthodes de Mac Laurin et de Jacobi. Leurs succès ressort de la forme extrêmement simple du potentiel d'un ellipsoïde homogène. Or l'expression du potentiel reste aussi simple lorsque l'ellipsoïde étant hétérogène est stratifié par couches homothétiques et concentriques. Il s'agit donc de vérifier s'il y a des figures d'équilibre des fluides ainsi stratifiés.
             </p>
             <p>
-                Au premier abord cette question semble déja tranchée d'une manière négative par les remarquables résultats de M. Henry et de M. Poincaré, mais puisque ces auteurs se rapportent à une masse discontinue, on comprend, si on regarde plus de près, que la proposition n'est pas encore complète<!-- Original: footnote 1, page 107 --><fn xml:id="volterra-1903-fn-note-1">Voir la <xref ref="volterra-1903-note-1" text="custom">1ère Note</xref> à la fin du Mémoire.<!-- "1ère" is printed with a superscript "ère". --></fn>.
+                Au premier abord cette question semble déja tranchée d'une manière négative par les remarquables résultats de M. Henry et de M. Poincaré; mais puisque ces auteurs se rapportent à une masse discontinue, on comprend, si on regarde plus de près, que la proposition n'est pas encore complète<!-- Original: footnote 1, page 107 --><fn xml:id="volterra-1903-fn-note-1">Voir la <xref ref="volterra-1903-note-1" text="custom">1ère Note</xref> à la fin du Mémoire.<!-- "1ère" is printed with a superscript "ère". --></fn>.
             </p>
             <p>
                 Le but de ce mémoire est d'établir d'une manière générale cette proposition négative. C'est la généralité qu'on laisse à la densité qui engendre la difficulté de la question<!-- Original: footnote 2, page 107 --><fn xml:id="volterra-1903-fn-notes-2-3">Voir la <xref ref="volterra-1903-note-2" text="custom">IIème</xref> et la <xref ref="volterra-1903-note-3" text="custom">IIIème Note</xref> à la fin du Mémoire.</fn>. En effet on ne peut pas employer les procédés de M. Henry et de M. Poincaré, et dès qu'on impose à la densité la seule condition d'être une fonction intégrable, on tombe sur un problème d'inversion qui n'est soluble que par des méthodes nouvelles.
@@ -224,7 +224,7 @@
                 <md>
                     <mrow>\int_0^{\frac{r^2}{a^2} + \frac{z^2}{c^2}} \chi(1 - \xi) \frac{\lambda}{(a^2 + \lambda)^2 (c^2 + \lambda)^{\frac{3}{2}} \theta} d\xi = \frac{\omega^2}{2(a^2 - c^2)} .</mrow>
                 </md>
-                Si nous dérivons par rapport à <m>r^2</m> et à <m>z^2</m> en remarquant que la quantité sous l'intégrale s'annule à la limite supérieure, nous aurons
+                Si nous dérivons par rapport à <m>r^2</m> et à <m>z^2</m> en remarquant que la quantité sous l'intégrale s'annule à la limite supérieure, non aurons<!-- As printed: "non" (for "nous"). -->
                 <md>
                     <mrow xml:id="volterra-1903-eq-II-6">\int_0^{\frac{r^2}{a^2} + \frac{z^2}{c^2}} \chi(1 - \xi) \frac{\partial}{\partial r^2} \left[ \frac{\lambda}{(a^2 + \lambda)^2 (c^2 + \lambda)^{\frac{3}{2}} \theta} \right] d\xi = 0 . \tag{6}</mrow>
                 </md>
@@ -291,7 +291,8 @@
                     <mrow xml:id="volterra-1903-eq-II-6pc">\int_0^y \psi(\xi) \frac{\partial}{\partial \xi} \frac{y - \xi}{(y - \varepsilon \xi)^{\frac{5}{2}}} d\xi = 0 , \tag{$6'_{\mathrm{c}}$}</mrow>
                 </md>
                 <md>
-                    <mrow xml:id="volterra-1903-eq-II-7c">\psi(\xi) = - \chi(1 - \xi) \xi^{\frac{3}{2}} + \frac{3}{2} \int_0^\xi \chi(1 - \xi) \xi^{\frac{1}{2}} d\xi \tag{$7_{\mathrm{c}}$}</mrow>
+                    <!-- As printed: the integrand is χ(1 − ξ)^{1/2}, with no factor ξ; (7_b) and (5) of § III have χ(1 − ξ)ξ^{1/2}. -->
+                    <mrow xml:id="volterra-1903-eq-II-7c">\psi(\xi) = - \chi(1 - \xi) \xi^{\frac{3}{2}} + \frac{3}{2} \int_0^\xi \chi(1 - \xi)^{\frac{1}{2}} d\xi \tag{$7_{\mathrm{c}}$}</mrow>
                 </md>
                 Il est évident que <m>\psi(\xi)</m> et <m>\chi(1 - \xi)</m> sont des fonctions continues pour les mêmes valeurs de <m>\xi</m>.
             </p>
@@ -301,7 +302,7 @@
         <subsection xml:id="volterra-1903-sec-II-art-4">
             <title/>
             <p>
-                Cela posé dérivons l'équation <xref ref="volterra-1903-eq-II-6c" text="custom">(<m>6_{\mathrm{c}}</m>)</xref> par rapport à <m>y</m>.
+                Cela posé dérivons l'équation <xref ref="volterra-1903-eq-II-6b" text="custom">(<m>6_{\mathrm{b}}</m>)</xref><!-- As printed: (6_b); the display that follows has ψ, as in (6_c). --> par rapport à <m>y</m>.
             </p>
             <p>
                 <m>\bar{y}</m> étant une valeur de <m>y</m> pour laquelle <m>f(y)</m> est continue, on aura
@@ -438,7 +439,7 @@
         <subsection xml:id="volterra-1903-sec-III-art-2">
             <title/>
             <p>
-                Dérivons maintenant l'équation <xref ref="volterra-1903-eq-A" text="custom">(A)</xref> par rapport à <m>x^2</m>. En prenant garde à l'équation <xref ref="volterra-1903-eq-III-1" text="custom">(1)</xref> nous aurons
+                Dérivons maintenant l'équation <xref ref="volterra-1903-eq-A" text="custom">(A)</xref> par rapport à <m>r^2</m>. En prenant garde à l'équation <xref ref="volterra-1903-eq-III-1" text="custom">(1)</xref> nous aurons
                 <md>
                     <!-- Printed faint; the upper limit (a broken ∞) is barely visible. -->
                     <mrow xml:id="volterra-1903-eq-III-3">\pi abc \int_0^\infty \varphi'(\mu) \frac{\lambda d\lambda}{(a^2 + \lambda)^{\frac{3}{2}} (b^2 + \lambda)^{\frac{3}{2}} (c^2 + \lambda)^{\frac{1}{2}}} = \frac{\omega^2}{2} . \tag{3}</mrow>
@@ -537,7 +538,7 @@
                 Dérivons <xref ref="volterra-1903-eq-III-4p" text="custom">(4')</xref> par rapport à <m>u</m>.
             </p>
             <p>
-                <m>\bar{u}</m> étant un point de continuité de <m>\psi</m>, on aura
+                <m>u</m><!-- As printed: no bar over u (the display below has ū). --> étant un point de continuité de <m>\psi</m>, on aura
                 <md>
                     <!-- As printed: the integrand of the second line has χ(ξ) where the equations (4') to (4''') have ψ(ξ). -->
                     <mrow>0 = - \psi(\bar{u}) \frac{1}{\bar{u}^2 (1 - \varepsilon_1)^{\frac{3}{2}} (1 - \varepsilon_2)^{\frac{1}{2}}}</mrow>
