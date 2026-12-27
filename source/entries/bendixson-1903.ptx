@@ -1,8 +1,531 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="bendixson-1903" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Détermination des équations résolubles algébriquement</title>
+    <!-- Byline as printed: "par Ivar Bendixson à Stockholm". -->
     <author>Ivar Bendixson</author>
+
+    <!-- page 317 (PDF 329) -->
     <p>
-        Not yet transcribed (printed pages 317-328).
+        <!-- Original: footnote 1, page 317. The footnote mark is not legible on the scan (it presumably stands after the title, where PreTeXt allows no footnote); the note is hung on the first words of the text. -->
+        Le but du travail<fn xml:id="bendixson-1903-fn-1">Ce mémoire est une reproduction d'un travail publié en suédois dans les <pubtitle>Öfversigt af Kongl. Vetenskaps-Akademiens Förhandlingar</pubtitle>; 1891. N<degree/> 3, Stockholm, dont un résumé a été publié dans les <pubtitle>Annales de la Faculté de Toulouse</pubtitle>, Tome 7.</fn> est de montrer que l'on peut parvenir à la détermination des conditions nécessaires et suffisantes, pour qu'une équation algébrique soit résoluble par radicaux, sans avoir recours à la théorie des substitutions, introduite dans l'Algèbre par Galois. On peut en effet déterminer les dites conditions par une extension très facile à effectuer des considérations employées par Abel dans ses deux Mémoires: <pubtitle>Mémoire sur une classe particulière d'équations résolubles algébriquement</pubtitle> et <pubtitle>Sur la résolution algébrique des équations</pubtitle>.<!-- XREF: Abel's two memoirs, not in this book -->
+    </p>
+    <p>
+        Nous étudierons à cette fin les équations telles que chaque racine puisse s'exprimer en fonction rationnelle de l'une d'entre elles, chaque équation pouvant en effet être réduite à une telle équation. Par une <em>fonction rationnelle</em> de <m>x</m>, nous entendons toujours ici une fonction formée par de seules opérations arithmétiques de <m>x</m> et des quantités <m>R' , \ldots , R^s</m> définissant le domaine de rationalité donné.
+    </p>
+    <p>
+        Soit
+        <!-- Original: (1) -->
+        <md>
+            <mrow xml:id="bendixson-1903-eq-1" number="yes">F(x) = 0</mrow>
+        </md>
+        une telle équation, irréductible dans le domaine de rationalité donné. Ses racines peuvent alors s'écrire
+        <md>
+            <mrow>\begin{array}{llll} x_1 \amp , \theta x_1 \amp , \ldots , \amp \theta^{n-1} x_1 , \\ \theta_1 x_1 \amp , \theta\theta_1 x_1 \amp , \ldots , \amp \theta^{n-1}\theta_1 x_1 , \\ \cdots\cdots \amp \cdots\cdots \amp \cdots\cdots \amp \cdots\cdots \\ \theta_{q-1} x_1 \amp , \theta\theta_{q-1} x_1 \amp , \ldots , \amp \theta^{n-1}\theta_{q-1} x_1 , \end{array}</mrow>
+        </md>
+        <!-- page 318 (PDF 330) -->
+        les fonctions <m>\theta_\nu</m> désignant des fonctions rationnelles de <m>x</m>, et <m>\theta</m> satisfaisant en outre à
+        <md>
+            <mrow>\theta^\nu \theta x_1 = \theta^{\nu+1} x_1 , \qquad \theta^n x_1 = x_1 . \qquad (\nu = 1 , 2 , \ldots)</mrow>
+        </md>
+        Posons
+        <md>
+            <mrow>f(x) = (x - x_1)(x - \theta x_1) \ldots (x - \theta^{n-1} x_1) .</mrow>
+        </md>
+        D'après un théorème, démontré par Abel dans le premier des mémoires cités, les coefficients de <m>f(x)</m> peuvent alors s'exprimer en fonctions rationnelles de la quantité
+        <md>
+            <mrow>\psi(t , x_1) = (t - x_1)(t - \theta x_1) \ldots (t - \theta^{n-1} x_1) ,</mrow>
+        </md>
+        <m>t</m> désignant une constante arbitraire, et cette quantité <m>\psi</m> satisfait à une équation de degré <m>q</m> à coefficients rationnels
+        <!-- Original: (2) -->
+        <md>
+            <mrow xml:id="bendixson-1903-eq-2" number="yes">F_1(x') = [x' - \psi(t , x_1)][x' - \psi(t , \theta_1 x_1)] \ldots [x' - \psi(t , \theta_{q-1} x_1)] = 0 .</mrow>
+        </md>
+        L'équation <xref ref="bendixson-1903-eq-1"/> de degré <m>qn</m> est donc réduite à une équation de degré <m>q</m>
+        <!-- Original: (3) -->
+        <md>
+            <mrow xml:id="bendixson-1903-eq-3" number="yes">F_1(x') = 0 ,</mrow>
+        </md>
+        qui est irréductible (ce que nous prouverons tout à l'heure), et à une équation abélienne
+        <!-- The parentheses of f(x) are broken in the print (PDF 330); read f(x). -->
+        <md>
+            <mrow>f(x) = 0 ,</mrow>
+        </md>
+        dont les coefficients sont des fonctions rationnelles de l'une des racines de l'équation <m>F_1 = 0</m>.
+    </p>
+    <p>
+        Afin de prouver que l'équation <xref ref="bendixson-1903-eq-3"/> est irréductible, il suffit d'observer que, si
+        <md>
+            <mrow>[x' - \psi(t , \theta_{\nu_1} x_1)][x' - \psi(t , \theta_{\nu_2} x_1)] \ldots [x' - \psi(t , \theta_{\nu_s} x_1)] ,</mrow>
+        </md>
+        où <m>s \lt q</m>, était une fonction rationnelle, on pourrait en conclure que
+        <md>
+            <mrow>\psi(t , \theta_{\nu_1} x_1) \psi(t , \theta_{\nu_2} x_1) \ldots \psi(t , \theta_{\nu_s} x_1)</mrow>
+        </md>
+        serait aussi une fonction rationnelle dans le domaine de rationalité donné, et cette dernière fonction est un diviseur de <m>F(t)</m> qui était supposée irréductible.
+    </p>
+    <p>
+        Si l'on savait maintenant, que l'une des racines de <m>F_1 = 0</m> pouvait s'exprimer en fonction rationnelle d'une autre de ses racines, celles-ci pourraient s'écrire
+        <!-- page 319 (PDF 331) -->
+        <!-- In the first row the minus sign of the exponent n_1 - 1 does not show (worn); read as in the rows below (PDF 331). -->
+        <md>
+            <mrow>\left.\begin{array}{llll} x'_1 , \amp \lambda x'_1 , \amp \ldots , \amp \lambda^{n_1-1} x'_1 \\ x'_2 , \amp \lambda x'_2 , \amp \ldots , \amp \lambda^{n_1-1} x'_2 \\ \cdots\cdots \amp \cdots\cdots \amp \cdots\cdots \amp \cdots\cdots \\ x'_{q_1} , \amp \lambda x'_{q_1} , \amp \ldots , \amp \lambda^{n_1-1} x'_{q_1} \end{array}\right| \quad (q_1 n_1 = q),</mrow>
+        </md>
+        où <m>\lambda</m> est une fonction rationnelle telle que l'on ait <m>\lambda^{n_1} x'_1 = x'_1</m>. On pourrait alors, de la même manière que nous l'avons fait pour <m>F = 0</m>, réduire <m>F_1 = 0</m> à une équation de degré <m>q_1</m>
+        <md>
+            <mrow>F_2(x'') = 0</mrow>
+        </md>
+        et une équation abélienne du degré <m>n_1</m>
+        <md>
+            <mrow>f_1(x') = (x' - x'_1)(x' - \lambda x'_1) \ldots (x' - \lambda^{n_1-1} x'_1) = 0 ,</mrow>
+        </md>
+        dont les coefficients sont des fonctions rationnelles de l'une des racines de <m>F_2</m>.
+    </p>
+    <!-- This paragraph, which runs onto page 320, holds the "développements de la page 320" cited on page 326 (PDF 338). -->
+    <p xml:id="bendixson-1903-p-320">
+        Dans ce cas il existe donc une fonction rationnelle <m>\theta_1</m> telle que
+        <md>
+            <mrow>\psi(t , \theta_1 x_1) = \lambda\psi(t , x_1) ,</mrow>
+        </md>
+        ce qui nous donne
+        <!-- The closing parenthesis after theta x_1 is broken off in the print (PDF 331); supplied. -->
+        <md>
+            <mrow>\psi(t , \theta_1\theta x_1) \amp = \lambda\psi(t , \theta x_1)</mrow>
+            <mrow>\amp = \psi(t , \theta_1 x_1) .</mrow>
+        </md>
+        Mais <m>t</m> étant une quantité indéterminée les facteurs du membre gauche seront identiques à ceux du membre droit, ce qui fait voir qu'il existe un nombre entier <m>\alpha</m> tel que l'on ait
+        <!-- Original: (4) -->
+        <md>
+            <mrow xml:id="bendixson-1903-eq-4" number="yes">\theta_1\theta x_1 = \theta^\alpha \theta_1 x_1 .</mrow>
+        </md>
+        De l'autre côté, on voit que, si cette dernière équation a lieu, on en tire
+        <md>
+            <mrow>\psi(t , \theta_1\theta x_1) = \psi(t , \theta_1 x_1) .</mrow>
+        </md>
+        Or l'équation <xref ref="bendixson-1903-eq-1"/> étant irréductible on en conclut que
+        <!-- The range (nu = 1, 2, 3, .. runs into the margin and its closing parenthesis does not show (PDF 331); likewise (nu = 1, 2, 3 in the next display. -->
+        <md>
+            <mrow>\psi(t , \theta_1\theta^\nu x_1) = \psi(t , \theta_1\theta^{\nu-1} x_1) \qquad (\nu = 1 , 2 , 3 , \ldots)</mrow>
+        </md>
+        ce qui nous donne
+        <md>
+            <mrow>\psi(t , \theta_1\theta^\nu x_1) = \psi(t , \theta_1 x_1) . \qquad (\nu = 1 , 2 , 3)</mrow>
+        </md>
+        <!-- page 320 (PDF 332) -->
+        L'équation
+        <!-- The subscript of theta on the left is faint (PDF 332); read 1. -->
+        <md>
+            <mrow>\psi(t , \theta_1 x_1) = \frac{1}{n} [\psi(t , \theta_1 x_1) + \psi(t , \theta_1\theta x_1) + \ldots + \psi(t , \theta_1\theta^{n-1} x_1)] ,</mrow>
+        </md>
+        nous prouve alors que <m>\psi(t , \theta_1 x_1)</m> est une fonction symétrique de
+        <md>
+            <mrow>x_1 , \theta x_1 , \ldots , \theta^{n-1} x_1 ,</mrow>
+        </md>
+        c'est à dire est une fonction rationnelle de <m>\psi(t , x_1)</m>. La condition nécessaire et suffisante pour que l'une des racines de
+        <md>
+            <mrow>F_1(x') = 0</mrow>
+        </md>
+        puisse être exprimée en fonction rationnelle d'une autre de ces racines, c'est donc qu'il existe un tel nombre <m>\alpha</m> que l'on ait
+        <md>
+            <mrow>\theta_1\theta x_1 = \theta^\alpha \theta_1 x_1 .</mrow>
+        </md>
+        Supposons maintenant que l'équation <xref ref="bendixson-1903-eq-4"/> soit satisfaite. On saura donc que
+        <md>
+            <mrow>\psi(t , \theta_1 x_1) = \lambda\psi(t , x_1) \qquad (\text{où } \lambda^{n_1} x'_1 = x'_1) .</mrow>
+        </md>
+        L'irréductibilité de l'équation <xref ref="bendixson-1903-eq-1"/> nous donnera aussi
+        <md>
+            <mrow>\psi(t , \theta_1^2 x_1) = \lambda^2 \psi(t , x_1)</mrow>
+        </md>
+        et en général
+        <md>
+            <mrow>\psi(t , \theta_1^\nu x_1) = \lambda^\nu \psi(t , x_1) .</mrow>
+        </md>
+        On en conclut que
+        <md>
+            <mrow>\psi(t , \theta_1^{n_1} x_1) = \psi(t , x_1)</mrow>
+        </md>
+        ou que
+        <md>
+            <mrow>\theta_1^{n_1} x_1 = \theta^k x_1 \qquad k = \text{ nombre entier } \lt n</mrow>
+        </md>
+        ce qui est donc encore une conséquence de l'équation <xref ref="bendixson-1903-eq-4"/>.
+    </p>
+    <p>
+        Envisageons maintenant l'équation <xref ref="bendixson-1903-eq-2"/>. Si l'équation <xref ref="bendixson-1903-eq-4"/> a lieu, cette équation peut se réduire à une équation abélienne de degré <m>n_1</m>
+        <md>
+            <mrow>f_1(x') = [x' - \psi(t , x_1)][x' - \psi(t , \theta_1 x_1)] \ldots [x' - \psi(t , \theta_1^{n_1-1} x_1)] = 0</mrow>
+        </md>
+        dont les coefficients sont des fonctions rationnelles de
+        <!-- The x of x'' at the head of the first line is partly broken in the print (PDF 332); read x'', the name page 321 gives this expression. -->
+        <md>
+            <mrow>x'' \amp = (t_1 - x'_1)(t_1 - \lambda x'_1) \ldots (t_1 - \lambda^{n_1-1} x'_1)</mrow>
+            <mrow>\amp = [t_1 - \psi(t , x_1)][t_1 - \psi(t , \theta_1 x_1)] \ldots [t_1 - \psi(t , \theta_1^{n_1-1} x_1)] = \psi_1(t_1 , t , x_1) ,</mrow>
+        </md>
+        <!-- page 321 (PDF 333) -->
+        laquelle expression est elle-même racine d'une équation
+        <!-- Original: (5) -->
+        <md>
+            <mrow xml:id="bendixson-1903-eq-5" number="yes">F_2(x'') = 0</mrow>
+        </md>
+        de degré <m>q_1</m> à coefficients rationnels.
+    </p>
+    <p>
+        Les autres racines de l'équation <xref ref="bendixson-1903-eq-5"/> seront alors données par les fonctions <m>\psi_1(t_1 , t , \theta_\nu x_1)</m>.
+    </p>
+    <p>
+        La condition <em>nécessaire</em>, pour qu'une autre racine de l'équation <xref ref="bendixson-1903-eq-5"/> soit une fonction rationnelle <m>\mu(x'_1)</m> de <m>x''_1</m>, est donc qu'il existe une fonction <m>\theta_2 x_1</m> telle que
+        <md>
+            <mrow>\psi_1(t_1 , t , \theta_2 x_1) = \mu\psi_1(t_1 , t , x_1) ,</mrow>
+        </md>
+        ce qui nous donne
+        <md>
+            <mrow>\psi_1(t_1 , t , \theta_2\theta x_1) = \mu\psi_1(t_1 , t , \theta x_1) .</mrow>
+        </md>
+        A l'aide de l'équation <xref ref="bendixson-1903-eq-4"/> on prouve aisément que
+        <md>
+            <mrow>\psi_1(t_1 , t , \theta x_1) = \psi_1(t_1 , t , x_1)</mrow>
+        </md>
+        d'où l'on conclut que
+        <md>
+            <mrow>\psi_1(t_1 , t , \theta_2\theta x_1) = \psi_1(t_1 , t , \theta_2 x_1) .</mrow>
+        </md>
+        Or la quantité <m>t_1</m> étant complètement indéterminée, il s'en suit que la fonction
+        <!-- Broken in the print (PDF 333): the parentheses are worn and a speck stands after psi; read psi(t, theta_2 theta x_1). -->
+        <md>
+            <mrow>\psi(t , \theta_2\theta x_1)</mrow>
+        </md>
+        sera égale à l'une des fonctions
+        <md>
+            <mrow>\psi(t , \theta_2 x_1) , \ \psi(t , \theta_1\theta_2 x_1) , \ \ldots , \ \psi(t , \theta_1^{n_1-1}\theta_2 x_1) .</mrow>
+        </md>
+        Soit, pour fixer les idées,
+        <md>
+            <mrow>\psi(t , \theta_2\theta x_1) = \psi(t , \theta_1^{\beta_2}\theta_2 x_1) .</mrow>
+        </md>
+        Le fait que <m>t</m> est une quantité indéterminée, met alors en évidence que
+        <md>
+            <mrow>\theta_2\theta x_1</mrow>
+        </md>
+        sera égal à l'une des quantités
+        <md>
+            <mrow>\theta_1^{\beta_2}\theta_2 x_1 , \ \theta\theta_1^{\beta_2}\theta_2 x_1 , \ \ldots , \ \theta^{n-1}\theta_1^{\beta_2}\theta_2 x_1 .</mrow>
+        </md>
+        On en conclut enfin, qu'il existe un nombre <m>\alpha_2</m> tel que
+        <!-- Original: (6) -->
+        <md>
+            <mrow xml:id="bendixson-1903-eq-6" number="yes">\theta_2\theta x_1 = \theta^{\alpha_2}\theta_1^{\beta_2}\theta_2 x_1 .</mrow>
+        </md>
+        <!-- page 322 (PDF 334) -->
+        Mais de l'autre côté on aura aussi
+        <!-- The closing parenthesis after theta_1 x_1 on the first line is broken off in the print (PDF 334); supplied. -->
+        <md>
+            <mrow>\psi_1(t_1 , t , \theta_2\theta_1 x_1) \amp = \mu\psi_1(t_1 , t , \theta_1 x_1)</mrow>
+            <mrow>\amp = \mu\psi_1(t_1 , t , x_1)</mrow>
+            <mrow>\amp = \psi_1(t_1 , t , \theta_2 x_1)</mrow>
+        </md>
+        et cette équation nous conduit, par des considérations tout analogues à celles développées ci-dessus, à une relation
+        <!-- Original: (6') -->
+        <md>
+            <mrow xml:id="bendixson-1903-eq-6p">\theta_2\theta_1 x_1 = \theta^{\alpha'_2}\theta_1^{\beta'_2}\theta_2 x_1 . \tag{6'}</mrow>
+        </md>
+        Dans les équations <xref ref="bendixson-1903-eq-6"/> et <xref ref="bendixson-1903-eq-6p" text="custom">(6')</xref> nous avons donc obtenu les conditions <em>nécessaires</em>, pour qu'une racine de l'équation <xref ref="bendixson-1903-eq-5"/> soit une fonction rationnelle de <m>x''_1</m>.
+    </p>
+    <p>
+        Afin de prouver que ces deux équations constituent en même temps les conditions suffisantes, pour que cela ait lieu, nous envisageons de nouveau la fonction <m>\psi_1(t_1 , t , \theta_2 x_1)</m>.
+    </p>
+    <p>
+        Les équations <xref ref="bendixson-1903-eq-6"/> et <xref ref="bendixson-1903-eq-6p" text="custom">(6')</xref> conduisent évidemment à
+        <md>
+            <mrow>\psi_1(t_1 , t , \theta_2\theta x_1) \amp = \psi_1(t_1 , t , \theta^{\alpha_2}\theta_1^{\beta_2}\theta_2 x_1)</mrow>
+            <mrow>\amp = \psi_1(t_1 , t , \theta_1^{\beta_2}\theta_2 x_1)</mrow>
+            <mrow>\amp = \psi_1(t_1 , t , \theta_2 x_1) .</mrow>
+        </md>
+        On en conclut qu'on aura en général
+        <md>
+            <mrow>\psi_1(t_1 , t , \theta_2\theta^\nu x_1) = \psi_1(t_1 , t , \theta_2\theta^{\nu-1} x_1) \qquad (\nu = 1 , 2 , 3 , \ldots)</mrow>
+        </md>
+        ou que
+        <md>
+            <mrow>\psi_1(t_1 , t , \theta_2\theta^\nu x_1) = \psi_1(t_1 , t , \theta_2 x_1) . \qquad (\nu = 1 , 2 , 3 \ldots)</mrow>
+        </md>
+        En appliquant le théorème déjà cité d'Abel on sait alors que
+        <md>
+            <mrow>\psi_1(t_1 , t , \theta_2 x_1) = R(\psi(t , x_1)) ,</mrow>
+        </md>
+        <m>R</m> désignant une fonction rationnelle.
+    </p>
+    <p>
+        De la même manière on prouve aussi que
+        <md>
+            <mrow>\psi_1(t_1 , t , \theta_2\theta_1 x_1) = \psi_1(t_1 , t , \theta_2 x_1) ,</mrow>
+        </md>
+        <!-- page 323 (PDF 335) -->
+        ce qui nous donne
+        <md>
+            <mrow>R(\psi(t , \theta_1 x_1)) = R(\psi(t , x_1))</mrow>
+        </md>
+        et en général
+        <!-- As printed: the left side has one closing parenthesis, R(psi(t, theta_1^nu x_1) (PDF 335). -->
+        <md>
+            <mrow>R(\psi(t , \theta_1^\nu x_1) = R(\psi(t , x_1)) .</mrow>
+        </md>
+        On en conclut que la fonction
+        <md>
+            <mrow>\psi_1(t_1 , t , \theta_2 x_1) = \frac{1}{n_1} \big| R(\psi(t , x_1)) + R(\psi(t , \theta_1 x_1)) + \ldots + R(\psi(t , \theta_1^{n_1-1} x_1)) \big|</mrow>
+        </md>
+        est une fonction symétrique de <m>\psi(t , x_1) , \psi(t , \theta_1 x) , \ldots , \psi(t , \theta_1^{n_1-1} x_1)</m>, c'est à dire une fonction rationnelle de <m>\psi_1(t_1 , t , x_1)</m>. c. q. f. d.
+    </p>
+    <p>
+        En continuant ainsi on parvient au théorème que voici:
+    </p>
+    <!-- Original: unnumbered italic statement, page 323 -->
+    <theorem xml:id="bendixson-1903-theorem">
+        <statement>
+            <p>
+                Etant donnée une équation dont chaque racine peut s'exprimer en fonction rationnelle <m>\theta_\nu x_1</m> de l'une d'entre elles <m>x_1</m>, si entre les fonctions <m>\theta_\nu x_1</m> les relations suivantes ont lieu
+                <!-- Original: (7) -->
+                <!-- As printed: the first line reads theta_1 x_1 on the left, without the theta of (4) (PDF 335, zoomed at 600 dpi). -->
+                <!-- The subscripts of the two thetas on the left of the last line are not the nu of that line's right side: they have the shape of the alpha in the exponents, and are kept as alpha, alpha - 1 (PDF 335). -->
+                <md>
+                    <mrow xml:id="bendixson-1903-eq-7" number="yes">\left|\begin{array}{ll} \theta_1 x_1 \amp = \theta^{\alpha_1}\theta_1 x_1 , \\ \theta_2\theta x_1 \amp = \theta^{\alpha_2}\theta_1^{\beta_2}\theta_2 x_1 , \\ \theta_2\theta_1 x_1 \amp = \theta^{\alpha'_2}\theta_1^{\beta'_2}\theta_2 x_1 , \\ \cdots\cdots\cdots \amp \cdots\cdots\cdots\cdots\cdots \\ \theta_\nu\theta x_1 \amp = \theta^{\alpha_\nu}\theta_1^{\beta_\nu} \ldots \theta_{\nu-1}^{k_\nu}\theta_\nu x_1 , \\ \theta_\nu\theta_1 x_1 \amp = \theta^{\alpha'_\nu}\theta_1^{\beta'_\nu} \ldots \theta_{\nu-1}^{k'_\nu}\theta_\nu x_1 , \\ \cdots\cdots\cdots \amp \cdots\cdots\cdots\cdots\cdots \\ \theta_\alpha\theta_{\alpha-1} x_1 \amp = \theta^{\alpha_\nu^{\nu-1}}\theta_1^{\beta_\nu^{\nu-1}} \ldots \theta_{\nu-1}^{k_\nu^{\nu-1}}\theta_\nu x_1 , \\ \cdots\cdots\cdots \amp \cdots\cdots\cdots\cdots\cdots \end{array}\right.</mrow>
+                </md>
+                l'équation donnée se réduit alors à une suite d'équations abéliennes, et elle est par conséquent résoluble par radicaux
+            </p>
+            <p>
+                Inversement, si l'équation donnée se réduit à une suite d'équations abéliennes, ses racines sont nécessairement liées entre elles par un système d'équations de la forme <xref ref="bendixson-1903-eq-7"/>.
+            </p>
+        </statement>
+    </theorem>
+    <!-- page 324 (PDF 336) -->
+    <p>
+        Jusqu'ici nous n'avons employé que les considérations dont s'est servi Abel dans le premier des Mémoires mentionnés, et l'on voit que l'on trouve par ces considérations seules, la classe la plus générale d'équations qui peuvent se réduire à une suite d'équations abéliennes.
+    </p>
+    <p>
+        Il nous reste à prouver que l'ensemble des équations <xref ref="bendixson-1903-eq-7"/> forme la condition nécessaire pour que l'équation <xref ref="bendixson-1903-eq-1"/> soit résoluble par radicaux.
+    </p>
+    <p>
+        Afin d'y parvenir, nous ferons usage des considérations du second Mémoire cité d'Abel.
+    </p>
+    <p>
+        Nous avons supposé de l'équation <xref ref="bendixson-1903-eq-1"/> qu'elle soit résoluble algébriquement. Une de ses racines peut alors s'écrire
+        <md>
+            <mrow>x_1 = \varphi(R' , \ldots , R^s , V_1 , \ldots , V_q) ,</mrow>
+        </md>
+        où <m>R' , \ldots , R^s</m> désignent les quantités qui définissent le domaine de rationalité donné, et où les quantités <m>V_\nu</m> satisfont aux équations suivantes
+        <md>
+            <mrow>V_1^{p_1} - \varphi_1(R' , \ldots , R^s) = 0 ,</mrow>
+            <mrow>V_2^{p_2} - \varphi_2(R'_1 , \ldots , R^s , V_1) = 0 ,</mrow>
+            <mrow>\cdots\cdots\cdots\cdots\cdots\cdots\cdots\cdots</mrow>
+            <mrow>V_q^{p_q} - \varphi_q(R' , \ldots , R^s , V_1 , \ldots , V_{q-1}) = 0 ,</mrow>
+        </md>
+        les <m>\varphi_1 , \ldots , \varphi_q</m>, <m>\varphi</m> désignant des fonctions rationnelles de <m>R' , \ldots , R^s</m>, et des fonctions entières rationnelles de <m>V_1 , \ldots , V_q</m> de degré <m>p_1 - 1 , \ldots , p_q - 1</m>. Je suppose ici, que l'on ait adjoint au domaine de rationalité donné les quantités <m>\omega_1 , \ldots , \omega_q</m> qui satisfont à
+        <md>
+            <mrow>\omega_\nu^{p_\nu-1} + \omega_\nu^{p_\nu-2} + \ldots + \omega_\nu + 1 = 0 , \qquad (\nu = 1 , 2 , \ldots , q)</mrow>
+        </md>
+        que l'équation
+        <md>
+            <mrow>V_\nu^{p_\nu} - \varphi_\nu(R' , \ldots , R^s , V_1 , \ldots , V_{\nu-1}) = 0</mrow>
+        </md>
+        soit irréductible dans le domaine de rationalité <m>R' , \ldots , R^s , V_1 , \ldots , V_{\nu-1}</m>, et que les <m>p_\nu</m> soient des nombres premiers.
+    </p>
+    <p>
+        En mettant <m>\omega_q V_q</m> en <m>\varphi</m> au lieu de <m>V_q</m>, on obtient une nouvelle racine, ce qui nous donne
+        <!-- The equals sign is worn to a single bar in the print (PDF 336); read =. -->
+        <md>
+            <mrow>\varphi(R' , \ldots , R^s , V_1 , \ldots , V_{q-1} , \omega_q V_q) = \theta\varphi(R' , \ldots , R^s , V_1 , \ldots , V_{q-1} , V_q) ,</mrow>
+        </md>
+        et en général
+        <md>
+            <mrow>\varphi(R' , \ldots , R^s , V_1 , \ldots , V_{q-1} , \omega_q^\nu V_q) = \theta^\nu x_1 .</mrow>
+        </md>
+        <!-- page 325 (PDF 337) -->
+        Observons que l'on a
+        <md>
+            <mrow>\theta^{p_q} x_1 = x_1 ,</mrow>
+        </md>
+        et formons maintenant
+        <!-- UNREADABLE: PDF page 337, the end of this line at the right margin is worn (only V, a q-like subscript and specks show); supplied as V_{q-1}), the form of the same expression with x_2 below. -->
+        <md>
+            <mrow>\psi(t , x_1) = (t - x_1)(t - \theta x_1) , \ldots , (t - \theta^{p_q-1} x_1) = H(t , R' , \ldots , R^s , V_1 , \ldots , V_{q-1})</mrow>
+        </md>
+        où nous supposons pour plus de simplicité, que <m>V_{q-1}</m> soit réellement contenue en <m>H</m>.
+    </p>
+    <p>
+        En mettant <m>\omega_{q-1} V_{q-1}</m> au lieu de <m>V_{q-1}</m> dans les équations ci-dessus, la fonction <m>V_q</m> se change en <m>\overline{V}_q</m> et l'on obtient une racine
+        <md>
+            <mrow>x_2 = \varphi(R' , \ldots , R^s , V_1 , \ldots , \omega_{q-1} V_{q-1} , \overline{V}_q)</mrow>
+        </md>
+        de l'équation <xref ref="bendixson-1903-eq-1"/>.
+    </p>
+    <p>
+        On aura alors
+        <md>
+            <mrow>\varphi(R' , \ldots , R^s , V_1 , \ldots , \omega_{q-1} V_{q-1} , \omega_q^\nu \overline{V}_q) = \theta^\nu x_2 .</mrow>
+        </md>
+    </p>
+    <p>
+        Comme
+        <md>
+            <mrow>\psi(t , x_2) = H(t , R' , \ldots , R^s , V_1 , \ldots , \omega_{q-1} V_{q-1})</mrow>
+        </md>
+        est différent de <m>\psi(t , x_1)</m>, il faut que <m>x_2</m> soit une racine différente de tous les <m>\theta^\nu x_1</m>. Écrivons donc
+        <md>
+            <mrow>x_2 = \theta_1 x_1 .</mrow>
+        </md>
+    </p>
+    <p>
+        En mettant
+        <!-- The range is broken in the print (PDF 337): nu = 1, then a gap, then ., p_{q-1}; read nu = 1, ..., p_{q-1}. -->
+        <md>
+            <mrow>y_\nu = H(t , R' , \ldots , R^s , V_1 , \ldots , \omega_{q-1}^{\nu-1} V_{q-1}) , \qquad \nu = 1 , \ldots , p_{q-1} .</mrow>
+        </md>
+        chaque fonction cyclique de <m>y_1 , \ldots , y_{p_{q-1}}</m> est indépendante de <m>V_{q-1}</m>. L'équation
+        <md>
+            <mrow>(y - y_1)(y - y_2) \ldots (y - y_{p_{q-1}}) = 0</mrow>
+        </md>
+        sera donc une équation abélienne dans le domaine de rationalité <m>R' , \ldots , R^s</m>, <m>V_1 , \ldots , V_{q-2}</m>, ce qui nous permet d'affirmer que
+        <!-- Original: (8) -->
+        <md>
+            <mrow xml:id="bendixson-1903-eq-8" number="yes">y_2 = \bar{\lambda}(y_1 , R' , \ldots , R^s , V_1 , \ldots , V_{q-2}) ,</mrow>
+        </md>
+        <m>\bar{\lambda}</m> désignant une fonction rationnelle.
+    </p>
+    <p>
+        Mais l'équation
+        <md>
+            <mrow>H(x , R' , \ldots , R^s , V_1 , \ldots , V_{q-1}) = 0</mrow>
+        </md>
+        est évidemment irréductible dans le domaine de rationalité <m>R' , \ldots , R^s</m>, <m>V_1 , \ldots , V_{q-1}</m>, ce que l'on prouve aisément, en observant que <m>V_q^{p_q} - \varphi_q</m> est
+        <!-- page 326 (PDF 338) -->
+        irréductible dans ce domaine, et que <m>p_q</m> est un nombre premier. L'équation <xref ref="bendixson-1903-eq-8"/>, qui peut être écrite
+        <md>
+            <mrow>\psi(t , \theta_1 x_1) = \bar{\lambda}[\psi(t , x_1) , R' , \ldots , R^s , V_1 , \ldots , V_{q-2}] ,</mrow>
+        </md>
+        a donc pour conséquence
+        <md>
+            <mrow>\psi(t , \theta_1\theta x_1) = \bar{\lambda}[\psi(t , \theta x_1) , R' , \ldots , R^s , V_1 , \ldots , V_{q-2}] = \psi(t , \theta_1 x_1) .</mrow>
+        </md>
+    </p>
+    <p>
+        De cette dernière relation on conclut enfin que l'on a
+        <md>
+            <mrow>\theta_1\theta x_1 = \theta^\alpha \theta_1 x_1 .</mrow>
+        </md>
+    </p>
+    <p>
+        Les développements de la <xref ref="bendixson-1903-p-320" text="custom">page 320</xref> nous permettent alors d'affirmer que
+        <md>
+            <mrow>\psi(t , \theta_1 x_1) = \lambda\psi(t , x_1) ,</mrow>
+        </md>
+        <m>\lambda</m> désignant une fonction rationnelle de <m>R' , \ldots , R^s , t , x_1</m>. De l'équation
+        <md>
+            <mrow>y_2 = \lambda(y_1)</mrow>
+        </md>
+        on conclut en outre que
+        <md>
+            <mrow>y_3 = \lambda(y_2)</mrow>
+        </md>
+        et ainsi de suite, de sorte que l'on obtient
+        <md>
+            <mrow>\lambda^{p_{q-1}}(y_1) = y_1 ,</mrow>
+        </md>
+        ce qui nous donne
+        <md>
+            <mrow>\psi(t , \theta_1^{p_{q-1}} x_1) = \psi(t , x_1)</mrow>
+        </md>
+        ou que
+        <md>
+            <mrow>\theta_1^{p_{q-1}} x_1 = \theta^k x_1 , \qquad k = \text{ nombre entier.}</mrow>
+        </md>
+        Mettons maintenant <m>\omega_{q-2} V_{q-2}</m> au lieu de <m>V_{q-2}</m> dans les expressions de <m>\varphi</m> et de <m>H</m>. La fonction <m>V_{q-1}</m> se change en <m>\overline{V}_{q-1}</m>, <m>x_1</m> en <m>x_3</m> et l'équation
+        <!-- As printed: no comma between V_{q-2} and V_{q-1} on the right (PDF 338, zoomed). -->
+        <md>
+            <mrow>H(t , R' , \ldots , R^s , V_1 , \ldots , V_{q-2} , \omega_{q-1} V_{q-1}) = \lambda[H(t , R' , \ldots , R^s , V_1 , \ldots , V_{q-2} V_{q-1})]</mrow>
+        </md>
+        se change en
+        <!-- The minus signs of the subscripts q-1 (first line) and q-2 (second line) are worn in the print (PDF 338); read as the subscripts around them. -->
+        <md>
+            <mrow>\amp H(t , R' , \ldots , R^s , V_1 , \ldots , \omega_{q-2} V_{q-2} , \omega_{q-1} \overline{V}_{q-1})</mrow>
+            <mrow>\amp = \lambda[H(t , R' , \ldots , R^s , V_1 , \ldots , \omega_{q-2} V_{q-2} , \overline{V}_{q-1})]</mrow>
+            <mrow>\amp = \lambda\psi(t , x_3)</mrow>
+            <mrow>\amp = \psi(t , \theta_1 x_3)</mrow>
+        </md>
+        <!-- page 327 (PDF 339) -->
+        On aura de la même manière
+        <!-- The minus sign of the subscript q-2 on the first line is worn (PDF 339); read q-2. As printed: the second line has no lambda before its bracket. -->
+        <md>
+            <mrow>\amp H(t , R' , \ldots , R^s , V_1 , \ldots , \omega_{q-2} V_{q-2} , \omega_{q-1}^2 \overline{V}_{q-1})</mrow>
+            <mrow>\amp = [H(t , R' , \ldots , R^s , V_1 , \ldots , \omega_{q-2} V_{q-2} , \omega_{q-1} \overline{V}_{q-1})]</mrow>
+            <mrow>\amp = \lambda^2 \psi(t , x_3)</mrow>
+            <mrow>\amp = \psi(t , \theta_1^2 x_3)</mrow>
+        </md>
+        et en général
+        <md>
+            <mrow>H(t , R' , \ldots , R^s , V_1 , \ldots , \omega_{q-2} V_{q-2} , \omega_{q-1}^\nu \overline{V}_{q-1}) = \psi(t , \theta_1^\nu x_3) .</mrow>
+        </md>
+        Formons enfin la fonction
+        <!-- As printed (PDF 339): psi without subscript in the first factor, psi_1 in the others; the second factor closes with ] and no parenthesis. -->
+        <md>
+            <mrow>\psi_1(t_1 , t , x_1) \amp = [t_1 - \psi(t , x_1)][t_1 - \psi_1(t , \theta_1 x_1] \ldots [t_1 - \psi_1(t , \theta_1^{p_{q-1}-1} x_1)]</mrow>
+            <mrow>\amp = H_1(t_1 , t , R' , \ldots , R^s , V_1 , \ldots , V_{q-2})</mrow>
+        </md>
+        où nous supposerons pour plus de simplicité, que la fonction <m>V_{q-2}</m> soit réellement contenue dans <m>H_1</m>.
+    </p>
+    <p>
+        On aura alors
+        <md>
+            <mrow>\psi_1(t_1 , t , x_3) = H_1(t_1 , t , R' , \ldots , R^s , V_1 , \ldots , \omega_{q-2} V_{q-2}) .</mrow>
+        </md>
+        Les fonctions <m>\psi_1(t_1 , t , x_3)</m> et <m>\psi_1(t_1 , t , x_1)</m> n'étant alors pas identiques, il s'en suit que <m>x_3</m> est une racine différente de tous les
+        <md>
+            <mrow>\theta^\alpha\theta_1^\beta x_1 , \quad \alpha , \beta \text{ désignant des nombres entiers.}</mrow>
+        </md>
+        Mettons
+        <md>
+            <mrow>x_3 = \theta_2 x_1</mrow>
+        </md>
+        et envisageons une fonction cyclique des quantités
+        <!-- The psi on the left stands at the margin; no subscript shows (PDF 339). -->
+        <md>
+            <mrow>\psi(t_1 , t , \theta_2^\nu x_1) = H_1(t_1 , t , R' , \ldots , R^s , V_1 , \ldots , \omega_{q-2}^\nu V_{q-2}) , \quad \nu = 0 , 1 , \ldots , p_{q-2} - 1 ,</mrow>
+        </md>
+        <!-- The accent of "quantités" does not show on the scan (PDF 339); read with it. -->
+        on sait qu'une telle fonction est une fonction rationnelle de <m>R' , \ldots , R^s</m>, <m>V_1 , \ldots , V_{q-3}</m>, ce qui fait voir que les quantités <m>\psi(t_1 , t , \theta_2^\nu x_1)</m> sont les racines d'une équation abélienne à coefficients rationnelles en <m>R' , \ldots , R^s</m>, <m>V_1 , \ldots , V_{q-3}</m>.
+    </p>
+    <p>
+        On aura donc
+        <!-- Original: (9) -->
+        <md>
+            <mrow xml:id="bendixson-1903-eq-9" number="yes">\psi_1(t_1 , t , \theta_2 x_1) = \mu\big(\psi_1(t_1 , t , x_1) , R' , \ldots , R^s , V_1 , \ldots , V_{q-3}\big) .</mrow>
+        </md>
+        <m>\mu</m> désignant une fonction rationnelle.
+        <!-- page 328 (PDF 340) -->
+        Or chaque fonction <m>H(t , R' , \ldots , R^s , V_1 , \ldots , \omega'_{q-1} V_{q-1})</m> étant irréductible dans le domaine <m>R' , \ldots , R^s , V_1 , \ldots , V_{q-1}</m>, on conclut que la fonction
+        <!-- Upper limit of the product: p, subscript q, and a raised 1; the sign between them does not show (PDF 340). Read p_q - 1. -->
+        <md>
+            <mrow>\prod_{\nu=1}^{p_q-1} H(t , R' , \ldots , R^s , V_1 , \ldots , \omega_{q-1}^\nu V_{q-1}) = H_1(0 , t , R' , \ldots , R^s , V_1 , \ldots , V_{q-2})</mrow>
+        </md>
+        est irréductible dans le domaine de rationalité <m>R' , \ldots , R^s , V_1 , \ldots , V_{q-2}</m>. L'équation <xref ref="bendixson-1903-eq-9"/> est par conséquent satisfaite si l'on y remplace <m>x_1</m> par l'une quelconque des racines <m>\theta^\alpha\theta_1^\beta x_1</m>.
+    </p>
+    <p>
+        On aura alors
+        <md>
+            <mrow>\psi_1(t_1 , t , \theta_2\theta x_1) \amp = \mu\big(\psi_1(t_1 , t , \theta x_1) , R' , \ldots , R^s , V_1 , \ldots , V_{q-3}\big)</mrow>
+            <mrow>\amp = \psi_1(t_1 , t , \theta_2 x_1) .</mrow>
+        </md>
+        D'une manière analogue on obtient
+        <!-- The subscript of the second theta on the left is faint (PDF 340); read 1. -->
+        <md>
+            <mrow>\psi_1(t_1 , t , \theta_2\theta_1 x_1) = \psi_1(t_1 , t , \theta_2 x_1) .</mrow>
+        </md>
+    </p>
+    <p>
+        Ces deux équations mettent en évidence que les équations <xref ref="bendixson-1903-eq-6"/> et <xref ref="bendixson-1903-eq-6p" text="custom">(6')</xref> ont lieu.
+    </p>
+    <p>
+        Les autres relations <xref ref="bendixson-1903-eq-7"/> se démontrent d'une manière analogue, et l'on peut enfin affirmer qu'elles constituent les conditions nécessaires et suffisantes pour que <m>F(x)</m> soit résoluble algébriquement.
+    </p>
+    <p>
+        Ces équations <xref ref="bendixson-1903-eq-7"/> sont évidemment identiques à celles que l'on obtient par la méthode de Galois.
     </p>
 </chapter>
