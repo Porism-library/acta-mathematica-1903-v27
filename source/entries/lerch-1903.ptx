@@ -1,8 +1,388 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="lerch-1903" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- Title printed in capitals: "SUR UN POINT DE LA THÉORIE DES FONCTIONS GENÉRATRICES D'ABEL" (the capitals carry no accent on the first E; the running heads print "génératrices"). -->
     <title>Sur un point de la théorie des fonctions génératrices d'Abel</title>
+    <!-- Byline as printed: "par M. Lerch à Fribourg (Suisse)." -->
     <author>M. Lerch</author>
-    <p>
-        Not yet transcribed (printed pages 339-352).
-    </p>
+    <!-- Proper names (Weierstrass, Abel, Fourier, Lejeune-Dirichlet, Mac Laurin, Cauchy, Schloemilch, Euler, Sylow, Lie) are printed in small capitals; written here in ordinary case. -->
+    <!-- The small quantity δ is printed throughout with a curled-back top, like ∂ (see conventions: δ / ∂, not settled); it is δ by context (a quantity given in advance, an arbitrarily small constant). -->
+
+    <!-- page 339 (PDF 351) -->
+    <introduction>
+        <p>
+            Dans les <pubtitle>Sitzungsberichte</pubtitle> de l'Académie de Berlin pour l'année 1885 Weierstrass a démontré un théorème auquel on attribue une grande importance, à savoir que toute fonction continue d'une variable réelle peut, pour toutes les valeurs de cette variable contenues dans un intervalle fini, être représentée par une série uniformément convergente dont les termes sont des fonctions entières.
+        </p>
+        <p>
+            Présenté sous sa forme la plus simple ce théorème n'a apporté rien de nouveau à ceux qui avaient accepté sans critique la méthode d'interpolation pour les fonctions arbitraires. Mais cette dernière méthode n'étant pas établie avec une rigueur suffisante, le théorème de Weierstrass signifie un grand progrès dans la théorie de la représentation analytique des fonctions, malgré la circonstance que sa méthode paraît échapper à la pratique.
+        </p>
+        <p>
+            Dans deux notes qui ont paru dans les mémoires de l'Académie de Prague<!-- Original: footnote 1, page 339 --><fn xml:id="lerch-1903-fn-rozpravy"><pubtitle>Rozpravy české Akademie</pubtitle>, 2e classe, T. I, nº 33 (1892) et T. II, nº 9 (1893).<!-- "2e": the e is printed as a superscript. --></fn> j'ai fait usage du théorème de Weierstrass pour établir un théorème fondamental de la théorie des fonctions génératrices d'Abel, définies par les intégrales de la forme
+            <md>
+                <!-- Original: (1) -->
+                <!-- The upper limit ∞ is printed faint, as in most integrals of this article. -->
+                <mrow xml:id="lerch-1903-eq-1" number="yes">J(a) = \int_0^\infty e^{-ax}\varphi(x)dx ,</mrow>
+            </md>
+            <!-- page 340 (PDF 352) -->
+            la fonction (déterminante) <m>\varphi(x)</m> étant supposée indépendante de la quantité <m>a</m>. Dans son mémoire posthume<!-- Original: footnote 1, page 340 --><fn xml:id="lerch-1903-fn-oeuvres"><pubtitle>Oeuvres</pubtitle>, édition Sylow et Lie, p. 67 et suiv.</fn> le grand géomètre ne s'est pas borné à cette forme spéciale des fonctions génératrices, mais c'est cependant elle qui avait surtout attiré l'attention des géomètres. Nous verrons qu'à une fonction génératrice donnée ne corresponde pas toujours une fonction déterminante, mais notre attention est consacrée surtout à la question si, lorsque la déterminante existe, elle soit unique. C'est en effet cette question qui paraît la plus importante pour les applications et nous avons démontré, dans les notes citées, que la réponse est affirmative.
+        </p>
+        <p>
+            Mais l'équation en question
+            <md>
+                <!-- Original: (2) -->
+                <mrow xml:id="lerch-1903-eq-2" number="yes">\int_0^\infty e^{-ax}\varphi_1(x)dx = \int_0^\infty e^{-ax}\varphi_2(x)dx</mrow>
+            </md>
+            revenant à la suivante
+            <md>
+                <!-- Original: (2°) -->
+                <mrow xml:id="lerch-1903-eq-2-0">\int_0^\infty e^{-ax}\varphi(x)dx = 0 \tag{2^\circ}</mrow>
+            </md>
+            où <m>\varphi(x) = \varphi_1(x) - \varphi_2(x)</m>, nous sommes amenés à la question quand l'intégrale <m>J(a)</m> s'annule. Nous verrons que si l'équation <m>J(a) = 0</m> est satisfaite par une infinité de valeurs positives de <m>a</m> qui forment une suite arithmétique <m>a = b + km</m> <m>(m = 0 , 1 , 2 , \ldots)</m>, on aura en général <m>\varphi(x) = 0</m>, une exception ne pouvant se présenter que pour des valeurs de <m>x</m> qui constituent un certain ensemble intégrable. C'est de ce théorème général que résulte l'impossibilité de mettre sous la forme <xref ref="lerch-1903-eq-1"/> les fonctions
+            <md>
+                <mrow>\sin ka , \ \cos ka , \ \frac{1}{\Gamma(b - ka)} , \ (k > 0) ,</mrow>
+            </md>
+            car elles possèdent une infinité de zéros positifs qui forment des séries arithmétiques.
+        </p>
+    </introduction>
+
+    <!-- page 341 (PDF 353) -->
+    <!-- Original: I. -->
+    <section xml:id="lerch-1903-sec-I">
+        <title/>
+        <p>
+            Je commence l'exposition des résultats annoncés par une démonstration élémentaire du théorème de Weierstrass. Celle que j'avais adoptée en 1892 consiste en ce qu'on inscrit à la courbe qui représente géométriquement la fonction <m>y = f(x)</m> une ligne brisée polygonale à des arrêtes<!-- As printed (PDF 353): "arrêtes" for "arêtes". --> suffisamment petites et qu'on développe la fonction définie par l'ordonnée de cette ligne polygonale d'après le théorème de Fourier. Mais le point de vue sous lequel je me place aujourdhui<!-- As printed (PDF 353), without apostrophe. --> est que le théorème de Weierstrass est d'une nature plus élémentaire que les raisonnements classiques par lesquels Lejeune-Dirichlet avait établi le développement de Fourier et que, dans un enseignement convenablement arrangé, on peut pour les applications analytiques les plus élégantes substituer au théorème de Fourier un autre plus particulier et plus facile à établir. L'espace me manque pour en parler davantage et je me borne à indiquer succinctement la démonstration que j'ai en vue.
+        </p>
+        <p>
+            Au moyen des formules
+            <md>
+                <!-- The sign = is printed faint. -->
+                <mrow>\frac{1}{2} - x = \sum_{\mu=1}^\infty \frac{\sin 2\mu x\pi}{\mu\pi} , \ (0 \lt x \lt 1) ,</mrow>
+            </md>
+            et
+            <md>
+                <mrow>x^2 - x + \frac{1}{6} = \sum_1^\infty \frac{\cos 2\mu x\pi}{\mu^2\pi^2} , \ (0 \leq x \leq 1) ,</mrow>
+            </md>
+            on vérifie aisément que sous les hypothèses <m>0 \leq x_1 \lt x_2 \leq 1</m> l'expression suivante
+            <md>
+                <!-- Original: (3) -->
+                <!-- The closing parenthesis after x_2 at the end of the first line is not printed (the line runs to the edge of the type); supplied. -->
+                <mrow xml:id="lerch-1903-eq-3" number="yes">L\left( x \,\middle|\, \begin{matrix} x_1 x_2 \\ y_1 y_2 \end{matrix} \right) \amp = \frac{1}{2}(x_2 - x_1)(y_1 + y_2) + \sum_{\nu=1}^\infty \frac{y_1 \sin 2\nu\pi(x - x_1) - y_2 \sin 2\nu\pi(x - x_2)}{\nu\pi}</mrow>
+                <mrow>\amp \quad - \frac{1}{2} \frac{y_2 - y_1}{x_2 - x_1} \sum_{\nu=1}^\infty \frac{\cos 2\nu\pi(x - x_1) - \cos 2\nu\pi(x - x_2)}{\nu^2\pi^2}</mrow>
+            </md>
+            représente la fonction linéaire
+            <md>
+                <mrow>y_1 + \frac{y_2 - y_1}{x_2 - x_1}(x - x_1)</mrow>
+            </md>
+            <!-- page 342 (PDF 354) -->
+            lorsque la variable <m>x</m> est intérieure à l'intervalle <m>(x_1 \ldots x_2)</m>, tandis qu'elle se réduit à zéro pour les points qui lui sont extérieurs en restant intérieurs à l'intervalle <m>(0 \ldots 1)</m>. La représentation géométrique de la fonction <xref ref="lerch-1903-eq-3"/> se compose donc du segment de droite <m>M_1 M_2</m> qui joint les points <m>M_1(x_1 , y_1)</m> et <m>M_2(x_2 , y_2)</m> et de deux segments de l'axe des abscisses <m>(0 \ldots x_1)</m> et <m>(x_2 \ldots 1)</m>.
+        </p>
+        <p>
+            Cela étant, soient <m>x_0 , x_1 , x_2 , \ldots , x_n</m> des quantités réelles qui satisfont aux inégalités
+            <md>
+                <mrow>0 \leq x_0 \lt x_1 \lt x_2 \lt \ldots \lt x_{n-1} \lt x_n \lt 1 ,</mrow>
+            </md>
+            et faisons-leur correspondre des quantités réelles choisies à volonté <m>y_0 , y_1 , y_2 , \ldots , y_n</m>. On aura de la sorte dans le plan <m>n + 1</m> points <m>M_\alpha</m> aux coordonnées respectives <m>x_\alpha</m> et <m>y_\alpha</m> <m>(\alpha = 0 , 1 , 2 , \ldots , n)</m>, lesquels définissent une ligne brisée polygonale <m>M_0 M_1 M_2 \ldots M_n</m> que je désigne par <m>L</m>. La somme suivante des quantités telles que <xref ref="lerch-1903-eq-3"/>
+            <md>
+                <mrow>y = \sum_{\alpha=0}^{n-1} L\left( x \,\middle|\, \begin{matrix} x_\alpha x_{\alpha+1} \\ y_\alpha y_{\alpha+1} \end{matrix} \right)</mrow>
+            </md>
+            est, en général, égale à l'ordonnée du point de la ligne <m>L</m> correspondant à l'abscisse <m>x</m>. Une exception pourra avoir lieu pour les points des intervalles <m>(0 \ldots x_0)</m> et <m>(x_n \ldots 1)</m> où la quantité <m>y</m> s'annule, et aux sommets <m>M_0 M_1 \ldots M_n</m> de la ligne <m>L</m>.
+        </p>
+        <p>
+            Je désigne par
+            <md>
+                <mrow>L\left( x \,\middle|\, \begin{matrix} x_0 x_1 \ldots x_n \\ y_0 y_1 \ldots y_n \end{matrix} \right)</mrow>
+            </md>
+            cette quantité <m>y</m> et j'observe que l'on a
+            <md>
+                <!-- The final mark after the bracket is faint; read as a full stop (the next sentence begins with a capital). -->
+                <mrow>L\left( x \,\middle|\, \begin{matrix} x_0 x_1 \ldots x_n \\ y_0 y_1 \ldots y_n \end{matrix} \right) \amp = \frac{1}{2} \sum_{\alpha=0}^{n-1} (y_\alpha + y_{\alpha+1})(x_{\alpha+1} - x_\alpha)</mrow>
+                <mrow>\amp \quad + \sum_{\nu=1}^\infty \frac{y_0 \sin 2\nu\pi(x - x_0) - y_n \sin 2\nu\pi(x - x_n)}{\nu\pi}</mrow>
+                <mrow>\amp \quad + \frac{1}{2} \sum_{\nu=1}^\infty \frac{1}{\nu^2\pi^2} \sum_{\alpha=0}^{n-1} \frac{y_{\alpha+1} - y_\alpha}{x_{\alpha+1} - x_\alpha} [\cos 2\nu\pi(x - x_{\alpha+1}) - \cos 2\nu\pi(x - x_\alpha)] .</mrow>
+            </md>
+            <!-- page 343 (PDF 355) -->
+            Ici évidemment le second membre reste continu tant que <m>x_0 \lt x \lt x_n</m>, d'où il suit que la quantité <m>L\left( x \,\middle|\, \begin{matrix} x_0 \ldots x_n \\ y_0 \ldots y_n \end{matrix} \right)</m> donne l'ordonnée de la ligne <m>L</m> même aux points <m>M_1 M_2 \ldots M_{n-1}</m>. Sous l'hypothèse <m>x_0 \lt x \lt x_n</m> on peut effectuer la sommation de la première série et il vient
+            <md>
+                <!-- Original: (4) -->
+                <mrow xml:id="lerch-1903-eq-4" number="yes">L\left( x \,\middle|\, \begin{matrix} x_0 x_1 \ldots x_n \\ y_0 y_1 \ldots y_n \end{matrix} \right) \amp = \left( \frac{1}{2} - x + x_0 \right) y_0 + \left( \frac{1}{2} - x_n + x \right) y_n</mrow>
+                <mrow>\amp \quad + \frac{1}{2} \sum_{\alpha=0}^{n-1} (y_\alpha + y_{\alpha+1})(x_{\alpha+1} - x_\alpha)</mrow>
+                <mrow>\amp \quad + \frac{1}{2} \sum_{\nu=1}^\infty \frac{1}{\nu^2\pi^2} \sum_{\alpha=0}^{n-1} \frac{y_{\alpha+1} - y_\alpha}{x_{\alpha+1} - x_\alpha} [\cos 2\nu\pi(x - x_{\alpha+1}) - \cos 2\nu\pi(x - x_\alpha)] .</mrow>
+            </md>
+            Je prendrai désormais <m>x_0 = 0 , x_n = 1</m>, de sorte que la ligne <m>L</m> recouvre tout l'intervalle <m>(0 \ldots 1)</m> et j'observe que le second membre reste continu dans tout cet intervalle sans exception. Cette expression <xref ref="lerch-1903-eq-4"/> sera alors partout égale à l'ordonnée de la ligne <m>L</m>.
+        </p>
+        <p>
+            Ce point établi, la démonstration du théorème de Weierstrass s'achève comme dans ma note de 1892. Soit en effet <m>f(x)</m> une fonction continue, définie dans l'intervalle <m>(0 \ldots 1)</m>, choisissons sur la ligne qui représente cette fonction un nombre assez grand de points suffisamment approchés <m>M_1 M_2 \ldots M_{n-1}</m> et soient <m>x_1 \lt x_2 \lt \ldots \lt x_{n-1}</m> leurs abscisses, en supposant <m>x_1 > 0 , x_{n-1} \lt 1</m>. En prenant encore <m>x_0 = 0</m> et <m>x_n = 1</m> et posant <m>y_\alpha = f(x_\alpha)</m>, la quantité <xref ref="lerch-1903-eq-4"/> formée au moyen de ces valeurs-là sera telle que la différence
+            <md>
+                <mrow>f(x) - L\left( x \,\middle|\, \begin{matrix} x_0 x_1 \ldots x_n \\ y_0 y_1 \ldots y_n \end{matrix} \right)</mrow>
+            </md>
+            sera en valeur absolue plus petite qu'une quantité <m>\frac{\delta}{3}</m> donnée d'avance.
+        </p>
+        <p>
+            Cela étant, arrêtons la série infinie qui figure au second membre de <xref ref="lerch-1903-eq-4"/> et qui est uniformément convergente, à un nombre fini <m>k</m> de termes, dont on dispose de la sorte que le reste de la série qu'on obtient ainsi soit en valeur absolue plus petit que <m>\frac{\delta}{3}</m>; en désignant par <m>L_k(x)</m> la quantité qui résulte de <xref ref="lerch-1903-eq-4"/> en supprimant le reste en question, on aura donc
+            <md>
+                <mrow>|L(x) - L_k(x)| \lt \frac{\delta}{3} ,</mrow>
+            </md>
+            <!-- page 344 (PDF 356) -->
+            et l'inégalité précédente
+            <md>
+                <mrow>|f(x) - L(x)| \lt \frac{\delta}{3}</mrow>
+            </md>
+            permet de conclure
+            <md>
+                <mrow>|f(x) - L_k(x)| \lt \frac{2\delta}{3} .</mrow>
+            </md>
+            La quantité <m>L_k(x)</m> est une expression finie de la forme
+            <md>
+                <mrow>L_k(x) = \bigl(f(0) - f(1)\bigr)\left( \frac{1}{2} - x \right) + A_0 + \sum_{\nu=1}^k (A_\nu \cos 2\nu x\pi + B_\nu \sin 2\nu x\pi)</mrow>
+            </md>
+            et on a par conséquent ce théorème que toute fonction continue dans l'intervalle <m>(0 \ldots 1)</m> peut être représentée, avec l'approximation donnée, par une expression telle que <m>L_k(x)</m>. Sans m'arrêter à des applications qui ont quelque importance méthodique je me borne à observer que <m>L_k(x)</m> étant une fonction transcendante entière, on pourra arrêter son développement par la série de Mac Laurin à un certain nombre de termes de la sorte que le reste sera, pour <m>0 \leq x \leq 1</m>, plus petit en valeur absolue que <m>\frac{\delta}{3}</m>. La fonction <m>L_k(x)</m> sera ainsi remplacée par la fonction rationnelle entière <m>G(x)</m> telle que
+            <md>
+                <mrow>|L_k(x) - G(x)| \lt \frac{\delta}{3}</mrow>
+            </md>
+            et il s'ensuit
+            <md>
+                <mrow>|f(x) - G(x)| \lt \delta .</mrow>
+            </md>
+            Donc, <m>f(x)</m> étant continue dans tout l'intervalle <m>(0 \ldots 1)</m>, on pourra prendre, le long de cet intervalle, <m>G(x)</m> comme la valeur approchée de <m>f(x)</m>, l'erreur étant dans tout cet intervalle plus petite que <m>\delta</m>, c'est à dire qu'une quantité donnée d'avance. C'est le théorème de Weierstrass sous sa forme la plus simple.<!-- Original: footnote 1, page 344 --><fn xml:id="lerch-1903-fn-discontinues">Je me réserve de revenir sur le rôle que jouit<!-- As printed (PDF 356): "jouit" (for "joue"). --> la fonction <m>L\left( x \,\middle|\, \begin{matrix} x_0 \ldots x_n \\ y_0 \ldots y_n \end{matrix} \right)</m> dans la théorie de la représentation des fonctions discontinues.</fn>
+        </p>
+    </section>
+
+    <!-- page 345 (PDF 357) -->
+    <!-- Original: II. -->
+    <section xml:id="lerch-1903-sec-II">
+        <title/>
+        <p>
+            Soit maintenant <m>\varphi(x)</m> une fonction réelle de la variable réelle <m>x</m>, définie dans tout l'intervalle <m>(0 \ldots \infty)</m> et telle que l'intégrale
+            <md>
+                <!-- Original: (5) -->
+                <mrow xml:id="lerch-1903-eq-5" number="yes">J(a) = \int_0^\infty e^{-ax}\varphi(x)dx</mrow>
+            </md>
+            existe pour une certaine valeur <m>a = c</m>. Je vérifie d'abord qu'elle existe alors pour toute valeur de <m>a</m> plus grande que <m>c</m>. En effet, <m>J(a)</m> est la limite pour <m>w</m> infini de la quantité
+            <md>
+                <mrow>J(a , w) = \int_0^w e^{-ax}\varphi(x)dx ,</mrow>
+            </md>
+            et en posant <m>a = c + a' , a' > 0</m>, puis
+            <md>
+                <mrow>\psi(x) = \int_0^x e^{-cz}\varphi(z)dz ,</mrow>
+            </md>
+            <m>\psi(x)</m> sera finie et continue et la limite pour <m>x</m> infini est, par hypothèse, une quantité bien déterminée <m>J(c)</m>. On en conclut en intégrant par parties l'équation
+            <md>
+                <mrow>J(a , w) = \psi(w)e^{-a'w} + a'\int_0^w \psi(x)e^{-a'x}dx</mrow>
+            </md>
+            d'où pour <m>w</m> infini
+            <md>
+                <!-- Original: (5°) -->
+                <mrow xml:id="lerch-1903-eq-5-0">J(a) = (a - c)\int_0^\infty e^{-(a-c)x}\psi(x)dx , \tag{5^\circ}</mrow>
+            </md>
+            ce qui démontre l'existence de <m>J(a)</m>.
+        </p>
+        <p>
+            Si la fonction <m>J(a)</m> s'évanouit pour une infinité de valeurs positives formant une suite arithmétique <m>a = b + \mu\alpha</m> <m>(\mu = 1 , 2 , 3 , \ldots)</m>, il résulte de <xref ref="lerch-1903-eq-5-0" text="custom">(5<degree/>)</xref> que l'intégrale
+            <md>
+                <mrow>\int_0^\infty e^{-a'x}\psi(x)dx</mrow>
+            </md>
+            <!-- page 346 (PDF 358) -->
+            s'évanouira pour les valeurs <m>a' = b - c + \mu\alpha</m> également en suite arithmétique et l'on aura
+            <md>
+                <mrow>\int_0^\infty e^{-\mu\alpha x}e^{-(b-c)x}\psi(x)dx = 0 \qquad {\scriptstyle(\mu = 1 , 2 , 3 , \ldots)}</mrow>
+            </md>
+            équation qui après la substitution <m>e^{-\alpha x} = z</m> prend la forme
+            <md>
+                <!-- Original: (6) -->
+                <mrow xml:id="lerch-1903-eq-6" number="yes">\int_0^1 z^{\mu-1}\chi(z)dz = 0 , \qquad {\scriptstyle(\mu = 1 , 2 , 3 , \ldots)}</mrow>
+            </md>
+            en posant pour abréger
+            <md>
+                <mrow>\chi(z) = e^{\frac{b-c}{\alpha}\log z}\psi\left( \frac{1}{\alpha}\log\frac{1}{z} \right) .</mrow>
+            </md>
+            Cette fonction est évidemment finie et continue dans l'intervalle <m>(0 \ldots 1)</m> puisqu'elle est infiniment petite avec <m>z</m>, c'est à dire pour <m>x</m> infini, si l'on suppose, ce qui est permis, que <m>b > c</m>.
+        </p>
+        <p>
+            Cela étant, choisissons une constante <m>\delta</m> d'une petitesse arbitraire et formons la fonction rationnelle entière <m>G(z)</m> dont l'existence a été établie plus haut, c'est à dire telle que l'on ait
+            <md>
+                <mrow>|\chi(z) - G(z)| \lt \delta ;</mrow>
+            </md>
+            posant
+            <md>
+                <mrow>G(z) = a_0 + a_1 z + a_2 z^2 + \ldots + a_m z^m ,</mrow>
+            </md>
+            écrivons l'inégalité précédente sous la forme
+            <md>
+                <!-- Original: (7) -->
+                <mrow xml:id="lerch-1903-eq-7" number="yes">G(z) = \chi(z) - \vartheta\delta , \ (-1 \lt \vartheta \lt 1) ,</mrow>
+            </md>
+            où <m>\vartheta</m> est évidemment une fonction continue.
+        </p>
+        <p>
+            Cela étant, on tire de l'équation <xref ref="lerch-1903-eq-6"/> en y faisant successivement <m>\mu = 1 , 2 , \ldots , m + 1</m> et ajoutant après avoir multiplié par <m>a_0 , a_1 , a_2 , \ldots , a_m</m>, l'équation suivante
+            <md>
+                <mrow>\int_0^1 \chi(z)G(z)dz = 0 .</mrow>
+            </md>
+            Faisant usage de la valeur <xref ref="lerch-1903-eq-7"/>, j'en tire
+            <md>
+                <!-- UNREADABLE: PDF page 358, this display is printed very faint: only the integral signs with their limits 0 and 1, χ, d, δ, ϑχ and dz can be made out. Supplied as the equation ∫χG dz = 0 with the value (7) requires, in the form of the inequality that follows on page 347. -->
+                <mrow>\int_0^1 \chi(z)^2 dz = \delta\int_0^1 \vartheta\chi(z)dz</mrow>
+            </md>
+            <!-- page 347 (PDF 359) -->
+            d'où enfin
+            <md>
+                <mrow>\int_0^1 \chi(z)^2 dz \lt \delta\int_0^1 |\chi(z)|dz .</mrow>
+            </md>
+            Cette inégalité devient impossible, si <m>\chi(z)</m> n'étant pas identiquement nulle, on prend pour <m>\delta</m> une quantité plus petite que le quotient
+            <md>
+                <mrow>\int_0^1 \chi(z)^2 dz : \int_0^1 |\chi(z)|dz .</mrow>
+            </md>
+            Il faut donc que l'on ait partout <m>\chi(z) = 0</m>, ce qui donne <m>\psi(x) = 0</m>, c'est à dire
+            <md>
+                <mrow>\int_0^x e^{-cz}\varphi(z)dz = 0</mrow>
+            </md>
+            pour chaque valeur positive de <m>x</m>. Cela exige que l'on ait, tout au plus à l'exception d'un certain ensemble intégrable, partout <m>\varphi(x) = 0</m>.
+        </p>
+        <p>
+            On vient de démontrer le théorème d'importance capitale annoncé plus haut, et qui s'exprime:
+        </p>
+        <!-- Original: unnumbered statement in upright type, page 347, printed between guillemets (» ... «) -->
+        <theorem xml:id="lerch-1903-thm-fondamental">
+            <statement>
+                <p>
+                    Si l'intégrale définie
+                    <md>
+                        <mrow>J(a) = \int_0^\infty e^{-ax}\varphi(x)dx</mrow>
+                    </md>
+                    correspondant à une fonction déterminante <m>\varphi(x)</m> intégrable, continue ou discontinue, existe pour une certaine valeur de <m>a</m>, elle existera pour toute valeur plus grande. Elle ne peut pas s'annuler pour une infinité de valeurs positives de <m>a</m> qui forment une suite arithmétique sans que l'on ait identiquement <m>J(a) = 0</m> et, en général, <m>\varphi(x) = 0</m>.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Soit maintenant <m>f(a)</m> une fonction de la variable réelle et positive <m>a</m>, qui à partir d'une certaine limite reste finie pour chaque valeur finie de <m>a</m> sans être identiquement nulle. Alors les produits
+            <md>
+                <mrow>f(a)\sin ka , \ f(a)\cos ka , \ \frac{f(a)}{\Gamma(b - ka)} ,</mrow>
+            </md>
+            formés à l'aide d'une constante positive <m>k</m>, ne pourront pas être mis sous la forme de l'intégrale <xref ref="lerch-1903-eq-5"/> pour <m>a</m> variable et illimité, car ces fonctions de <m>a</m> possèdent une infinité de zéros formant une suite arithmétique.
+        </p>
+        <p>
+            <!-- page 348 (PDF 360) -->
+            Soit maintenant <m>J(a)</m> l'intégrale <xref ref="lerch-1903-eq-5"/>, je dis que si l'équation
+            <md>
+                <mrow>(a + r)^s J(a) = k</mrow>
+            </md>
+            peut être satisfaite pour une infinité de valeurs de <m>a</m> formant une suite arithmétique, <m>k , r , s</m> étant des constantes dont la dernière soit positive, on aura nécessairement
+            <md>
+                <mrow>\varphi(x) = \frac{k}{\Gamma(s)}e^{-rx}x^{s-1} .</mrow>
+            </md>
+            Car en effet notre équation s'écrit
+            <md>
+                <mrow>\int_0^\infty e^{-ax}\varphi(x)dx = \frac{k}{\Gamma(s)}\int_0^\infty e^{-(a+r)x}x^{s-1}dx</mrow>
+            </md>
+            et le reste de la démonstration est évident.
+        </p>
+        <p>
+            Il y a des propositions analogues au sujet des expressions
+            <md>
+                <mrow>(a^2 + b^2)J(a) , \qquad \left( a + \frac{b}{a} \right) J(a)</mrow>
+            </md>
+            et plusieures<!-- As printed (PDF 360): "plusieures". --> autres.
+        </p>
+    </section>
+
+    <!-- Original: III. -->
+    <section xml:id="lerch-1903-sec-III">
+        <title/>
+        <p>
+            Les applications du théorème fondamental qu'on vient d'établir sont nombreuses, mais l'espace manquant, je me borne à une seule. Je veux obtenir la valeur de l'intégrale
+            <md>
+                <!-- The π of sπ/2 is printed faint. -->
+                <mrow>\Phi(u , \varepsilon) = \int_0^\infty \sin\left( \frac{s\pi}{2} + \varepsilon ux \right) \frac{x^{s-1}dx}{1 + x^2}</mrow>
+            </md>
+            pour <m>\varepsilon = \pm 1</m>, <m>u</m> étant réel et positif, tandis que <m>s</m> peut être complexe, mais sa partie réelle restant positive et ne dépassant pas deux.
+        </p>
+        <p>
+            Pour ce but je considère la fonction génératrice
+            <md>
+                <!-- The exponent -au is printed faint: the minus sign and the a are barely visible. -->
+                <mrow>J = \int_0^\infty \Phi(u)e^{-au}du</mrow>
+            </md>
+            <!-- page 349 (PDF 361) -->
+            qui a pour valeur, comme cela se voit aisément, l'intégrale définie suivante
+            <md>
+                <mrow>J = \varepsilon\cos\frac{s\pi}{2}\int_0^\infty \frac{x^s dx}{(a^2 + x^2)(1 + x^2)} + a\sin\frac{s\pi}{2}\int_0^\infty \frac{x^{s-1}dx}{(a^2 + x^2)(1 + x^2)} .</mrow>
+            </md>
+            En faisant usage de l'identité
+            <md>
+                <mrow>\frac{1}{(a^2 + x^2)(1 + x^2)} = \frac{1}{a^2 - 1}\left( \frac{1}{1 + x^2} - \frac{1}{a^2 + x^2} \right) ,</mrow>
+            </md>
+            puis employant les formules
+            <md>
+                <mrow>\int_0^\infty \frac{x^{s-1}dx}{c^2 + x^2} = \frac{\pi c^{s-2}}{2\sin\frac{s\pi}{2}} , \qquad \int_0^\infty \frac{x^s dx}{c^2 + x^2} = \frac{\pi c^{s-1}}{2\cos\frac{s\pi}{2}}</mrow>
+            </md>
+            pour <m>c = a</m> et pour <m>c = 1</m>, nous aurons
+            <md>
+                <mrow>J = \frac{\pi}{2} \cdot \frac{1}{a^2 - 1}[(a + \varepsilon) - (1 + \varepsilon)a^{s-1}]</mrow>
+            </md>
+            ou bien
+            <md>
+                <mrow>J = \frac{\pi}{2}\left( \frac{1}{a - \varepsilon} - \frac{1 + \varepsilon}{a^2 - 1}a^{s-1} \right) .</mrow>
+            </md>
+            Dans le cas où <m>\varepsilon = -1</m> on a
+            <md>
+                <mrow>J = \frac{\pi}{2}\frac{1}{a + 1} = \frac{\pi}{2}\int_0^\infty e^{-au}e^{-u}du ,</mrow>
+            </md>
+            ce qui démontre la formule de Cauchy
+            <md>
+                <!-- Original: (8) -->
+                <mrow xml:id="lerch-1903-eq-8" number="yes">\int_0^\infty \sin\left( \frac{s\pi}{2} - ux \right) \frac{x^{s-1}dx}{1 + x^2} = \frac{\pi}{2}e^{-u} , \ (u > 0) .</mrow>
+            </md>
+            Le deuxième cas, où <m>\varepsilon = 1</m>, donne le résultat un peu plus compliqué
+            <md>
+                <!-- The sign = of the first line and the sign = at the head of the second line are printed faint; the lower limit of the sum reads ν = 1 with the ν and = faint. -->
+                <mrow>J \amp = \frac{\pi}{2}\left( \frac{1}{a - 1} - 2\frac{a^{s-1}}{a^2 - 1} \right)</mrow>
+                <mrow>\amp = \frac{\pi}{2} \cdot \frac{1}{a - 1} - \pi\sum_{\nu=1}^\infty \frac{1}{a^{2\nu+1-s}}</mrow>
+            </md>
+            <!-- page 350 (PDF 362) -->
+            et il s'ensuit la formule que nous avons obtenue dans le second mémoire cité plus haut
+            <md>
+                <!-- Original: (9) -->
+                <mrow xml:id="lerch-1903-eq-9" number="yes">\int_0^\infty \sin\left( \frac{s\pi}{2} + ux \right) \frac{x^{s-1}dx}{1 + x^2} = \frac{\pi}{2}e^u - \pi\sum_{\nu=1}^\infty \frac{u^{2\nu-s}}{\Gamma(2\nu + 1 - s)} .</mrow>
+            </md>
+            En ajoutant et retranchant avec la formule précédente on obtient
+            <md>
+                <mrow>2\sin\frac{s\pi}{2}\int_0^\infty \frac{\cos ux}{1 + x^2}x^{s-1}dx = \pi\cos\operatorname{hyp} u - \pi S</mrow>
+            </md>
+            <md>
+                <mrow>2\cos\frac{s\pi}{2}\int_0^\infty \frac{\sin ux}{1 + x^2}x^{s-1}dx = \pi\sin\operatorname{hyp} u - \pi S</mrow>
+            </md>
+            <md>
+                <mrow>S = \sum_{\nu=0}^\infty \frac{u^{2\nu+2-s}}{\Gamma(2\nu + 3 - s)} .</mrow>
+            </md>
+        </p>
+        <p>
+            En prenant les dérivées par rapport à <m>s</m> des deux membres dans les équations précédentes et en posant <m>s = 1</m> ou <m>s = 2</m>, on obtient les formules que Schloemilch a données au sujet du logarithme intégral.
+        </p>
+        <p>
+            En mettant <m>a</m> au lieu de <m>2 - s</m> et faisant pour un moment
+            <md>
+                <mrow>\varphi(u) = \sum_{\nu=0}^\infty \frac{u^\nu}{\Gamma(a + \nu + 1)} ,</mrow>
+            </md>
+            on aura évidemment
+            <md>
+                <!-- The sign = is printed faint. -->
+                <mrow>S = \frac{1}{2}u^a[\varphi(u) + \varphi(-u)] ;</mrow>
+            </md>
+            cela étant, la fonction <m>\varphi(u)</m> peut se transformer au moyen de la formule d'Euler plusieurs fois retrouvée
+            <md>
+                <!-- The denominator prints the old factorial sign ⌊ν (a bar under and to the left of ν), written ν!. -->
+                <mrow>\varphi(u) = \frac{1}{\Gamma(a)}e^u\sum_{\nu=0}^\infty \frac{(-1)^\nu u^\nu}{\nu!\,(a + \nu)}</mrow>
+            </md>
+            d'où l'on tire
+            <md>
+                <!-- UNREADABLE: PDF page 362, this display is printed very faint: S, the fraction 1/(2Γ(a)), e^u, the two integrals with upper limit u, the factors x^{a-1}, dx, e^{-u} and the final stop can be made out, but not the brackets nor the signs of the exponents of the integrands. Supplied after the second line of (10) on page 351, which prints the same expression with a = 1 - s. -->
+                <mrow>S = \frac{1}{2\Gamma(a)}\left[ e^u\int_0^u e^{-x}x^{a-1}dx + e^{-u}\int_0^u e^x x^{a-1}dx \right] .</mrow>
+            </md>
+            <!-- page 351 (PDF 363) -->
+            Changeant donc <m>s</m> en <m>s + 1</m> nos formules deviendront
+            <md>
+                <!-- Original: (10), the two equations joined by a brace on the left -->
+                <mrow xml:id="lerch-1903-eq-10" number="yes">\left\{ \begin{aligned} 2\cos\frac{s\pi}{2}\int_0^\infty \frac{x^s\cos ux}{1 + x^2}dx \amp = \pi\cos\operatorname{hyp} u \\ \amp \qquad - \frac{\pi}{2\Gamma(1 - s)}\left[ e^u\int_0^u e^{-x}x^{-s}dx + e^{-u}\int_0^u e^x x^{-s}dx \right] , \\ 2\sin\frac{s\pi}{2}\int_0^\infty \frac{x^s\sin ux}{1 + x^2}dx \amp = -\pi\sin\operatorname{hyp} u \\ \amp \qquad + \frac{\pi}{2\Gamma(1 - s)}\left[ e^u\int_0^u e^{-x}x^{-s}dx + e^{-u}\int_0^u e^x x^{-s}dx \right] . \end{aligned} \right.</mrow>
+            </md>
+        </p>
+    </section>
+    <!-- page 352 (PDF 364) is blank. -->
 </chapter>
