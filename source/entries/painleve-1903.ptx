@@ -346,7 +346,7 @@
                 <p>
                     Soit <m>u = I(x , y , z)</m>, <m>v = J(x , y , z)</m> deux intégrales de différentielles totales attachées à la surface algébrique <m>S(x , y , z) = 0</m> et qui possèdent au plus trois couples de périodes. Si les fonctions inverses <m>x(u , v) , y(u , v) , z(u , v)</m> renferment rationnellement les constantes initiales <m>(x_0 , y_0 , z_0)</m>, ce sont des fonctions hyperelliptiques dégénérées; <em>autrement dit, ce sont des combinaisons rationnelles d'un des 5 systèmes:</em>
                     <md>
-                        <mrow>X \amp = e^V \frac{\sigma(V - a)}{\sigma(V)} , \amp Y \amp = \wp(V), \amp Z \amp = \wp'(V),</mrow>
+                        <mrow>X \amp = e^U \frac{\sigma(V - a)}{\sigma(V)} , \amp Y \amp = \wp(V), \amp Z \amp = \wp'(V),</mrow>
                         <mrow>X \amp = U + \alpha\zeta(V), \amp Y \amp = \wp(V), \amp Z \amp = \wp'(V),</mrow>
                         <mrow>X \amp = e^U, \amp Y \amp = e^V, \amp Z \amp = 0,</mrow>
                         <mrow>X \amp = U, \amp Y \amp = e^V, \amp Z \amp = 0,</mrow>
@@ -648,9 +648,9 @@
         <title/>
         <p>
             Soit <m>2\omega , 2\omega'</m> deux périodes de <m>u = I</m> qui correspondent aux deux périodes<!-- The page shows a stray mark like a footnote numeral after "périodes"; the only footnote of the page is the one at "déterminons" (PDF 32). --> <m>2\omega_1 , 2\omega_2</m> de <m>J</m>. Considérons la fonction elliptique de seconde espèce <m>\frac{\sigma(v - a)}{\sigma(v)}e^{\beta v}</m>, et déterminons<!-- Original: footnote 1, page 20 --><fn xml:id="painleve-1903-fn-unite">Si <m>\omega = \omega' = 0</m>, <m>\alpha</m> et <m>\beta</m> sont nuls, et la fonction de seconde espèce se réduit à l'unité.</fn> [ce qui est toujours possible] <m>\alpha</m> et <m>\beta</m> de façon que les multiplicateurs de cette fonction soient <m>e^{-2\omega} , e^{-2\omega'}</m>; sa dérivée logarithmique est:
-            <!-- Latin a in sigma(v - a) and zeta(v - a), alpha elsewhere, as the glyphs read on 800-dpi zooms (PDF 32); the text calls the constant alpha. See notes. -->
+            <!-- Latin a in sigma(v - a) in the running text, as printed (PDF 32); the text calls the constant alpha. In this display the letter of zeta(v - .) has the same shape as zeta(alpha) beside it and as zeta(v - alpha) in the next display: read alpha. -->
             <md>
-                <mrow>\zeta(v - a) - \zeta(v) + \beta \equiv \beta - \zeta(\alpha) - \frac{1}{2}\left[\frac{\wp'(\alpha) + \wp'(v)}{\wp(\alpha) - \wp(v)}\right].</mrow>
+                <mrow>\zeta(v - \alpha) - \zeta(v) + \beta \equiv \beta - \zeta(\alpha) - \frac{1}{2}\left[\frac{\wp'(\alpha) + \wp'(v)}{\wp(\alpha) - \wp(v)}\right].</mrow>
             </md>
             Posons:
             <md>
