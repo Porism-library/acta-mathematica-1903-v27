@@ -1,8 +1,131 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="hobson-1903" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>On the integration of series</title>
+    <!-- Byline as printed: "by E. W. Hobson of Cambridge (England)." -->
     <author>E. W. Hobson</author>
+
+    <!-- page 209 (PDF 221) -->
+    <!-- The names Abel, Seidel, Stokes, Osgood and Baire are set in small capitals throughout: typography. -->
     <p>
-        Not yet transcribed (printed pages 209-216).
+        Since Abel's researches in the theory of infinite series, some of the most important investigations on the subject have been concerned with the uniformity and non-uniformity of the convergence of such series. It was first pointed out by Seidel, and by Stokes independently, that a discontinuity in the sum of a convergent series, of which the terms are continuous functions of a real variable, is due to the non-uniform convergence of the series in the neighbourhood of points at which such discontinuity exists. It is further known that non-uniformity in the convergence of such a series does not necessarily involve discontinuity in the sum. The theory is of special importance in connection with the question regarding the conditions under which the series may be integrated term by term so that the series arising from such integration may have for its sum the integral of the sum of the original series.
+    </p>
+    <p>
+        If
+        <md>
+            <mrow>u_1(x) + u_2(x) + \dots + u_n(x) + \dots</mrow>
+        </md>
+        is a series which converges everywhere in an interval <m>(a, b)</m> of the real variable <m>x</m>, and if <m>u_1(x), u_2(x), \dots, u_n(x) \dots</m> are each continuous throughout the interval, it is well known that a sufficient condition that the sum of the integrals of the terms of the series taken through <m>(a, b)</m>, or through an interval which is part of <m>(a, b)</m>, may be represented by the integral of the sum-function <m>s(x)</m> taken through the same interval, is that the series be uniformly convergent through the interval of integration. It
+        <!-- page 210 (PDF 222) -->
+        has been, however, shewn by Osgood,<!-- Original: footnote 1 --><fn>
+            <pubtitle>American Journal of Mathematics</pubtitle>, Vol. XIX, 1897.
+        </fn> that in the case in which the sum-function <m>s(x)</m> is continuous through the interval <m>(x_0, x_1)</m> of integration, a sufficient condition for term by term integration is that there should be in the interval <m>(x_0, x_1)</m> no point at which the measure of non-uniform convergence is indefinitely great.
+    </p>
+    <p>
+        It has been shewn by Baire<!-- Original: footnote 2 --><fn>
+            See <pubtitle>Annali di Math.</pubtitle> (3) III, 1899.
+        </fn> that the sum-function <m>s(x)</m> is at most a point-wise discontinuous function. In the present communication the properties of the remainder-function <m>R_n(x) = s(x) - s_n(x)</m>, are considered on the lines of Baire's memoir, and the results are applied to prove that for the most general function <m>s(x)</m> which is the sum of a series of the above type, the series may be integrated term by term and gives a series of which the sum is the integral of <m>s(x)</m>, provided (1) that <m>s(x)</m> is integrable through the interval of integration, and (2) that in that interval there is no point at which the measure of non-uniform convergence is indefinitely great.
+    </p>
+    <p>
+        If <m>n = \frac{1}{y}</m>, we may consider <m>s_n(x)</m>, <m>R_n(x)</m> as functions of <m>x</m> and <m>y</m>, defined for all values of <m>x</m> in the interval <m>(a, b)</m>, and for values of <m>y</m> which are the reciprocals of any positive integer <m>m</m>. Following Baire's procedure, the functions may be defined for values of <m>y</m> intermediate between the values <m>y_m = \frac{1}{m}</m>, and <m>y_{m+1} = \frac{1}{m + 1}</m>, so that writing <m>s(x, y)</m>, <m>R(x, y)</m> for <m>s_n(x)</m>, <m>R_n(x)</m>,
+        <md>
+            <mrow>s(x, y) \amp = \frac{y - y_m}{y_{m+1} - y_m} s(x, y_{m+1}) + \frac{y_{m+1} - y}{y_{m+1} - y_m} s(x, y_m)</mrow>
+            <mrow>R(x, y) \amp = \frac{y - y_m}{y_{m+1} - y_m} R(x, y_{m+1}) + \frac{y_{m+1} - y}{y_{m+1} - y_m} R(x, y_m).</mrow>
+        </md>
+    </p>
+    <p>
+        If we further define <m>s(x, 0)</m>, <m>R(x, 0)</m> to be <m>s(x)</m>, and zero respectively, the two functions <m>s(x, y)</m>, <m>R(x, y)</m> are defined for every point inside and on the boundary of the rectangle contained by the four straight lines <m>x = a</m>, <m>x = b</m>, <m>y = 0</m>, <m>y = 1</m>.
+    </p>
+    <p>
+        The function <m>s(x, y)</m> is everywhere continuous with regard to <m>y</m>, and is continuous with respect to <m>x</m>, everywhere except upon the boundary
+        <!-- page 211 (PDF 223) -->
+        <m>y = 0</m>. Baire has shewn that this function is at most a point-wise discontinuous function with respect to <m>(x, y)</m>, on any continuous curve within the rectangle, and in particular on the boundary <m>y = 0</m>. We shall here consider the function <m>R(x, y)</m>, which does not come under Baire's general case, as although it is everywhere continuous with regard to <m>y</m>, it is in general a point-wise discontinuous function of <m>x</m>, for any constant value of <m>y</m> between <m>0</m> and <m>1</m>, the value <m>y = 0</m> excepted, for which the function vanishes.
+    </p>
+    <p>
+        At any point <m>P(x, y)</m>, let a straight line of length <m>2\rho</m> be drawn with <m>P</m> as middle point, and parallel to the <m>y</m> axis, and let <m>\omega(\rho)</m> be the fluctuation (Schwankung) of the function <m>R(x, y)</m> in the line <m>2\rho</m>; the function <m>\omega(\rho)</m> is a continuous function of <m>\rho</m>, and corresponding to an arbitrarily assigned positive number <m>\sigma</m>, let <m>\alpha_\sigma(x, y)</m> be the upper limit of the values of <m>\rho</m> which are such that <m>\omega(\rho) \leq \sigma</m>; if <m>P</m> is in the boundary <m>y = 0</m>, it will be sufficient to take the straight line of length <m>\rho</m> within the rectangle. The function <m>\alpha_\sigma(x, y)</m> is thus defined for every point in the rectangle and is an essentially positive function. Moreover since <m>R(x, y) = s(x) - s(x, y)</m>, and since <m>s(x)</m> is independent of <m>y</m>, the function <m>\alpha_\sigma(x, y)</m> is the same as the corresponding function introduced by Baire for the function <m>s(x, y)</m>.
+    </p>
+    <p>
+        It has been shewn by Baire that <m>\alpha_\sigma(x, y)</m> is a semi-continuous function, that is, that corresponding to an arbitrarily assigned positive number <m>\varepsilon</m>, a neighbourhood of the point <m>P</m> can be found such that for all points <m>P'</m> in this neighbourhood <m>\alpha_\sigma(P') \lt \alpha_\sigma(P) + \varepsilon</m>.
+    </p>
+    <p>
+        If <m>P</m> be a point <m>(x, 0)</m> in the boundary <m>y = 0</m>, and a semi-circle of radius <m>\rho</m>, and centre <m>P</m>, be drawn within the rectangle, the lower limit of <m>|R(x, y)|</m> in this semi-circle is zero, and the upper limit may be denoted by <m>\beta(\rho)</m>. The limit of <m>\beta(\rho)</m> when <m>\rho</m> is indefinitely diminished may be called the measure of the non-uniform convergence of the given series at the point <m>P</m>; if this limit is zero, the convergence of the series at <m>P</m> is uniform. If we divided the semi-circle into quadrants by means of a radius, the limits when <m>\rho = 0</m>, of the upper limits of <m>|R(x, y)|</m> in the two quadrants, may be called the measures of non-uniform convergence at <m>P</m>, on the right and on the left, respectively; these two measures are equivalent to Osgood's indices of the point <m>P</m>, of which he gives a differrent<!-- As printed: "differ-" at the line end and "rent" on the next line. --> definition. The measure of non-uniform convergence of the given
+        <!-- page 212 (PDF 224) -->
+        series is in accordance with the above definition, the saltus (Sprung) of the function <m>|R(x, y)|</m> at the point <m>P(x, 0)</m> with respect to the continuum <m>(x, y)</m>.
+    </p>
+    <p>
+        The minimum of <m>\alpha_\sigma(x, y)</m> at the point <m>P(x, 0)</m>, of the boundary <m>y = 0</m>, with respect to that boundary, is the limit when <m>\delta</m> diminishes to zero, of the lower limit of <m>\alpha_\sigma</m> in the neighbourhood <m>(x - \delta, x + \delta)</m><!-- δ here and in this paragraph's interval has the curled-back top that conventions.md flags (δ / ∂); δ by context. The minus sign of x - δ is faint. --> of the point <m>P</m>. If this minimum at the point <m>P</m> is positive, a neighbourhood of <m>P</m> in the continuum <m>(x, y)</m> can be found, such that the fluctuation (Schwankung) of <m>R(x, y)</m> in that neighbourhood is <m>\leq 2\sigma</m>, and hence the saltus of <m>|R(x, y)|</m> at <m>P</m> is <m>\leq 2\sigma</m>. To prove this we observe that a neighbourhood <m>pp'</m> of <m>P</m> can be found such that <m>\beta_\sigma</m><!-- As printed: β_σ here and in "the minimum of β_σ" below, where α_σ is defined. --> at every point in <m>pp'</m> is greater than a fixed number <m>\eta</m> which is less than the minimum of <m>\beta_\sigma</m> at <m>P</m>. Let <m>X</m>, <m>Y</m> be any two points in the rectangle whose base is <m>pp'</m> and height <m>\eta</m>, and let <m>Xm</m>, <m>Ym'</m> be perpendicular to the boundary. We have then
+        <md>
+            <mrow>|R(X) - R(Y)| \amp \leq |R(X) - R(m)| + |R(Y) - R(m')|</mrow>
+            <!-- The second ≤ is printed with a double bar under the < (≦); the same relation. -->
+            <mrow>\amp \leq 2\sigma</mrow>
+        </md>
+        thus the required neighbourhood has been found.
+    </p>
+    <!-- In the original the figure stands in the middle of the preceding paragraph, between "at every point in pp'" and "is greater than". -->
+    <figure xml:id="hobson-1903-figure-1">
+        <!-- The original prints no number and no caption for this figure. -->
+        <caption/>
+        <image source="hobson-1903-figure-1" width="60%">
+            <description><p>A line diagram on a horizontal axis. Below the axis, from left to right, the labels O, a, p, P, m, m', p', b, and x at the right end of the axis. A vertical line rises at O. A large rectangle stands on the axis between a and b. A smaller rectangle stands on the axis between p and p', with a label (perhaps η) at its left side. Inside it, two vertical segments rise from m and m' to points labelled X and Y, the one at Y shorter.</p></description>
+        </image>
+    </figure>
+    <p>
+        It follows that if the saltus of <m>|R(x, y)|</m> at <m>P</m>, is greater than <m>2\sigma</m>, the minimum of <m>\alpha_\sigma(P)</m> at <m>P</m>, must be zero.
+    </p>
+    <p>
+        Now it has been shewn by Baire that in every sub-interval of the boundary <m>y = 0</m>, points exist at which the minimum of <m>\alpha_\sigma(P)</m> with respect to the straight line is positive, and this is the case however small <m>\sigma</m> may be.
+    </p>
+    <p>
+        It thus appears that in the interval <m>(a, b)</m> the points at which the given series is uniformly convergent are everywhere dense, and thus that
+        <!-- page 213 (PDF 225) -->
+        the function <m>|R(x, y)|</m> is on the boundary <m>y = 0</m>, a point-wise discontinuous function with respect to the continuum <m>(x, y)</m>. It follows that the points of <m>(a, b)</m> at which the measure of non-uniform<!-- A speck over the o of "uniform" (read by the OCR as an accent); the word is "non-uniform". --> convergence of the given series exceeds an arbitrarily fixed positive number form a closed and non-dense aggregate.
+    </p>
+    <p>
+        Let it now be assumed that the point-wise discontinuous function <m>s(x)</m> is an integrable function. The condition that the series <m>\sum \int_{x_0}^{x_1} u_n(x)dx</m><!-- UNREADABLE: PDF page 225, the upper limit of this integral is only partly printed (a short stroke); x_1 supplied, as in the integral that follows and throughout the entry. --> converges to the value <m>\int_{x_0}^{x_1} s(x)dx</m>, is that a value <m>y_0</m> of <m>y</m>, can be found corresponding to a given positive number <m>\varepsilon</m>, such that <m>\left|\int_{x_0}^{x_1} R(x, y)dx\right| \lt \varepsilon</m>, for any fixed value of <m>y</m> which is <m>\leq y_0</m>.
+    </p>
+    <p>
+        It will be proved that this condition is satisfied, provided there is no point in the interval <m>(x_0, x_1)</m> at which the saltus of <m>|R(x, y)|</m>, the measure of non-uniform convergence, is indefinitely great. If the saltus of <m>|R(x, y)|</m> is at every point finite, then <m>|R(x, y)|</m> has a finite upper limit for every point within the fundamental rectangle; this follows from the fact proved above, that the points on <m>y = 0</m>, at which the saltus of <m>|R(x, y)|</m> exceeds a fixed number, form a closed aggregate, and thus if at a converging series of points <m>x_1, x_2, \dots, x_n, \dots</m> the values of this saltus formed a sequence of increasing numbers which had no finite upper limit, the saltus at the limiting point <m>\mathop{L}_{n=\infty} x_n</m>, would be indefinitely great.
+    </p>
+    <p>
+        Let <m>A</m> be a fixed positive number, then the aggregate <m>G</m> of points at which the saltus of <m>|R(x, y)|</m> exceeds <m>A</m>, is closed and non-dense. It is well known that the aggregate <m>G</m> consists of the extremities of an enumerable aggregate of sub-intervals <m>\theta_1, \theta_2, \theta_3, \dots</m>, together with the limiting points of these extremities. Let <m>I</m> be the content of <m>G</m>, then if <m>l = x_1 - x_0</m>, <m>l - I</m> is the limit of <m>\theta_1 + \theta_2 + \theta_3 + \dots</m>
+    </p>
+    <p>
+        A number <m>\mu</m> can be found corresponding to any fixed arbitrarily small number <m>\varepsilon_1</m>, such that <m>\theta_1 + \theta_2 + \dots + \theta_\mu \gt l - I - \varepsilon_1</m>, and is <m>\lt l - I</m>. Inside each of the intervals <m>\theta</m>, take an interval <m>\theta'</m>, this can be done so that <m>\sum_1^\mu \theta' = \sum_1^\mu \theta - \varepsilon_2</m><!-- The upper limit μ of the first sum is faintly printed. -->, where <m>\varepsilon_2</m> is an arbitrarily assigned positive number. The sum <m>\sum \theta'</m> lies between <m>l - I - \varepsilon_1 - \varepsilon_2</m>, and <m>l - I - \varepsilon_2</m>.
+    </p>
+    <!-- page 214 (PDF 226) -->
+    <p>
+        Let the interval <m>l</m> be devided<!-- As printed. --> into <m>\mu + s</m> sub-intervals of which <m>\mu</m> consist of the intervals <m>\theta'</m>, and the other <m>s</m> are <m>t_1, t_2, t_3, \dots, t_s</m>; thus <m>l = \sum_1 t + \sum_1 \theta'</m><!-- As printed: both sums have the lower limit 1 and no upper limit. -->; all the points of <m>G</m> are in the intervals <m>t</m>.
+    </p>
+    <!-- On this page and the next the sign ≤ is printed in three forms: < with one bar under it, < with a double bar under it (≦), and < with a double bar over it (an inverted ≦). All are written \leq. -->
+    <p>
+        We first consider the integral taken through the intervals <m>\theta'</m>; on <m>\theta'_r</m> as base a rectangle of height <m>\bar{y}_r</m> can be drawn so that in that rectangle, <m>|R(x, y)| \leq A + \eta</m>, when <m>\eta</m> is an arbitrarily small prescribed number. For if this is not the case, there would be points of the <m>x</m>-axis in <m>\theta'_r</m>, such that the fluctuation of <m>|R(x, y)|</m> in areas containing them are <m>\gt A</m>, however small <m>y</m> may be taken, contrary to the hypothesis that at every point of <m>\theta'_r</m> the saltus of <m>|R(x, y)|</m> is <m>\lt A</m>, hence <m>\bar{y}_r</m> can be found corresponding to a given <m>\eta</m>; if <m>\bar{y}</m> is the greatest of the <m>\mu</m> numbers <m>\bar{y}_1, \bar{y}_2, \dots, \bar{y}_\mu</m><!-- The bar over y_1 is not visible on the page; supplied, as over y_2 and y_μ. -->, then if <m>y \leq \bar{y}</m>, for every <m>x</m> in the intervals <m>\theta'</m>, <m>|R(x, y)| \leq A + \eta</m>. It thus appears that <m>\left|\int_{x_0}^{x_1} R(x, y)dx\right|</m>, taken through the intervals <m>\theta'</m>, is <m>\leq (A + \eta)\sum \theta'</m> or <m>\lt (l - I - \varepsilon_2)(A + \eta)</m>, provided <m>y \leq y</m><!-- As printed: no bar over the second y (ȳ is presumably meant). -->. The numbers <m>\bar{y}</m>, <m>y</m><!-- As printed: no bar over the second letter. --> converge to zero together.
+    </p>
+    <p>
+        Next consider the <m>s</m> intervals <m>t_1, t_2, \dots, t_s</m>; for any point <m>x</m> of <m>G</m>, there is a value of <m>y</m> such that for it and all smaller values, <m>|R(x, y)| \lt \sigma</m>, where <m>\sigma</m> is a fixed positive number which we take <m>\lt A</m>; this arises from the continuity of <m>R(x, y)</m> with respect to <m>y</m>, at the point <m>(x, 0)</m>. Take <m>y_1</m> a value of <m>y</m>, and let <m>G_{y_1}</m> be the aggregate of points belonging to <m>G</m>, such that <m>|R(x, y)| \lt \sigma</m>, provided <m>y \leq y_1</m>. The points of <m>G_{y_1}</m> may be put into a finite number of intervals <m>\tau_1, \tau_2, \dots, \tau_x</m><!-- The last subscript is read as italic x, the shape of x in the text; it could be χ. -->, where <m>\sum \tau \lt I_{y_1} + \delta</m>, <m>I_{y_1}</m> denoting the content of <m>G_{y_1}</m>, and <m>\delta</m><!-- δ with the curled-back top flagged in conventions.md; δ by context. --> an arbitrarily chosen positive number. The complementary intervals whose sum is <m>\sum t - \sum \tau</m> contain only such points of <m>G</m> as do not belong to <m>G_{y_1}</m>. Since there are by hypothesis no points of <m>G</m> at which the upper limit of the fluctuation of <m>R(x, y)</m> in <m>(x, y)</m> is not finite, and this upper limit is everywhere less than some fixed finite number, there exists a finite upper limit of <m>|R(x, y)|</m> for all values of <m>x</m> which are in the intervals <m>t</m> but not in the intervals <m>\tau</m>: let this be <m>B</m>. The integral taken through those parts of the intervals <m>t</m> which are not in the <m>\tau</m>, is not greater than <m>B\left(\sum t - \sum \tau\right)</m> or is <m>\lt B(I + \varepsilon_1 + \varepsilon_2 - I_{y_1})</m>; <m>B</m> cannot increase as <m>y</m> is diminished.
+    </p>
+    <p>
+        It now remains to consider the integral taken through the intervals <m>\tau</m>: since <m>R(x, y)</m> or <m>s(x) - s(x, y)</m> is integrable in <m>(x_0, x_1)</m>, these intervals <m>\tau</m>
+        <!-- page 215 (PDF 227) -->
+        may be divided into a finite number of sub-intervals such that the sum of those sub-intervals in which the fluctuation of <m>R</m> is <m>\gt</m> an assigned number, is as small as we please. It thus appears that the intervals <m>\tau</m> can be further sub-divided so that <m>\sum \tau = \sum \tau' + \sum \tau''</m>, where <m>\tau'</m> are intervals in which the fluctuation of <m>R</m> for a fixed <m>y</m>, is <m>\gt \alpha</m>, and the <m>\tau''</m> are intervals in which the fluctuation is <m>\lt \alpha</m>, where <m>\alpha</m> is an arbitrarily chosen number; this can be done so that <m>\sum \tau'</m> is arbitrarily small. Let <m>\alpha + \sigma \lt A</m>, then <m>\left|\int R(x, y)dx\right|</m><!-- As printed: no limits on this integral. --> through the intervals <m>\tau'</m>, is not greater than <m>B\sum \tau'</m>. Of the intervals <m>\tau''</m>, some contain points of <m>G_{y_1}</m>, and others may not do so; let <m>\chi</m><!-- Read as χ: the letter differs from the italic x of the text. --> be the sum of the latter, then through these intervals the integral is not greater than <m>\chi B</m>. For any interval <m>\tau''</m> which contains a point of <m>G_{y_1}</m> <m>|R(x, y)|</m> is everywhere less than <m>\sigma + \alpha</m>, where <m>y \lt y_1</m><!-- A faint mark above this < may be part of a double bar (the inverted ≦ used on PDF 226); read as <. -->; hence the integral through these intervals <m>\tau''</m> is <m>\lt (\sigma + \alpha)\sum \tau'' \lt A\sum \tau''</m>. It has now been shewn that
+        <md>
+            <mrow>\left|\int_{x_0}^{x_1} R(x, y)dx\right| \amp \lt (l - I - \varepsilon_2)(A + \eta) + B(I - I_{y_1} + \varepsilon_1 + \varepsilon_2)</mrow>
+            <mrow>\amp \qquad + B\left(\sum \tau' + \chi\right) + A\sum \tau''</mrow>
+        </md>
+        where <m>A</m>, <m>y_1</m>, <m>y</m><!-- As printed: no bar over this y (ȳ is presumably meant). --> are fixed, and <m>\varepsilon_2</m> is arbitrarily small; <m>y</m> is <m>\leq y_0</m> where <m>y_0</m> is the smaller of the numbers <m>y_1</m>, <m>y</m><!-- As printed: no bar. -->.
+    </p>
+    <p>
+        Thus the value of <m>\left|\int_{x_0}^{x_1} R(x, y)dx\right|</m> is
+        <md>
+            <mrow>\lt (A + \eta)\left(l - I + \sum \tau''\right) + B(I - I_{y_1} + \varepsilon_1) + B\left(\sum \tau' + \chi\right)</mrow>
+        </md>
+        or, since <m>\sum \tau'</m> is arbitrarily small,
+        <md>
+            <!-- As printed: Στ, with no prime, in the first line. -->
+            <mrow>\amp \lt (A + \eta)\left(l - I + \sum \tau\right) + B(I - I_{y_1} + \varepsilon_1) + B\chi</mrow>
+            <mrow>\amp \lt (A + \eta)(2l - I) + B(I - I_{y_1} + \varepsilon_1) + B\chi.</mrow>
+        </md>
+        <!-- "Now" begins at the margin, with no paragraph indent: the paragraph continues. -->
+        Now it has been shewn by Osgood, that <m>y_1</m> may be chosen so small that <m>I - I_{y_1} \lt \lambda</m>, where <m>\lambda</m> is arbitrarily small; we have then also, <m>\chi \lt \lambda</m>. The integral is <m>\lt (A + \eta)2l + B(2\lambda + \varepsilon_1)</m>; let <m>A \lt \frac{p}{2l}</m>, and choose <m>y</m><!-- As printed: the letter is y, by its shape, not η. --> so that <m>\eta \lt \frac{q}{2l}</m>, and <m>y_1</m> so that <m>2B\lambda \lt r_1</m>, and let the <m>\theta'</m> intervals be so chosen
+        <!-- page 216 (PDF 228) -->
+        that <m>B\varepsilon_1 \lt s_1</m>, where <m>p</m>, <m>q</m>, <m>r_1</m>, <m>s_1</m> are positive numbers such that <m>p + q + r_1 + s_1 = \varepsilon</m>. We now see that <m>y_0</m> can be found such that <m>\left|\int_{x_0}^{x_1} R(x, y)dx\right| \lt \varepsilon</m>, if <m>y \leq y_0</m>; it has thus been established that the term by term integration of the series gives the same result as the integration of the sum <m>s(x)</m> provided <m>s(x)</m> is integrable through the interval of integration, and also the measure of non-uniform convergence is everywhere finite in that interval.
     </p>
 </chapter>
