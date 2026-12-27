@@ -1,0 +1,52 @@
+entry: liouville-1903
+decisions:
+  - pdf_page: 78
+    where: "§ 3, displays (50) and (51)"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "Zoomed (50): the curled-top glyph stands in every partial-derivative position (∂R/∂x, ∂R/∂y). In a derivative it can only be ∂, so \\partial is right. The printed ∂x in the second fraction of (51) is already kept and noted as a misprint."
+  - pdf_page: 79
+    where: "§ 3, displays (54), (56), (57), (59) and inline z^3 ∂σ_{n-1}/(σ_{n-1} ∂z)"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "This is the same curled-top glyph as on PDF 78, and every use is as a partial-derivative sign, so \\partial is right. The reviewer believes none of these is wrong."
+  - pdf_page: 80
+    where: "§ 3, displays (61), (62), (63)"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "This is the partial-derivative sign in ∂ρ_1/∂z and ∂ρ_{1.1}/∂z, so \\partial is right."
+  - pdf_page: 84
+    where: "§ 4, definition z^{(i.k)} = ∂^{i+k}z/∂x^i∂y^k"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "This defines a mixed partial derivative, so \\partial is right."
+  - pdf_page: 86
+    where: "§ 4, display (83), second line"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "This is the partial-derivative sign in ∂p_{k.i}/∂x, so \\partial is right."
+  - pdf_page: 87
+    where: "§ 4, displays (85) and (87)"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "These are partial-derivative operators (∂ log/∂y and ∂/∂x), so \\partial is right."
+  - pdf_page: 88
+    where: "§ 4, text after (89); the determinant δ in the text, in (91) and after (92)"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "Zoomed: ∂λ_1/∂x … ∂λ_7/∂x and the determinant in 'le déterminant, δ', 'd log δ' (91) and 'dδ' use one and the same curled-top glyph. The book uses this shape both for ∂ and for δ (conventions.md: Baker's δ, PDF 161). The reading follows the role: \\partial in the derivatives and \\delta for the letter naming the determinant, as in Baker. Neither choice changes the mathematics. The existing XML comment at (91) records this and is left as it is."
+summary: "The only reviewer found no transcription errors. Its findings are the δ/∂ occurrences that conventions.md asks to have flagged. Zoomed on PDF 78 and 88, the glyph is a single curled-top shape, and the transcription reads it by role: ∂ in derivatives, δ for the determinant. That is right on every page, so all seven findings are rejected and the entry is unchanged. Book-wide, the δ/∂ rule in conventions.md could now be closed: this shape is ∂ in derivatives and δ when it names a quantity."
