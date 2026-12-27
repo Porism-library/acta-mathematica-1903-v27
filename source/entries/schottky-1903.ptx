@@ -1,8 +1,1907 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="schottky-1903" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Über die Moduln der Thetafunctionen</title>
+    <!-- Byline as printed: "von F. Schottky in Marburg." -->
     <author>F. Schottky</author>
-    <p>
-        Not yet transcribed (printed pages 235-288).
-    </p>
+
+    <introduction>
+        <!-- page 235 (PDF 247) -->
+        <p>
+            Die Abel'schen Functionen von <m>\rho</m> Variabeln, welche durch die Thetafunctionen definirt werden, hängen ausser von den Variabeln ab von <m>\frac{1}{2}\rho(\rho + 1)</m> Parametern, den Periodicitätsmoduln. Die Abel'schen Functionen der Riemann'schen Theorie enthalten nur <m>3\rho - 3</m> wesentliche Parameter. Sie sind demnach, sobald <m>\rho</m> den Werth 3 übersteigt, specieller Natur, und damit der Riemann'sche Fall eintritt, müssen zwischen den Periodicitätsmoduln eine Anzahl von Gleichungen stattfinden.
+        </p>
+        <p>
+            Für <m>\rho = 4</m> besteht eine solche Relation. Diese habe ich in einer früheren Arbeit aufgestellt (<pubtitle>Crelle's Journal</pubtitle>, Bd. 102). Auf einem andern Wege ist Herr Poincaré zu ihr gelangt (<pubtitle>Journal de Math.</pubtitle>, (5) I), sodass für die merkwürdige Formel zwei Beweise vorliegen. Es ist natürlich eine transcendente Relation zwischen den 10 Periodicitätsmoduln, aber sie erscheint als algebraische Gleichung zwischen den Anfangswerthen von 24 geraden Thetafunctionen. Da diese 24 Functionen auf sehr verschiedene Arten gewählt werden können, so ist damit ein System von sehr vielen Gleichungen zwischen den Anfangswerthen der geraden Theta gegeben, charakteristisch für den Riemann'schen Fall der Abel'schen Functionen von vier Variabeln.
+        </p>
+        <p>
+            Zunächst erwartete ich, nach der Analogie der Fälle <m>\rho = 2</m> und <m>\rho = 3</m>, dass sich dieses Gleichungssystem würde auflösen lassen, dass sich für die einzelnen Moduln algebraische Ausdrücke aufstellen lassen würden, die das System identisch befriedigen. Diese Erwartung wurde nicht ohne weiteres
+            <!-- page 236 (PDF 248) -->
+            erfüllt. Um das Problem nicht ungelöst zulassen, war ich genöthigt, die Anzahl der unbestimmten Grössen zu vermehren, und nicht nur jedem geraden <m>\theta_m</m> eine bestimmte Constante <m>c_m</m> zuzuordnen <mdash/> das Anfangsglied in der Entwickelung von <m>\theta_m</m> nach homogenen Functionen der Variabeln <mdash/>, sondern ebenso auch jedem ungeraden Theta eine Constante <m>u_m</m>. Diese Constante <m>u_m</m> ist gleichfalls das Anfangsglied in der Entwickelung der ungeraden Function <m>\theta_m</m>, aber es ist der Werth dieser linearen Function für specielle Werthe der vier Variabeln. Diese vier Werthe lassen sich so wählen, dass zwischen den <m>c</m> einerseits und den <m>u</m> andrerseits ein Gleichungssystem besteht, scheinbar complicirter als das, welches die <m>c</m> allein unter sich verbindet, für das sich aber eine algebraische Lösung ungezwungen darbietet. Allerdings werden die <m>u</m> und die <m>c</m> nicht durch unabhängige Hülfsgrössen ausgedrückt, aber sie werden in Verbindung gesetzt mit einem System von zehn Punkten im Raume, die durch eine geometrisch übersichtliche Bedingung verknüpft sind.
+        </p>
+        <p>
+            Es zeigen sich bei diesen Betrachtungen so viele Analogien mit den Abel'schen Functionen von zwei und drei Variabeln, sogar mit den elliptischen, dass ich es für richtig halte, die ganze Untersuchung im vollen Zusammenhange mit den Theorien der Functionen von weniger als vier Variabeln zu führen, auch wenn ich dadurch vielfach auf bekanntes Gebiet komme.
+        </p>
+    </introduction>
+
+    <!-- Original: § 1. -->
+    <section xml:id="schottky-1903-section-1">
+        <title/>
+        <p>
+            Für das System der geraden und ungeraden Theta, die einer Klasse Abel'scher Functionen zugeordnet sind, ist charakteristisch, dass in den Hälften der Perioden zugleich eine Gruppe von Permutationen der Grössen des Systems gegeben ist. Vermehrt man das Argument <m>u</m> <mdash/> ich verstehe darunter das System der <m>\rho</m> Variabeln <mdash/> um eine ganze Periode <m>2\omega</m>, so geht jede Thetafunction in sich selbst über, multiplicirt mit einem Exponentialfactor. Vermehrt man aber <m>u</m> nur eine halbe Periode <m>\omega</m>, so entsteht eine Permutation. Da bei einer Addition mehrerer halben Perioden die Reihenfolge gleichgültig ist, da ferner die Addition zweier gleichen halben Perioden eine ganze Periode hervorbringt, so ist auch bei der Zusammensetzung der Permutationen die Reihenfolge gleichgültig, und die Wiederholung derselben Permutation führt zur ursprünglichen Gruppirung zurück.
+        </p>
+        <!-- page 237 (PDF 249) -->
+        <p>
+            Wir müssen mit diesen Permutationen so rechnen, als ob es Grössen wären. Die Grundgesetze sind sehr einfach. Es ist <m>\kappa\lambda = \lambda\kappa</m>, ferner <m>\kappa\kappa = 0</m>, wenn mit dem Symbol <m>0</m> bezeichnet wird, dass keine Änderung eintritt. Ist <m>\kappa\lambda\mu = 0</m>, so ist <m>\kappa = \lambda\mu</m>, <m>\lambda = \kappa\mu</m>, etc. Wenn wir die Permutation <q><m>0</m></q> mit einrechnen, so ist die Anzahl der Permutationen ebenso gross, wie die der Theta.
+        </p>
+        <p>
+            Nun findet aber eine Complication statt, die daher rührt, dass die Thetafunctionen theils gerade theils ungerade sind. Es werde, wenn <m>\kappa</m> das Zeichen für eine beliebige Permutation, und <m>\theta_\alpha</m> irgend eins der <m>4^\rho</m> Theta ist, mit <m>\theta_{\alpha\kappa}</m> dasjenige Theta bezeichnet, das aus <m>\theta_\alpha</m> durch die Permutation <m>\kappa</m> hervorgeht. Der Quotient
+            <!-- UNREADABLE: PDF page 249, this display is barely printed: only the two thetas, two specks for their subscripts and the f survive.  Supplied as the text forces it (f_\alpha is the function of the following lines, cf. f_\alpha(u + \omega) on PDF 250). -->
+            <md>
+                <mrow>\frac{\theta_{\alpha\kappa}}{\theta_\alpha} = f_\alpha</mrow>
+            </md>
+            ist dann eine gerade oder ungerade Function von <m>u</m>, aber keine Abel'sche Function der Klasse <mdash/> abgesehen natürlich von dem Falle <m>\kappa = 0</m>. Dagegen gehört, wenn <m>\lambda</m> eine neue Permutation bedeutet, und man
+            <md>
+                <mrow>\frac{\theta_{\alpha\kappa\lambda}}{\theta_{\alpha\lambda}} = f_{\alpha\lambda}</mrow>
+            </md>
+            bildet, der Quotient beider <m>f</m>:
+            <!-- UNREADABLE: PDF page 249, the numerator f_\alpha and the subscripts of the two thetas of the right-hand numerator are barely printed.  Supplied as the text forces it. -->
+            <md>
+                <mrow>\varphi_\alpha = \frac{f_\alpha}{f_{\alpha\lambda}} = \frac{\theta_{\alpha\kappa}\theta_{\alpha\lambda}}{\theta_\alpha\theta_{\alpha\kappa\lambda}}</mrow>
+            </md>
+            zu den Functionen der Klasse. Ob diese Abel'sche Function <m>\varphi_\alpha</m> gerade oder ungerade ist, hängt ab von den beiden Permutationen <m>\kappa</m>, <m>\lambda</m>, aber nicht von der gewählten Function <m>\theta_\alpha</m>. Denn bildet man ebenso:
+            <!-- UNREADABLE: PDF page 249, the subscripts of this display are barely printed (only the \varphi, the four thetas and the closing comma are clear).  Supplied as the text forces it, after the display for \varphi_\alpha above. -->
+            <md>
+                <mrow>\varphi_\beta = \frac{\theta_{\beta\kappa}\theta_{\beta\lambda}}{\theta_\beta\theta_{\beta\kappa\lambda}},</mrow>
+            </md>
+            so entspringt <m>\varphi_\beta</m> aus <m>\varphi_\alpha</m> durch Vermehrung des Arguments um eine halbe Periode. Es geht aber offenbar durch Vermehrung von <m>u</m> um eine halbe Periode eine gerade Function wieder in eine gerade über, und eine ungerade in eine ungerade.
+        </p>
+        <p>
+            Zwei Permutationen können sich demnach verschieden zu einander verhalten; wir führen das Zeichen
+            <md>
+                <mrow>(\kappa , \lambda) = (\lambda , \kappa)</mrow>
+            </md>
+            <!-- page 238 (PDF 250) -->
+            ein, welches <m>+ 1</m> oder <m>- 1</m> sein soll, jenachdem die oben gebildeten Quotienten <m>\varphi_\alpha , \varphi_\beta</m> gerade oder ungerade Functionen sind, und nennen im ersten Falle, mit Frobenius, die Permutationen <m>\kappa</m>, <m>\lambda</m> <em>syzygetisch</em>, im andern <em>azygetisch</em>.
+        </p>
+        <p>
+            Das Zeichen <m>(\kappa , \lambda)</m> entscheidet noch eine andre Frage. Es sei <m>\omega</m> die halbe Periode, die der Permutation <m>\lambda</m> entspricht. Es ist dann, bis auf einen constanten Faktor, <m>f_{\alpha\lambda}</m> mit <m>f_\alpha(u + \omega)</m> identisch. Aus der Gleichung
+            <md>
+                <mrow>\varphi_\alpha(- u) = (\kappa , \lambda)\varphi_\alpha(u)</mrow>
+            </md>
+            folgt demnach:
+            <md>
+                <mrow>\frac{f_\alpha(- u)}{f_\alpha(- u + \omega)} = (\kappa , \lambda)\frac{f_\alpha(u)}{f_\alpha(u + \omega)}.</mrow>
+            </md>
+            Da andrerseits offenbar
+            <!-- UNREADABLE: PDF page 250, the first numerator and the subscript of the second are barely printed ("f ... - u", "f ... u").  Supplied as the text forces it. -->
+            <md>
+                <mrow>\frac{f_\alpha(- u)}{f_\alpha(- u + \omega)} = \frac{f_\alpha(u)}{f_\alpha(u - \omega)}</mrow>
+            </md>
+            ist, so ergiebt sich:
+            <md>
+                <mrow>f_\alpha(u + 2\omega) = (\kappa , \lambda)f_\alpha(u).</mrow>
+            </md>
+        </p>
+        <p>
+            Dies sagt aus: Bei der Vermehrung um eine ganze Periode bleibt der Quotient
+            <!-- The fraction bar is not visible in the print. -->
+            <md>
+                <mrow>\frac{\theta_{\alpha\kappa}}{\theta_\alpha}</mrow>
+            </md>
+            ungeändert oder er wechselt sein Zeichen, je nachdem die Hälfte dieser ganzen Periode, oder die entsprechende Permutation, sich syzygetisch oder azygetisch zur Permutation <m>\kappa</m> verhält. Hieraus ziehen wir zwei Folgerungen:
+        </p>
+        <p>
+            Erstens dass, wenn <m>\kappa , \lambda , \mu</m> drei Permutationen sind,
+            <md>
+                <mrow>(\kappa , \mu)(\lambda , \mu) = (\kappa\lambda , \mu)</mrow>
+            </md>
+            ist. Wir können hinzufügen, dass auch
+            <md>
+                <mrow>(\kappa , \lambda)(\kappa , \mu) = (\kappa , \lambda\mu)</mrow>
+            </md>
+            ist, da ja <m>(\kappa , \lambda)</m> mit <m>(\lambda , \kappa)</m> identisch ist. Allgemein, wenn <m>\omega , \omega'</m> irgendwelche Combinationen gegebener Permutationen sind, ist:
+            <md>
+                <mrow>(\omega , \omega') = \prod(\kappa , \kappa'),</mrow>
+            </md>
+            <!-- page 239 (PDF 251) -->
+            wobei sich das Product erstreckt über alle Elemente <m>\kappa</m> von <m>\omega</m> und <m>\kappa'</m> von <m>\omega'</m>. Ferner ist offenbar stets
+            <md>
+                <mrow>(0 , \kappa) = 1 ; \qquad (\kappa , \kappa) = 1,</mrow>
+            </md>
+            wenn <m>0</m> wieder das Zeichen für die identische Permutation bedeutet.
+        </p>
+        <p xml:id="schottky-1903-p-zweite-folgerung">
+            Eine zweite Folgerung ist die, dass die identische Permutation <m>0</m> die einzige ist, die sich zu allen andern syzygetisch verhält. Denn ist <m>\kappa</m> von <m>0</m> verschieden, so ist der Quotient <m>f_\alpha</m> keine Abel'sche Function der Klasse und es muss daher ganze Perioden geben, die <m>f_\alpha</m> in <m>-f_\alpha</m> überführen.
+        </p>
+    </section>
+
+    <!-- Original: § 2. -->
+    <section xml:id="schottky-1903-section-2">
+        <title/>
+        <p>
+            Es seien <m>\kappa_1 , \kappa_2 , \ldots , \kappa_n</m> die Zeichen für eine Reihe von Permutationen oder halben Perioden. Fügen wir zu dieser Reihe noch alle aus ihnen combinirten Permutationen hinzu: <m>\kappa_1\kappa_2 , \kappa_1\kappa_3 , \kappa_1\kappa_2\kappa_3</m> etc., und ausserdem, als Combination <m>0^{\text{ter}}</m> Ordnung, die Permutation <m>0</m> oder die ganze Periode, so erhalten wir eine Gruppe. Die gegebene Reihe <m>\kappa_1 , \kappa_2 , \ldots , \kappa_n</m> soll <em>unabhängig</em> heissen, wenn die <m>2^n</m> Combinationen lauter verschiedene Permutationen darstellen; <m>n</m> ist dann die Ordnung der Gruppe, und <m>\kappa_1 , \kappa_2 , \ldots , \kappa_n</m> eine Basis.
+        </p>
+        <p>
+            Wir können so für die ganze Gruppe der <m>4^\rho</m> Permutationen eine Basis
+            <!-- The subscript 2\rho of the last kappa is faint in the print. -->
+            <md>
+                <mrow>\kappa_1 , \kappa_2 , \ldots , \kappa_{2\rho}</mrow>
+            </md>
+            aufstellen. Wenn wir dann eine beliebige Permutation <m>\omega</m> nehmen, und das Verhalten von <m>\omega</m> zu den Elementen der Basis feststellen durch die Werthe der <m>2\rho</m> Vorzeichen
+            <md>
+                <mrow>(\omega , \kappa_\alpha) = \varepsilon_\alpha , \amp\amp (\alpha = 1, 2, \ldots , 2\rho)</mrow>
+            </md>
+            so ist umgekehrt <m>\omega</m> eindeutig fixirt durch die Angabe dieser <m>2\rho</m> Vorzeichen. Denn wäre <m>\omega'</m> eine zweite Permutation, die derselben Gleichungen genügt, so wäre offenbar <m>\omega\omega'</m> syzygetisch zu allen Elementen der Basis und somit zu allen <m>4^\rho</m> Permutationen überhaupt. Dann muss aber nach dem <xref ref="schottky-1903-p-zweite-folgerung" text="custom">letzten Satz in § 1</xref> <m>\omega\omega' = 0</m>, d. h. <m>\omega' = \omega</m> sein. Es folgt hieraus, dass auch jeder Wahl der <m>2\rho</m> Vorzeichen <m>\varepsilon</m> immer eine und nur eine Permutation <m>\omega</m> entsprechen muss.
+        </p>
+        <!-- page 240 (PDF 252) -->
+        <p>
+            Nehmen wir jetzt eine unabhängige Reihe, die aus weniger als <m>2\rho</m> Elementen besteht:
+            <md>
+                <mrow>\kappa_1 , \kappa_2 , \ldots , \kappa_n \qquad (n \lt 2\rho).</mrow>
+            </md>
+            Wenn wir dann die <m>n</m> Gleichungen aufstellen:
+            <md>
+                <mrow>(\omega , \kappa_\alpha) = \varepsilon_\alpha , \amp\amp (\alpha = 1, 2, \ldots , n)</mrow>
+            </md>
+            in denen die <m>\varepsilon</m> beliebig gewählte Vorzeichen bedeuten sollen, so giebt es genau <m>2^{2\rho - n}</m> Permutationen, die diesen <m>n</m> Bedingungen genügen. Denn wenn wir die gegebene Reihe durch Hinzufügung von <m>2\rho - n</m> neuen Elementen <m>\kappa_{n+1} , \ldots , \kappa_{2\rho}</m> zu einer Basis des ganzen Systems vervollständigen, so können wir über die <m>2\rho - n</m> hinzutretenden Vorzeichen <m>(\omega , \kappa_\alpha)</m> willkürlich verfügen.
+        </p>
+        <p>
+            Speciell giebt es hiernach genau <m>2^{2\rho - n}</m> Permutationen, die sich zur Basis einer gegebenen Gruppe <m>n^{\text{ter}}</m> Ordnung, und damit zu dieser ganzen Gruppe <m>G</m>, syzygetisch verhalten. Diese bilden ihrerseits wieder eine Gruppe <m>G'</m>, und offenbar steht <m>G</m> zu <m>G'</m> in derselben Beziehung, wie <m>G'</m> zu <m>G</m>.
+        </p>
+        <p>
+            Wenn alle Elemente einer Gruppe <m>G</m> sich gegenseitig syzygetisch verhalten, so nennt man sie eine <em>syzygetische</em> oder <em>Göpel'sche</em> Gruppe. Dazu genügt offenbar, dass die Elemente der Basis sich paarweise syzygetisch verhalten:
+            <!-- The subscripts and the sign = are barely printed ("(\kappa_. , \kappa_.)   + 1."); supplied as the text forces it, after the display (\kappa_\alpha , \kappa_\beta) = - 1 below. -->
+            <md>
+                <mrow>(\kappa_\alpha , \kappa_\beta) = + 1.</mrow>
+            </md>
+        </p>
+        <p>
+            Die Ordnung einer solchen Gruppe kann nicht grösser als <m>\rho</m> sein. Denn wir haben gesehen: es giebt genau <m>2^{2\rho - n}</m> Permutationen, die zu allen Elementen von <m>G</m> syzygetisch sind. Dazu gehören aber die Elemente von <m>G</m> selbst. Folglich ist <m>2^n \leq 2^{2\rho - n}</m>, d. h. <m>n \leq \rho</m>. Wenn <m>n \lt \rho</m> ist, so giebt es Permutationen, die zu allen Elementen von <m>G</m> syzygetisch sind, ohne in dieser Gruppe selbst enthalten zu sein. Folglich lässt sich jede Göpel'sche Gruppe von niedrigerer als der <m>\rho^{\text{ten}}</m> Ordnung zu einer Gruppe von der <m>\rho^{\text{ten}}</m> Ordnung ergänzen.
+        </p>
+        <p>
+            Denken wir uns wieder eine beliebige Reihe von Permutationen: <m>\kappa_1 , \kappa_2 , \ldots , \kappa_n</m> gegeben. Wenn je zwei Glieder dieser Reihe sich syzygetisch verhalten, so entspringt hieraus eine Göpel'sche Gruppe. Nehmen wir aber jetzt im Gegentheil an, dass je zwei der Glieder sich azygetisch verhalten:
+            <md>
+                <mrow>(\kappa_\alpha , \kappa_\beta) = - 1 \qquad (\alpha \lessgtr \beta),</mrow>
+            </md>
+            dann wollen wir die Reihe eine <em>azygetische</em> nennen. <mdash/> Wir fügen noch
+            <!-- page 241 (PDF 253) -->
+            eine Definition hinzu. Wenn durch die Zusammensetzung der einzelnen Permutationen <m>\kappa_1 , \kappa_2 , \ldots , \kappa_n</m> die identische Permutation entsteht, also <m>\kappa_1\kappa_2 \ldots \kappa_n = 0</m> ist, soll die Reihe eine <em>geschlossene</em> heissen.
+        </p>
+        <p>
+            Fragen wir uns zunächst, ob eine azygetische Reihe <m>\kappa_1 , \kappa_2 , \ldots , \kappa_n</m> zugleich eine geschlossene sein kann. Dann muss
+            <!-- The sign = and the subscripts are barely printed ("\kappa_.    \kappa_1\kappa_. . . \kappa_. 1"); supplied as the text forces it. -->
+            <md>
+                <mrow>\kappa_n = \kappa_1\kappa_2 \ldots \kappa_{n-1}</mrow>
+            </md>
+            und deshalb
+            <md>
+                <mrow>(\kappa_n , \kappa_n) = (\kappa_1 , \kappa_n)(\kappa_2 , \kappa_n) \ldots (\kappa_{n-1} , \kappa_n)</mrow>
+            </md>
+            sein. Nun ist aber <m>(\kappa_n , \kappa_n) = 1</m>, während alle Faktoren der rechten Seite gleich <m>- 1</m> sind. Es ergiebt sich also:
+            <md>
+                <mrow>1 = (- 1)^{n-1},</mrow>
+            </md>
+            d. h.: <m>n</m> muss eine ungerade Zahl sein. Umgekehrt ist leicht zu sehen, dass solche geschlossene Reihen wirklich existiren. Denn nehmen wir an dass eine gerade Zahl von Permutationen: <m>\kappa_1 , \kappa_2 , \ldots , \kappa_{n-1}</m> gegeben ist, die sich gegenseitig azygetisch verhalten. Fügen wir der Reihe hinzu: <m>\kappa_n = \kappa_1\kappa_2 \ldots \kappa_{n-1}</m>, so verhält sich offenbar <m>\kappa_n</m> azygetisch zu <m>\kappa_1 , \kappa_2 , \ldots , \kappa_{n-1}</m>.
+        </p>
+        <p>
+            Es sei jetzt <m>\kappa_1 , \kappa_2 , \ldots , \kappa_n</m> eine geschlossene azygetische Reihe, und <m>\omega</m> eine beliebige Permutation. Da <m>\kappa_1\kappa_2 \ldots \kappa_n = 0</m> ist, so ist
+            <md>
+                <mrow>(\omega , \kappa_1)(\omega , \kappa_2) \ldots (\omega , \kappa_n) = 1.</mrow>
+            </md>
+            Da <m>n</m> eine ungerade Zahl ist, so können nicht alle Factoren der linken Seite <m>- 1</m> sein; es giebt demnach keine Permutation <m>\omega</m>, die sich gleichzeitig zu <m>\kappa_1 , \kappa_2 , \ldots , \kappa_n</m> azygetisch verhält. Mit andern Worten: Eine geschlossene azygetische Reihe kann nicht erweitert werden. Es folgt hieraus weiter, dass eine nicht geschlossene azygetische Reihe nothwendig unabhängig ist. Denn wäre das nicht der Fall, so müsste sich aus einer Anzahl ihrer Glieder eine geschlossene Reihe bilden lassen, und dies ist unmöglich, weil eine geschlossene azygetische Reihe nicht erweitert werden kann.
+        </p>
+        <p>
+            Eine nicht geschlossene azygetische Reihe kann dagegen stets erweitert werden. Wenn <m>n = 2\rho</m> ist, kann allerdings nur noch das Glied
+            <md>
+                <mrow>\kappa_{2\rho+1} = \kappa_1\kappa_2 \ldots \kappa_{2\rho}</mrow>
+            </md>
+            hinzugefügt werden, wodurch sie zu einer geschlossenen azygetischen Reihe
+            <!-- page 242 (PDF 254) -->
+            ergänzt wird. Ist aber <m>n \lt 2\rho</m>, so giebt es <m>2^{2\rho - n}</m> Permutationen <m>\omega</m>, die zu <m>\kappa_1 , \kappa_2 , \ldots , \kappa_n</m> azygetisch sind, also mindestens 2, und somit auch sicher eine, die von <m>\kappa_1\kappa_2 \ldots \kappa_n</m> verschieden ist.
+        </p>
+        <p>
+            Man kann demnach azygetische Reihen aufstellen, die aus <m>2\rho</m> Gliedern bestehen, und die eine Basis bilden für die ganze Gruppe der <m>4^\rho</m> Permutationen. Jede solche Reihe lässt sich durch Hinzufügung eines letzten Gliedes noch zu einer geschlossenen azygetischen Reihe ergänzen. Jede beliebige Permutation wird dann durch zwei complementäre Combinationen der Elemente <m>\kappa_1 , \kappa_2 , \ldots , \kappa_{2\rho+1}</m> dargestellt.
+        </p>
+        <p>
+            Denken wir uns wieder eine beliebige unabhängige Reihe <m>\kappa_1 , \kappa_2 , \ldots , \kappa_n</m> gegeben und bilden die Reihe der Thetafunktionen, die aus einer, <m>\theta_\alpha</m>, durch die Reihe dieser Permutationen hervorgehn:
+            <md>
+                <mrow>\theta_\alpha , \theta_{\alpha\kappa_1} , \ldots , \theta_{\alpha\kappa_n} ,</mrow>
+            </md>
+            so gilt zunächst der Satz: Die Function <m>\theta_\alpha</m> kann so gewählt werden, dass alle Glieder dieser Reihe gleichartige, d. h. entweder sämmtlich gerade oder sämmtlich ungerade Functionen sind.
+        </p>
+        <p>
+            Denn nehmen wir an, die Glieder seien nicht gleichartig. Wir verstehen dann unter <m>\varepsilon_\nu</m> den Werth <m>+ 1</m> oder <m>- 1</m>, je nachdem die Function mit dem Index <m>\alpha\kappa_\nu</m> gleichartig oder ungleichartig ist mit <m>\theta_\alpha</m>, und bestimmen eine Permutation <m>\omega</m>, die den <m>n</m> Bedingungen
+            <md>
+                <mrow>(\omega , \kappa_\nu) = \varepsilon_\nu \amp\amp (\nu = 1, 2, \ldots , n)</mrow>
+            </md>
+            genügt. Alsdann ist der Quotient
+            <!-- UNREADABLE: PDF page 254, the subscripts of the numerator are barely printed ("\theta \theta_{..\nu}"); supplied as \theta_\alpha\theta_{\alpha\kappa_\nu}, as the text forces it.  The range is printed "(\nu = 1, 2, ..., \nu)", kept as printed. -->
+            <md>
+                <mrow>\frac{\theta_\alpha\theta_{\alpha\kappa_\nu}}{\theta_{\alpha\omega}\theta_{\alpha\omega\kappa_\nu}} \amp\amp (\nu = 1, 2, \ldots , \nu)</mrow>
+            </md>
+            gerade oder ungerade, jenachdem <m>\varepsilon_\nu</m> gleich <m>+ 1</m> oder <m>- 1</m> ist. Deshalb muss <m>\theta_{\alpha\omega\kappa_\nu}</m> in jedem Falle denselben Charakter haben wie <m>\theta_{\alpha\omega}</m>.
+        </p>
+        <p>
+            Ist <m>\kappa_1 , \kappa_2 , \ldots , \kappa_n</m> eine geschlossene Reihe von Permutationen, und <m>n</m> eine ungerade Zahl, so nennen wir auch die Reihe der <m>n + 1</m> Functionen:
+            <!-- The subscript n of the last kappa is not printed (the page shows \theta_{\alpha\kappa}); supplied. -->
+            <md>
+                <mrow>\theta_\alpha , \theta_{\alpha\kappa_1} , \ldots , \theta_{\alpha\kappa_n}</mrow>
+            </md>
+            eine geschlossene. Sie ist dadurch charakterisirt, dass der Quotient den wir enthalten, wenn wir die Hälfte dieser Functionen als Faktoren in den Zähler, die andere Hälfte in den Nenner aufnehmen, immer eine Abel'sche Function der Klasse ist.
+        </p>
+        <!-- page 243 (PDF 255) -->
+        <p>
+            Die Reihe <m>\theta_\alpha , \theta_{\alpha\kappa} , \theta_{\alpha\lambda}</m> wird geschlossen durch <m>\theta_{\alpha\kappa\lambda}</m>, und ebenso gehört zu jeder ungeraden Anzahl von Thetafunctionen ein bestimmtes Theta, das die Reihe schliesst.
+        </p>
+        <p>
+            Wir wollen mit <m>\theta_{\alpha\beta\gamma}</m> dasjenige Theta bezeichnen, das die Reihe <m>\theta_\alpha , \theta_\beta , \theta_\gamma</m> schliesst, ebenso mit <m>\theta_{\alpha\beta\gamma\delta\varepsilon}</m> das Schlussglied zu <m>\theta_\alpha , \theta_\beta , \theta_\gamma , \theta_\delta , \theta_\varepsilon</m>, etc. Jede Combination ungerader Ordnung von Theta-Indices bezeichnet auf diese Weise wieder ein Theta. Dagegen bezeichnen die geraden Combinationen dieser Indices Permutationen. <m>\alpha\beta</m> ist diejenige Permutation, die <m>\theta_\alpha</m> in <m>\theta_\beta</m> überführt, <m>\alpha\beta\gamma\delta</m> die, welche sich aus <m>\alpha\beta</m> und <m>\gamma\delta</m> zusammensetzt, u. s. f. Wir sagen ferner: die drei Functionen <m>\theta_\alpha , \theta_\beta , \theta_\gamma</m> verhalten sich syzygetisch oder azygetisch, je nachdem die Abel'sche Function
+            <!-- The fraction bar is not visible in the print. -->
+            <md>
+                <mrow>\frac{\theta_\alpha\theta_\beta}{\theta_\gamma\theta_{\alpha\beta\gamma}}</mrow>
+            </md>
+            gerade oder ungerade ist, und von einer Anzahl von Functionen
+            <md>
+                <mrow>\theta_\alpha , \theta_\beta , \theta_\gamma , \theta_\delta \text{ etc.}</mrow>
+            </md>
+            sagen wir, dass sie eine azygetische Reihe bilden, wenn je drei Glieder sich azygetisch verhalten.
+        </p>
+        <p>
+            Es ist leicht zu sehen, dass, wenn <m>\kappa , \lambda , \mu</m> etc. eine azygetische Reihe von Permutationen ist, dann
+            <md>
+                <mrow>\theta_\alpha , \theta_{\alpha\kappa} , \theta_{\alpha\lambda} , \theta_{\alpha\mu} \text{ etc.}</mrow>
+            </md>
+            eine azygetische Reihe von Functionen darstellt. Falls die Reihe nicht geschlossen ist, ist sie auch unabhängig; wir können daher <m>\theta_\alpha</m> so wählen dass alle diese Functionen denselben Charakter haben. Daraus folgt dass sich die Thetafunctionen des ganzen Systems in folgender Weise anordnen lassen: Es kann zunächst eine azygetische Reihe von <m>2\rho + 1</m> gleichartigen Theta aufgestellt werden:
+            <md>
+                <mrow>\theta_1 , \theta_2 , \ldots , \theta_{2\rho+1} .</mrow>
+            </md>
+            Alle übrigen Theta werden dann bezeichnet durch die Combinationen ungerader Ordnung der Zahlen <m>1 , 2 , 3 , \ldots , 2\rho + 1</m>. Da <m>\theta_1 , \theta_2 , \theta_3</m> sich azygetisch verhalten, so ist der Quotient
+            <md>
+                <mrow>\frac{\theta_1\theta_2}{\theta_3\theta_{123}}</mrow>
+            </md>
+            <!-- page 244 (PDF 256) -->
+            eine ungerade Function; folglich hat <m>\theta_{123}</m> den entgegengesetzten Charakter wie <m>\theta_1 , \theta_2 , \theta_3</m> etc. Alle Functionen, die durch dreigliedrige Indices bezeichnet sind, haben demnach unter einander denselben, aber zu denen der Hauptreihe entgegengesetzten Charakter. Ebenso schliesst man, dass die Theta mit fünfgliedrigem Index wieder denselben Charakter haben, wie die der Hauptreihe, u. s. f. Am grössten ist die Anzahl der Combinationen von der mittleren Ordnung: <m>\rho</m> oder <m>\rho + 1</m>. Diese müssen gerade Functionen bezeichnen, da die Anzahl der geraden überwiegt; demnach sind gerade alle Functionen <m>\theta_m</m>, bei denen die Ordnung der Combination <m>m</m> congruent <m>\rho</m> oder <m>\rho + 1</m> mod. 4 ist, ungerade die übrigen.
+        </p>
+        <p>
+            Die Functionen der Hauptreihe sind gerade, wenn <m>1 \equiv \rho</m> oder <m>\equiv \rho + 1\ \ \text{mod.}\ 4</m> ist, d. h. für <m>\rho \equiv 0</m> und <m>\equiv 1\ \ \text{mod.}\ 4</m>; in den andern Fällen sind sie ungerade.
+        </p>
+        <p>
+            Statt der nicht geschlossenen azygetischen Reihe kann man auch die geschlossene Reihe der Bezeichnung zu Grunde legen, die man erhält, wenn man der Hauptreihe noch als letztes Glied die Function
+            <md>
+                <mrow>\theta_{2\rho+2} = \theta_{123\ldots 2\rho+1}</mrow>
+            </md>
+            hinzufügt. Jedes Theta wird dann durch zwei complementäre Combinationen der Zahlen <m>1 , 2 , \ldots , 2\rho + 2</m> bezeichnet. Indess kann hier insofern eine Unregelmässigkeit eintreten, als <m>\theta_{2\rho+2}</m> nicht nothwendig von derselben Art ist, wie <m>\theta_1 , \theta_2 , \ldots , \theta_{2\rho+1}</m>. Wenn <m>\rho</m> gerade ist, so haben alle <m>2\rho + 2</m> denselben Charakter, weil dann <m>2\rho + 1 \equiv 1\ \ \text{mod.}\ 4</m> ist; wenn aber <m>\rho</m> ungerade ist, so ist <m>\theta_{2\rho+2}</m> von entgegengesetzter Art.
+        </p>
+        <p>
+            Es kann allerdings auch in diesem letzteren Falle die volle Symmetrie in Bezug auf die Indices <m>1 , 2 , \ldots , 2\rho + 2</m> gewahrt werden, wenn man eine leichte Modification der Bezeichnung eintreten lässt. Durch die Reihe <m>\theta_1 , \theta_2 , \ldots , \theta_{2\rho+2}</m> ist die Bezeichnung der Permutationen festgelegt; jeder Permutation entsprechen zwei complementäre Combinationen gerader Ordnung der Zahlen <m>1 , 2 , \ldots , 2\rho + 2</m>. Nun bevorzugen wir die Function <m>\theta_{2\rho+2}</m>, indem wir sie ohne Index lassen, und allen übrigen geben wir den Index derjenigen Permutation, durch die sie aus <m>\theta</m> hervorgehen. Dann ist leicht zu sehen, dass Combinationen derselben Ordnung auch wieder Functionen von gleichem Charakter bezeichnen. Nehmen wir z. B. <m>\rho = 1</m>. Die geraden elliptischen Theta würden bei dieser Festsetzung zu bezeichnen
+            <!-- page 245 (PDF 257) -->
+            sein als <m>\theta_{12}</m> oder <m>\theta_{34}</m>, <m>\theta_{13}</m> oder <m>\theta_{24}</m>, etc., während <m>\theta = \theta_{1234}</m> das ungerade Theta ist. Für <m>\rho = 3</m> würden
+            <!-- The second term is printed \theta_{12} again (perhaps for \theta_{13}); kept as printed.  The last subscript (78) is faint. -->
+            <md>
+                <mrow>\theta_{12} , \theta_{12} , \ldots , \theta_{78}</mrow>
+            </md>
+            die 28 ungeraden, <m>\theta</m> und <m>\theta_{1234} = \theta_{5678}</m> etc. die geraden Functionen sein.
+        </p>
+        <p>
+            Die Existenz der gleichartigen azygetischen Reihen war schon Riemann bekannt. Es ist noch ein Punkt zu besprechen, der für unsere algebraische Untersuchung von grosser Wichtigkeit ist, und auf den Noether und Frobenius aufmerksam gemacht haben. Nehmen wir eine Göpel'sche Gruppe <m>G</m>, und bilden die Produkte
+            <!-- UNREADABLE: PDF page 257, the sign = and the subscripts of this display are barely printed ("P    \prod \theta ."); supplied as P_\alpha = \prod \theta_{\alpha\kappa}, after P_\alpha and \theta_{\alpha\kappa} in the following lines. -->
+            <md>
+                <mrow>P_\alpha = \prod \theta_{\alpha\kappa} ,</mrow>
+            </md>
+            jedes dieser Produkte erstreckt über die <m>2^n</m> Elemente von <m>G</m>. Die Mehrzahl dieser Produkte enthält gerade und ungerade Faktoren gemischt, und zwar sind dann jedesmal soviel gerade wie ungerade Faktoren vorhanden. Denn nehmen wir an, dass ein Faktor <m>\theta_{\alpha\kappa'}</m> existirt, der von entgegengesetzter Art ist wie <m>\theta_\alpha</m>, dann müssen, wenn <m>\theta_{\alpha\kappa}</m> irgend einen andern Faktor bedeutet, auch <m>\theta_{\alpha\kappa}</m> und <m>\theta_{\alpha\kappa\kappa'}</m> von entgegengesetzter Art sein, weil der Quotient
+            <!-- The fraction bar is not visible in the print. -->
+            <md>
+                <mrow>\frac{\theta_{\alpha\kappa}\theta_{\alpha\kappa'}}{\theta_\alpha\theta_{\alpha\kappa\kappa'}}</mrow>
+            </md>
+            eine gerade Function ist. Die Faktoren von <m>P_\alpha</m> lassen sich also paarweise zusammenfassen, sodass immer der eine gerade, der andere ungerade ist.
+        </p>
+        <p>
+            Wären nur solche Produkte vorhanden, so wäre die Anzahl der geraden Theta gleich der der ungeraden, was nicht der Fall ist.
+        </p>
+        <p>
+            Beschränken wir uns jetzt auf diejenigen <m>P_\alpha</m>, welche nur gleichartige Faktoren enthalten, so haben wir ein System, das, was die Gruppierung anbetrifft, genau analog ist dem System der Thetafunctionen von <m>\rho - n = \sigma</m> Variabeln.
+        </p>
+        <p>
+            Gehört <m>\kappa</m> der Gruppe <m>G</m> an, so ist <m>P_{\alpha\kappa} = P_\alpha</m>. Eine solche Permutation ist demnach für unser System als identische anzusehen.
+        </p>
+        <p>
+            Damit <m>P_{\alpha\lambda}</m>, ebenso wie <m>P_\alpha</m>, ein Produkt gleichartiger Faktoren sei, ist offenbar nothwendig und hinreichend, dass <m>\lambda</m> sich zur ganzen Gruppe <m>G</m> syzygetisch verhält. Dieser Bedingung genügt eine Gruppe von <m>2^{2\rho - n}</m> Permutationen, unter denen aber die der Gruppe <m>G</m> mit enthalten sind. Wir können also eine zweite Gruppe <m>g'</m> definiren, von der Ordnung <m>2\rho - 2n = 2\sigma</m>,
+            <!-- page 246 (PDF 258) -->
+            in der Weise, dass jede zur Gruppe <m>G</m> syzygetische Permutation sich darstellt in der Form <m>\kappa\lambda</m>, wo <m>\kappa</m> der Gruppe <m>G</m>, <m>\lambda</m> der Gruppe <m>G'</m> angehört.
+        </p>
+        <p>
+            Die Permutationen der Gruppe <m>G</m> sind dann die einzigen, welche syzygetisch sind zu beiden Gruppen <m>G</m> und <m>G'</m>. Folglich giebt es in der Gruppe <m>G'</m> ausser der Permutation <m>0</m> keine andere, die zu allen Elementen von <m>G'</m> syzygetisch wäre.
+        </p>
+        <p>
+            Damit sind für das System derjenigen <m>P_\alpha</m>, die Produkte von lauter gleichartigen Theta sind, dieselben Grundlagen aufgestellt, von denen wir ausgegangen sind bei der Gruppierung der <m>4^\rho</m> Functionen Theta. Die Anzahl der <m>P_\alpha</m> beträgt <m>4^\sigma</m>, und es giebt zwei Arten der <m>P_\alpha</m>: Produkte gerader, und Produkte ungerader Theta. Wir können sagen, dass drei Produkte <m>P_\alpha , P_\beta , P_\gamma</m> sich syzygetisch oder azygetisch verhalten, jenachdem der Quotient
+            <!-- The fraction bar is not visible in the print. -->
+            <md>
+                <mrow>\frac{\theta_\alpha\theta_\beta}{\theta_\gamma\theta_{\alpha\beta\gamma}}</mrow>
+            </md>
+            gerade oder ungerade ist. Wir können dann geschlossene azygetische Reihen der <m>P</m> aufstellen, die immer aus einer geraden Anzahl von Gliedern bestehen, und speziell für die Bezeichnung der <m>P</m> eine Hauptreihe
+            <md>
+                <mrow>P_1 , P_2 , \ldots , P_{2\sigma+1}</mrow>
+            </md>
+            zu Grunde legen, die aus <m>P</m>-Functionen der gleichen Art besteht, während
+            <md>
+                <mrow>P_{123} , P_{124} \text{ etc.}</mrow>
+            </md>
+            von der entgegengesetzten Art sind wie die Functionen der Hauptreihe.
+        </p>
+        <p>
+            Nehmen wir z. B. <m>n = \rho - 1</m>, also <m>\sigma = 1</m>, so besteht das System der <m>P</m> aus vier Grössen: <m>P_1 , P_2 , P_3</m> und <m>P_{123}</m>; die drei ersten sind Produkte gerader, das letzte ein Produkt ungerader Theta.
+        </p>
+        <p>
+            Für <m>n = \rho - 2</m> existiren 16 Functionen <m>P</m>. Die sechs Produkte ungerader Theta bilden eine geschlossene azygetische Reihe:
+            <md>
+                <mrow>P_1 , P_2 , \ldots , P_6 ;</mrow>
+            </md>
+            die Produkte gerader sind dann:
+            <md>
+                <mrow>P_{123} = P_{456} , \qquad P_{124} = P_{356} , \quad \text{etc.}</mrow>
+            </md>
+        </p>
+        <p>
+            Für <m>n = \rho</m> reduzirt sich das System der <m>P</m> auf eine einzige Function, und diese ist ein Produkt gerader Theta.
+        </p>
+    </section>
+
+    <!-- Original: § 3. -->
+    <section xml:id="schottky-1903-section-3">
+        <title/>
+        <!-- page 247 (PDF 259) -->
+        <p>
+            Die Aufstellung der quadratischen Relationen unter den Thetafunctionen beruht auf sehr einfachen Sätzen.
+        </p>
+        <p>
+            Erstens: Von den Quadraten der Theta sind nur <m>2^\rho</m> linear-unabhängig.
+        </p>
+        <p>
+            Zweitens: Auch von den Produkten
+            <!-- The sign = is barely printed. -->
+            <md>
+                <mrow>P_\alpha = \theta_\alpha\theta_{\alpha\kappa} ,</mrow>
+            </md>
+            die zu einer bestimmten Permutation oder halben Periode <m>\kappa</m> gehören, sind nur <m>2^\rho</m> linear-unabhängig. Diese Produkte sind aber theils gerade, theils ungerade Functionen. Beschränkt man sich auf die geraden, so sind nur <m>2^{\rho-1}</m> unabhängig; dasselbe gilt von den ungeraden.
+        </p>
+        <p>
+            Drittens: Jede der Gleichungen, die sich hiernach zwischen den Thetafunctionen ergiebt, bleibt richtig, abgesehen von den Vorzeichen der einzelnen Glieder, bei sämmtlichen <m>4^\rho</m> Permutationen des Systems. Aus
+            <md>
+                <mrow>\sum(A_\alpha\theta_\alpha^2) = 0</mrow>
+            </md>
+            folgt demnach
+            <md>
+                <mrow>\sum(\pm A_\alpha\theta_{\alpha\lambda}^2) = 0,</mrow>
+            </md>
+            und aus:
+            <!-- The subscripts and the sign = of the first line are barely printed ("\sum A P    0,"); supplied after the second line. -->
+            <md>
+                <mrow>\sum(A_\alpha P_\alpha) = 0,</mrow>
+                <mrow>\sum(\pm A_\alpha P_{\alpha\lambda}) = 0.</mrow>
+            </md>
+            Auf die Vorzeichen wollen wir im folgenden wenig Rücksicht nehmen, um die Untersuchung nicht zu complicieren.
+        </p>
+        <p>
+            Wir bezeichnen durchweg mit <m>c_\alpha</m> den constanten Werth, den eine gerade Function <m>\theta_\alpha</m> für <m>u = 0</m> annimmt, und wenn <m>\theta_\alpha</m> ungerade ist, mit <m>u_\alpha</m> ihr lineares Anfangsglied.
+        </p>
+        <p>
+            Fangen wir an mit dem Falle <m>\rho = 1</m>. Hier existieren drei gerade Theta: <m>\theta_1 , \theta_2 , \theta_3</m>. Sie bilden eine azygetische Reihe, die geschlossen wird durch Hinzufügung des ungeraden Theta. Letzteres kann ohne Index bleiben.
+        </p>
+        <!-- page 248 (PDF 260) -->
+        <p>
+            Zwischen den Quadraten von je drei der Theta besteht eine lineare Relation, deren Coefficienten sicht leicht bestimmen lassen. Nehmen wir z. B.:
+            <md>
+                <mrow>A_1\theta_1^2 + A_2\theta_2^2 + A_3\theta_3^2 = 0.</mrow>
+            </md>
+            Dies wird durch die Permutation 12 übergeführt in:
+            <md>
+                <mrow>A_1\theta_2^2 \pm A_2\theta_1^2 \pm A_3\theta^2 = 0.</mrow>
+            </md>
+            Daraus folgt, wenn man <m>u = 0</m> setzt:
+            <md>
+                <mrow>A_1 c_2^2 = \pm A_2 c_1^2 .</mrow>
+            </md>
+            Hiernach erhält die Gleichung zwischen <m>\theta_1 , \theta_2 , \theta_3</m> die Form
+            <!-- Original: (1) -->
+            <md>
+                <mrow xml:id="schottky-1903-eq-1" number="yes">\sum_{\alpha=1}^{3}(\pm c_\alpha^2\theta_\alpha^2) = 0,</mrow>
+            </md>
+            und daraus wiederum ergiebt sich für <m>u = 0</m> die bekannte Constantenrelation:
+            <!-- Original: (2) -->
+            <!-- The exponent 4 is worn (an old-style 4 that looks much like a 1); 4 is what (1) gives for u = 0. -->
+            <md>
+                <mrow xml:id="schottky-1903-eq-2" number="yes">\sum_{\alpha=1}^{3}(\pm c_\alpha^4) = 0.</mrow>
+            </md>
+        </p>
+        <p>
+            Für <m>\rho = 2</m> haben wir 6 ungerade und 10 gerade Theta. In den 6 ungeraden:
+            <md>
+                <mrow>\theta_1 , \theta_2 , \ldots , \theta_6</mrow>
+            </md>
+            liegt eine geschlossene azygetische Reihe vor. <m>\theta_{123} = \theta_{456}</m>, etc. sind die 10 geraden Functionen.
+        </p>
+        <p>
+            Die übrigen sechsgliedrigen azygetischen Reihen gehen aus der Reihe der ungeraden hervor durch die 15 Permutationen <m>12 , 13 , \ldots , 56</m>. Sie enthalten jedesmal vier gerade und zwei ungerade Functionen; z. B.:
+            <md>
+                <mrow>\theta_{156} , \theta_{256} , \theta_{356} , \theta_{456} ; \ \theta_5 , \theta_6 .</mrow>
+            </md>
+            Aus den geraden Theta allein lassen sich demnach 15 verschiedene viergliedrige azygetische Reihen bilden.
+        </p>
+        <p>
+            Zwischen den Quadraten von je fünf Thetafunctionen besteht eine lineare Gleichung. Ist aber eins dieser fünf Theta gerade, die übrigen ungerade, so muss offenbar der Coefficient des geraden Theta gleich <m>0</m> sein. Es besteht also z. B. eine Gleichung:
+            <!-- The limits and the sign = are faint ("\sum^{4}_{.. 1}(A_. \theta_.^2) . 0."). -->
+            <md>
+                <mrow>\sum_{\alpha=1}^{4}(A_\alpha\theta_\alpha^2) = 0.</mrow>
+            </md>
+            <!-- page 249 (PDF 261) -->
+            Wendet man hier die Permutation <m>34 = 1256</m> an, und setzt dann <m>u = 0</m>, so folgt:
+            <!-- UNREADABLE: PDF page 261, this display is barely printed: "A_1 c^2_{...}   \pm A_2 c_{...}." with a gap where the sign = would stand.  Supplied as the text forces it (the permutation 34 takes \theta_1, \theta_2 into \theta_{134}, \theta_{234}; cf. A_1 c_2^2 = \pm A_2 c_1^2 on PDF 260).  A reviewer should check. -->
+            <md>
+                <mrow>A_1 c_{134}^2 = \pm A_2 c_{234}^2 .</mrow>
+            </md>
+            Hiernach bestimmen sich die Coefficienten <m>A_\alpha</m>; es ergiebt sich:
+            <!-- UNREADABLE: PDF page 261, this display is barely printed: "\sum^{4}_{.. 1}(\pm c^2_{...} \theta   . 0."  The subscript of c is supplied as the text forces it (A_1 is proportional to c_{234}^2 = c^2_{1\cdot 1234}; cf. the general form \sum(\pm c_{\alpha\kappa}^2\theta_\alpha^2) = 0 just below).  A reviewer should check. -->
+            <md>
+                <mrow>\sum_{\alpha=1}^{4}(\pm c_{\alpha 1234}^2\theta_\alpha^2) = 0.</mrow>
+            </md>
+            Wir können sagen, dass hiermit die Relation gegeben ist, die zwischen vier ungeraden Theta besteht, oder auch, allgemeiner, zwischen irgend vier Theta, die eine azygetische Reihe bilden; sie hat die Form
+            <md>
+                <mrow>\sum(\pm c_{\alpha\kappa}^2\theta_\alpha^2) = 0,</mrow>
+            </md>
+            wo <m>\kappa</m> diejenige Permutation bedeutet, durch die alle vier Theta in gerade übergeführt werden.
+        </p>
+        <p>
+            Nehmen wir speciell die vier Functionen als gerade an, so haben wir:
+            <!-- Original: (3) -->
+            <md>
+                <mrow xml:id="schottky-1903-eq-3" number="yes">\sum(\pm c_\alpha^2\theta_\alpha^2) = 0,</mrow>
+            </md>
+            und für <m>u = 0</m>:
+            <!-- Original: (4) -->
+            <md>
+                <mrow xml:id="schottky-1903-eq-4" number="yes">\sum(\pm c_\alpha^4) = 0.</mrow>
+            </md>
+            Diese viergliedrige Gleichung stellt ein System von 15 verschiedenen Relationen zwischen den Anfangsgliedern der 10 geraden Theta dar, da sich aus den geraden Theta 15 verschiedene viergliedrige azygetische Reihen bilden lassen.
+        </p>
+        <p>
+            Gehen wir jetzt über zu den Produkten
+            <md>
+                <mrow>P_\alpha = \theta_\alpha\theta_{\alpha\kappa} ,</mrow>
+            </md>
+            die zu einer der 15 halben Perioden gehören. Unter diesen acht Produkten giebt es vier, deren Faktoren gleichartig sind, und zwar drei Produkte gerader, ein Produkt ungerader Theta. Zwischen je drei dieser vier Functionen besteht eine lineare Gleichung; alle vier bilden eine geschlossene azygetische Reihe. Nennen wir, allerdings abweichend von der zuerst gewählten Bezeichnung der Theta, <m>P_1 , P_2 , P_3</m> die drei Produkte erster Art, so können wir, da die Verhältnisse genau so liegen, wie bei den
+            <!-- page 250 (PDF 262) -->
+            Quadraten der Thetafunctionen von einer Variabeln, die beiden Formeln aufstellen:
+            <!-- Original: (5) -->
+            <!-- Original: (6) -->
+            <md>
+                <mrow xml:id="schottky-1903-eq-5" number="yes">\sum_{\alpha=1}^{3}(\pm p_\alpha P_\alpha) = 0,</mrow>
+                <mrow xml:id="schottky-1903-eq-6" number="yes">\sum_{\alpha=1}^{3}(\pm p_\alpha^2) = 0,</mrow>
+            </md>
+            wo <m>p_\alpha</m> den Werth von <m>P_\alpha</m> für <m>u = 0</m> bedeutet.
+        </p>
+        <p>
+            Kehren wir zurück zur ursprünglichen Bezeichnung und wählen etwa für <m>\kappa</m> die Permutation 56. Es sind dann
+            <md>
+                <mrow>\theta_{145}\theta_{146} , \ \theta_{245}\theta_{246} , \ \theta_{345}\theta_{346}</mrow>
+            </md>
+            die drei zugehörigen Produkte gerader Theta. Somit bestehen die Relationen:
+            <md>
+                <mrow>\sum_{\alpha=1}^{3}(\pm c_{\alpha 45}c_{\alpha 46}\theta_{\alpha 45}\theta_{\alpha 46}) \amp = 0,</mrow>
+                <mrow>\sum_{\alpha=1}^{3}(\pm c_{\alpha 45}^2 c_{\alpha 46}^2) \amp = 0.</mrow>
+            </md>
+            Aus der ersten dieser beiden Gleichungen ziehn wir eine weitere Folgerung. Wir wenden die Permutation 46 an, wodurch <m>\theta_{\alpha 46}</m> in <m>\theta_\alpha</m>, <m>\theta_{\alpha 45}</m> in <m>\theta_{\alpha 56}</m> übergeführt wird, und beschränken uns auf die Anfangsglieder. So ergiebt sich:
+            <!-- Original: (7) -->
+            <md>
+                <mrow xml:id="schottky-1903-eq-7" number="yes">\sum_{\alpha=1}^{3}(\pm c_{\alpha 45}c_{\alpha 46}c_{\alpha 56}u_\alpha) = 0.</mrow>
+            </md>
+            Wir können dieser Gleichung auch die Form geben:
+            <md>
+                <mrow>\sum_{\alpha=1}^{3}(\pm c_{\alpha\kappa}c_{\alpha\lambda}c_{\alpha\kappa\lambda}u_\alpha) = 0;</mrow>
+            </md>
+            <m>\kappa , \lambda</m> und <m>\kappa\lambda</m> bedeuten hier diejenigen drei Permutationen, die gleichzeitig <m>\theta_1 , \theta_2 , \theta_3</m> in gerade Functionen überführen. Da <m>\theta_1 , \theta_2</m> und <m>\theta_3</m> irgend drei der sechs ungeraden Functionen sein können, so ist hiermit allgemein die Beziehung zwischen den Anfangsgliedern dreier ungeraden Theta dargestellt.
+        </p>
+        <p>
+            Bilden wir jetzt die entsprechenden Gleichungen für <m>\rho = 3</m>. Zunächst kann man sagen, dass zwischen den Quadraten von neun Thetafunctionen immer eine lineare Gleichung bestehen muss. Es gilt aber der Satz, dass
+            <!-- page 251 (PDF 263) -->
+            schon sechs Theta durch eine solche Gleichung verbunden sind, falls sie eine geschlossene azygetische Reihe bilden. Wenn dies zugleich lauter gerade Functionen sind, so hat die Relation die einfache Form:
+            <!-- Original: (8) -->
+            <md>
+                <mrow xml:id="schottky-1903-eq-8" number="yes">\sum_{\alpha=1}^{6}(\pm c_\alpha^2\theta_\alpha^2) = 0.</mrow>
+            </md>
+        </p>
+        <p>
+            Um dies zu beweisen, denken wir uns zunächst für die Bezeichnung der 64 Theta eine azygetische Reihe <m>\theta_1 , \theta_2 , \ldots \theta_7</m> von lauter ungeraden Theta zu Grunde gelegt. Die Functionen <m>\theta_{\alpha\beta\gamma}</m> sind dann gerade, <m>\theta_{\alpha\beta\gamma\delta\varepsilon}</m> wiederum ungerade, der Combination <m>12 \ldots 7</m> entspricht eine gerade Function. Wir fügen diese letztere, als <m>\theta_8</m>, der Hauptreihe hinzu. Eine dreigliedrige Combination, die das Element 8 enthält, bezeichnet dann nicht eine gerade, sondern eine ungerade Function.
+        </p>
+        <p>
+            Nehmen wir nun die acht Functionen der Hauptreihe und ausserdem irgend eine andere Function, etwa <m>\theta_{678}</m>. Wir können dann die Gleichung aufstellen:
+            <!-- The sign = and the subscripts on the right are faint ("A\theta^2_{678}   \sum^{8}_{.. 1}(A_. \theta^2_.)."); supplied after the same display below. -->
+            <md>
+                <mrow>A\theta_{678}^2 = \sum_{\alpha=1}^{8}(A_\alpha\theta_\alpha^2).</mrow>
+            </md>
+            Da <m>\theta_8</m> die einzige gerade Function ist, die in dieser Gleichung vorkommt, so muss der Coefficient <m>A_8</m> gleich <m>0</m> sein. Dasselbe gilt von <m>A_6</m> und <m>A_7</m>; denn durch die Permutationen <m>68 , 78</m> gehen alle Functionen in ungerade über, ausgenommen das eine Mal <m>\theta_6</m>, das andre Mal <m>\theta_7</m>. Demnach lautet die Gleichung so:
+            <md>
+                <mrow>A\theta_{678}^2 = \sum_{\alpha=1}^{5}(A_\alpha\theta_\alpha^2).</mrow>
+            </md>
+            Wendet man die Permutation 18 an, und setzt dann <m>u = 0</m>, so ergiebt sich:
+            <md>
+                <mrow>Ac_{167}^2 = \pm A_1 c_8^2 .</mrow>
+            </md>
+            Hiernach bestimmen sich die Coefficienten folgendermassen:
+            <!-- UNREADABLE: PDF page 263, this display is barely printed ("c^2_. \theta^2_{678}   \sum^{5}_{. 1}(\pm c^2_{.67} \theta^2_.),").  Supplied as the text forces it, from Ac_{167}^2 = \pm A_1 c_8^2 just above. -->
+            <md>
+                <mrow>c_8^2\theta_{678}^2 = \sum_{\alpha=1}^{5}(\pm c_{\alpha 67}^2\theta_\alpha^2),</mrow>
+            </md>
+            und dies ist in Übereinstimmung mit dem aufgestellten Satze. Denn <m>\theta_1 , \theta_2 , \ldots , \theta_5</m> und <m>\theta_{678} = \theta_{12345}</m> bilden eine geschlossene azygetische Reihe, und 67 ist diejenigen Permutation, die alle sechs Functionen in gerade überführt.
+        </p>
+        <!-- page 252 (PDF 264) -->
+        <p>
+            Der Satz ist damit auch allgemein bewiesen. Denn nehmen wir an, es liege eine geschlossene azygetische Reihe von sechs Theta vor. Wenn wir das letzte Glied fortlassen, so können die fünf übrigen zu einer siebengliedrigen azygetischen Reihe ergänzt werden, und es giebt eine Permutation, die diese sieben Theta in lauter ungerade überführt.
+        </p>
+        <p>
+            Gehen wir zu den Produkten
+            <md>
+                <mrow>P_\alpha = \theta_\alpha\theta_{\alpha\kappa}</mrow>
+            </md>
+            über, die einem bestimmten <m>\kappa</m> entsprechen. Unter diesen sind 16 gerade Functionen, davon 6 Produkte ungerader Theta. Die letzteren bilden wieder eine geschlossene azygetische Reihe. Ausserdem sind von den 16 <m>P_\alpha</m> nur <m>2^{\rho-1} = 4</m> linear-unabhängig. Hiernach ist klar, dass zwischen ihnen genau dieselben Relationen bestehen wie zwischen den Quadraten der 16 Thetafunctionen von zwei Variabeln. Sind speciell <m>P_1 , P_2 , P_3 , P_4</m> vier der 16 Functionen, die eine nicht geschlossene azygetische Reihe bilden, so muss
+            <!-- Original: (9) -->
+            <md>
+                <mrow xml:id="schottky-1903-eq-9" number="yes">\sum_{\alpha=1}^{4}(\pm p_{\alpha\lambda}P_\alpha) = 0</mrow>
+            </md>
+            sein, wobei <m>\lambda</m> diejenige Permutation bedeutet, die alle vier Functionen in Produkte gerader Theta überführt. <m>p_{\alpha\lambda}</m> bedeutet, wie früher, den Werth von <m>P_{\alpha\lambda}</m> für <m>u = 0</m>.
+        </p>
+        <p>
+            Nehmen wir jetzt eine Göpel'sche Gruppe zweiter Ordnung: <m>(0, \kappa, \lambda, \kappa\lambda)</m>, und bilden die Produkte
+            <md>
+                <mrow>Q_\alpha = \theta_\alpha\theta_{\alpha\kappa}\theta_{\alpha\lambda}\theta_{\alpha\kappa\lambda} .</mrow>
+            </md>
+            Es existieren drei solche Produkte <mdash/> nennen wir sie <m>Q_1 , Q_2 , Q_3</m> <mdash/>, die aus lauter geraden Faktoren bestehen, und ein Produkt ungerader Faktoren, <m>Q_{123}</m>. Die Werthe der drei ersteren für <m>u = 0</m> bezeichnen wir mit <m>q_1 , q_2 , q_3</m>.
+        </p>
+        <p>
+            So gehört zu jeder Göpel'schen Gruppe zweiter Ordnung ein System von drei Constanten. Diese sind jedesmal durch eine Gleichung
+            <!-- Original: (10) -->
+            <md>
+                <mrow xml:id="schottky-1903-eq-10" number="yes">\sum_{\alpha=1}^{3}(\pm q_\alpha) = 0</mrow>
+            </md>
+            verbunden, welche entspricht der Gleichung
+            <!-- UNREADABLE: PDF page 264, this display is barely printed ("\sum_{.. 1} + p^. = 0").  Supplied as the equation (6) it repeats, for \rho = 2. -->
+            <md>
+                <mrow>\sum_{\alpha=1}^{3}(\pm p_\alpha^2) = 0</mrow>
+            </md>
+            <!-- page 253 (PDF 265) -->
+            für <m>\rho = 2</m>, und der Gleichung
+            <md>
+                <mrow>\sum_{\alpha=1}^{3}(\pm c_\alpha^4) = 0</mrow>
+            </md>
+            für <m>\rho = 1</m>. Die Formel ist leicht zu beweisen, wenn man die Produkte <m>Q_\alpha</m> auflöst in <m>P_\alpha P_{\alpha\lambda}</m>. <m>P_1 , P_2 , P_3</m> sind dann drei Produkte gerader Theta, und sie verhalten sich azygetisch; man kann noch ein viertes Produkt gerader Theta <m>P_4</m> hinzufügen, sodass <m>P_1 , P_2 , P_3 , P_4</m> eine nicht geschlossene azygetische Reihe bilden. Alsdann besteht die Gleichung:
+            <md>
+                <mrow>\sum_{\alpha=1}^{4}(\pm p_\alpha P_\alpha) = 0,</mrow>
+            </md>
+            und aus ihr folgt:
+            <!-- The index of summation is worn (it looks like an iota); read as \alpha, as in the display above. -->
+            <md>
+                <mrow>\sum_{\alpha=1}^{4}(\pm p_\alpha P_{\alpha\lambda}) = 0.</mrow>
+            </md>
+            Nun kann <m>Q_4</m> nicht aus lauter geraden Faktoren bestehen; <m>P_{4\lambda}</m> verschwindet demnach für <m>u = 0</m>, und wir erhalten:
+            <md>
+                <mrow>\sum_{\alpha=1}^{3}(\pm p_\alpha p_{\alpha\lambda}) = 0,</mrow>
+            </md>
+            oder:
+            <md>
+                <mrow>\sum_{\alpha=1}^{3}(\pm q_\alpha) = 0.</mrow>
+            </md>
+        </p>
+        <p>
+            Die Anfangsglieder <m>u_\alpha</m> der ungeraden Theta sind homogene lineare Functionen von drei unabhängigen Veränderlichen und es muss deshalb zwischen je vier dieser Grössen <m>u_\alpha</m> eine lineare Gleichung bestehen. In einfacher Form lassen sich diese linearen Gleichungen nur dann darstellen, wenn die vier entsprechenden Functionen eine azygetische Reihe bilden. Aber diese speciellen linearen Relationen, die man azygetische nennen könnte, genügen vollständig, um sämmtliche 28 <m>u_\alpha</m> durch drei unter ihnen auszudrücken.
+        </p>
+        <p>
+            Nehmen wir demnach irgend vier ungerade Theta an: <m>\theta_1 , \theta_2 , \theta_3 , \theta_4</m>, die sich gegenseitig azygetisch verhalten. Wir können dann diese Reihe durch Hinzufügung dreier neuen ungeraden Functionen: <m>\theta_5 , \theta_6 , \theta_7</m> zu einer Hauptreihe ergänzen.
+        </p>
+        <!-- page 254 (PDF 266) -->
+        <p>
+            Stellen wir die Ausdrücke auf
+            <md>
+                <mrow>\theta_{\alpha 56}\theta_{\alpha 57} . \amp\amp (\alpha = 1, 2, 3, 4)</mrow>
+            </md>
+            Dies sind Produkte gerader Theta, gehörig zur Permutation <m>\kappa = 67</m>. Es besteht also zwischen ihnen die Gleichung:
+            <md>
+                <mrow>\sum_{\alpha=1}^{4}(\pm c_{\alpha 56}c_{\alpha 57}\theta_{\alpha 56}\theta_{\alpha 57}) = 0,</mrow>
+            </md>
+            welche durch die Permutation 56 übergeführt wird in:
+            <md>
+                <mrow>\sum_{\alpha=1}^{4}(\pm c_{\alpha 56}c_{\alpha 57}\theta_\alpha\theta_{\alpha 67}) = 0,</mrow>
+            </md>
+            und hieraus folgt, wenn wir uns auf die Anfangsglieder beschränken:
+            <md>
+                <mrow>\sum_{\alpha=1}^{4}(\pm c_{\alpha 56}c_{\alpha 57}c_{\alpha 67}u_\alpha) = 0.</mrow>
+            </md>
+            Die Gleichung hat die Form:
+            <!-- Original: (11) -->
+            <md>
+                <mrow xml:id="schottky-1903-eq-11" number="yes">\sum_{\alpha=1}^{4}(\pm c_{\alpha\kappa}c_{\alpha\lambda}c_{\alpha\kappa\lambda}u_\alpha) = 0,</mrow>
+            </md>
+            wo <m>\kappa , \lambda</m> und <m>\kappa\lambda</m> die Permutationen <m>56 , 57 , 67</m> bedeuten, die gleichzeitig alle vier ungeraden Functionen <m>\theta_1 , \theta_2 , \theta_3</m> und <m>\theta_4</m> in gerade überführen. Es sind dies nicht die einzigen Permutationen welche diese Eigenschaft haben; es gehört dazu auch noch die Permutation 1234. Wir müssen daher sagen: Zwischen den Anfangsgliedern von vier ungeraden Theta, die sich zu einander azygetisch verhalten, besteht die Gleichung <xref ref="schottky-1903-eq-11"/>, in der <m>\kappa , \lambda</m> und <m>\kappa\lambda</m> die drei von 1234 verschiedenen Permutationen bedeuten, die <m>\theta_1 , \theta_2 , \theta_3</m> und <m>\theta_4</m> in gerade Functionen überführen.
+        </p>
+        <p>
+            Alles dies sind Identitäten. Es giebt aber, schon für <m>\rho = 3</m>, Systeme von nicht-identischen Gleichungen, die auf der Riemann'schen Theorie beruhn und doch in sehr enger Beziehung zu den hier entwickelten Identitäten stehn.
+        </p>
+        <p>
+            Betrachten wir einen Augenblick die Abel'schen Functionen von <m>\rho</m> Variabeln in der Riemann'schen Theorie. Sie werden ausgedrückt als rationale symmetrische Functionen von <m>\rho</m> Werthepaaren
+            <md>
+                <mrow>(x_\alpha , y_\alpha), \amp\amp (\alpha = 1, 2, \ldots , \rho)</mrow>
+            </md>
+            <!-- page 255 (PDF 267) -->
+            die alle derselben Gleichung <m>G(x , y) = 0</m> vom Range oder Geschlechte <m>\rho</m> genügen; ihre Klasse ist identisch mit der Gesammtheit dieser rationalen Functionen. Die Variabeln und damit auch die Anfangsglieder <m>u_\alpha</m> der ungeraden Theta werden, gleichfalls symmetrisch, ausgedrückt durch Integrale erster Gattung, und zwar in der Form:
+            <!-- The upper limit of the integral (x_\nu , y_\nu) and the upper limit \rho of the sum are faint; the integral has no visible lower limit. -->
+            <md>
+                <mrow>u_\alpha = \sum_{\nu=1}^{\rho}\int^{x_\nu , y_\nu} H_\alpha(x , y)dx .</mrow>
+            </md>
+            Offenbar müssen die <m>H_\alpha</m> denselben linearen Gleichungen genügen wie die <m>u_\alpha</m>, ausserdem aber einer Anzahl nicht-linearer Gleichungen, da sie algebraische Functionen einer Variabeln sind.
+        </p>
+        <p>
+            Setzt man specieller:
+            <!-- UNREADABLE: PDF page 267, the lower limit of the integral is not printed (only a speck below the sign) and the subscript of u is faint.  The lower limit x', y' is supplied from "beide Grenzen" and (x', y') in the next lines. -->
+            <md>
+                <mrow>u_\alpha = \int_{x' , y'}^{x , y} H_\alpha(x , y)dx ,</mrow>
+            </md>
+            indem man beide Grenzen als variabel ansieht, so gehen die Abel'schen Functionen über in rationale Functionen von <m>(x , y)</m> und <m>(x' , y')</m>, die geraden in symmetrische, die ungeraden in alternirende. Der Quotient zweier ungeraden Theta aber wird ein Produkt zweier Faktoren, von denen der eine nur von <m>(x , y)</m> abhängt, der andere dieselbe Function von <m>(x' , y')</m> ist. Die Faktoren bestimmen sich, indem man beide Punkte zusammenfallen lässt; man findet leicht:
+            <md>
+                <mrow>\frac{\theta_\alpha(u)}{\theta_\beta(u)} = \frac{\sqrt{H_\alpha(x , y)}\sqrt{H_\alpha(x' , y')}}{\sqrt{H_\beta(x , y)}\sqrt{H_\beta(x' , y')}} .</mrow>
+            </md>
+        </p>
+        <p>
+            Daraus geht hervor, dass man im Geltungsbereich der Riemann'schen Theorie <mdash/> die aber, wenn <m>\rho \gt 3</m> ist, nicht die allgemeinen Abel'schen Functionen umfasst <mdash/> den Thetarelationen genügen kann, indem man für jedes ungerade Theta setzt:
+            <md>
+                <mrow>\theta_\alpha = \varphi \cdot \sqrt{H_\alpha(x , y)}\sqrt{H_\alpha(x' , y')},</mrow>
+            </md>
+            oder, wenn wir die <m>H_\alpha</m> mit <m>u_\alpha</m> und <m>u'_\alpha</m> bezeichnen:
+            <md>
+                <mrow>\theta_\alpha = \varphi \cdot \sqrt{u_\alpha}\sqrt{u'_\alpha} .</mrow>
+            </md>
+            Zwischen diesen <m>u_\alpha</m> bestehen dieselben linearen Relationen wie zwischen
+            <!-- page 256 (PDF 268) -->
+            den Anfangsgliedern der ungeraden Theta. Die Aufgabe ist jetzt, die nicht-linearen homogenen Gleichungen zwischen den <m>u_\alpha</m> zu finden.
+        </p>
+        <p>
+            Für <m>\rho = 3</m> existirt im Wesentlichen nur eine solche Gleichung, die vom vierten Grade ist. Wenn wir sie in einer grossen Anzahl verschiedener Formen aufstellen, so müssen aus einer alle übrigen folgen, indem man die linearen Gleichungen zwischen den <m>u_\alpha</m> und den <m>c_\alpha</m> zu Hülfe nimmt.
+        </p>
+        <p>
+            Wir stützen uns auf einen bekannten algebraischen Satz. Sind <m>x_1 , x_2 , \ldots , x_{2n}</m> lineare homogene Functionen von <m>n</m> Veränderlichen, welche identisch einer Gleichung
+            <md>
+                <mrow>\sum_{\alpha=1}^{2n}(g_\alpha x_\alpha^2) = 0</mrow>
+            </md>
+            genügen, und ist
+            <md>
+                <mrow>\sum_{\alpha=1}^{n+1}(A_\alpha x_\alpha) = 0</mrow>
+            </md>
+            die Gleichung, durch die <m>x_1 , x_2 , \ldots , x_{n+1}</m> verbunden sind, so ist nothwendig:
+            <md>
+                <mrow>\sum_{\alpha=1}^{n+1}\left(\frac{A_\alpha^2}{g_\alpha}\right) = 0.</mrow>
+            </md>
+            Ist ferner
+            <md>
+                <mrow>\sum(B_\alpha x_\alpha) = 0</mrow>
+            </md>
+            die Gleichung, welche <m>x_1 , x_2 , \ldots , x_n</m> und <m>x_{n+2}</m> verbindet, so ist auch
+            <md>
+                <mrow>\sum_{\alpha=1}^{n}\left(\frac{A_\alpha B_\alpha}{g_\alpha}\right) = 0.</mrow>
+            </md>
+        </p>
+        <p>
+            Diesen Satz können wir anwenden auf die Relationen zwischen den Produkten <m>P_\alpha = \theta_\alpha\theta_{\alpha\kappa}</m>. Es giebt sechs <m>P_\alpha</m>, die Produkte ungerader Theta sind; nennen wir sie <m>P_1 , P_2 , \ldots , P_6</m>. Durch die Permutation 56 werden die ersten vier in Produkte gerader Theta übergeführt. Es besteht also die Gleichung
+            <!-- The index of summation is worn (it looks like an iota); read as \alpha. -->
+            <md>
+                <mrow>\sum_{\alpha=1}^{4}(\pm p_{\alpha 56}P_\alpha) = 0.</mrow>
+            </md>
+            Den Gleichungen wird genügt, wenn wir <m>\theta_\alpha</m> durch <m>\sqrt{u_\alpha}\sqrt{u'_\alpha}</m>, also <m>P_\alpha</m> durch <m>\sqrt{w_\alpha}\sqrt{w'_\alpha}</m> ersetzen, wo
+            <!-- UNREADABLE: PDF page 268, this display is barely printed: only a "w" and two "u" survive.  Supplied as the text forces it (P_\alpha = \theta_\alpha\theta_{\alpha\kappa} with \theta_\alpha replaced by \sqrt{u_\alpha}\sqrt{u'_\alpha}).  A reviewer should check. -->
+            <md>
+                <mrow>w_\alpha = u_\alpha u_{\alpha\kappa}</mrow>
+            </md>
+            <!-- page 257 (PDF 269) -->
+            ist, und <m>w'_\alpha</m> dieselbe Function von <m>x' , y'</m> bedeutet. Dies giebt:
+            <!-- The opening parenthesis is not visible in the print; supplied. -->
+            <md>
+                <mrow>\sum_{\alpha=1}^{4}(\pm p_{\alpha 56}\sqrt{w_\alpha}\sqrt{w'_\alpha}) = 0.</mrow>
+            </md>
+            Hieraus folgt, dass die vier Grössen <m>\sqrt{w_1} , \sqrt{w_2} , \sqrt{w_3} , \sqrt{w_4}</m> durch zwei lineare Gleichungen verbunden sind, und dass, wenn wir
+            <md>
+                <mrow>\sum_{\alpha=1}^{3}(A_\alpha\sqrt{w_\alpha}) = 0</mrow>
+            </md>
+            setzen, nothwendig
+            <md>
+                <mrow>\sum_{\alpha=1}^{3}\left(\pm\frac{A_\alpha^2}{p_{\alpha 56}}\right) = 0.</mrow>
+            </md>
+            sein muss.
+        </p>
+        <p>
+            Wir sind offenbar berechtigt, in dieser Gleichung die Combination 56 auch durch 45 oder 46 zu ersetzen. Somit haben wir drei Gleichungen, die mehr als ausreichen, um die Verhältnisse von <m>A_1^2 , A_2^2</m> und <m>A_3^2</m> zu bestimmen. Sie werden erfüllt, wenn man <m>A_\alpha^2</m> proportional
+            <md>
+                <mrow>p_{\alpha 45}p_{\alpha 46}p_{\alpha 56} \amp\amp (\alpha = 1, 2, 3)</mrow>
+            </md>
+            <!-- The footnote sets its two formulas as displays; a footnote holds no display in PreTeXt, so they are inline here. -->
+            annimmt;<!-- Original: footnote 1, page 257 --><fn xml:id="schottky-1903-fn-vorzeichen">Eigentlich folgt aus unsern Formeln nur, dass diese Produkte proportional <m>\pm A_\alpha^2</m> sind. Dass <m>A_\alpha^2 = + p_{\alpha 45}p_{\alpha 46}p_{\alpha 56}</m> gesetzt werden darf, ergiebt sich daraus, dass die Vorzeichen in der Gleichung <m>\displaystyle\sum_{\alpha=1}^{3}(\pm p_{\alpha 45}p_{\alpha 46}) = 0</m> übereinstimmen mit den drei ersten Vorzeichen der Gleichung <m>\displaystyle\sum_{\alpha=1}^{4}(\pm p_{\alpha 56}P_\alpha) = 0</m>, was leicht zu beweisen ist.</fn> denn es besteht die Gleichung:
+            <!-- The \alpha of the lower limit is not printed ("_{=1}"). -->
+            <md>
+                <mrow>\sum_{\alpha=1}^{3}(\pm p_{\alpha 45}p_{\alpha 46}) = 0,</mrow>
+            </md>
+            die zur Kategorie der Formeln <m>\sum(\pm q_\alpha) = 0</m> gehört. Wir erhalten demnach:
+            <!-- Original: (12) -->
+            <md>
+                <mrow xml:id="schottky-1903-eq-12" number="yes">\sum_{\alpha=1}^{3}(\pm\sqrt{p_{\alpha 45}p_{\alpha 46}p_{\alpha 56}w_\alpha}) = 0.</mrow>
+            </md>
+        </p>
+        <!-- page 258 (PDF 270) -->
+        <p>
+            Vergleichen wir dies mit Formel <xref ref="schottky-1903-eq-7"/>. Wir sehen dann, dass die Relationen zwischen den sechs Wurzelfunctionen
+            <md>
+                <mrow>\sqrt{w_\alpha} = \sqrt{u_\alpha u_{\alpha\kappa}}</mrow>
+            </md>
+            genau dieselben sind wie die, welche für <m>\rho = 2</m> zwischen den Anfangsgliedern der ungeraden Theta bestehen, nur dass an die Stelle der <m>c_\alpha</m> die Quadratwurzeln
+            <md>
+                <mrow>\sqrt{p_\alpha} = \sqrt{c_\alpha c_{\alpha\kappa}}</mrow>
+            </md>
+            treten. Aber diese Grössen <m>\sqrt{p_\alpha}</m> sind auch ihrerseits durch dieselben Gleichungen verbunden, wie die 10 Grössen <m>c_\alpha</m> im Falle <m>\rho = 2</m>.
+        </p>
+        <p>
+            Da die <m>u_\alpha</m> lineare Functionen von drei Variabeln sind, so haben wir hier, in verschiedenen irrationalen Formen, die Gleichung einer Curve vierten Grades. Die Anzahl der verschiedenen Formen beträgt <m>63 \cdot 20</m>, als Coefficienten treten auf die Werthe, welche die geraden Theta und die Ableitungen der ungeraden für <m>u = 0</m> annehmen.
+        </p>
+    </section>
+
+    <!-- Original: § 4. -->
+    <section xml:id="schottky-1903-section-4">
+        <title/>
+        <p>
+            Für die Abel'schen Functionen von vier Variabeln besteht unsre Aufgabe vorläufig nur darin, diejenigen Gleichungssysteme aufzustellen, die den für <m>\rho = 3</m> gefundenen genau analog sind.
+        </p>
+        <p>
+            Die Relationen zwischen den Quadraten der Theta übergehen wir und gehen bald zu den Produkten
+            <md>
+                <mrow>P_\alpha = \theta_\alpha\theta_{\alpha\kappa}</mrow>
+            </md>
+            über. Halten wir <m>\kappa</m> fest; dann existiren 64 solche Produkte, welche gerade Functionen sind, und von diesen sind nur <m>2^{\rho-1} = 8</m> linear unabhängig. Hieraus allein folgt schon, dass zwischen den <m>P_\alpha</m> genau dieselben Relationen bestehen, wie zwischen den Quadraten der Thetafunctionen von drei Variabeln. Speciell gilt also der Satz:
+        </p>
+        <p>
+            Zwischen je sechs Functionen <m>P_\alpha</m> die eine geschlossene azygetische Reihe bilden, besteht die Gleichung
+            <!-- Original: (13) -->
+            <!-- The upper limit (6) and the sign = are faint. -->
+            <md>
+                <mrow xml:id="schottky-1903-eq-13" number="yes">\sum_{\alpha=1}^{6}(\pm p_{\alpha\lambda}P_\alpha) = 0,</mrow>
+            </md>
+            <!-- page 259 (PDF 271) -->
+            wo <m>\lambda</m> diejenige Permutation bedeutet, die alle 6 Functionen in Produkte gerader Theta überführt.
+        </p>
+        <p>
+            Die Beziehungen zwischen den 136 Constanten <m>c</m> lassen sich in folgender Weise zusammenfassen. Wir nehmen eine Göpel'sche Gruppe <m>(0, \kappa, \lambda, \kappa\lambda)</m> und denken uns die Produkte gebildet:
+            <md>
+                <mrow>Q_\alpha = \theta_\alpha\theta_{\alpha\kappa}\theta_{\alpha\lambda}\theta_{\alpha\kappa\lambda} .</mrow>
+            </md>
+            Es giebt 16 solche Produkte, die lauter gleichartige Faktoren enthalten, davon 10 Produkte gerader Theta. Die Werthe, welche diese letzteren annehmen für <m>u = 0</m>, bezeichnen wir mit <m>q_\alpha</m>.
+        </p>
+        <p>
+            Aus diesen 10 Grössen <m>q_\alpha</m> lassen sich auf 15 verschiedene Arten vier auswählen, die eine azygetische Reihe bilden; diese vier sind jedesmal durch eine Gleichung
+            <!-- Original: (14) -->
+            <md>
+                <mrow xml:id="schottky-1903-eq-14" number="yes">\sum(\pm q_\alpha) = 0</mrow>
+            </md>
+            verbunden. Es ist dies dasselbe Gleichungssystem welches besteht zwischen den 10 Grössen <m>p_\alpha^2</m> für <m>\rho = 3</m>, und den <m>c_\alpha^4</m> für <m>\rho = 2</m>.
+        </p>
+        <p>
+            Der Beweis ist leicht zu führen. Sei <m>q_1 , q_2 , q_3 , q_4</m> eine der 15 azygetischen Reihen. Wir können
+            <md>
+                <mrow>Q_\alpha = P_\alpha P_{\alpha\lambda} \amp\amp (\alpha = 1, 2, 3, 4)</mrow>
+            </md>
+            setzen. <m>P_1 , P_2 , P_3 , P_4</m> sind dann Produkte gerader Theta, die ebenfalls eine azygetische Reihe bilden. Ergänzen wir diese zu einer geschlossenen durch Hinzufügung zweier Glieder <m>P_5 , P_6</m>, die auch Produkte gerader Theta sein sollen. Dann besteht die Gleichung:
+            <md>
+                <mrow>\sum_{\alpha=1}^{6}(\pm p_\alpha P_\alpha) = 0,</mrow>
+            </md>
+            und daraus folgt:
+            <md>
+                <mrow>\sum_{\alpha=1}^{6}(\pm p_\alpha P_{\alpha\lambda}) = 0.</mrow>
+            </md>
+            Dies giebt für <m>u = 0</m>:
+            <md>
+                <mrow>\sum_{\alpha=1}^{4}(\pm p_\alpha p_{\alpha\lambda}) = 0,</mrow>
+            </md>
+            <!-- page 260 (PDF 272) -->
+            oder:
+            <!-- The limits, the parentheses and the sign = are faint ("\sum^{4}_{. 1} '+ q_{..}    0;"). -->
+            <md>
+                <mrow>\sum_{\alpha=1}^{4}(\pm q_\alpha) = 0;</mrow>
+            </md>
+            denn <m>Q_5</m> und <m>Q_6</m> können nicht Produkte von 4 geraden Theta sein.
+        </p>
+        <p>
+            Von jetzt ab machen wir die Voraussetzung, dass es sich nicht um die allgemeinen Abel'schen Functionen von vier Variabeln handle, sondern um die, welche der Riemann'schen Theorie entsprechen. Wir können dann, genau wie im Falle <m>\rho = 3</m>, sagen: Es muss möglich sein, den sämmtlichen Thetarelationen zu genügen, indem man für jedes ungerade Theta den Ausdruck
+            <md>
+                <mrow>\theta_\alpha = \varphi \cdot \sqrt{u_\alpha}\sqrt{u'_\alpha}</mrow>
+            </md>
+            substituirt. Dabei bedeuten die <m>u_\alpha</m> lineare Functionen von vier Variabeln, die, was ihre Coefficienten anbetrifft, übereinstimmen mit den Anfangsgliedern der entsprechenden Theta. Aber die Variabeln sind nicht unabhängig, sondern proportional algebraischen Functionen einer Veränderlichen <m>x</m>, sodass zwei verschiedene homogene aber nicht lineare Gleichungen zwischen den <m>u_\alpha</m> bestehn. Die <m>u'_\alpha</m> sind dieselben Functionen von einer zweiten Variabeln <m>x'</m>.
+        </p>
+        <p>
+            An die Stelle von <m>P_\alpha</m> tritt, wenn <m>P_\alpha</m> das Produkt zweier ungeraden Theta ist:
+            <md>
+                <mrow>P_\alpha = \varphi^2 \cdot \sqrt{w_\alpha}\sqrt{w'_\alpha} ,</mrow>
+            </md>
+            wo
+            <md>
+                <mrow>w_\alpha = u_\alpha u_{\alpha\kappa}</mrow>
+            </md>
+            ist. Nun nehmen wir an, wir hätten eine sechsgliedrige geschlossene azygetische Reihe von Produkten ungerader Theta:
+            <md>
+                <mrow>P_1 , P_2 , \ldots , P_6 .</mrow>
+            </md>
+            <m>\lambda</m> sei diejenige Permutation, die alle sechs Grössen in Produkte gerader Theta verwandelt. Aus der Gleichung
+            <md>
+                <mrow>\sum_{\alpha=1}^{6}(\pm p_{\alpha\lambda}P_\alpha) = 0</mrow>
+            </md>
+            folgt dann:
+            <md>
+                <mrow>\sum_{\alpha=1}^{6}(\pm p_{\alpha\lambda}\sqrt{w_\alpha}\sqrt{w'_\alpha}) = 0.</mrow>
+            </md>
+            <!-- page 261 (PDF 273) -->
+            Da die <m>w'_\alpha</m> von einer andern Variabeln abhängen, als die <m>w_\alpha</m>, so müssen wir hieraus schliessen, dass je vier der sechs Grössen <m>\sqrt{w_\alpha}</m> durch eine lineare Gleichung verbunden sind. Setzen wir demnach an:
+            <md>
+                <mrow>\sum_{\alpha=1}^{4}(A_\alpha\sqrt{w_\alpha}) = 0,</mrow>
+            </md>
+            so folgt aus dem algebraischen Hülfssatz den wir im vorigen Paragraph aufgestellt haben, dass die Coefficienten <m>A_\alpha</m> die Bedingung erfüllen müssen
+            <md>
+                <mrow>\sum_{\alpha=1}^{4}\left(\pm\frac{A_\alpha^2}{p_{\alpha\lambda}}\right) = 0.</mrow>
+            </md>
+            Wenn ferner <m>B_1 , B_2 , B_3 , B_5</m> die Coefficienten derjenigen Gleichung sind, die zwischen <m>\sqrt{w_1} , \sqrt{w_2} , \sqrt{w_3}</m> und <m>\sqrt{w_5}</m> besteht, so muss
+            <!-- The upper limit (3) and the sign = are faint. -->
+            <md>
+                <mrow>\sum_{\alpha=1}^{3}\left(\pm\frac{A_\alpha B_\alpha}{p_{\alpha\lambda}}\right) = 0</mrow>
+            </md>
+            sein.
+        </p>
+        <p>
+            Die 64 Grössen <m>P_\alpha</m> verhalten sich so, wie die Thetafunctionen von drei Argumenten. Denken wir uns nur <m>P_1 , P_2 , P_3 , P_4</m> gegeben, so können wir diese Reihe durch Hinzufügung von drei neuen Produkten ungerader Theta: <m>P_\mu , P_\nu</m> und <m>P_\rho</m>, zu einer Hauptreihe ergänzen. Verstehen wir dann unter <m>P_5</m> die Function <m>P_\mu</m>, so ist <m>\lambda = \nu\rho</m> diejenige Permutation, die alle sechs Functionen <m>P_1 , P_2 , \ldots , P_6</m> in Produkte gerader Theta überführt. Ebenso können wir aber <m>P_\nu</m> und <m>P_\rho</m> für <m>P_5</m> nehmen. Zur Bestimmung der Coefficienten in der Relation
+            <md>
+                <mrow>A_1\sqrt{w_1} + \ldots + A_4\sqrt{w_4} = 0</mrow>
+            </md>
+            haben wir demnach die drei Gleichungen:
+            <md>
+                <mrow>\sum_{\alpha=1}^{4}\left(\pm\frac{A_\alpha^2}{p_{\alpha\lambda}}\right) = 0. \amp\amp (\lambda = \mu\nu, \mu\rho, \nu\rho)</mrow>
+            </md>
+            Diese Gleichungen werden erfüllt, indem man
+            <md>
+                <mrow>A_\alpha^2 = p_{\alpha\mu\nu}p_{\alpha\mu\rho}p_{\alpha\nu\rho}</mrow>
+            </md>
+            <!-- The footnote mark stands at the end of the display above; it is attached to the first words after it. -->
+            <!-- page 262 (PDF 274) -->
+            setzt;<!-- Original: footnote 1, page 261 --><fn xml:id="schottky-1903-fn-vorzeichen-4">In Bezug auf die Vorzeichen gilt hier dasselbe wie in der entsprechenden Betrachtung für <m>\rho = 3</m>.</fn> denn die Formel
+            <md>
+                <mrow>\sum_{\alpha=1}^{4}(\pm p_{\alpha\mu\rho}p_{\alpha\nu\rho}) = 0</mrow>
+            </md>
+            gehört in die Kategorie der Gleichungen
+            <md>
+                <mrow>\sum(\pm q_\alpha) = 0.</mrow>
+            </md>
+            Die Gleichung zwischen den vier Wurzelgrössen lautet demnach:
+            <!-- Original: (15) -->
+            <!-- UNREADABLE: PDF page 274, the subscripts under the root and the sign = are barely printed ("\sum^{4}_{1}(\pm\sqrt{p_{..} p_{..} p_{..} w_.})   0.").  Supplied as the text forces it, from A_\alpha^2 = p_{\alpha\mu\nu}p_{\alpha\mu\rho}p_{\alpha\nu\rho} above (cf. (12)). -->
+            <md>
+                <mrow xml:id="schottky-1903-eq-15" number="yes">\sum_{\alpha=1}^{4}(\pm\sqrt{p_{\alpha\mu\nu}p_{\alpha\mu\rho}p_{\alpha\nu\rho}w_\alpha}) = 0.</mrow>
+            </md>
+            Es sind dabei <m>\mu\nu , \mu\rho</m> und <m>\nu\rho</m> diejenigen drei von 1234 verschiedenen Permutationen, die gleichzeitig <m>P_1 , P_2 , P_3</m> und <m>P_4</m> in Produkte gerader Theta überführen. Vergleicht man dies mit der Formel <xref ref="schottky-1903-eq-11"/> im vorigen Paragraphen, so sieht man:
+        </p>
+        <p>
+            Zwischen den 28 Wurzelgrössen <m>\sqrt{w_\alpha} = \sqrt{u_\alpha u_{\alpha\kappa}}</m>, die zu einer halben Periode <m>\kappa</m> gehören, bestehn genau dieselben linearen Relationen, wie zwischen den Anfangsgliedern der 28 ungeraden Thetafunctionen von drei Variabeln; allerdings mit der Modification, dass an Stelle von <m>c_\alpha</m> überall <m>\sqrt{p_\alpha}</m> zu setzen ist.
+        </p>
+        <p>
+            Die Frage ist jetzt: Sind die 36 Grössen <m>\sqrt{p_\alpha}</m> auch genau durch dieselben Gleichungen verbunden, wie die <m>c_\alpha</m> für <m>\rho = 3</m>? Dass dies der Fall ist, geht ebenfalls aus unsern Betrachtungen hervor.
+        </p>
+        <p>
+            Denken wir uns eine Hauptreihe gewählt:
+            <md>
+                <mrow>P_1 , P_2 , \ldots , P_7</mrow>
+            </md>
+            und bezeichnen mit <m>A</m> die Coefficienten der Gleichung, die zwischen <m>\sqrt{w_1} , \sqrt{w_2} , \sqrt{w_3}</m> und <m>\sqrt{w_4}</m> besteht, mit <m>B</m> die der Gleichung, die besteht zwischen den drei ersten Grössen und <m>\sqrt{w_5}</m>. Diese Coefficienten sind uns bekannt:
+            <md>
+                <mrow>A_\alpha \amp = \pm\sqrt{p_{\alpha 56}p_{\alpha 57}p_{\alpha 67}} , \amp\amp (\alpha = 1, 2, 3, 4)</mrow>
+                <mrow>B_\alpha \amp = \pm\sqrt{p_{\alpha 46}p_{\alpha 47}p_{\alpha 67}} . \amp\amp (\alpha = 1, 2, 3, 5)</mrow>
+            </md>
+        </p>
+        <p>
+            Nun ist aber:
+            <!-- The sign = is faint. -->
+            <md>
+                <mrow>\sum_{\alpha=1}^{3}\left(\pm\frac{A_\alpha B_\alpha}{p_{\alpha 67}}\right) = 0.</mrow>
+            </md>
+            <!-- page 263 (PDF 275) -->
+            denn 67 ist diejenige Permutation, welche die geschlossene Reihe
+            <md>
+                <mrow>P_1 , P_2 , \ldots , P_5 , P_{12345}</mrow>
+            </md>
+            in Produkte gerader Theta überführt. Daher folgt:
+            <md>
+                <mrow>\sum_{\alpha=1}^{3}(\pm\sqrt{p_{\alpha 46}p_{\alpha 47}p_{\alpha 56}p_{\alpha 57}}) = 0.</mrow>
+            </md>
+            Wenn man hier die Grössen <m>\sqrt{p}</m> durch <m>c</m> ersetzt, so bekommt man eine der Relationen <m>\sum(\pm q_\alpha) = 0</m>, die für <m>\rho = 3</m> bestehen. Dass hier die <m>q_\alpha</m> zu der speciellen syzygetischen Gruppe <m>(0 , 45 , 67 , 4567)</m> gehören, ist unwesentlich; denn man kann für <m>\rho = 3</m> die Hauptreihe <m>\theta_1 , \theta_2 , \ldots , \theta_7</m> so wählen, dass <m>\theta_4</m> in <m>\theta_5</m>, und ebenso <m>\theta_6</m> in <m>\theta_7</m> durch vorgeschriebene Permutationen <m>\lambda , \mu</m> übergehn, vorausgesetzt nur, dass <m>\lambda , \mu</m> sich syzygetisch verhalten. Demnach können wir sagen dass für <m>\rho = 4</m> im Riemann'schen Falle zwischen den Grössen <m>\sqrt{p}</m> genau dieselben Relationen bestehen, wie im Falle <m>\rho = 3</m> zwischen den <m>c</m>.
+        </p>
+        <p>
+            Lösen wir jetzt die Produkte <m>p_\alpha</m> auf in <m>c_\alpha c_{\alpha\kappa}</m>, so haben wir folgenden Satz:
+        </p>
+        <p>
+            Wenn <m>G</m> irgend eine Göpel'sche Gruppe dritter Ordnung ist, so existiren drei zugehörige Produkte
+            <md>
+                <mrow>R_\alpha = \prod_{\kappa}(\theta_{\alpha\kappa}) \amp\amp (\alpha = 1, 2, 3)</mrow>
+            </md>
+            (erstreckt über die 8 Elemente <m>\kappa</m> von <m>G</m>), die lauter gerade Faktoren enthalten, und somit drei Constanten <m>r_1 , r_2 , r_3</m>, die Werthe der <m>R_\alpha</m> für <m>u = 0</m>. Diese drei Constanten sind stets durch eine Gleichung
+            <!-- Original: (16) -->
+            <md>
+                <mrow xml:id="schottky-1903-eq-16" number="yes">\sqrt{r_1} \pm \sqrt{r_2} \pm \sqrt{r_3} = 0</mrow>
+            </md>
+            verbunden.
+        </p>
+        <p>
+            Wir haben demnach ein System von so vielen Gleichungen, als verschiedene Göpel'sche Gruppen dritter Ordnung existiren, d. h.
+            <md>
+                <mrow>(4^4 - 1)(4^3 - 1)(4^2 - 1) = 240975.</mrow>
+            </md>
+            Sie sind nicht erfüllt bei willkürlichen Werthen der 10 Periodicitätsmoduln, stellen aber nur eine Beziehung zwischen ihnen dar, sodass eine einzige solche Gleichung mit Nothwendigkeit alle übrigen nach sich zieht.
+        </p>
+        <!-- page 264 (PDF 276) -->
+        <p>
+            Diese Gleichung
+            <md>
+                <mrow>\sum_{\alpha=1}^{3}(\pm\sqrt{r_\alpha}) = 0</mrow>
+            </md>
+            entspricht den Gleichungen
+            <!-- The index of summation is worn in all three lines (it looks like an iota); read as \alpha. -->
+            <md>
+                <mrow>\sum_{\alpha=1}^{3}(\pm q_\alpha) = 0 \amp\quad \text{für}\quad \rho = 3,</mrow>
+                <mrow>\sum_{\alpha=1}^{3}(\pm p_\alpha^2) = 0 \amp\quad \text{für}\quad \rho = 2,</mrow>
+                <mrow>\sum_{\alpha=1}^{3}(\pm c_\alpha^4) = 0 \amp\quad \text{für}\quad \rho = 1.</mrow>
+            </md>
+            Wir wollen die vier Gleichungen zusammenfassen. Bezeichnen wir die vierten Potenzen der Moduln durchweg mit <m>C_\alpha</m>. Es sei jetzt, bei beliebigem <m>\rho</m>, eine Göpel'sche Gruppe von der Ordnung <m>\rho - 1</m> gegeben. Wenn wir uns dann die Produkte gebildet denken
+            <!-- The subscript \alpha\lambda is as printed (the products elsewhere are over \theta_{\alpha\kappa}). -->
+            <md>
+                <mrow>\prod_{\kappa}(\theta_{\alpha\lambda})</mrow>
+            </md>
+            erstreckt über die <m>2^{\rho-1}</m> Elemente von <m>G</m>, so giebt es darunter genau drei, die aus lauter geraden Faktoren bestehn. Diesen entsprechen drei Constanten:
+            <md>
+                <mrow>\pi_\alpha = \prod(C_{\alpha\kappa}) \amp\amp (\alpha = 1, 2, 3)</mrow>
+            </md>
+            und zwischen diesen drei Constanten besteht, für <m>\rho = 1</m>, <m>\rho = 2</m>, <m>\rho = 3</m>, und für <m>\rho = 4</m> im Riemann'schen Falle, die Gleichung:
+            <md>
+                <mrow>\sum_{\alpha=1}^{3}\left(\pm\sqrt[2^{\rho-1}]{\pi_\alpha}\right) = 0.</mrow>
+            </md>
+        </p>
+        <p>
+            Wir haben gesehen, dass zwischen den 28 Wurzelfunctionen <m>\sqrt{w_\alpha}</m>, die zu einem bestimmten <m>\kappa</m> gehören, genau dieselben Relationen bestehen, wie zwischen den Anfangsgliedern der 28 ungeraden Thetafunctionen von drei Variabeln, mit dem Unterschied, dass an die Stelle von <m>c_\alpha</m> überall <m>\sqrt{p_\alpha}</m> tritt. Aber diese 36 Grössen <m>\sqrt{p_\alpha}</m> genügen ebenfalls genau denselben Gleichungen wie die <m>c_\alpha</m>.
+        </p>
+        <p>
+            Nun hatten wir für <m>\rho = 3</m> ein System nicht linearer Gleichungen aufgestellt, repräsentirt durch die Formel
+            <md>
+                <mrow>\sum_{\alpha=1}^{3}(\pm\sqrt{p_{\alpha 45}p_{\alpha 46}p_{\alpha 56}w_\alpha}) = 0.</mrow>
+            </md>
+            <!-- page 265 (PDF 277) -->
+            Dies sind <m>20 \cdot 63</m> Gleichungen, da wir einerseits die Indices <m>1 , 2 , \ldots , 6</m> beliebig vertauschen können, andrerseits <m>\kappa</m> eine beliebige von 63 Permutationen bedeutet. Aber alle diesen Formeln stellen, wenn wir uns die linearen Beziehungen zwischen den <m>u_\alpha</m> gegeben denken, im Wesentlichen nur eine hinzutretende neue Beziehung dar; eine einzige zieht alle übrigen mit Nothwendigkeit nach sich.
+        </p>
+        <p>
+            Stellen wir nun die entsprechende Formel auf für <m>\rho = 4</m>. Wir wählen eine Permutation <m>\lambda</m>, die zu <m>\kappa</m> syzygetisch ist, und setzen
+            <md>
+                <mrow>p_\alpha \amp = c_\alpha c_{\alpha\kappa} ,</mrow>
+                <mrow>q_\alpha \amp = p_\alpha p_{\alpha\lambda} = c_\alpha c_{\alpha\kappa}c_{\alpha\lambda}c_{\alpha\kappa\lambda} .</mrow>
+            </md>
+            Entsprechend:
+            <md>
+                <mrow>w_\alpha \amp = u_\alpha u_{\alpha\kappa} ,</mrow>
+                <mrow>x_\alpha \amp = w_\alpha w_{\alpha\lambda} = u_\alpha u_{\alpha\kappa}u_{\alpha\lambda}u_{\alpha\kappa\lambda} .</mrow>
+            </md>
+        </p>
+        <p>
+            Zur Gruppe <m>(0 , \kappa , \lambda , \kappa\lambda)</m> gehören 16 Produkte gleichartiger Theta, wovon 6 lauter ungerade, 10 lauter gerade Theta enthalten. Die 6 ersteren mögen durch <m>Q_1 , Q_2 , \ldots , Q_6</m> bezeichnet werden. Wenn wir dann die Gleichung aufstellen:
+            <!-- Original: (17) -->
+            <md>
+                <mrow xml:id="schottky-1903-eq-17" number="yes">\sum_{\alpha=1}^{3}\left(\pm\sqrt[4]{q_{\alpha 45}q_{\alpha 46}q_{\alpha 56}x_\alpha}\right) = 0,</mrow>
+            </md>
+            und damit zugleich alle die ins Auge fassen, die aus ihr entstehen ein mal durch Vertauschung der Indices <m>1 , 2 , \ldots , 6</m>, zweitens dadurch, dass wir zwar <m>\kappa</m> festhalten, aber <m>\lambda</m> variiren, dann können wir sagen, dass eine dieser Gleichungen alle übrigen nach sich zieht. Da nun der Ausdruck links völlig symmetrisch von <m>\kappa</m> und <m>\lambda</m> abhängt, so muss für die Variation von <m>\kappa</m> dasselbe gelten. Wenn wir demnach das Gleichungssystem <xref ref="schottky-1903-eq-17"/> gelten lassen für jede Göpel'sche Gruppe <m>(0 , \kappa , \lambda , \kappa\lambda)</m>, so tritt damit zu den beiden Gleichungen zwischen den Variabeln <m>u , u' , u'' , u'''</m>, die durch die Relationen zwischen den Wurzelfunctionen definirt werden, nur eine neue Gleichung hinzu. Allerdings sind die <m>u_\alpha</m> dann nicht mehr lineare Functionen von vier unabhängigen Grössen, und auch nicht mehr algebraische Functionen einer Veränderlichen, sondern Constanten. Wir haben damit auch jedem ungeraden Theta eine bestimmte Constante, <m>u_\alpha</m>, zugeordnet.
+        </p>
+        <!-- page 266 (PDF 278) -->
+        <p>
+            Bezeichnen wir diese constanten Grössen der Gleichmässigkeit wegen ebenfalls mit <m>c_\alpha</m>, so nimmt die Gleichung <xref ref="schottky-1903-eq-17"/> die Form an:
+            <md>
+                <mrow>\sum_{\alpha=1}^{3}\left(\pm\sqrt[4]{q_\alpha q_{\alpha 45}q_{\alpha 46}q_{\alpha 56}}\right) = 0.</mrow>
+            </md>
+            Da jedes <m>q</m> ein Produkt von vier Grössen <m>c</m> ist, so haben wir hier eine Relation von der Gestalt
+            <md>
+                <mrow>\sqrt[4]{s_1} \pm \sqrt[4]{s_2} \pm \sqrt[4]{s_3} = 0.</mrow>
+            </md>
+        </p>
+        <p>
+            Die drei <m>s</m> sind Produkte von je 16 Faktoren, die zu einer und derselben Gruppe mit der Basis
+            <md>
+                <mrow>(\kappa , \lambda , 45 , 46)</mrow>
+            </md>
+            gehören. Diese Gruppe ist nicht rein syzygetisch, da die Permutationen <m>45 , 46</m> sich azygetisch verhalten.
+        </p>
+        <p>
+            Die Anzahl dieser Gleichungen beträgt:
+            <md>
+                <mrow>(4^4 - 1)(4^3 - 1) \cdot 20 = 321300.</mrow>
+            </md>
+        </p>
+    </section>
+
+    <!-- Original: § 5. -->
+    <section xml:id="schottky-1903-section-5">
+        <title/>
+        <p>
+            Ehe wir zur Auflösung der Modulgleichungen übergehen, wollen wir einen Satz aufstellen, aus dem sich die Möglichkeit einer vereinfachenden Transformation ergiebt.
+        </p>
+        <p>
+            Wenn wir irgend eine der Thetafunctionen ins Auge fassen, so lassen sich die Permutationen scheiden in solche, die den Charakter der Function ändern, und solche, die ihn nicht ändern; von den ersteren sagen wir, dass sie kritisch sind für das betreffende Theta. Hiernach giebt es für jede ungerade Thetafunction von <m>\rho</m> Argumenten
+            <md>
+                <mrow>\frac{1}{2}(4^\rho + 2^\rho),</mrow>
+            </md>
+            für jede gerade
+            <!-- UNREADABLE: PDF page 278, this display is barely printed ("\frac{1}{.}(4 - 2 )"); the exponents \rho are supplied as the text forces them (the number of odd theta). -->
+            <md>
+                <mrow>\frac{1}{2}(4^\rho - 2^\rho)</mrow>
+            </md>
+            kritische Permutationen.
+        </p>
+        <!-- page 267 (PDF 279) -->
+        <p>
+            Es sei nun <m>G</m> eine beliebige Gruppe. Wir bilden das Produkt
+            <md>
+                <mrow>P_\alpha = \prod_{\kappa}(\theta_{\alpha\kappa})</mrow>
+            </md>
+            erstreckt über alle Elemente von <m>G</m>. Durch eine Permutation <m>\omega</m> geht <m>P_\alpha</m> über in
+            <md>
+                <mrow>P_{\alpha\omega} = \prod_{\kappa}(\theta_{\alpha\kappa\omega}).</mrow>
+            </md>
+            Wenn <m>\omega</m> sich syzygetisch verhält zur ganzen Gruppe <m>G</m>, so ist <m>\omega</m> kritisch für alle Faktoren von <m>P_\alpha</m> oder für keinen. Denn der Quotient
+            <md>
+                <mrow>\frac{\theta_{\alpha\kappa}\theta_{\alpha\omega}}{\theta_\alpha\theta_{\alpha\kappa\omega}} = \varphi</mrow>
+            </md>
+            ist dann eine gerade Function; wenn also <m>\theta_\alpha</m> und <m>\theta_{\alpha\omega}</m> entgegengesetzten Charakter haben, so muss von <m>\theta_{\alpha\kappa}</m> und <m>\theta_{\alpha\kappa\omega}</m> dasselbe gelten.
+        </p>
+        <p>
+            Wenn sich aber <m>\omega</m> nicht zu allen Elementen von <m>G</m> syzygetisch verhält, so ist <m>\omega</m> kritisch genau für die Hälfte der Faktoren von <m>P_\alpha</m>. Denn angenommen, <m>\kappa</m> sei ein Element von <m>G</m>, das sich zu <m>\omega</m> azygetisch verhält. Alsdann ist der Quotient <m>\varphi</m> eine ungerade Function. Daraus folgt, dass <m>\omega</m> kritisch ist für einen der beiden Faktoren <m>\theta_\alpha , \theta_{\alpha\kappa}</m>, für den andern nicht, und dasselbe gilt offenbar für je zwei Faktoren von <m>P_\alpha</m>, die durch die Permutation <m>\kappa</m> in einander übergeführt werden.
+        </p>
+        <p>
+            Davon machen wir folgende Anwendung. Es sei ein System von <m>4^\rho</m> Grössen <m>C</m> gegeben, die den einzelnen Thetafunctionen zugeordnet sind. Mit diesen setzen wir in Verbindung ein zweites System von <m>4^\rho - 1</m> Grössen <m>e</m>, die den einzelnen Permutationen entsprechen, und einen Faktor <m>r</m>, indem wir setzen
+            <md>
+                <mrow>C_m = r\prod_{\mu}(e_\mu).</mrow>
+            </md>
+            Das Produkt soll erstreckt werden über alle Permutationen <m>\mu</m>, die für <m>\theta_m</m> kritisch sind. Wir haben so ein System von <m>4^\rho</m> Gleichungen; die Faktoren <m>e</m> sind nicht rational durch die <m>C</m> bestimmt. Wenn wir uns aber nicht nur die <m>C</m>, sondern auch die Werthe ihrer Logarithmen gegeben denken, so können wir das Gleichungssystem durch ein lineares zwischen den Logarithmen ersetzen und auf diese Weise die <m>e</m> eindeutig bestimmen.
+        </p>
+        <p>
+            Bilden wir jetzt das Produkt
+            <md>
+                <mrow>\pi_m = \prod_{\kappa}(C_{m\kappa})</mrow>
+            </md>
+            <!-- page 268 (PDF 280) -->
+            erstreckt über die Elemente <m>\kappa</m> einer Gruppe <m>n^{\text{ter}}</m> Ordnung, und denken uns für jedes <m>C_{m\kappa}</m> seinen Ausdruck eingesetzt. <m>\pi_m</m> wird dann zunächst den Faktor <m>r</m> in der <m>2^n</m>ten Potenz enthalten. Wenn ferner <m>\mu</m> eine Permutation ist, die nicht zur ganzen Gruppe syzygetisch ist, so ist <m>\mu</m> genau für die Hälfte der <m>2^n</m> Functionen <m>\theta_{m\kappa}</m> kritisch; infolge dessen wird der Faktor <m>e_\mu</m> <m>2^{n-1}</m> mal in <m>\pi_m</m> vorkommen. Ist endlich <m>\mu</m> syzygetisch für die ganze Gruppe, so ist <m>\mu</m> kritisch für alle Functionen <m>\theta_{m\kappa}</m> oder für keine: im ersten Fall kommt <m>e_\mu</m> vor in der Potenz <m>2^n</m>, im zweiten gar nicht. Das Resultat ist demnach:
+            <md>
+                <mrow>\pi_m = r^{2^n}\left[\Pi(e_\nu)\right]^{2^{n-1}}\left[\Pi(e_\mu)\right]^{2^n},</mrow>
+            </md>
+            wo das eine Produkt sich erstreckt über alle Permutationen <m>\nu</m>, die nicht zur ganzen Gruppe syzygetisch sind, das andre über die Permutationen <m>\mu</m>, die zu allen <m>2^n</m> Functionen <m>\theta_{m\kappa}</m> kritisch sind.
+        </p>
+        <p>
+            Indem wir
+            <md>
+                <mrow>r\sqrt{\Pi(e)} = R</mrow>
+            </md>
+            setzen, können wir das Resultat so darstellen:
+            <md>
+                <mrow>\sqrt[2^n]{\pi_m} = R\,\Pi(e_\mu).</mrow>
+            </md>
+        </p>
+        <p>
+            Der Faktor <m>R</m> hängt zwar ab von der Wahl der Gruppe, aber nicht von dem speciellen Index <m>m</m>; er fällt also fort bei homogenen Relationen zwischen den <m>\pi_m</m>, die zu derselben Gruppe gehört. Das Produkt <m>\Pi(e_\mu)</m> enthält um so weniger Faktoren, je grösser die Ordnung der Gruppe ist.
+        </p>
+        <p>
+            Damit ist zugleich die Auflösung des Gleichungssystems gewonnen. Es sei <m>e_\mu</m> irgend einer der Faktoren <m>e</m>. Wir wählen zunächst zwei Functionen <m>\theta_m , \theta_n</m> in der Weise, dass <m>\mu</m> kritisch ist für <m>\theta_m</m>, nicht kritisch für <m>\theta_n</m>. Dann bilden wir die Produkte:
+            <md>
+                <mrow>\pi_m = \Pi(C_{m\kappa}), \qquad \pi_n = \Pi(C_{n\kappa}),</mrow>
+            </md>
+            erstreckt über die Gruppe derjenigen Permutationen <m>\kappa</m>, die zu <m>\mu</m> syzygetisch sind. Diese Gruppe ist von der Ordnung <m>2\rho - 1</m>. Kritisch für sämmtliche Functionen <m>\theta_{m\kappa}</m> oder sämmtliche <m>\theta_{n\kappa}</m> kann nur eine Permutation sein, die zur ganzen Gruppe syzygetisch ist, also nur <m>\mu</m>; nun ist <m>\mu</m> kritisch für <m>\theta_m</m>, aber nicht für <m>\theta_n</m>; folglich erhalten wir:
+            <!-- The factor on the right is printed \rho in both formulas (R, the factor just defined, seems to be meant); kept as printed. -->
+            <md>
+                <mrow>\sqrt[2^{2\rho-1}]{\pi_m} = \rho e_\mu , \qquad \sqrt[2^{2\rho-1}]{\pi_n} = \rho ,</mrow>
+            </md>
+            <!-- page 269 (PDF 281) -->
+            oder:
+            <!-- The index of the root is faint ("2^{..}-1"); read as 2^{2\rho-1}, as in the display above. -->
+            <md>
+                <mrow>e_\mu = \sqrt[2^{2\rho-1}]{\frac{\pi_m}{\pi_n}} .</mrow>
+            </md>
+        </p>
+    </section>
+
+    <!-- Original: § 6. -->
+    <section xml:id="schottky-1903-section-6">
+        <title/>
+        <p>
+            Wir wollen die elliptischen Functionen nicht übergehen. Unter <m>c_1 , c_2 , c_3</m> verstehen wir wie früher die Anfangswerthe der geraden Theta; der ungeraden Function <m>\theta</m> ordnen wir gleichfalls eine Constante <m>c</m> zu, die willkürlich gewählt sein kann. Die Faktoren <m>e_\alpha</m> definiren wir dann durch die Gleichungen:
+            <md>
+                <mrow>c_1^4 = re_{23} , \qquad c_2^4 = re_{31} , \qquad c_3^4 = re_{12} ,</mrow>
+                <mrow>c^4 = re_{12}e_{13}e_{23} .</mrow>
+            </md>
+            In der letzten Formel kommen drei Faktoren <m>e</m> vor, weil für das ungerade Theta alle drei Permutationen kritisch sind.
+        </p>
+        <p>
+            Die Gleichung <m>c_1^4 \pm c_2^4 \pm c_3^4 = 0</m> geht dadurch über in
+            <md>
+                <mrow>e_{23} \pm e_{31} \pm e_{12} = 0.</mrow>
+            </md>
+            Dies zeigt, dass man für die <m>e_\mu</m> substituiren kann die Differenzen dreier Werthe <m>e_1 , e_2 , e_3</m>:
+            <md>
+                <mrow>e_{12} = \pm(e_1 - e_2), \quad \text{etc.}</mrow>
+            </md>
+            <m>e_1 , e_2 , e_3</m> selbst dürfen als unabhängige Werthe angesehen werden.
+        </p>
+        <p>
+            Sondert man von den Thetafunctionen die Constanten <m>c</m> ab, indem man
+            <md>
+                <mrow>\theta_\alpha = c_\alpha \cdot \sigma_\alpha , \qquad \theta = c \cdot \sigma</mrow>
+            </md>
+            setzt, so nehmen die Relationen zwischen den Quadraten der <m>\sigma</m> die einfache Form an:
+            <md>
+                <mrow>(e_2 - e_3)\sigma_1^2 + (e_3 - e_1)\sigma_2^2 + (e_1 - e_2)\sigma_3^2 = 0,</mrow>
+                <mrow>\sigma_\alpha^2 - \sigma_\beta^2 + (e_\alpha - e_\beta)\sigma^2 = 0.</mrow>
+            </md>
+        </p>
+        <p>
+            Schärfer treten diese Verhältnisse hervor im Falle <m>\rho = 2</m>. Zehn Constanten, die Anfangswerthe der geraden Theta, sind unmittelbar gegeben; den sechs ungeraden Functionen <m>\theta_1 , \theta_2 , \ldots , \theta_6</m> ordnen wir ebenfalls bestimmte Constanten <m>c_1 , c_2 , \ldots , c_6</m> zu, und zwar sollen dies die Werthe der
+            <!-- page 270 (PDF 282) -->
+            linearen Anfangsglieder sein für irgend welche beliebig gewählte constante Werthe <m>u_0 , u'_0</m> der beiden Variabeln <m>u , u'</m>.
+        </p>
+        <p>
+            Wir haben dann ein System von 16 Constanten <m>c</m>; diese sind durch ein System von 20 Gleichungen verbunden, das repräsentirt wird durch die Formel:
+            <md>
+                <mrow>\sum_{\alpha=1}^{3}(\pm c_\alpha c_{\alpha 45}c_{\alpha 46}c_{\alpha 56}) = 0.</mrow>
+            </md>
+            Diesen 16 Constanten <m>c</m> stellen wir 15 Faktoren <m>e_\mu</m> gegenüber, die den 15 Permutationen <m>12 , 13 , \ldots , 56</m> entsprechen, indem wir allgemein setzen:
+            <md>
+                <mrow>c_m^4 = r\,\Pi(e_\mu),</mrow>
+            </md>
+            wobei das Produkt zu erstrecken ist über die für <m>\theta_m</m> kritischen Permutationen. Danach ist z. B.
+            <md>
+                <mrow>c_1^4 \amp = re_{23}e_{24} \ldots e_{56} ,</mrow>
+                <mrow>c_{123}^4 = c_{456}^4 \amp = re_{12}e_{13}e_{23}e_{45}e_{46}e_{56} .</mrow>
+            </md>
+            Dadurch verwandelt sich die Gleichung zwischen den <m>c</m> in die viel einfachere:
+            <md>
+                <mrow>e_{23} \pm e_{31} \pm e_{12} = 0.</mrow>
+            </md>
+            Denn 23 ist offenbar die einzige Permutation, welche für die vier Faktoren des Produkts
+            <md>
+                <mrow>\theta_1\theta_{145}\theta_{146}\theta_{156}</mrow>
+            </md>
+            kritisch ist.
+        </p>
+        <p>
+            Die Bedeutung der Relation zwischen den <m>e_{\alpha\beta}</m> ist ohne weiteres klar: sie sagt aus, dass die <m>e_{\alpha\beta}</m> nichts andres sind als die 15 Differenzen von sechs Grössen <m>e_1 , e_2 , \ldots , e_6</m>:
+            <md>
+                <mrow>e_{\alpha\beta} = \pm(e_\alpha - e_\beta).</mrow>
+            </md>
+        </p>
+        <p>
+            Es ist bekannt dass sich auch hier die Thetarelationen sehr vereinfachen, wenn man von den einzelnen Functionen die entsprechenden Faktoren <m>c</m> absondert. Setzen wir allgemein
+            <md>
+                <mrow>\theta_m = c_m \cdot \sigma_m .</mrow>
+            </md>
+            Die Gleichung zwischen vier ungeraden Theta:
+            <md>
+                <mrow>\sum_{\alpha=1}^{4}(\pm c_{\alpha 56}^2\theta_\alpha^2) = 0</mrow>
+            </md>
+            <!-- page 271 (PDF 283) -->
+            geht über in
+            <md>
+                <mrow>\sum_{\alpha=1}^{4}(\pm c_{\alpha 56}^2 c_\alpha^2\sigma_\alpha^2) = 0</mrow>
+            </md>
+            oder:
+            <md>
+                <mrow>e_{23}e_{24}e_{34}\sigma_1^2 \pm \ldots \pm e_{12}e_{13}e_{23}\sigma_4^2 = 0,</mrow>
+            </md>
+            da <m>23 , 24 , 34</m> und 56 die einzigen Permutationen sind, die gleichzeitig für <m>\theta_{156}</m> und <m>\theta_1</m> kritisch sind.
+        </p>
+        <p>
+            In ähnlicher Weise geht die Gleichung:
+            <md>
+                <mrow>\sum_{\alpha=1}^{3}(\pm c_{\alpha 45}c_{\alpha 46}\theta_{\alpha 56}\theta_\alpha) = 0</mrow>
+            </md>
+            über in:
+            <md>
+                <mrow>e_{23}\sigma_1\sigma_{156} \pm e_{31}\sigma_2\sigma_{256} \pm e_{12}\sigma_3\sigma_{356} = 0;</mrow>
+            </md>
+            denn kritisch für die vier Functionen
+            <md>
+                <mrow>\theta_{145} , \theta_{146} , \theta_{156} , \theta_1</mrow>
+            </md>
+            ist nur die Permutation 23.
+        </p>
+        <p>
+            Endlich geht die Gleichung zwischen vier geraden und zwei ungeraden Functionen:
+            <md>
+                <mrow>c_{145}c_{146}\theta_{245}\theta_{246} - c_{245}c_{246}\theta_{145}\theta_{146} = \pm c_{345}c_{346}\theta_5\theta_6</mrow>
+            </md>
+            über in:
+            <md>
+                <mrow>\sigma_{245}\sigma_{246} - \sigma_{145}\sigma_{146} = \pm e_{12}e_{34}\sigma_5\sigma_6 ,</mrow>
+            </md>
+            wie ebenfalls ohne jede Rechnung zu erkennen ist.
+        </p>
+        <p>
+            Für <m>\rho = 3</m> tritt die Schwierigkeit ein, dass man zunächst im Zweifel ist, welches System von Constanten man den ungeraden Theta zuordnen soll. Wir beschränken uns zunächst auf die Relationen zwischen den Anfangswerthen der geraden Theta.
+        </p>
+        <p>
+            Legen wir eine Hauptreihe
+            <md>
+                <mrow>\theta_1 , \theta_2 , \ldots , \theta_7</mrow>
+            </md>
+            der Bezeichnung zu Grunde. Wir müssen dann eigentlich die übrigen Theta bezeichnen durch die Combinationen dritter, fünfter und siebenter Ordnung der Zahlen <m>1 , 2 , \ldots , 7</m>. Statt dessen lassen wir die Thetafunction, die eigentlich der Combination aller sieben Zahlen entspricht, ohne
+            <!-- page 272 (PDF 284) -->
+            Index und ersetzen jede Combination von höherer als der dritten Ordnung durch die complementäre. Es sind dann <m>\theta_1 , \theta_2 , \ldots , \theta_7 , \theta_{12} \ldots \theta_{67}</m> die 28 ungeraden Functionen; die übrigen: <m>\theta_{123} \ldots \theta_{567}</m> und <m>\theta</m> sind gerade. Die Indices der Theta können wir auch zur Bezeichnung der Permutationen verwenden; die Permutation <m>m</m> ist diejenige, welche <m>\theta</m> in <m>\theta_m</m> überführt.
+        </p>
+        <p>
+            Die Relationen zwischen den 36 Grössen <m>c</m> sind gegeben durch den Satz: Zu jeder Göpel'schen Gruppe <m>(0 , \kappa , \lambda , \kappa\lambda)</m> gehören drei Produkte
+            <md>
+                <mrow>\theta_\alpha\theta_{\alpha\kappa}\theta_{\alpha\lambda}\theta_{\alpha\kappa\lambda} ,</mrow>
+            </md>
+            die aus lauter geraden Faktoren bestehen; die Werthe dieser Produkte für <m>u = 0</m> genügen der Gleichung:
+            <md>
+                <mrow>\sum(\pm q_\alpha) = 0.</mrow>
+            </md>
+        </p>
+        <p>
+            Nehmen wir speciell die Gruppe <m>(0 , 56 , 7 , 567)</m>. Die drei Constanten <m>q</m> sind hier:
+            <md>
+                <mrow>c_{145}c_{146}c_{235}c_{236} ,</mrow>
+                <mrow>c_{245}c_{246}c_{315}c_{316} ,</mrow>
+                <mrow>c_{345}c_{346}c_{125}c_{126} .</mrow>
+            </md>
+            Die Summe dieser Produkte ist also gleich <m>0</m>. Wir können der Gleichung eine einfachere Form geben, nämlich:
+            <md>
+                <mrow>D_{237}D_{147} \pm D_{317}D_{247} \pm D_{127}D_{347} = 0,</mrow>
+            </md>
+            wenn wir die Bezeichnung:
+            <md>
+                <mrow>C_{\alpha\beta\gamma}C_{\alpha\beta\delta}C_{\alpha\gamma\delta}C_{\beta\gamma\delta} = D_{\kappa\lambda\mu}</mrow>
+            </md>
+            einführen; <m>\alpha , \beta , \gamma , \delta</m> sollen hierbei irgend vier der Zahlen <m>1 , 2 , \ldots , 7</m> bedeuten, <m>\kappa , \lambda , \mu</m> die drei übrigen.
+        </p>
+        <p>
+            Die Gleichung zwischen den Grössen <m>D</m> sagt offenbar aus, dass sie sich als Determinanten darstellen lassen müssen. Wir können sieben Werthsysteme <m>(A_\alpha , B_\alpha , C_\alpha)</m> aufstellen, sodass allgemein:
+            <!-- The vertical bars of the determinant are faint. -->
+            <md>
+                <mrow>D_{\kappa\lambda\mu} = \begin{vmatrix} A_\kappa \amp B_\kappa \amp C_\kappa \\ A_\lambda \amp B_\lambda \amp C_\lambda \\ A_\mu \amp B_\mu \amp C_\mu \end{vmatrix} .</mrow>
+            </md>
+            <!-- page 273 (PDF 285) -->
+            ist. Damit wir es nur mit unabhängigen Grössen zu thun haben, sondern wir von jedem Werthsystem <m>(A_\alpha , B_\alpha , C_\alpha)</m> einen Faktor <m>l_\alpha</m> ab und schreiben demnach:
+            <!-- The factor l_\lambda is printed twice (l_\kappa l_\lambda l_\lambda; l_\mu seems to be meant), and the last entry is printed with a subscript that looks like \alpha (c_\mu seems to be meant); both kept as printed.  The first row is faint. -->
+            <md>
+                <mrow>D_{\kappa\lambda\mu} = \pm l_\kappa l_\lambda l_\lambda \begin{vmatrix} a_\kappa \amp b_\kappa \amp c_\kappa \\ a_\lambda \amp b_\lambda \amp c_\lambda \\ a_\mu \amp b_\mu \amp c_\alpha \end{vmatrix} .</mrow>
+            </md>
+            Wir stellen uns die Aufgabe, sämmtliche Grössen <m>c</m> auszudrücken als Functionen der Werthsysteme <m>(a , b , c)</m>, die wir als homogene Coordinaten von sieben Punkten der Ebene auffassen können.
+        </p>
+        <p>
+            Die Determinante
+            <!-- The subscripts and the vertical bars of this determinant are barely printed; supplied after the determinant above. -->
+            <md>
+                <mrow>\pm\begin{vmatrix} a_\kappa \amp b_\kappa \amp c_\kappa \\ a_\lambda \amp b_\lambda \amp c_\lambda \\ a_\mu \amp b_\mu \amp c_\mu \end{vmatrix}</mrow>
+            </md>
+            bezeichnen wir mit <m>f_{\kappa\lambda\mu}</m>, sodass
+            <md>
+                <mrow>c_{\alpha\beta\gamma}c_{\alpha\beta\delta}c_{\alpha\gamma\delta}c_{\beta\gamma\delta} = l_\kappa l_\lambda l_\mu f_{\kappa\lambda\mu}</mrow>
+            </md>
+            ist. Wir stellen zunächst eine Gleichung auf, bei der die Faktoren <m>l</m> eliminirt sind:
+            <md>
+                <mrow>\frac{c_{145}c_{146}c_{235}c_{236}}{c_{245}c_{246}c_{135}c_{136}} = \frac{f_{147}f_{237}}{f_{247}f_{137}} .</mrow>
+            </md>
+            Berücksichtigt man, dass die Zahlen <m>1 , 2 , \ldots , 7</m> beliebig unter einander vertauscht werden können, so ist damit ein Gleichungssystem gegeben zur Bestimmung der Grössen <m>c</m>. Allerdings sind die <m>c</m> dadurch allein noch nicht völlig bestimmt. Wenn wir allgemein
+            <md>
+                <mrow>c_{\alpha\beta\gamma} \quad \text{durch} \quad r_\alpha r_\beta r_\gamma c_{\alpha\beta\gamma}</mrow>
+            </md>
+            ersetzen, wo <m>r_1 , r_2 , \ldots , r_7</m> beliebig gewählte Faktoren bedeuten, so bleiben die Gleichungen bestehn. Dies ist aber die einzige Unbestimmtheit, welche übrig bleibt.
+        </p>
+        <p>
+            Die Lösung des Gleichungssystems liegt nahe, wenn man die Indices der Grössen <m>C</m> und <m>f</m> berücksichtigt, die auf beiden Seiten vorkommen. 147 und 237 sind Permutationen, welche kritisch sind für die Faktoren des Produkts
+            <md>
+                <mrow>\theta_{145}\theta_{146}\theta_{235}\theta_{236} .</mrow>
+            </md>
+            <!-- page 274 (PDF 286) -->
+            Dasselbe kann man sagen von den Permutationen 14 und 23, aber von keiner andern. Daraus allein folgt, dass die Gleichungen erfüllt werden, wenn man setzt:
+            <md>
+                <mrow>C_m^4 = r\,\Pi(e_\mu),</mrow>
+            </md>
+            das Produkt erstreckt über die für <m>\theta_m</m> kritischen Permutationen <m>\mu</m>, und dabei unter <m>e_\mu</m> den Ausdruck <m>f_{\alpha\beta\gamma}</m> versteht wenn <m>\mu</m> eine dreigliedrige Combination <m>\alpha\beta\gamma</m> ist, dagegen den Werth 1, wenn <m>\mu</m> ein zweigliedriger Index <m>\alpha\beta</m> ist. Die Werthe der <m>e</m> mit eingliedrigem Index: <m>e_1 , e_2 , \ldots , e_7</m>, sind vorläufig willkürlich. Darin ist die allgemeine Lösung des Gleichungssystem enthalten, und es bleiben nur <m>e_1 , e_2 , \ldots , e_7</m><!-- The last term looks like c_7 (the bar of the e is not visible). --> als Functionen der Werthsysteme <m>a , b , c</m> zu bestimmen.
+        </p>
+        <p>
+            Wir können die Gleichung
+            <md>
+                <mrow>c_m^4 = r\,\Pi(e_\mu)</mrow>
+            </md>
+            auch gelten lassen für den Anfangswerth <m>c</m> der Function ohne Index, da wir die Grössen <m>e_1 , e_2 , \ldots , e_7</m> noch mit einem Faktor multipliciren können. Sie lautet für diesen Fall offenbar:
+            <md>
+                <mrow>c^4 = r \cdot e_1 e_2 \ldots e_7 .</mrow>
+            </md>
+        </p>
+        <p>
+            Fassen wir jetzt allgemein die Gleichung
+            <!-- The index of summation, the subscript of q and the sign = are faint. -->
+            <md>
+                <mrow>\sum_{\alpha=1}^{3}(\pm q_\alpha) = 0</mrow>
+            </md>
+            ins Auge, die zu einer beliebigen Göpel'schen Gruppe <m>(0 , \kappa , \lambda , \kappa\lambda)</m> gehört. Die drei Grössen <m>q_1 , q_2 , q_3</m> entsprechen drei Produkten gerader Theta: <m>Q_1 , Q_2 , Q_3</m>. Zu derselben Gruppe gehört noch ein Produkt ungerader Theta: dieses ist <m>Q_{123}</m>. Kritisch für die Faktoren von <m>Q_1</m> sind nur diejenigen Permutationen, die <m>Q_1</m> in <m>Q_{123}</m>, oder, was dasselbe ist, die <m>Q_2</m> in <m>Q_3</m> überführen. Die Gleichung erhält demnach durch Einführung der Faktoren <m>e</m> die Gestalt:
+            <!-- The sign = is faint. -->
+            <md>
+                <mrow>A + B + C = 0,</mrow>
+            </md>
+            wo <m>A , B , C</m> Produkte von je vier Grössen <m>e</m> sind. Eine Vereinfachung tritt insofern ein, als ein Theil der Faktoren <m>e</m> den Werth 1 hat.
+        </p>
+        <p>
+            Nehmen wir jetzt die specielle Gruppe:
+            <md>
+                <mrow>(0 , 45 , 67 , 123).</mrow>
+            </md>
+            <!-- page 275 (PDF 287) -->
+            Die zugehörigen Produkte gerader Theta sind:
+            <md>
+                <mrow>\theta_{\alpha 46}\theta_{\alpha 56}\theta_{\alpha 47}\theta_{\alpha 57} . \amp\amp (\alpha = 1, 2, 3)</mrow>
+            </md>
+            Die Permutationen die das zweite Produkt in das dritte überfahren sind:
+            <md>
+                <mrow>23 , \ 2345 = 167 , \ 2367 = 145 , \ 1.</mrow>
+            </md>
+            Da <m>e_{23} = 1</m> ist, so erhalten wir:
+            <!-- No upper limit of the sum is visible in the print. -->
+            <md>
+                <mrow>\sum_{\alpha=1}(\pm e_\alpha f_{\alpha 45}f_{\alpha 67}) = 0.</mrow>
+            </md>
+        </p>
+        <p>
+            Nehmen wir ferner die Gruppe:
+            <md>
+                <mrow>(0 , 127 , 347 , 567),</mrow>
+            </md>
+            oder:
+            <md>
+                <mrow>(0 , 3456 , 1256 , 1234).</mrow>
+            </md>
+            Die drei Functionen <m>Q</m> sind:
+            <md>
+                <mrow>\theta_{135}\theta_{146}\theta_{236}\theta_{245} ,</mrow>
+                <mrow>\theta_{235}\theta_{246}\theta_{136}\theta_{145} ,</mrow>
+                <mrow>\theta \quad \theta_{127}\theta_{347}\theta_{567} .</mrow>
+            </md>
+            Damit sind auch ohne weiteres die Permutationen gegeben, welche die drei Produkte in einander überführen. Wenn wir berücksichtigen, dass <m>e_{12} , e_{34}</m> und <m>e_{56}</m> gleich 1 sind, so können wir die Formel hinschreiben:
+            <md>
+                <mrow>\pm f_{135}f_{146}f_{236}f_{245} \pm f_{235}f_{246}f_{136}f_{145} = e_7 ,</mrow>
+            </md>
+            oder:
+            <md>
+                <mrow>e_7 = \pm\begin{vmatrix} f_{135}f_{146} \amp f_{136}f_{145} \\ f_{235}f_{246} \amp f_{236}f_{245} \end{vmatrix} .</mrow>
+            </md>
+            Diese Gleichung definirt die Faktoren <m>e_1 , e_2 , \ldots , e_7</m> als Functionen der Werthsysteme <m>(a , b , c)</m>; offenbar ist <m>e_\alpha</m> diejenige quadratische Determinante, welche verschwindet, wenn die sechs von <m>(\alpha)</m> verschiedenen Punkte auf einem Kegelschnitt liegen.
+        </p>
+        <p>
+            Damit sind jetzt die Grössen <m>c</m> und <m>c_{\alpha\beta\gamma}</m> dargestellt als Functionen unabhängiger Parameter. Abgesehen vom Faktor <m>r</m>, sind die vierten Potenzen der <m>c</m> ganze homogene Functionen der sieben Werthsysteme <m>a_\alpha , b_\alpha , c_\alpha</m>.
+        </p>
+        <!-- page 276 (PDF 288) -->
+        <p>
+            Ordnen wir jetzt auch jeder ungeraden Function <m>\theta_m</m> eine Constante <m>c_m</m> zu, indem wir die Formel
+            <md>
+                <mrow>c_m^4 = r\,\Pi(e_\mu)</mrow>
+            </md>
+            auch für diesen Fall gelten lassen. Wenn wir an Stelle der Theta wieder <m>\sigma</m>-Functionen einführen, indem wir setzen
+            <md>
+                <mrow>\theta_m = c_m\sigma_m ,</mrow>
+            </md>
+            so treten in den <m>\sigma</m>-Relationen nur die Faktoren <m>f_{\alpha\beta\gamma}</m> und <m>e_\alpha</m> als Coefficienten auf. Wir wollen uns aber darauf beschränken, die Relationen zwischen den Anfangsgliedern der ungeraden Sigma, und die zwischen den Wurzelfunctionen aufzustellen.
+        </p>
+        <p>
+            Zwischen den Anfangsgliedern von vier ungeraden Theta hatten wir die Gleichung aufgestellt:
+            <md>
+                <mrow>\sum_{\alpha=1}^{4}(\pm c_{\alpha 56}c_{\alpha 57}c_{\alpha 67}u_\alpha) = 0.</mrow>
+            </md>
+            Voraussetzung war dabei, dass <m>\theta_1 , \theta_2 , \theta_3 , \theta_4</m> eine azygetische Reihe bilden, und dass <m>\theta_5 , \theta_6 , \theta_7</m> diese Reihe ergänzen. Wir setzen
+            <md>
+                <mrow>u_\alpha = c_\alpha \cdot v_\alpha ,</mrow>
+            </md>
+            sodass jetzt <m>v_\alpha</m> das Anfangsglied einer Sigmafunction ist. Um die entsprechende Gleichung zwischen <m>v_1 , v_2 , v_3 , v_4</m> in ihrer reducirten Form darzustellen, handelt es sich nur darum, die kritischen Permutationen der Produkte
+            <md>
+                <mrow>\theta_1\theta_{156}\theta_{157}\theta_{167} , \quad \text{etc.}</mrow>
+            </md>
+            festzustellen. Kritisch für das hingeschriebne Produkt sind nur diese:
+            <md>
+                <mrow>1 , \ 23 , \ 24 , \ 34 , \ 234 \quad \text{und} \quad 567.</mrow>
+            </md>
+            Da wir den Faktor <m>e_{567}</m> fortlassen können, so erhalten wir als Coefficienten von <m>v_1</m>:
+            <md>
+                <mrow>e_1 e_{23}e_{24}e_{34}e_{234} .</mrow>
+            </md>
+            Entsprechende Werthe haben die Coefficienten von <m>v_2 , v_3 , v_4</m>. Es bleibt nur noch die Bedeutung der einzelnen Indices festzustellen.
+        </p>
+        <p>
+            <m>23 , 24</m> und 34 sind die Permutationen die die drei Functionen <m>\theta_2 , \theta_3 , \theta_4</m> in einander überführen. 1 und 234 sind diejenigen, welche <m>\theta_1</m> in
+            <!-- page 277 (PDF 289) -->
+            <m>\theta</m> und in <m>\theta_{567}</m> überführen. In welcher Beziehung stehen <m>\theta</m> und <m>\theta_{567}</m> zu der Reihe <m>\theta_1 , \theta_2 , \theta_3 , \theta_4</m>? Es sind dies die einzigen geraden Functionen, die der Reihe hinzugefügt werden können, ohne dass sie ihren azygetischen Charakter verliert, und sie ergänzen die Reihe zu einer geschlossenen. Demnach können wir sagen:
+        </p>
+        <p>
+            Um die Relation zwischen den Anfangsgliedern von vier ungeraden Sigmafunctionen: <m>\sigma_\alpha , \sigma_\beta , \sigma_\gamma , \sigma_\delta</m>, die eine azygetische Reihe bilden, aufzustellen, ergänze man diese Reihe zu einer geschlossenen durch Hinzufügung zweier geraden Functionen <m>\sigma_\kappa , \sigma_\lambda</m>. Die gesuchte Relation lautet alsdann:
+            <md>
+                <mrow>e_{\beta\gamma}e_{\beta\delta}e_{\gamma\delta}e_{\alpha\kappa}e_{\alpha\lambda}v_\alpha \pm \ldots \pm e_{\alpha\beta}e_{\alpha\gamma}e_{\beta\gamma}e_{\delta\kappa}e_{\delta\lambda}v_\delta = 0.</mrow>
+            </md>
+            Es ist bei dieser Formel durchaus nicht nöthig, dass die vier Functionen der Hauptreihe angehören. Wenn dies aber der Fall ist, so vereinfacht sie sich bedeutend. Die Faktoren <m>e_{\alpha\beta} , e_{\alpha\gamma} , \ldots , e_{\gamma\delta}</m> erhalten den Werth 1. Ferner sind <m>\theta</m> und <m>\theta_{\alpha\beta\gamma\delta}</m> die beiden Functionen <m>\theta_\kappa</m> und <m>\theta_\lambda</m>. Wir erhalten daher in diesem Falle:
+            <md>
+                <mrow>e_\alpha f_{\beta\gamma\delta}v_\alpha \pm \ldots \pm e_\delta f_{\alpha\beta\gamma}v_\delta = 0.</mrow>
+            </md>
+            Diese Gleichung sagt folgendes aus:
+        </p>
+        <p>
+            Durch eine lineare Transformation der Variabeln <m>u , u' , u''</m> kann man bewirken, dass
+            <md>
+                <mrow>e_\alpha v_\alpha = a_\alpha u + b_\alpha u' + c_\alpha u'' \amp\amp (\alpha = 1, 2, \ldots , 7)</mrow>
+            </md>
+            wird.
+        </p>
+        <p>
+            Nehmen wir statt <m>\theta_1 , \theta_2 , \theta_3 , \theta_4</m> die folgende Reihe
+            <md>
+                <mrow>\theta_1 , \theta_2 , \theta_3 \quad \text{und} \quad \theta_{45} .</mrow>
+            </md>
+            In diesem Falle sind <m>\theta_{456}</m> und <m>\theta_{457}</m> die beiden geraden Functionen, durch welche die Reihe ergänzt werden kann. Demnach ergiebt sich:
+            <md>
+                <mrow>e_6 e_7 v_{45} = \pm f_{236}f_{237}f_{245}f_{345}v_1 \pm \ldots \pm f_{126}f_{127}f_{145}f_{245}v_3 .</mrow>
+            </md>
+        </p>
+        <p>
+            Aus diesen Formeln geht die Richtigkeit unsrer früheren Behauptung deutlich hervor, dass die azygetischen Relationen zwischen den 28 Anfangsgliedern ausreichen, um alle durch drei unter ihnen auszudrücken.
+        </p>
+        <p>
+            Viel einfacher gestalten sich die Relationen zwischen den Wurzelfunctionen. Wir hatten diese zunächst so dargestellt: Zu jedem <m>\kappa</m> gehören
+            <!-- page 278 (PDF 290) -->
+            sechs Wurzelfunctionen <m>\sqrt{w_\alpha} = \sqrt{u_\alpha u_{\alpha\kappa}}</m>; je drei unter ihnen sind durch eine Gleichung:
+            <md>
+                <mrow>A_\alpha\sqrt{w_\alpha} + A_\beta\sqrt{w_\beta} + A_\gamma\sqrt{w_\gamma} = 0</mrow>
+            </md>
+            verbunden, und die Coefficienten haben die Werthe:
+            <md>
+                <mrow>A_\alpha = \pm\sqrt{p_{\alpha\lambda\mu}p_{\alpha\lambda\nu}p_{\alpha\mu\nu}} , \quad \text{etc.},</mrow>
+            </md>
+            wenn <m>\lambda , \mu , \nu</m> die Indices der drei übrigen Wurzelfunctionen sind.
+        </p>
+        <p>
+            Ersetzt man <m>u_\alpha</m> durch <m>c_\alpha v_\alpha</m>, so tritt zu <m>A_\alpha</m> noch der Faktor <m>\sqrt{p_\alpha} = \sqrt{c_\alpha c_{\alpha\kappa}}</m> hinzu. Die Gleichung nimmt dann die Form an:
+            <!-- The bars of the first two radicals are printed short; each root covers the whole product, as the third one does. -->
+            <md>
+                <mrow>\sqrt{r_\alpha v_\alpha v_{\alpha\kappa}} \pm \sqrt{r_\beta v_\beta v_{\beta\kappa}} \pm \sqrt{r_\gamma v_\gamma v_{\gamma\kappa}} = 0,</mrow>
+            </md>
+            wo die <m>r</m> Produkte bedeuten aus je 8 Grössen <m>c</m>, gehörig zu der Gruppe mit der Basis <m>(\kappa , \lambda\mu , \lambda\nu)</m>.
+        </p>
+        <p>
+            Jetzt ist es leicht, die Coefficienten durch die Grössen <m>e</m> auszudrücken. Kritisch für die Faktoren von <m>r_\alpha</m> sind nur die Permutationen, die <m>\theta_\beta\theta_{\beta\kappa}</m> in <m>\theta_\gamma\theta_{\gamma\kappa}</m> überführen, also <m>\beta\gamma</m> und <m>\beta\gamma\kappa</m>. Daher ergiebt sich:
+            <md>
+                <mrow>e_{\beta\gamma}e_{\beta\gamma\kappa}\sqrt{v_\alpha v_{\alpha\kappa}} \pm \ldots \pm e_{\alpha\beta}e_{\alpha\beta\kappa}\sqrt{v_\gamma v_{\gamma\kappa}} = 0.</mrow>
+            </md>
+        </p>
+        <p>
+            Speciell werden diese Relationen zum Theil äusserst einfach. Nehmen wir z. B. die drei Wurzelfunctionen
+            <!-- The bars of the radicals are printed short or not at all here and in the next displays; each root covers the product of two v. -->
+            <md>
+                <mrow>\sqrt{v_{14}v_{23}} , \ \sqrt{v_{24}v_{31}} , \ \sqrt{v_{34}v_{12}} ,</mrow>
+            </md>
+            die zu <m>\kappa = 1234</m> gehören. Hier sind alle Coefficienten gleich <m>\pm 1</m>. Denn es geht z. B. die zweite in die dritte über durch die Permutationen 23 und 14; es ist aber <m>e_{23} = e_{14} = 1</m>.
+        </p>
+        <p>
+            Ähnlich sind in der Gleichung zwischen
+            <md>
+                <mrow>\sqrt{v_1 v_{23}} , \ \sqrt{v_2 v_{31}} , \ \sqrt{v_3 v_{12}}</mrow>
+            </md>
+            die Coefficienten einfach: <m>e_1 , e_2</m> und <m>e_3</m>. Denn die zweite geht in die dritte über durch die Permutation 1 und 23.
+        </p>
+        <p>
+            Zwischen
+            <!-- UNREADABLE: PDF page 290, the subscripts of this display are barely printed; supplied from the equation that follows. -->
+            <md>
+                <mrow>\sqrt{v_1 v_{17}} , \ \sqrt{v_2 v_{27}} , \ \sqrt{v_3 v_{37}}</mrow>
+            </md>
+            besteht die Gleichung:
+            <md>
+                <mrow>f_{237}\sqrt{v_1 v_{17}} \pm f_{317}\sqrt{v_2 v_{27}} \pm f_{127}\sqrt{v_3 v_{37}} = 0.</mrow>
+            </md>
+            <!-- page 279 (PDF 291) -->
+            Endlich: zwischen den Wurzelgrössen, die <m>\kappa = 1234</m> gehören:
+            <md>
+                <mrow>\sqrt{v_{13}v_{24}} , \ \sqrt{v_{23}v_{14}} , \ \sqrt{v_5 v_{67}}</mrow>
+            </md>
+            können wir die Relation aufstellen:
+            <md>
+                <mrow>\pm f_{235}f_{145}\sqrt{v_{13}v_{24}} \pm f_{135}f_{245}\sqrt{v_{23}v_{14}} = \sqrt{v_5 v_{67}} .</mrow>
+            </md>
+            Denn die zweite geht in die dritte über durch die Permutationen 235 und 145, die erste aber in die zweite durch die Permutationen 12 und 34; es sind aber <m>e_{12}</m> und <m>e_{34}</m> gleich 1.
+        </p>
+        <p>
+            An die beiden letzten Formeln knüpft sich die Bemerkung, dass man die Grössen <m>\sqrt{u_\alpha}</m> oder <m>\sqrt{v_\alpha}</m> selbst in ähnlicher Weise darstellen kann, wie die Constanten <m>c_\alpha</m>. Indem man
+            <!-- In the last line the bar of the radical covers \pi only, as printed. -->
+            <md>
+                <mrow>v_1 v_2 \ldots v_7 \amp = \pi ,</mrow>
+                <mrow>\sqrt{v_\alpha v_\beta v_{\alpha\beta}} \amp = F_{\alpha\beta} ,</mrow>
+                <mrow>\sqrt{\frac{\pi v_{\alpha\beta}}{v_\alpha v_\beta}} \amp = G_{\alpha\beta} ,</mrow>
+                <mrow>\sqrt{\pi}\,v_\alpha \amp = H_\alpha</mrow>
+            </md>
+            setzt, kann man die erste Gleichung so schreiben:
+            <md>
+                <mrow>f_{237}F_{17} \pm f_{317}F_{27} \pm f_{127}F_{37} = 0,</mrow>
+            </md>
+            die zweite aber in die beiden Formen setzen:
+            <md>
+                <mrow>G_{67} \amp = \pm\begin{vmatrix} F_{13}F_{24} \amp F_{23}F_{14} \\ f_{135}f_{245} \amp f_{235}f_{145} \end{vmatrix} ,</mrow>
+                <mrow>H_5 F_{67} \amp = \pm\begin{vmatrix} G_{13}G_{24} \amp G_{23}G_{14} \\ f_{135}f_{245} \amp f_{235}f_{145} \end{vmatrix} .</mrow>
+            </md>
+        </p>
+        <p>
+            Die erste Gleichung zeigt, dass man:
+            <!-- The subscripts of the last row are faint. -->
+            <md>
+                <mrow>F_{\alpha\beta} = \pm\begin{vmatrix} x \amp y \amp z \\ a_\alpha \amp b_\alpha \amp c_\alpha \\ a_\beta \amp b_\beta \amp c_\beta \end{vmatrix}</mrow>
+            </md>
+            <!-- page 280 (PDF 292) -->
+            setzen kann, wonach <m>F_{\alpha\beta}</m> ausgedrückt ist als lineare Function von drei Grössen <m>x , y , z</m>. <m>F_{\alpha\beta} = 0</m> ist die Bedingung, dass der Punkt <m>x , y , z</m> auf der Geraden liegt, die durch <m>(\alpha)</m> und <m>(\beta)</m> hindurchgeht.
+        </p>
+        <p>
+            Die zweite sagt aus, dass <m>G_{\alpha\beta}</m> diejenige quadratische Function von <m>x , y , z</m> ist, welche in allen sieben Punkten ausser <m>(\alpha)</m> und <m>(\beta)</m> verschwindet. Die dritte endlich definirt <m>H_\alpha</m> als kubische Function, die in allen sieben Punkten verschwindet, und zwar im Punkte <m>(\alpha)</m> von der zweiten Ordnung.
+        </p>
+        <p>
+            <m>x , y , z</m> sind selbst durch eine Gleichung sechsten Grades <m>L = 0</m> verbunden. Diese kann man in sehr vielen Formen darstellen, z. B.:
+            <md>
+                <mrow>F_{\alpha\beta}F_{\gamma\delta}G_{\alpha\gamma}G_{\beta\delta} - F_{\alpha\gamma}F_{\beta\delta}G_{\alpha\beta}G_{\gamma\delta} = 0.</mrow>
+            </md>
+            Dies ergiebt sich unmittelbar, wenn man berücksichtigt, dass
+            <md>
+                <mrow>\frac{F_{\alpha\beta}}{G_{\alpha\beta}} = \frac{v_\alpha v_\beta}{\sqrt{\pi}}</mrow>
+            </md>
+            ist. Es ist leicht zu sehen, dass diese verschiedenen Gleichungen auf die eine geometrische Bedingung hinaus kommen: Die Curve <m>L = 0</m> ist der geometrische Ort der Doppelpunkte aller Curven dritten Grades, die durch sieben feste Punkte hindurchgehn und einen Doppelpunkt besitzen.
+        </p>
+        <p>
+            Für <m>\rho = 4</m> sind analoge Resultate noch nicht bekannt, ausser in dem speciellen Falle, wo eins der <m>c</m> gleich <m>0</m> ist.
+        </p>
+    </section>
+
+    <!-- Original: § 7. -->
+    <section xml:id="schottky-1903-section-7">
+        <title/>
+        <p>
+            Wir versuchen jetzt auch bei den Abel'schen Functionen von vier Variabeln die 136 Constanten <m>c</m> in Beziehung zu setzen mit einem Punktsystem der Geometrie. Den allgemeinen Fall, wo 10 unabhängige Parameter vorhanden sind, müssen wir allerdings beiseite lassen; es handelt sich nur um den Riemann'schen Specialfall, der durch die Gleichung
+            <md>
+                <mrow>\sqrt{r_1} \pm \sqrt{r_2} \pm \sqrt{r_3} = 0</mrow>
+            </md>
+            charakterisirt ist. Wir gehen aber nicht von diesem Gleichungssystem aus, sondern von dem, das am Schluss von <xref ref="schottky-1903-section-4" text="custom">§ 4</xref> aufgestellt war:
+            <!-- The signs and the indices of the roots are faint. -->
+            <md>
+                <mrow>\sqrt[4]{s_1} \pm \sqrt[4]{s_2} \pm \sqrt[4]{s_3} = 0.</mrow>
+            </md>
+        </p>
+        <!-- page 281 (PDF 293) -->
+        <p>
+            Zu jeder Göpel'schen Gruppe zweiter Ordnung gehörten 20 solche Gleichungen. Wenn man zunächst die Reihe der Functionen <m>Q</m> aufstellt:
+            <md>
+                <mrow>Q_1 , Q_2 , \ldots , Q_6 ,</mrow>
+            </md>
+            die Produkte ungerader Theta sind, so sind
+            <md>
+                <mrow>Q_{123} = Q_{456} , \qquad Q_{124} = Q_{356} , \quad \text{etc.}</mrow>
+            </md>
+            die 10 Produkte gerader Theta, die zu der gegebenen Gruppe gehören. Jeder der 256 Functionen <m>\theta</m> entspricht eine bestimmte Constante <m>c</m>, jeder Function <m>Q</m> somit ein constanter Werth <m>q</m>, und die 20 Gleichungen, welche zwischen den 16 Constanten
+            <md>
+                <mrow>q_1 , q_2 , \ldots , q_6 , q_{123} \quad \text{etc.}</mrow>
+            </md>
+            bestehen, können durch die eine Formel
+            <md>
+                <mrow>\sum_{\alpha=1}^{3}\left(\pm\sqrt[4]{q_\alpha q_{\alpha 45}q_{\alpha 46}q_{\alpha 56}}\right) = 0</mrow>
+            </md>
+            repräsentirt werden.
+        </p>
+        <p>
+            Da hier jedem Theta eine bestimmte Constante zugeordnet ist, so können wir nach der Methode von <xref ref="schottky-1903-section-5" text="custom">§ 5</xref> verfahren. Den vierten Potenzen der <m>c_m</m> <mdash/> als den Grössen <m>C_m</m> <mdash/> stellen wir ein System von Faktoren <m>e_\mu</m> gegenüber, die den Permutationen entsprechen und die mit den <m>c</m> verbunden sind durch die Gleichungen
+            <md>
+                <mrow>c_m^4 = r\,\Pi(e_\mu),</mrow>
+            </md>
+            wo sich das Produkt erstreckt über alle für <m>\theta_m</m> kritischen Permutationen <m>\mu</m>.
+        </p>
+        <p>
+            Alsdann geht unsre Gleichung über in:
+            <md>
+                <mrow>E_1 \pm E_2 \pm E_3 = 0,</mrow>
+            </md>
+            wo <m>E_\alpha</m> wiederum ein Produkt <m>\Pi(e_\mu)</m> bedeutet, aber nur erstreckt über diejenigen Permutationen <m>\mu</m>, die für sämmtliche 16 Faktoren des Ausdrucks
+            <md>
+                <mrow>Q_\alpha Q_{\alpha 45}Q_{\alpha 46}Q_{\alpha 56}</mrow>
+            </md>
+            kritisch sind. Eine solche Permutation muss <m>Q_\alpha</m> in ein Produkt gerader Theta, <m>Q_{\alpha 45} , Q_{\alpha 46}</m> und <m>Q_{\alpha 56}</m> in Produkte ungerader Theta überführen. Die einzigen Permutationen, welche diese Eigenschaft haben, sind <m>\beta\gamma</m> und die
+            <!-- page 282 (PDF 294) -->
+            welche aus <m>\beta\gamma</m> entstehen durch Hinzufügung eines Elements der gegebenen Göpel'schen Gruppe. Das Resultat ist demnach
+            <md>
+                <mrow>\pi_{\beta\gamma} \pm \pi_{\gamma\alpha} \pm \pi_{\alpha\beta} = 0,</mrow>
+            </md>
+            wo
+            <!-- The subscript of the first \pi is barely printed; supplied as \mu, from e_{\mu\kappa}. -->
+            <md>
+                <mrow>\pi_\mu = \prod_{\kappa}(e_{\mu\kappa})</mrow>
+            </md>
+            ist, das Produkt erstreckt über die vier Elemente der gegebenen Gruppe.
+        </p>
+        <p>
+            Nachdem soweit die Untersuchung allgemein geführt ist, legen wir von jetzt ab für die Bezeichnung der Theta eine geschlossene azygetische Reihe von 10 gleichartigen Functionen:
+            <md>
+                <mrow>\theta_1 , \theta_2 , \ldots , \theta_9 \quad \text{und} \quad \theta_0</mrow>
+            </md>
+            zu Grunde. Alle Combinationen ungerader Ordnung der Zahlen <m>1 , 2 , \ldots , 9 , 0</m> bezeichnen Functionen, die von gerader Ordnung dagegen Permutationen. Da zwei complementäre Combinationen jedesmal dasselbe Theta oder dieselbe Permutation bezeichnen, so können wir uns für die Theta auf die Combinationen erster, dritter und fünfter Ordnung beschränken, für die Permutationen auf die Combinationen zweiter und vierter Ordnung. Die Functionen <m>\theta_\alpha</m> der Hauptreihe sind gerade, <m>\theta_{\alpha\beta\gamma}</m> ist eine ungerade, <m>\theta_{\alpha\beta\gamma\delta\varepsilon}</m> wiederum eine gerade Function. Das System der <m>e_\mu</m> zerfällt in die Grössen <m>e_{\alpha\beta}</m> und <m>e_{\alpha\beta\gamma\delta}</m>.
+        </p>
+        <p>
+            Wir haben hier nicht mehr die volle Symmetrie der Voraussetzungen, da 10 Functionen vor den übrigen bevorzugt sind. Aber es muss jede Gleichung die wir zwischen den <m>e_{\alpha\beta}</m> und <m>e_{\alpha\beta\gamma\delta}</m> aufstellen, richtig bleiben, wenn wir die Zahlen <m>1 , 2 , 3</m> etc. beliebig unter einander vertauschen. Deshalb genügt es, einzelne Typen aufzustellen. Die Anzahl dieser Typen beträgt sechs, und da sie ohne Zweifel ein interessantes Gleichungssystem bilden, so wollen wir diese Typen vollständig angeben.
+        </p>
+        <p>
+            Zunächst ist leicht zu sehen, dass es nur drei Typen giebt für die Göpel'sche Gruppe zweiter Ordnung. Es dürfen nämlich zwei Combinationen, die in der Gruppe vorkommen, immer nur eine gerade Anzahl von Elementen gemeinsam haben. Diese drei Typen sind:
+            <md>
+                <mrow xml:id="schottky-1903-typ-I">\text{I.} \amp \quad (0 , 78 , 90 , 7890),</mrow>
+                <mrow xml:id="schottky-1903-typ-II">\text{II.} \amp \quad (0 , 1234 , 5678 , 90),</mrow>
+                <mrow xml:id="schottky-1903-typ-III">\text{III.} \amp \quad (0 , 5678 , 5690 , 7890).</mrow>
+            </md>
+        </p>
+        <!-- page 283 (PDF 295) -->
+        <p>
+            Für jede der definirten Gruppen haben wir eine Reihe von 6 Functionen <m>Q</m> aufzustellen, die Produkte ungerader Theta sind.
+        </p>
+        <p>
+            Dies sind für die erste Gruppe:
+            <md>
+                <mrow>Q_{179} , Q_{279} , Q_{379} , Q_{479} , Q_{579} , Q_{679} ;</mrow>
+            </md>
+            für die zweite:
+            <md>
+                <mrow>Q_{140} , Q_{240} , Q_{340} ; \ Q_{580} , Q_{680} , Q_{780} ;</mrow>
+            </md>
+            für die dritte:
+            <md>
+                <mrow>Q_{156} , Q_{256} , Q_{356} , Q_{456} ; \ Q_{570} , Q_{670} .</mrow>
+            </md>
+        </p>
+        <p>
+            Bei der ersten Gruppe ist es gleichgültig, welche der drei Glieder wir auswählen. Nehmen wir die drei ersten:
+            <md>
+                <mrow>Q_{179} , Q_{279} , Q_{379} .</mrow>
+            </md>
+            <m>Q_{279}</m> geht in <m>Q_{379}</m> über durch die Permutationen:
+            <md>
+                <mrow>23 , \ 2378 , \ 2390 , \ 237890 = 1456.</mrow>
+            </md>
+            Wir haben demnach die Gleichung:
+            <!-- Original: (a) -->
+            <md>
+                <mrow xml:id="schottky-1903-eq-a">\sum_{1,2,3}(\pm e_{23}e_{2378}e_{2390}e_{1456}) = 0. \tag{a}</mrow>
+            </md>
+            Die Summe auf der linken Seite besteht aus drei Gliedern; das zweite und dritte entstehen aus dem hingeschriebenen durch Vertauschung der Zahlen <m>1 , 2 , 3</m>.
+        </p>
+        <p>
+            Bei der zweiten Gruppe sind zwei Typen aufzustellen. Wir können entweder auswählen:
+            <md>
+                <mrow>Q_{140} , Q_{240} , Q_{340} .</mrow>
+            </md>
+            <m>Q_{240}</m> geht in <m>Q_{340}</m> über durch die Permutationen:
+            <md>
+                <mrow>23 , \ 14 , \ 2390 , \ 1490.</mrow>
+            </md>
+            Dies führt zu der Gleichung:
+            <!-- Original: (b) -->
+            <md>
+                <mrow xml:id="schottky-1903-eq-b">\sum_{1,2,3}(\pm e_{23}e_{14}e_{2390}e_{1490}) = 0. \tag{b}</mrow>
+            </md>
+            Oder wir können wählen:
+            <md>
+                <mrow>Q_{140} , Q_{240} , Q_{780} .</mrow>
+            </md>
+            <!-- page 284 (PDF 296) -->
+            Da <m>Q_{240}</m> in <m>Q_{780}</m> übergeht durch die Permutationen
+            <md>
+                <mrow>2356 , \ 2378 , \ 1456 , \ 1478,</mrow>
+            </md>
+            so erhalten wir eine Gleichung, der wir die Form geben können:
+            <!-- Original: (c) -->
+            <md>
+                <mrow xml:id="schottky-1903-eq-c">\begin{vmatrix} e_{1456}e_{1478} \amp e_{1356}e_{1378} \\ e_{2456}e_{2478} \amp e_{2356}e_{2378} \end{vmatrix} = \pm e_{12}e_{34}e_{1290}e_{3490}. \tag{c}</mrow>
+            </md>
+        </p>
+        <p>
+            Die dritte Gruppe liefert drei verschiedne Typen, je nachdem wir aus der Reihe der sechs Functionen <m>Q</m> auswählen:
+            <!-- The first term is printed Q_{157} (Q_{156} seems to be meant); kept as printed. -->
+            <md>
+                <mrow>Q_{157} , Q_{256} , Q_{356} ,</mrow>
+            </md>
+            oder:
+            <md>
+                <mrow>Q_{156} , Q_{256} , Q_{570} ,</mrow>
+            </md>
+            oder endlich:
+            <md>
+                <mrow>Q_{156} , Q_{570} , Q_{670} .</mrow>
+            </md>
+            Diese drei Gleichungen sind:
+            <!-- Original: (d) -->
+            <!-- Original: (e) -->
+            <!-- Original: (f) -->
+            <md>
+                <mrow xml:id="schottky-1903-eq-d">\sum_{1,2,3}(\pm e_{23}e_{1456}e_{1478}e_{1490}) = 0, \tag{d}</mrow>
+                <mrow xml:id="schottky-1903-eq-e">e_{12}e_{3456}e_{3478}e_{3490} = \sum_{1,2}(\pm e_{1679}e_{1589}e_{1570}e_{1680}), \tag{e}</mrow>
+                <mrow xml:id="schottky-1903-eq-f">e_{56}e_{78}e_{90}e_{1234} = \pm\begin{vmatrix} e_{1579}e_{1580} \amp e_{1589}e_{1570} \\ e_{1679}e_{1680} \amp e_{1689}e_{1670} \end{vmatrix} . \tag{f}</mrow>
+            </md>
+        </p>
+        <p>
+            Von den Formeln dieses Systems ist zunächst die zweite, <xref ref="schottky-1903-eq-b" text="custom">(b)</xref>, die wichtigste. Sie lässt sich noch vereinfachen. Wenn man statt der <m>e_{\alpha\beta\gamma\delta}</m> einführt:
+            <md>
+                <mrow>e_{\alpha\beta}e_{\alpha\gamma}e_{\alpha\delta}e_{\beta\gamma}e_{\beta\delta}e_{\gamma\delta}e_{\alpha\beta\gamma\delta} = D_{\alpha\beta\gamma\delta} ,</mrow>
+            </md>
+            so geht sie über in:
+            <md>
+                <mrow>\sum_{1,2,3}(\pm D_{2390}D_{1490}) = 0,</mrow>
+            </md>
+            und dies zeigt, dass die <m>D_{\alpha\beta\gamma\delta}</m> Determinanten sind. Es müssen sich zehn Werthsysteme
+            <md>
+                <mrow>(A_\alpha , B_\alpha , C_\alpha , D_\alpha) \amp\amp (\alpha = 1, 2, \ldots , 0)</mrow>
+            </md>
+            oder besser:
+            <md>
+                <mrow>(l_\alpha a_\alpha , l_\alpha b_\alpha , l_\alpha c_\alpha , l_\alpha d_\alpha)</mrow>
+            </md>
+            <!-- page 285 (PDF 297) -->
+            angeben lassen, sodass allgemein:
+            <!-- The subscripts of the first three rows are faint. -->
+            <md>
+                <mrow>D_{\alpha\beta\gamma\delta} = \pm l_\alpha l_\beta l_\gamma l_\delta\begin{vmatrix} a_\alpha \amp b_\alpha \amp c_\alpha \amp d_\alpha \\ a_\beta \amp b_\beta \amp c_\beta \amp d_\beta \\ a_\gamma \amp b_\gamma \amp c_\gamma \amp d_\gamma \\ a_\delta \amp b_\delta \amp c_\delta \amp d_\delta \end{vmatrix}</mrow>
+            </md>
+            ist. Die 10 Werthsysteme <m>(a_\alpha , b_\alpha , e_\alpha , d_\alpha)</m><!-- The third letter is printed e (c seems to be meant); kept as printed. --> fassen wir auf als die Coordinaten von 10 Punkten im Raume, und setzen jetzt:
+            <md>
+                <mrow>e_{\alpha\beta}e_{\alpha\gamma} \ldots e_{\gamma\delta}e_{\alpha\beta\gamma\delta} = l_\alpha l_\beta l_\gamma l_\delta f_{\alpha\beta\gamma\delta} .</mrow>
+            </md>
+            <m>f_{\alpha\beta\gamma\delta}</m> ist dann diejenige lineare Determinante, deren Verschwinden ausdrückt, dass vier der 10 Punkte in einer Ebene liegen.
+        </p>
+        <p>
+            Man kann nun in sämmtlichen Gleichungen die Faktoren <m>e_{\alpha\beta\gamma\delta}</m> durch die neu eingeführten Grössen <m>f_{\alpha\beta\gamma\delta}</m> ausdrücken. Die Gleichungen enthalten dann ausser den <m>f</m> noch die Grössen <m>e_{\alpha\beta}</m> und <m>l_\alpha</m>. Es ist vortheilhaft, auch diese durch andere zu ersetzen.
+        </p>
+        <p>
+            Wir führen zunächst folgende Abkürzungen ein:
+        </p>
+        <p>
+            Mit <m>e</m> soll das Produkt aller 45 Grössen <m>e_{\alpha\beta}</m> bezeichnet werden;
+        </p>
+        <p>
+            mit <m>e_\alpha</m> das Produkt derjenigen neun, deren Index die Zahl <m>\alpha</m> enthält (sodass z. B. <m>e_0 = e_{01}e_{02} \ldots e_{09}</m> ist);
+        </p>
+        <p>
+            endlich mit <m>l</m> das Produkt der 10 Grössen <m>l_1 , l_2 , \ldots , l_0</m>.
+        </p>
+        <p>
+            Wir setzen dann:
+            <!-- The second line ends with two dots, as printed (". ."); one is kept. -->
+            <md>
+                <mrow>\xi_\alpha \amp = \frac{l_\alpha^7}{e_\alpha^2} , \amp\amp (\alpha = 1, 2, \ldots , 9, 0)</mrow>
+                <mrow>f_{\alpha\beta} \amp = \frac{l}{e}\,\frac{e_\alpha^3 e_\beta^3}{l_\alpha^7 l_\beta^7 l_{\alpha\beta}^2} . \amp\amp (\alpha, \beta = 1, 2, \ldots , 9, 0;\ \alpha \lessgtr \beta)</mrow>
+            </md>
+        </p>
+        <p>
+            Am leichtesten lassen sich diese Substitutionen durchführen bei den Gleichungen <xref ref="schottky-1903-eq-a" text="custom">(a)</xref> und <xref ref="schottky-1903-eq-d" text="custom">(d)</xref>. Sie gehen über, wie man ohne Mühe erkennt, in:
+            <!-- Original: (a') -->
+            <md>
+                <mrow xml:id="schottky-1903-eq-a-prime">\sum_{1,2,3}(\pm\xi_1^4 f_{14}f_{15}f_{16}f_{2378}f_{2390}f_{1456}) = 0 \tag{a'}</mrow>
+            </md>
+            und:
+            <!-- Original: (d') -->
+            <md>
+                <mrow xml:id="schottky-1903-eq-d-prime">\sum_{1,2,3}(\pm\xi_1^2 f_{14}f_{1456}f_{1478}f_{1490}) = 0. \tag{d'}</mrow>
+            </md>
+        </p>
+        <!-- page 286 (PDF 298) -->
+        <p>
+            Die letztere Gleichung ist leicht zu deuten. Wir können sie zunächst so schreiben:
+            <!-- The last subscript is read \sigma\nu as printed (it looks like \nu, not \tau). -->
+            <md>
+                <mrow>\sum_{1,2,\ldots,0}(\pm\xi_\alpha^2 f_{\alpha\kappa}f_{\alpha\kappa\lambda\mu}f_{\alpha\kappa\nu\rho}f_{\alpha\kappa\sigma\nu}) = 0,</mrow>
+            </md>
+            indem wir berücksichtigen, dass <m>f_{\alpha\kappa\lambda\mu}</m> eine lineare Function der Coordinaten des Punktes <m>(\alpha)</m> ist, welche verschwindet, wenn dieser Punkt mit <m>(\kappa) , (\lambda)</m> oder <m>(\mu)</m> zusammenfällt. Alle diese Gleichungen haben die Form:
+            <md>
+                <mrow>\sum_{\alpha}\left(\pm\xi_\alpha^2 f_{\alpha\kappa}H(a_\alpha , b_\alpha , c_\alpha , d_\alpha)\right) = 0,</mrow>
+            </md>
+            wo <m>H(x , y , z , t)</m> eine Function dritten Grades bedeutet, die im Punkte <m>(\kappa)</m> von der dritten Ordnung verschwindet. Es ist leicht zu sehen, dass diese Formel gelten muss, welche besondere derartige Function wir auch für <m>H</m> nehmen mögen. Denken wir uns nun, <m>H = 0</m> sei die Gleichung einer Kegelfläche dritten Grades, deren Spitze im Punkte <m>(\kappa)</m> liegt und die durch 8 der übrigen Grundpunkte hindurchgeht; dann zeigt die Formel, dass auch der letzte Punkt auf diesem Kegel liegt. Wir können daher unser System von 10 Punkten in folgender Weise geometrisch charakterisiren:
+        </p>
+        <p>
+            Zieht man von irgend einem der 10 Punkte aus Strahlen nach den neun übrigen, so bilden diese neun Geraden immer den vollständigen Durchschnitt zweier Kegel dritten Grades.
+        </p>
+        <p>
+            Es giebt auch eine geometrische Relation, welche die gegenseitige Lage von acht der zehn Punkte charakterisirt. Nehmen wir die Gleichung <xref ref="schottky-1903-eq-f" text="custom">(f)</xref> unsres Systems und drücken auch in dieser die Grössen <m>e_{\alpha\beta\gamma\delta}</m> und <m>e_{\alpha\beta}</m> durch <m>f_{\alpha\beta\gamma\delta} , f_{\alpha\beta}</m> und die <m>\xi_\alpha</m> aus. Nach einer kleiner Rechnung ergiebt sich:
+            <!-- Original: (f') -->
+            <!-- UNREADABLE: PDF page 298, the right-hand side is barely printed: four \xi over \xi_5 \xi_6 \xi_7 \xi_8 \xi_9 \xi_0, then "f_{12} f_{1.} f_{14} f_{12..}".  The subscripts 1 and 3 of the first and third \xi of the numerator, the second index of the second f and the last f's subscript 1234 are supplied; a reviewer should check. -->
+            <md>
+                <mrow xml:id="schottky-1903-eq-f-prime">\begin{vmatrix} f_{1579}f_{1580} \amp f_{1589}f_{1570} \\ f_{1679}f_{1680} \amp f_{1689}f_{1670} \end{vmatrix} = \frac{\xi_1\xi_2\xi_3\xi_4}{\xi_5\xi_6\xi_7\xi_8\xi_9\xi_0}f_{12}f_{13}f_{14}f_{1234} . \tag{f'}</mrow>
+            </md>
+        </p>
+        <p>
+            Der Ausdruck links ist hier nichts andres als diejenige aus den Werthsystemen <m>(a , b , c , d)</m> gebildete quadratische Determinante, deren Verschwinden anzeigt, dass ein Kegel zweiten Grades existirt, mit der Spitze im Punkt <m>(1)</m>, der durch die Punkte <m>5 , 6 , 7 , 8 , 9 , 0</m> hindurchgeht. Für diese Function wählen wir die Bezeichnung
+            <md>
+                <mrow>g_{234,1} .</mrow>
+            </md>
+            <m>(2)</m>, <m>(3)</m> und <m>(4)</m> sind diejenigen Punkte, deren Coordinaten in dem
+            <!-- page 287 (PDF 299) -->
+            Ausdruck nicht vorkommen. Wir haben dann die eigenthümliche Relation:
+            <!-- UNREADABLE: PDF page 299, this display is barely printed: "g    \xi \xi_2 \xi_3 \xi_4 f_{12} f_{13} f_{14} f_{1234}" over six \xi.  The left side g_{234,1}, the subscript 1 of the first \xi, the sign = and the subscripts of the denominator are supplied from (f') and the text; a reviewer should check. -->
+            <md>
+                <mrow>g_{234,1} = \frac{\xi_1\xi_2\xi_3\xi_4 f_{12}f_{13}f_{14}f_{1234}}{\xi_5\xi_6\xi_7\xi_8\xi_9\xi_0} ,</mrow>
+            </md>
+            welche natürlich bestehen bleibt bei jeder Vertauschung der 10 Zahlen.
+        </p>
+        <p>
+            Durch sie ist ein Mittel gegeben, auch die Faktoren <m>f_{\alpha\beta}</m> und <m>\xi_\alpha</m> auszudrücken als Functionen der Werthsysteme <m>(a , b , c , d)</m>. Aber sie giebt zugleich die Möglichkeit, eine Relation zwischen je acht der 10 Punkte aufzustellen. Diese Relation ist:
+            <md>
+                <mrow>g_{145,2}g_{245,3}g_{345,1} = g_{245,1}g_{345,2}g_{145,3} .</mrow>
+            </md>
+            In ihr kommen die Coordinaten der Punkte <m>(4)</m> und <m>(5)</m> nicht vor, und man sieht ohne weiteres, dass sie richtig ist, wenn man vermöge der obigen Formel <m>g_{\alpha\beta\gamma,\delta}</m> durch <m>f_{\alpha\beta\gamma\delta}</m> ausdrückt.
+        </p>
+        <p>
+            Es ist dies eine Relation zwischen acht Punkten, die ich schon in einer früheren Arbeit (<pubtitle>Crelle's Journal</pubtitle>, Bd. 105, S. 273) besprochen habe; sie sagt aus, dass eine Fläche vierten Grades existirt, welche die acht Punkte zu Doppelpunkten hat. Eine solche Fläche kann noch zwei weitere Doppelpunkte besitzen: dies müssen offenbar die beiden übrigen Punkte sein. Daher lässt sich das System der zehn Punkte charakterisiren als das der zehn Doppelpunkte einer Fläche vierten Grades.
+        </p>
+        <p>
+            Es hat vielleicht noch ein gewisses Interesse, die Gleichungen
+            <md>
+                <mrow>\sqrt{r_1} \pm \sqrt{r_2} \pm \sqrt{r_3} = 0</mrow>
+            </md>
+            umzusetzen in Relationen zwischen den <m>e</m> oder den <m>f</m>.
+        </p>
+        <p>
+            Es ist klar, dass für die Faktoren von <m>r_1</m> nur die Permutationen kritisch sind, die <m>r_2</m> in <m>r_3</m> überführen. Die Gleichung geht daher über in
+            <md>
+                <mrow>\pi_{23} \pm \pi_{31} \pm \pi_{12} = 0,</mrow>
+            </md>
+            wo <m>\pi_{\alpha\beta}</m> ein Produkt von acht Faktoren <m>e</m> bedeutet, nämlich:
+            <!-- UNREADABLE: PDF page 299, the subscripts of this display are barely printed ("\pi_. = \prod(e_{..}):").  Supplied as \pi_{\alpha\beta} = \prod(e_{\alpha\beta\kappa}), after \pi_{\alpha\beta} in the line above and \pi_\mu = \prod(e_{\mu\kappa}) on PDF 294; a reviewer should check. -->
+            <md>
+                <mrow>\pi_{\alpha\beta} = \prod(e_{\alpha\beta\kappa}) ;</mrow>
+            </md>
+            es erstreckt sich über alle Elemente <m>\kappa</m> der Göpel'schen Gruppe dritter Ordnung, die der Gleichung zu Grunde liegt.
+        </p>
+        <p>
+            Demnach sind diese Gleichungen zwischen den <m>e</m> weniger einfach als die vorhin betrachteten. Erleichtert wird allerdings ihre Aufstellung
+            <!-- page 288 (PDF 300); the word "dadurch" is divided across the page turn ("da-" / "durch"). -->
+            dadurch, dass für die Göpel'sche Gruppe dritter Ordnung nur zwei Typen existieren, nämlich:
+            <md>
+                <mrow>(0 , 56 , 78 , 90 , 5678 , 5690 , 7890 , 1234),</mrow>
+            </md>
+            und:
+            <md>
+                <mrow>(0 , 1234 , 1256 , 1278 , 3456 , 3478 , 5678 , 90).</mrow>
+            </md>
+            Für die erste der beiden Gruppen sind
+            <md>
+                <mrow>\theta_{14579} , \theta_{24579} , \theta_{34579}</mrow>
+            </md>
+            drei gerade Theta, die gerade bleiben bei den sämmtlichen Permutationen der Gruppe; für die zweite haben
+            <md>
+                <mrow>\theta_9 , \theta_{13579} , \theta_{23579}</mrow>
+            </md>
+            dieselbe Eigenschaft. Dies führt zu den beiden Gleichungen:
+            <md>
+                <mrow>\sum_{1,2,3}(\pm e_{23}e_{14}e_{2356}e_{1456}e_{2378}e_{1478}e_{2390}e_{1490}) = 0,</mrow>
+            </md>
+            und:
+            <!-- The first digit of the second factor of the first row is faint; read 1 (e_{1467}), as the rows' pattern gives. -->
+            <md>
+                <mrow>e_{12}e_{34}e_{56}e_{78}e_{1290}e_{3490}e_{5690}e_{7890} = \pm\begin{vmatrix} e_{1357}e_{1467}e_{1458}e_{1368} \amp e_{1457}e_{1367}e_{1358}e_{1468} \\ e_{2357}e_{2467}e_{2458}e_{2368} \amp e_{2457}e_{2367}e_{2358}e_{2468} \end{vmatrix} .</mrow>
+            </md>
+            Wenn man nun in diesen beiden Gleichungen die Faktoren <m>e_{\alpha\beta}</m> und <m>e_{\alpha\beta\gamma\delta}</m> ausdrückt durch die entsprechenden Grössen <m>f_{\alpha\beta}</m> und <m>f_{\alpha\beta\gamma\delta}</m>, so ergiebt sich das Resultat dass für die <m>f</m> genau dieselben Gleichungen bestehen, wie für die <m>e</m>.
+        </p>
+        <p>
+            Daraus ist der Schluss zu ziehen, dass die Ausdrücke für die Anfangswerthe der 136 geraden Theta
+            <md>
+                <mrow>c_m^4 = r\,\Pi(e_\mu)</mrow>
+            </md>
+            richtig bleiben, wenn man jeden Faktor <m>e</m> durch das entsprechende <m>f</m> ersetzt. Wir können die Gleichungen aufstellen:
+            <!-- The c_m^4 on the left is faint. -->
+            <md>
+                <mrow>c_m^4 = R\,\Pi(f_\mu);</mrow>
+            </md>
+            das Produkt erstreckt sich jedesmal über alle 120 Permutationen <m>\mu</m>, die <m>\theta_m</m> in eine ungerade Function überführen. Damit sind die Grössen <m>c_m^4</m> ausgedrückt durch Produkte von Faktoren, deren Haupttheil durch die linearen Determinanten <m>f_{\alpha\beta\gamma\delta}</m> gebildet wird.
+        </p>
+    </section>
 </chapter>
