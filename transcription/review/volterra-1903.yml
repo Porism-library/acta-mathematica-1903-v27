@@ -1,0 +1,52 @@
+entry: volterra-1903
+decisions:
+  - pdf_page: 119
+    where: "Introduction, art. 2, paragraph \"Au premier abord …\""
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: punctuation
+    note: "The page prints \"de M. Poincaré; mais puisque\": a semicolon, not a comma."
+  - pdf_page: 123
+    where: "§ II, art. 2, sentence before display (6)"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "The page prints \"non aurons\" (a misprint for \"nous\"). Now kept as printed, with a comment."
+  - pdf_page: 123
+    where: "Every ∂ from § II display (5) on (PDF 123–131, 134–135)"
+    reviewers: [claude]
+    severity: minor
+    verdict: question
+    note: "The full-size photograph of PDF 123 (zooms p123-d5, p123-d5-sign, p123-d6-sign2) shows each sign in (5) and (6) sharply: a round closed bowl, and a top stroke that curls back to the left in an open hook, with no upright ascender. All the signs are the same shape. That is the ∂ form. But the entry prints no δ anywhere, so the photograph has no δ from this fount to compare it with. conventions.md also warns that Baker's δ (PDF 161) has this same curled-back top. So the shape alone does not rule out δ. The reading ∂ rests on the mathematics: every occurrence is a partial derivative. The photograph supports that reading but cannot decide the open point, which is the book-wide rule. A person must still settle the δ / ∂ entry in conventions.md, e.g. 'the round shape in differential expressions is \\partial', and decide whether per-occurrence comments are still wanted. One comment at (5) covers them all (\"here and below\"). The file is unchanged."
+  - pdf_page: 125
+    where: "§ II, art. 3, display (7_c), integrand"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "At 300 dpi the integrand is χ(1 − ξ)^{1/2} dξ, with one ξ only. (7_b) and § III (5) have χ(1 − ξ)ξ^{1/2}, so the page has a misprint. Now kept as printed, with a comment."
+  - pdf_page: 125
+    where: "§ II, art. 4, first sentence"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "The subscript has an ascender like the b of the labels (6_b), (6'_b), (7_b). The c of (6_c) is small and round. The page prints (6_b). The reference now reads (6_b) and points to eq-II-6b, with a comment that the display after it has ψ, as in (6_c). (6_b) and (6_c) are equivalent forms (\"ou même\"), so the mathematics stands either way."
+  - pdf_page: 129
+    where: "§ III, art. 2, first sentence"
+    reviewers: [claude]
+    severity: meaning
+    verdict: fixed
+    cause: glyph
+    glyphs: ["x^2", "r^2"]
+    note: "The page prints \"par rapport à r²\": a plain r with no crossing stroke. Equation (1) is written in r², which agrees."
+  - pdf_page: 131
+    where: "§ III, art. 3, line \"u étant un point de continuité de ψ\""
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: added
+    note: "No bar is visible over the u at 300 dpi, though there is clear space above it. The bar over ȳ on PDF 125 prints plainly. The transcription had supplied the bar; it now keeps the printed u, with a comment that the display below has ū."
+summary: "Six of the seven findings were real and are fixed: r² misread as x² (PDF 129), a semicolon (PDF 119), and four printed misprints or omissions now kept as printed with comments (\"non aurons\", (6_b), the (7_c) integrand, the unbarred u). The δ/∂ finding needs a book-wide ruling in conventions.md and is left as a question."

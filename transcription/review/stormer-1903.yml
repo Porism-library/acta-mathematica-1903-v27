@@ -1,0 +1,31 @@
+entry: stormer-1903
+decisions:
+  - pdf_page: 201
+    where: "§ 1, top of page 189, display after \"Mais\" (τ_n < τ_{2^m+3})"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "At the largest zoom the worn relation shows as a plain < with no bar; the transcription keeps what the page shows, and its UNREADABLE comment already records the doubt. The chain still ends in the strict inequality (5), so the sense is unchanged."
+  - pdf_page: 210
+    where: "§ 4, last paragraph (\"Cependant, nous omettons ici ces recherches ...\")"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: ocr
+    note: "The page prints entraîneraient with the circumflex; restored."
+  - pdf_page: 213
+    where: "§ 4, top of page 201, display a_n < α_n + Q_{n-1}/Q_n = 1/(Q_n|Q_n a − P_n|)"
+    reviewers: [claude]
+    severity: meaning
+    verdict: fixed
+    cause: mended
+    note: "Seen side by side at 300 dpi, the letter after Q_n in the denominator has the same shape as the Latin italic a of a_n, not the α of α_n. The misprint is now kept as printed (Q_na), with a comment saying that α is meant."
+  - pdf_page: 216
+    where: "§ 5, display after \"alors la formule (30,2) donne\" (|F''(a_n)| > ...)"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "At 300 dpi there are two clear primes, and a third mark may be a speck. Either way the mathematics needs F'' (the double zero and formula (30,2)). The transcription reads F'', and its comment already describes the mark, so nothing changes."
+summary: "Four findings checked on the scan. Two are fixed: the circumflex in entraîneraient (p. 210), and the misprint Q_n a on p. 201 (PDF 213), which had been silently mended and is now kept as printed with a comment. Two are rejected: the worn < on p. 189 and the possible third prime on F'' on p. 204 already match the page, and their comments already record the doubt."
