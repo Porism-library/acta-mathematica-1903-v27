@@ -1,0 +1,17 @@
+entry: borel-1903
+decisions:
+  - pdf_page: 326
+    where: "§ 2, footnote 1, first integral (π = 2∫ dx/√(1−x²))"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    note: "The page prints the upper limit 1 and nothing visible as the lower limit. The type in this footnote is worn: the upper limit e of the second integral is only a fragment, so the 0 most likely wore away rather than being left out. 0 is the only reading that makes the definition of π true. The file already keeps 0 with a comment saying the page shows nothing there, which is how the standing rule treats a worn mark that does not change the sense. (No zoom was possible in this session, so this was judged on the 150 dpi page together with the transcriber's earlier 1200 dpi note.)"
+  - pdf_page: 327
+    where: "§ 4, unnumbered display |m_1ω_1 + … + m_qω_q| ≥ ψ(N)"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: glyph
+    glyphs: ["\\geqq", "\\geq"]
+    note: "The page prints ≥ with a single bar; \\geqq (two bars) replaced by \\geq."
+summary: "Of the two findings, one was fixed: \\geqq became \\geq in the § 4 display (PDF 327). The other was rejected: the supplied lower limit 0 in the footnote on PDF 326 stays, because it is a worn mark whose only sensible reading is 0 and the file already says so in a comment."

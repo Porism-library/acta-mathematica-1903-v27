@@ -1,0 +1,10 @@
+entry: bendixson-1903
+decisions:
+  - pdf_page: 339
+    where: "p. 327, paragraph after the display psi(t_1, t, theta_2^nu x_1) = H_1(...): 'les quantités psi(t_1, t, theta_2^nu x_1)'"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "At 300 dpi the page prints 'quantites' with no accent, while the accents of 'abélienne' on the next line print clearly. This is a misprint: it is now kept as printed, with a comment. The earlier 'des quantités' on the same page does print its accent and stays unchanged."
+summary: "The single finding is confirmed: 'quantites' on p. 327 is a printed misprint, now kept as printed with a comment. The other 'quantités' on that page does have its accent. Nothing else was changed."
