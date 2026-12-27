@@ -1,0 +1,4 @@
+# Which catalog record this repository belongs to.  Written by the catalog; do not edit by hand.
+catalog: porism-library/porism-catalog
+book_id: acta-mathematica-1903-v27
+scan: {provider: internet-archive, provider_id: "actamathematica27upps", sha256: 849b0a63f4991a721acf0006caa5bfb800b6cbef6da661689375e5885fcc8575}
