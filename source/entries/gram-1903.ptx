@@ -1,8 +1,505 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="gram-1903" xmlns:xi="http://www.w3.org/2001/XInclude">
-    <title>Note sur les zéros de la fonction ζ(s) de Riemann</title>
+    <title>Note sur les zéros de la fonction <m>\zeta(s)</m> de Riemann</title>
+    <shorttitle>Note sur les zéros de la fonction ζ(s) de Riemann</shorttitle>
+    <!-- Byline as printed: "par J.-P. Gram à Copenhague." -->
     <author>J.-P. Gram</author>
+
+    <!-- page 289 (PDF 301) -->
     <p>
-        Not yet transcribed (printed pages 289-304).
+        Le génie d'Abel se manifesta non seulement dans la force gigantique qu'il sût appliquer pour approfondir les problèmes qu'il prit pour objets de ses recherches, mais aussi bien dans l'intuition remarquable qui lui fit saisir précisement ces problèmes dont la solution devait conduire à des résultats féconds pour l'avenir. Il ne doit donc pas nous étonner de trouver Abel dans la liste des analystes qui ont préparé la terre pour la théorie de la fonction Zéta, une des plus remarquables acquisitions de l'analyse moderne.
+    </p>
+    <p>
+        A la vérité les Oeuvres d'Abel renferment plusieurs mémoires concernant cette matière; surtout ceux qui portent les numéros II et IV du Tome 1, et I du Tome 2 de l'édition nouvelle contiennent assez de choses dignes d'intérêt. Sans entrer dans des détails je rappellerai particulièrement l'attention sur deux formules fondamentales qu'on y trouve.
+    </p>
+    <p>
+        La première est l'égalité qui sous sa forme moderne s'écrit comme suit:
+        <!-- Original: (I) -->
+        <!-- The upper limit of the integral is very faint; read as the infinity sign. -->
+        <md>
+            <mrow xml:id="gram-1903-eq-I">\Gamma(s)\zeta(s) = \int_{0}^{\infty} \frac{x^{s-1}}{e^{x} - 1}\, dx, \tag{I}</mrow>
+        </md>
+        sur laquelle Abel est conduit en cherchant une expression des nombres de Bernoulli au moyen d'intégrales définies. Comme on sait, c'est cette intégrale que Riemann a prise pour départ de sa théorie générale et plus
+        <!-- page 290 (PDF 302) -->
+        tard feu M. Hermite<!-- Original: footnote 1, page 290 --><fn xml:id="gram-1903-fn-hermite"><pubtitle>Comptes rendus</pubtitle> 1885, p. 112.</fn> montra comment on en peut déduire une expression qui conserve sa validité sur le plan tout entier. Il suffit de faire la décomposition <m>\int_{0}^{\infty} = \int_{0}^{1} + \int_{1}^{\infty}</m> pour établir la formule générale:
+        <!-- The upper limit of the integral in the second line is faint; read as the infinity sign, after the decomposition just above. -->
+        <md>
+            <mrow>\Gamma(s)\zeta(s) = \frac{1}{s-1} - \frac{1}{2s} + \frac{B_1}{2} \cdot \frac{1}{s+1} - \frac{B_3}{4} \cdot \frac{1}{s+3} + \ldots</mrow>
+            <mrow>+ \int_{1}^{\infty} \frac{dx}{x(e^{x} - 1)} \left(1 + \frac{s}{1}\, lx + \frac{s^2}{2} (lx)^2 + \ldots\right) dx = I_1 + I_2,</mrow>
+        </md>
+        <m>B_1, B_3, \ldots</m> désignant les nombres de Bernoulli, <m>I_1</m> et <m>I_2</m> les parties correspondantes à chaque intégrale respectivement.
+    </p>
+    <p>
+        L'integrale <xref ref="gram-1903-eq-I" text="custom">(I)</xref> n'a aucun sens que quand la partie réelle de <m>s</m> surpasse l'unité positive. Quand <m>0 \lt R(s) \lt 1</m> l'intégrale
+        <!-- The ink of this display is worn; the differential reads as a worn dx at 1200 dpi (its strokes cross; no closed bowl). -->
+        <md>
+            <mrow>\int_{0}^{1} \left(\frac{1}{e^{x} - 1} - \frac{1}{x}\right) x^{s-1}\, dx</mrow>
+        </md>
+        reste finie et a la valeur <m>I_1 - \frac{1}{s-1}</m>. En même temps <m>I_2 + \frac{1}{s-1}</m> peut s'écrire
+        <md>
+            <mrow>\int_{1}^{\infty} \left(\frac{1}{e^{x} - 1} - \frac{1}{x}\right) x^{s-1}\, dx,</mrow>
+        </md>
+        donc
+        <!-- Original: (I') -->
+        <!-- As printed: the differential is dt, though the variable is x. -->
+        <md>
+            <mrow xml:id="gram-1903-eq-Ip">\Gamma(s)\zeta(s) = \int_{0}^{\infty} \left(\frac{1}{e^{x} - 1} - \frac{1}{x}\right) x^{s-1}\, dt, \quad \text{pour } 0 \lt R(s) \lt 1. \tag{I'}</mrow>
+        </md>
+        Également
+        <!-- The limits of this integral are faint; read 0 and the infinity sign. -->
+        <md>
+            <mrow>\Gamma(s)\zeta(s) = \int_{0}^{\infty} \left(\frac{1}{e^{x} - 1} - \frac{1}{x} + \frac{1}{2}\right) x^{s-1}\, dx, \qquad \text{pour } -1 \lt R(s) \lt 0,</mrow>
+        </md>
+        etc.
+    </p>
+
+    <!-- page 291 (PDF 303) -->
+    <p>
+        Evidemment cette transposition simple qui nous a donné l'extension de la formule <xref ref="gram-1903-eq-I" text="custom">(I)</xref> est d'une plus grande portée. Appliquée à la fonction <m>\Gamma(s)</m> elle nous donne:
+        <!-- A stray dot stands after the comma of the first line; not transcribed. -->
+        <md>
+            <mrow>\Gamma(s) = \int_{0}^{\infty} (e^{-x} - 1) x^{s-1}\, dx \qquad (-1 \lt R(s) \lt 0),</mrow>
+        </md>
+        <md>
+            <mrow>\Gamma(s) = \int_{0}^{\infty} \left(e^{-x} - 1 + \frac{x}{1}\right) x^{s-1}\, dx \qquad (-2 \lt R(s) \lt -1),</mrow>
+        </md>
+        et ainsi de suite.
+    </p>
+    <p>
+        Une autre formule de grande valeur pour la théorie de la fonction Zéta et qui tout-à-fait appartient à Abel est la formule remarquable de sommation qu'il écrit ainsi:
+        <!-- Original: (II) -->
+        <md>
+            <mrow xml:id="gram-1903-eq-II">\sum \varphi(x) = \int \varphi(x) - \frac{1}{2} \varphi(x) + 2 \int_{0}^{\infty} \frac{dt}{e^{2\pi t} - 1} \, \frac{\varphi(x + ti) - \varphi(x - ti)}{2i}. \tag{II}</mrow>
+        </md>
+    </p>
+    <p>
+        En posant <m>\varphi(x) = x^{-s} (s \gt 1)</m> et en prenant la somme de <m>x = n</m> à <m>x = \infty</m>, on en déduit
+        <!-- The upper limit of the first integral is worn and looks like an italic x at 1200 dpi; read as the infinity sign, since the sum runs from x = n to x = infinity. -->
+        <md>
+            <mrow>(n + 1)^{-s} + (n + 2)^{-s} + \ldots</mrow>
+            <mrow>= \int_{n}^{\infty} x^{-s}\, dx - \frac{1}{2} n^{-s} + 2 \int_{0}^{\infty} \frac{dt}{e^{2\pi t} - 1} \, \frac{(n + ti)^{-s} - (n - ti)^{-s}}{2i},</mrow>
+        </md>
+        la forme particulière de <xref ref="gram-1903-eq-II" text="custom">(II)</xref> qu'il faut appliquer dans la recherche de <m>\zeta(s)</m>. En outre, la valeur principale de cette formule consiste en ce qu'elle donne le moyen pour évaluer la reste dans la formule générale de sommation de Euler et Maclaurin, qui fournit le procédé le plus expéditif pour le calcul de <m>\zeta(s)</m>.
+    </p>
+    <p>
+        Il ne semble donc pas mal à propos dans ce volume des <pubtitle>Acta Mathematica</pubtitle>, déstiné à honorer le nom immortel de Abel, d'insérer la note suivante qui certainement touche un des problèmes les plus intricats du jour mais dont la méthode se rattache assez étroitement aux recherches
+        <!-- page 292 (PDF 304) -->
+        d'Abel lui-même. Le mémoire qui suit a été présenté a l'Académie de Copenhague le 7 février de cette année et est inséré dans le premier fascicule du Bulletin de cette Académie pour 1902.
+    </p>
+
+    <!-- A short centred rule separates the introduction above from the memoir below. -->
+
+    <p>
+        Malgré les nombreuses études qui ont paru dans ces dernières années sur la fonction <m>\zeta(s)</m> de Riemann, la question de ses racines imaginaires attend toujours une solution. Les difficultés qu'elle présente, et qui proviennent de ce fait qu'on ne possède pas une expression pratique, explicite ou implicite, pouvant<!-- A low dot stands after "pouvant"; not transcribed. --> être prise comme point de départ d'une étude approfondie générale de la dite fonction, ont été jusqu'ici presque insurmontables.
+    </p>
+    <p>
+        Pour obtenir des résultats qui puissent au moins servir à donner des renseignements utiles pour guider dans les recherches théoriques, je me suis occupé depuis quelque temps des calculs numériques dont le but principal était de créer une table numérique donnant les valeurs de la fonction <m>\xi(t)</m> pour une série de valeurs réelles de l'argument.
+    </p>
+    <p>
+        J'ai publié en 1895<!-- Original: footnote 1, page 292 --><fn xml:id="gram-1903-fn-note-1895"><em>Note sur le calcul de la fonction <m>\zeta(s)</m> de Riemann.</em> <pubtitle>Bulletin de l'Académie de Copenhague</pubtitle> 1895, p. 303.</fn> les valeurs numériques des coefficients qui entrent dans les séries représentant les fonctions <m>\xi(t)</m> et <m>\zeta(s)</m>, et j'en ai tiré quelques conclusions préalables sur les plus petites racines <m>\alpha</m> de <m>\xi(t) = 0</m>, qui furent déterminées ainsi:
+        <md>
+            <mrow>\alpha_1 = 14.135, \qquad \alpha_2 = 20.82, \qquad \alpha_3 = 25.1.</mrow>
+        </md>
+    </p>
+    <p>
+        Mais quoique les coefficients eussent été calculés avec 16 décimales, ce calcul ne suffit pas à déterminer les <m>\alpha</m> avec une exactitude satisfaisante pour des usages ultérieurs. Afin d'obtenir au moins <m>\alpha_1</m> plus correctement, j'ai donc repris le travail en commençant par calculer directement <m>\zeta\left(\frac{1}{2}\right)</m>, <m>\zeta'\left(\frac{1}{2}\right)</m>, <m>\zeta''\left(\frac{1}{2}\right)</m> avec 28 décimales correctes. Cela m'a donné <m>\xi(0)</m> et <m>\xi''(0)</m> et ensuite <m>\left(D_t^2 \log \xi(t)\right)_{t=0}</m> avec la même approximation. Enfin j'ai calculé <m>\log \xi(it)</m> pour <m>t = \pm \frac{2n + 1}{2}</m>, <m>n \lt 15</m>, me procurant ainsi le moyen d'établir une interpolation qui m'a donné successivement les coefficients supérieurs
+        <!-- page 293 (PDF 305) -->
+        dans la série de <m>\log_e \xi(t)</m>. Pour la méthode, je me bornerai à renvoyer au mémoire cité, le résultat obtenu fut la série suivante:
+        <!-- The decimals are printed in groups of four, each group followed by a mark of its place: ', '', ''', IV, V, VI, VII. The print staggers the lines so that groups of the same place stand one under another; that alignment is not kept. -->
+        <!-- UNREADABLE: PDF page 305, second line: the group after 231' is very faint (0, a 4, and two round glyphs whose descenders are lost); read 0499, as the descenders of old-style 9s wear away elsewhere in this article (PDF 308, 309) and Gram's later value of the sum of the inverse squares of the roots begins 0.0231 0499. -->
+        <md>
+            <mrow>\log_e \xi(t) \amp = 0.6989'\,2226''\,7945'''\,3314^{\mathrm{IV}}\,1529^{\mathrm{V}}\,8362^{\mathrm{VI}}\,0204^{\mathrm{VII}}\,81</mrow>
+            <mrow>\amp \quad + 231'\,0499''\,3115'''\,4189^{\mathrm{IV}}\,7078^{\mathrm{V}}\,8932^{\mathrm{VI}}\,3871^{\mathrm{VII}}\,31\, t^{2}</mrow>
+            <mrow>\amp \quad + 1858''\,6299'''\,6426^{\mathrm{IV}}\,3484^{\mathrm{V}}\,28 \;.\, t^{4}</mrow>
+            <mrow>\amp \quad + 4''\,8057'''\,9771^{\mathrm{IV}}\,3365^{\mathrm{V}}\,663 \;.\, t^{6}</mrow>
+            <mrow>\amp \quad + 165'''\,7579^{\mathrm{IV}}\,2006^{\mathrm{V}}\,235 \;.\, t^{8}</mrow>
+            <mrow>\amp \quad + 6427^{\mathrm{IV}}\,3282^{\mathrm{V}}\,993 \;.\, t^{10}</mrow>
+            <mrow>\amp \quad + 26^{\mathrm{IV}}\,4615^{\mathrm{V}}\,5724^{\mathrm{VI}} \;.\, t^{12}</mrow>
+            <mrow>\amp \quad + 1129^{\mathrm{V}}\,0460^{\mathrm{VI}}\,5 \;.\, t^{14}</mrow>
+            <mrow>\amp \quad + 4^{\mathrm{V}}\,9332^{\mathrm{VI}}\,2 \;.\, t^{16}</mrow>
+            <mrow>\amp \quad + 220^{\mathrm{VI}}\,6 \;.\, t^{18}</mrow>
+        </md>
+    </p>
+    <p>
+        Mais ces coefficients plus exacts ne permettent pas encore une détermination de <m>\alpha_1</m> essentiellement meilleure que celle qui avait été obtenue précédemment, soit parce qu'on ne peut pas se fier absolument aux deux derniers chiffres des coefficients trouvés, soit parcequ'il serait nécessaire pour le calcul de <m>\alpha_1</m> au moyen des fonctions symétriques <m>\sum \alpha^{-2n}</m> d'avoir <m>\sum \alpha^{-2n}</m> pour une valeur de <m>n</m> plus grande encore, ou au moins d'avoir une connaissance provisoire des valeurs de <m>\alpha_2</m>, <m>\alpha_3</m> etc.
+    </p>
+    <p>
+        Ces difficultés m'ayant paru insurmontables à moins de calculs immenses, j'abandonnai ces recherches en espérant qu'un autre trouverait quelque méthode pouvant servir soit au calcul des coefficients de <m>\xi(t)</m> soit au calcul direct des racines <m>\alpha</m>. Mais, autant que je sache, aucune méthode de ce genre n'a encore été publiée.
+    </p>
+    <p>
+        Quant aux <m>\alpha</m>, il me restait toujours à essayer de calculer directement les racines de <m>\zeta(s) = 0</m>, autrement dit de déterminer les valeurs de <m>t</m> réelles ou imaginaires qui donnent <m>\zeta\left(\frac{1}{2} + ti\right) = 0</m>. Toutefois cette entreprise me sembla inutile parce que je doutais que la formule approximative qu'il faudrait appliquer donnât des développements assez convergents pour les calculs dont il s'agit ici. Néanmoins l'automne dernier je me suis décidé à faire cet essai, et j'ai été frappé de la facilité avec laquelle il a réussi. Certainement la détermination d'une racine <m>\alpha</m> demande bien des efforts, mais théoriquement il n'y a pas de difficulté et la méthode permet
+        <!-- page 294 (PDF 306) -->
+        pour ainsi dire de calculer autant de racines qu'on le veut, de façon à rendre possible le calcul de <m>\zeta(s)</m> pour toute valeur de <m>s</m>, pourvu que ce calcul soit pratiquement exigible.
+    </p>
+    <p>
+        En partant de la définition
+        <md>
+            <mrow>\zeta(s) = \mathop{\mathrm{Lim}}\limits_{n = \infty} \left[\sum_{1}^{n} n^{-s} - \frac{n^{1-s}}{1 - s}\right],</mrow>
+        </md>
+        la partie réelle de <m>s</m> étant supposée <m>\gt 0</m>, et en calculant la somme <m>\sum_{n}^{\infty} n^{-s}</m> au moyen de la formule générale de sommation, on obtient la formule connue:
+        <!-- Original: (1) -->
+        <!-- UNREADABLE: PDF page 306, formula (1), start of the second line: no sign is visible before the fraction, whose own bar is also worn away (the hairlines of this line are lost); the minus sign of the alternating series is supplied. -->
+        <md>
+            <mrow xml:id="gram-1903-eq-1" number="yes">\zeta(s) = \sum_{1}^{n} n^{-s} - \frac{n^{1-s}}{1 - s} - \frac{1}{2} n^{-s} + \frac{s}{1 \cdot 2} B_1 n^{-s-1}</mrow>
+            <mrow>- \frac{s(s + 1)(s + 2)}{1 \cdot 2 \cdot 3 \cdot 4} B_3 n^{-s-3} + \ldots,</mrow>
+        </md>
+        <m>B_1, B_3, \ldots</m> représentant les nombres de Bernoulli. Cette formule est généralement semiconvergente, et donne pour <m>s</m> réelle une exactitude d'autant plus grande que <m>n</m> est supposé plus grand. Par exemple <m>n = 20</m> donne <m>\zeta\left(\frac{1}{2}\right)</m> correctement avec plus de 30 décimales.
+    </p>
+    <p>
+        Mais comment se comporte cette formule pour des valeurs complexes de <m>s</m>?
+    </p>
+    <p>
+        En l'écrivant sous la forme
+        <md>
+            <mrow>\zeta(s) = \sum_{1}^{n} n^{-s} - n^{-s} \left[\frac{n}{1 - s} + \frac{1}{2} - \frac{s}{2n} (B_1 + R)\right],</mrow>
+        </md>
+        on voit qu'il s'agit en premier lieu d'estimer la grandeur du reste <m>R</m>, où
+        <md>
+            <mrow>R = -\frac{(s + 1)(s + 2)}{3 \cdot 4 \cdot n^2} B_3 + \frac{(s + 1)(s + 2)}{3 \cdot 4 \cdot n^2} \cdot \frac{(s + 3)(s + 4)}{5 \cdot 6 \cdot n^2} B_5 \ldots</mrow>
+        </md>
+    </p>
+    <p>
+        Considérons séparément les facteurs
+        <md>
+            <mrow>A_1 = -\frac{(s + 1)(s + 2)}{3 \cdot 4 \cdot n^2}, \qquad A_2 = -\frac{(s + 3)(s + 4)}{5 \cdot 6 \cdot n^2} \ \text{etc.},</mrow>
+        </md>
+        dont l'introduction permet d'écrire:
+        <md>
+            <mrow>R = A_1 B_3 + A_1 A_2 B_5 + A_1 A_2 A_3 B_7 + \ldots,</mrow>
+        </md>
+        <!-- page 295 (PDF 307) -->
+        et posons: <m>s = x + yi</m>. Alors on obtient:
+        <md>
+            <mrow>A_\nu = \frac{y^2 + \frac{1}{4} - \left(x + 2\nu - \frac{1}{2}\right)^2 - iy(2x + 4\nu - 1)}{(2\nu + 1)(2\nu + 2) n^2}.</mrow>
+        </md>
+    </p>
+    <p>
+        Il est évident qu'on pourra toujours choisir pour <m>n</m> un nombre si grand que les premiers <m>A</m> auront leurs parties réelles comme leurs parties imaginaires égales à des fractions propres, et que les produits successifs des mêmes <m>A</m> formeront alors une série décroissante.
+    </p>
+    <p>
+        La propriété caractéristique des séries semiconvergentes subsiste donc pour la série <m>R</m> et par conséquent aussi pour la série qui représente <m>\zeta(s)</m>.
+    </p>
+    <p>
+        Dans le cas actuel il s'agit de calculer la valeur de <m>\zeta\left(\frac{1}{2} + ti\right)</m>.
+    </p>
+    <p>
+        Pour <m>x = \frac{1}{2}</m>, <m>y = t</m>, on a:
+        <md>
+            <mrow>A_\nu = \frac{\left(t^2 + \frac{1}{4}\right) - 4\nu^2 - 4\nu ti}{(2\nu + 1)(2\nu + 2) n^2},</mrow>
+        </md>
+        d'où, en posant <m>t^2 + \frac{1}{4} = T</m>:
+        <md>
+            <mrow>A_1 = \frac{(T - 4) - 4ti}{3 \cdot 4 \cdot n^2},</mrow>
+            <mrow>A_2 = \frac{(T - 16) - 8ti}{5 \cdot 6 \cdot n^2},</mrow>
+            <mrow>A_3 = \frac{(T - 36) - 12ti}{7 \cdot 8 \cdot n^2} \ \text{etc.}</mrow>
+        </md>
+    </p>
+    <p>
+        La formule définitive sera alors:
+        <!-- Original: (2) -->
+        <!-- UNREADABLE: PDF page 307, formula (2), exponent of the second n: the page shows 1 over 2, with no visible fraction bar and no visible minus sign (both hairlines worn); the minus is supplied, as the factors 1/2 and (1 + 2ti)/4n in the bracket belong to n to the power -1/2, and the same exponent before the first parenthesis prints its minus. -->
+        <md>
+            <mrow xml:id="gram-1903-eq-2" number="yes">\zeta\left(\frac{1}{2} + ti\right) = \sum_{1}^{n} n^{-\frac{1}{2}} (\cos t \log n - i \sin t \log n) - n^{-\frac{1}{2}} (\cos t \log n - i \sin t \log n)</mrow>
+            <mrow>\times \left[\frac{n + 2nti}{T} + \frac{1}{2} - \frac{1 + 2ti}{4n} (B_1 + A_1 B_3 + A_1 A_2 B_5 + \ldots)\right]</mrow>
+            <mrow>= C(t) + iS(t),</mrow>
+        </md>
+        en désignant respectivement par <m>C(t)</m> et <m>S(t)</m> la partie réelle et la partie imaginaire.
+    </p>
+
+    <!-- page 296 (PDF 308) -->
+    <p>
+        Pour calculer au moyen de <xref ref="gram-1903-eq-2"/> <m>\zeta\left(\frac{1}{2} + ti\right)</m> avec au moins 7 décimales correctes, il suffit de prendre <m>n = 20</m>, quand <m>t</m> ne surpasse pas 50. Afin d'appliquer cette formule au calcul des racines <m>\alpha</m>, on commence par dresser une petite table des valeurs successives de <m>\zeta\left(\frac{1}{2} + ti\right)</m>, pour voir s'il y aura des valeurs de <m>t</m> qui semblent pouvoir annuler simultanément <m>C(t)</m> et <m>S(t)</m>. Ayant trouvé ainsi des limites assez vagues, on a en premier lieu à calculer <m>\zeta</m> pour quelques valeurs intermédiaires telles qu'on puisse obtenir par interpolation linéaire une approximation meilleure à la racine cherchée. En se servant des tables logarithmiques à 5 décimales on peut obtenir au moins 4 décimales correctes de <m>\alpha</m>. Et si l'on avait trouvé qu'une <m>\alpha</m> est située entre deux valeurs <m>t_1</m> et <m>t_2</m> ne différant que par <m>10^{-4}</m>, un calcul réitéré avec 7 décimales donnerait les deux chiffres suivants presque exactement, à moins que l'accumulation des fautes dans les derniers chiffres ne s'y opposât. Quant aux valeurs maxima de <m>C(t)</m> et de <m>S(t)</m> elles ne s'élèvent qu'à peu d'unités.
+    </p>
+    <p>
+        On trouve par ex.:
+        <md>
+            <mrow>\zeta\left(\frac{1}{2} + 14.1347i\right) = +0.0000033 - 0.0000199i</mrow>
+            <mrow>\zeta\left(\frac{1}{2} + 14.1348i\right) = -0.0000092 + 0.0000587i,</mrow>
+        </md>
+        et si l'on pose <m>\alpha_1 = 14.1347 + k \cdot 10^{-4}</m>, on trouve par interpolation:
+        <!-- This line is very faint: the equals signs and the fraction bars are not visible, and the third digit of 0.264 and the 9s of 199 show only their bowls (the ascender of the old-style 6 and the descenders of the 9s are worn). Read 0.264 and 199, the quotients 33/125 = 0.264 and 199/786 = 0.253. -->
+        <md>
+            <mrow>k_1 = \frac{33}{125} = 0.264; \quad k_2 = \frac{199}{786} = 0.253.</mrow>
+        </md>
+    </p>
+    <p>
+        De ces deux valeurs de la correction, <m>k_2</m> est la meilleure; un calcul fait avec 8 décimales m'a donné <m>\alpha_1 = 14.1347251</m>; mais le dernier chiffre est douteux.
+    </p>
+    <p>
+        Comme on le voit, la détermination d'une racine exige certainement bien des calculs, mais grâce à l'aide qu'a bien voulu me prêter M. H. S. Nielsen pour le calcul final, je suis parvenu à déterminer les 10 premières racines de l'équation <m>\xi(t) = 0</m>, dont voici les valeurs en 8 chiffres:
+        <!-- page 297 (PDF 309) -->
+        <!-- The rows of alpha_3, alpha_9 and alpha_10 are faint: their equals signs and subscripts 9 and 10 barely show, and some digits show only part of their strokes; read 25.010856, 48.005150, 49.773832. -->
+        <md>
+            <mrow>\alpha_1 \amp = 14.134725</mrow>
+            <mrow>\alpha_2 \amp = 21.022040</mrow>
+            <mrow>\alpha_3 \amp = 25.010856</mrow>
+            <mrow>\alpha_4 \amp = 30.424878</mrow>
+            <mrow>\alpha_5 \amp = 32.935057</mrow>
+            <mrow>\alpha_6 \amp = 37.586176</mrow>
+            <mrow>\alpha_7 \amp = 40.918720</mrow>
+            <mrow>\alpha_8 \amp = 43.327073</mrow>
+            <mrow>\alpha_9 \amp = 48.005150</mrow>
+            <mrow>\alpha_{10} \amp = 49.773832</mrow>
+        </md>
+    </p>
+    <p>
+        Le dernier chiffre seulement est un peu<!-- A raised speck stands between "peu" and "incertain"; not transcribed. --> incertain; du reste la détermination double au moyen de <m>C(t)</m> et de <m>S(t)</m> donne une bonne preuve du calcul. Les racines trouvées sont toutes celles qui sont inférieures à 50; les plus proches seront d'environ les valeurs suivantes:
+        <md>
+            <mrow>\alpha_{11} = 52.8, \ \alpha_{12} = 56.4, \ \alpha_{13} = 59.4, \ \alpha_{14} = 61.0, \ \alpha_{15} = 65.0.</mrow>
+        </md>
+    </p>
+    <p>
+        Elles fournissent un contrôle au calcul des coefficients de <m>\log \xi(t)</m> donnés plus haut. Car on trouve respectivement:
+        <!-- The upper limits of the right-hand sums are faint; read as the infinity sign. The comma after the first value is set low, as printed. -->
+        <md>
+            <mrow>\sum_{1}^{10} \alpha_\nu^{-12} = 158^{\mathrm{IV}}\,7693^{\mathrm{V}}\,0, \amp \qquad \sum_{1}^{\infty} \alpha_\nu^{-12} = 158^{\mathrm{IV}}\,7693^{\mathrm{V}}\,4344,</mrow>
+            <mrow>\sum_{1}^{10} \alpha_\nu^{-14} = 7903^{\mathrm{V}}\,3261^{\mathrm{VI}}, \amp \qquad \sum_{1}^{\infty} \alpha_\nu^{-14} = 7903^{\mathrm{V}}\,3223^{\mathrm{VI}}\,5,</mrow>
+            <mrow>\sum_{1}^{10} \alpha^{-16} = 39^{\mathrm{V}}\,4647^{\mathrm{VI}}\,16, \amp \qquad \sum_{1}^{\infty} \alpha^{-16} = 39^{\mathrm{V}}\,4657^{\mathrm{VI}}\,6,</mrow>
+        </md>
+        d'où l'on peut inférer que les coefficients de <m>\log \xi(t)</m> donnés plus haut sont corrects aux deux derniers chiffres près.
+    </p>
+    <p>
+        On peut conclure de notre calcul que les quinze premières racines de <m>\xi(t) = 0</m> sont réelles, sans quoi, leurs parties imaginaires seraient très insignifiantes. Que ces racines sont véritablement réelles, c'est ce que nous prouverons ci-dessous. On ne voit pas de raison pour que les racines suivantes se comporteraient autrement. En plus des renseignements que le
+        <!-- page 298 (PDF 310) -->
+        calcul achevé m'a fournis sur la variation de la fonction <m>\zeta\left(\frac{1}{2} + ti\right)</m>, il rend aussi possible le calcul de <m>\log \xi(t)</m> pour <m>t \lt 50</m> au moyen de la série donnée plus haut et des valeurs trouvées pour les premières racines. Enfin la connaissance de ces racines donne le moyen d'aborder l'étude des termes périodiques dans les formules analytiques exprimant des fonctions des nombres premiers.
+    </p>
+    <p>
+        Mais le résultat le plus intéressant qu'ait donné ce calcul consiste en ce qu'il révèle l'irrégularité qui se trouve dans la série des <m>\alpha</m>. Il est très probable que ces racines sont liées intimement aux nombres premiers. La recherche de cette dépendance, c'est-à-dire de la manière dont une <m>\alpha</m> donnée est exprimée au moyen des nombres premiers, sera l'objet d'études ultérieures.
+    </p>
+    <p>
+        A côté des valeurs des <m>\alpha</m>, mon calcul m'a fournis des renseignements sur un autre point digne d'intérêt. C'est qu'il se trouve aussi des valeurs réelles de <m>t</m> qui font annuler soit la partie réelle soit la partie imaginaire de <m>\zeta\left(\frac{1}{2} + ti\right)</m>, mais différentes des <m>\alpha</m> qui font annuler simultanément les deux parties.
+    </p>
+    <p>
+        Posons
+        <!-- Original: (3) -->
+        <md>
+            <mrow xml:id="gram-1903-eq-3" number="yes">\zeta\left(\frac{1}{2} + ti\right) = C(t) + iS(t) = me^{i\varphi(t)},</mrow>
+        </md>
+        <m>m</m> étant le module pris avec un signe convenable, <m>C(t)</m> et <m>S(t)</m> des fonctions réelles de <m>t</m>. Pour avoir simultanément <m>C = 0</m> et <m>S = 0</m>, il faut que <m>m = 0</m>. En outre <m>C = 0</m> quand <m>\cos \varphi = 0</m>, <m>S = 0</m> quand <m>\sin \varphi = 0</m>. Il n'est pas difficile d'exprimer <m>\varphi</m> en fonction de <m>t</m>.
+    </p>
+    <p>
+        L'équation fonctionelle de Riemann
+        <!-- The parentheses of the last factor are faint. -->
+        <md>
+            <mrow>\pi^{-\frac{s}{2}} \Gamma\left(\frac{s}{2}\right) \zeta(s) = \pi^{-\frac{1-s}{2}} \Gamma\left(\frac{1 - s}{2}\right) \zeta(1 - s)</mrow>
+        </md>
+        peut s'écrire:
+        <md>
+            <mrow>\zeta(1 - s) = 2^{1-s} \pi^{-s} \cos \frac{\pi s}{2} \, \Gamma(s) \, \zeta(s).</mrow>
+        </md>
+    </p>
+    <p>
+        Donc:
+        <!-- Original: (4) -->
+        <!-- The denominator zeta(s) and the equals sign are faint. -->
+        <md>
+            <mrow xml:id="gram-1903-eq-4" number="yes">\frac{\zeta(1 - s)}{\zeta(s)} = 2^{1-s} \pi^{-s} \cos \frac{\pi s}{2} \, \Gamma(s),</mrow>
+        </md>
+        <!-- page 299 (PDF 311) -->
+        et pour <m>s = \frac{1}{2} + ti</m>:
+        <!-- Original: (5) -->
+        <md>
+            <mrow xml:id="gram-1903-eq-5" number="yes">\frac{\zeta\left(\frac{1}{2} - ti\right)}{\zeta\left(\frac{1}{2} + ti\right)} = e^{-2i\varphi} = 2^{\frac{1}{2} - ti} \pi^{-\frac{1}{2} - ti} \cos\left(\frac{\pi}{4} + \frac{\pi}{2} ti\right) \Gamma\left(\frac{1}{2} + ti\right);</mrow>
+        </md>
+    </p>
+    <p>
+        Pour trouver <m>\varphi</m> on n'a donc qu'à chercher le logarithme du second membre, ce qui donne:
+        <md>
+            <mrow>-2\varphi i = -ti \log 2\pi + \frac{1}{2} \log \frac{\cos\left(\frac{\pi}{4} + \frac{\pi}{2} ti\right)}{\cos\left(\frac{\pi}{4} - \frac{\pi}{2} ti\right)} + \frac{1}{2} \log \frac{\Gamma\left(\frac{1}{2} + ti\right)}{\Gamma\left(\frac{1}{2} - ti\right)}.</mrow>
+        </md>
+    </p>
+    <p>
+        Mais
+        <!-- This display is faint: the equals sign, the minus sign in the denominator and the exponent of e barely show; the exponent is read -pi t, as in formula (6). -->
+        <md>
+            <mrow>\frac{1}{2} \log \frac{\cos\left(\frac{\pi}{4} + \frac{\pi}{2} ti\right)}{\cos\left(\frac{\pi}{4} - \frac{\pi}{2} ti\right)} = i \left(\operatorname{arctg} e^{-\pi t} - \frac{\pi}{4}\right),</mrow>
+        </md>
+        et
+        <!-- UNREADABLE: PDF page 311, last line: a faint mark stands below the right foot of the bracket after Lim (perhaps a subscript such as omega = infinity); not transcribed. -->
+        <md>
+            <mrow>\frac{1}{2} \log \frac{\Gamma\left(\frac{1}{2} + ti\right)}{\Gamma\left(\frac{1}{2} - ti\right)}</mrow>
+            <mrow>= -\frac{1}{2} \log \frac{\frac{1}{2} + ti}{\frac{1}{2} - ti} + \frac{1}{2} \sum_{1}^{\infty} \left[2ti \log\left(1 + \frac{1}{\nu}\right) - \log \frac{\frac{1}{2} + \nu + ti}{\frac{1}{2} + \nu - ti}\right]</mrow>
+            <mrow>= -i \operatorname{arctg} 2t + i \sum_{1}^{\infty} \left[t \log\left(1 + \frac{1}{\nu}\right) - \operatorname{arctg} \frac{t}{\nu + \frac{1}{2}}\right]</mrow>
+            <mrow>= i \mathop{\mathrm{Lim}} \left[t \log(\omega + 1) - \sum_{0}^{\omega} \operatorname{arctg} \frac{t}{\nu + \frac{1}{2}}\right] = iv.</mrow>
+        </md>
+    </p>
+    <p>
+        Ainsi on aura:
+        <!-- Original: (6) -->
+        <md>
+            <mrow xml:id="gram-1903-eq-6" number="yes">-2\varphi = -t \log 2\pi + \operatorname{arctg} e^{-\pi t} - \frac{\pi}{4} + v.</mrow>
+        </md>
+    </p>
+
+    <!-- page 300 (PDF 312) -->
+    <p>
+        La quantité désignée par <m>v</m> peut être calculée approximativement au moyen de la formule générale de sommation:
+        <md>
+            <mrow>\sum_{0}^{\omega} f(\nu) = \int_{0}^{\omega} f(\nu)\, d\nu - \frac{1}{2} \bigl(f(\omega) - f(0)\bigr)</mrow>
+            <mrow>+ \frac{B_1}{1 \cdot 2} \bigl(f'(\omega) - f'(0)\bigr) - \frac{B_3}{1 \cdot 2 \cdot 3 \cdot 4} \bigl(f'''(\omega) - f'''(0)\bigr) + \ldots.</mrow>
+        </md>
+    </p>
+    <p>
+        Mais
+        <md>
+            <mrow>\int_{0}^{\omega} \operatorname{arctg} \frac{t}{\nu + \frac{1}{2}}\, d\nu = \left(\omega + \frac{1}{2}\right) \operatorname{arctg} \frac{t}{\left(\omega + \frac{1}{2}\right)} + \frac{t}{2} \log\left(t^2 + \left(\omega + \frac{1}{2}\right)^2\right)</mrow>
+            <mrow>- \frac{1}{2} \operatorname{arctg} 2t - \frac{t}{2} \log\left(t^2 + \frac{1}{4}\right).</mrow>
+        </md>
+        <m>f(\omega), f'(\omega), f'''(\omega) \ldots</m> s'annuleront pour <m>\omega = \infty</m>; les autres termes contenant <m>\omega</m> se réduisent donc à:
+        <md>
+            <mrow>t \log(\omega + 1) - \left(\omega + \frac{1}{2}\right) \operatorname{arctg} \frac{t}{\omega + \frac{1}{2}} - \frac{t}{2} \log\left(t^2 + \left(\omega + \frac{1}{2}\right)^2\right),</mrow>
+        </md>
+        dont la limite pour <m>\omega = \infty</m> sera égale à <m>-t</m>. Alors on obtient ensuite:
+        <md>
+            <mrow>v = \frac{t}{2} \log\left(t^2 + \frac{1}{4}\right) - t - \frac{B_1}{2} \cdot \frac{t}{t^2 + \frac{1}{4}} + \frac{B_3}{12} \left(\frac{t}{\left(t^2 + \frac{1}{4}\right)^3} - \frac{t}{\left(t^2 + \frac{1}{4}\right)^2}\right) + \ldots</mrow>
+        </md>
+        et
+        <!-- Original: (7) -->
+        <md>
+            <mrow xml:id="gram-1903-eq-7" number="yes">-2\varphi(t) = \frac{t}{2} \log\left(t^2 + \frac{1}{4}\right) - t(1 + \log 2\pi) + \operatorname{arctg} e^{-\pi t} - \frac{\pi}{4} - \frac{1}{12} \, \frac{t}{\left(t^2 + \frac{1}{4}\right)},</mrow>
+        </md>
+        <!-- The denominator of 1/t is worn to a fragment and the fraction bar does not show; read t, as in "de l'ordre 1/t" on the next page. -->
+        en négligeant les termes d'ordres inférieures à <m>\frac{1}{t}</m>.
+    </p>
+    <p>
+        On voit que <m>\varphi(t) = -\varphi(-t)</m>, <m>\varphi(0) = 0</m>. Du reste la petite table suivante donne les meilleurs renseignements sur la variation de <m>\varphi(t)</m>:
+        <!-- page 301 (PDF 313) -->
+        <!-- Small dots stand in the empty middle column of some rows; not transcribed. -->
+        <md>
+            <mrow>t = 0 \amp \quad \varphi(t) = \amp 0.000</mrow>
+            <mrow>5 \amp \amp +\; 3.460</mrow>
+            <mrow>10 \amp \amp +\; 3.067</mrow>
+            <mrow>15 \amp \amp +\; 1.365</mrow>
+            <mrow>20 \amp \amp -\; 1.187</mrow>
+            <mrow>25 \amp \amp -\; 4.371</mrow>
+            <mrow>30 \amp \amp -\; 8.058</mrow>
+            <mrow>35 \amp \amp -12.164</mrow>
+            <mrow>40 \amp \amp -16.628</mrow>
+            <mrow>45 \amp \amp -21.405</mrow>
+            <mrow>50 \amp \amp -26.461</mrow>
+            <mrow>55 \amp \amp -31.766</mrow>
+            <mrow>60 \amp \amp -37.300</mrow>
+        </md>
+    </p>
+    <p>
+        Pour des valeurs de <m>t</m> pas trop petites, ce sont les premiers termes de <xref ref="gram-1903-eq-7"/> qui en premier lieu font déterminer la grandeur de <m>\varphi(t)</m>. En se bornant à ces termes et en substituant <m>\log t</m> à <m>\frac{1}{2} \log\left(t^2 + \frac{1}{4}\right)</m>, on obtient approximativement:
+        <md>
+            <mrow>-2\varphi(t) = t \log t - t(1 + \log 2\pi) - \frac{\pi}{4},</mrow>
+        </md>
+        ou bien
+        <!-- Original: (8) -->
+        <md>
+            <mrow xml:id="gram-1903-eq-8" number="yes">-\frac{\varphi(t)}{\pi} = \frac{t}{2\pi} \left(\log \frac{t}{2\pi} - 1\right) - \frac{1}{8},</mrow>
+        </md>
+        l'erreur commise étant de l'ordre <m>\frac{1}{t}</m>.
+    </p>
+    <p>
+        Cela suffit pour déterminer les racines propres de <m>C(t) = 0</m> et de <m>S(t) = 0</m>. En rappellant que
+        <md>
+            <mrow>\zeta\left(\frac{1}{2} + ti\right) = C(t) + iS(t) = me^{i\varphi(t)},</mrow>
+        </md>
+        on voit que <m>C(t) = 0</m> comporte <m>\cos \varphi(t) = 0</m>, c'est à dire:
+        <md>
+            <mrow>\pm \varphi(t) = \frac{(2n + 1)\pi}{2},</mrow>
+        </md>
+        <!-- page 302 (PDF 314) -->
+        tandisque <m>S(t) = 0</m> exige que
+        <md>
+            <mrow>\pm \varphi(t) = n\pi,</mrow>
+        </md>
+        <m>n</m> étant un nombre entier positif ou négatif ou bien zéro.
+    </p>
+    <p>
+        Si l'on désigne par <m>\beta</m> les racines de <m>C(t) = 0</m>, par <m>\gamma</m> celles de <m>S(t) = 0</m>, et qui sont différentes des <m>\alpha</m>, on aura donc, avec une grande approximation, pour les racines positives:
+        <!-- Original: (9) and (10) -->
+        <md>
+            <mrow xml:id="gram-1903-eq-9" number="yes">\frac{\beta}{2\pi} \left(\log \frac{\beta}{2\pi} - 1\right) - \frac{1}{8} = \frac{2n + 1}{2},</mrow>
+            <mrow xml:id="gram-1903-eq-10" number="yes">\frac{\gamma}{2\pi} \left(\log \frac{\gamma}{2\pi} - 1\right) - \frac{1}{8} = n.</mrow>
+        </md>
+    </p>
+    <p>
+        Considérons particulièrement les <m>\gamma</m>; alors on trouve:
+        <!-- The ditto mark of the third row is worn to two dots; read as the guillemet of the rows around it. -->
+        <md>
+            <mrow>\gamma_1 = \amp \;\; 3.5 \amp \text{pour } n = -1,</mrow>
+            <mrow>\gamma_2 = \amp \;\; 9.6 \amp \text{»} \quad n = -1,</mrow>
+            <mrow>\gamma_3 = \amp 17.8 \amp \text{»} \quad n = 0,</mrow>
+            <mrow>\gamma_4 = \amp 23.2 \amp \text{»} \quad n = 1.</mrow>
+        </md>
+    </p>
+    <p>
+        Les <m>\gamma</m> suivantes correspondent aux nombres successifs <m>n = 2, 3, 4</m> etc. On voit par là que le nombre des racines <m>\gamma</m> qui sont inférieures à une limite donnée <m>N</m> et plus grandes que 10 sera exprimé à peu près par le plus grand nombre entier contenu dans l'expression:
+        <md>
+            <mrow>\frac{N}{2\pi} \left(\log \frac{N}{2\pi} - 1\right) + \frac{7}{8}.</mrow>
+        </md>
+        Toutes les racines <m>\gamma</m> ainsi que les <m>\beta</m> seront évidemment réelles.
+    </p>
+    <p>
+        Rappelons que M. v. Mangoldt a démontré que le nombre des racines <m>\alpha</m> dont la partie réelle ne surpasse pas <m>N</m> est représenté par l'expression
+        <md>
+            <mrow>\frac{N}{2\pi} \left(\log \frac{N}{2\pi} - 1\right) + \frac{5}{4} \pm \varepsilon,</mrow>
+        </md>
+        <!-- As printed: "ou" without accent. -->
+        ou <m>\varepsilon \lt 0.34 (\log N)^2 + 1.34 \log N + 1.33</m>; il suit de là que les <m>\gamma</m> et les <m>\alpha</m> (ou les parties réelles de celles-ci) se suivent de très près. <mdash/> Pour les quinze premières <m>\alpha</m> il arrive que toutes les <m>\alpha</m> sont séparées par les valeurs des <m>\gamma</m>, mais non par les valeurs des <m>\beta</m>. Il va sans dire que les <m>\beta</m> et les <m>\gamma</m> se suivent alternativement.
+    </p>
+
+    <!-- page 303 (PDF 315) -->
+    <p>
+        Après avoir ainsi trouvé toutes les valeurs de <m>t</m> qui annulent une des fonctions <m>C(t)</m> et <m>S(t)</m> seulement, il est clair que toute autre valeur de <m>t</m> qui fait annuler ou <m>C(t)</m> ou <m>S(t)</m> doit annuler <m>m</m> et sera donc une racine <m>\alpha</m> qui donne aussi bien <m>C(\alpha) = 0</m> que <m>S(\alpha) = 0</m>. Notre calcul prouve sans contredit qu'il y à<!-- As printed: "à" for "a". --> des valeurs de <m>t</m> réelles différentes des <m>\gamma</m> et qui font changer le signe de <m>S(t)</m>. Ces valeurs font donc annuler <m>S(t)</m> et seront des racines véritables de <m>\xi(t) = 0</m>. Il est donc certain que les premières <m>\alpha</m> sont réelles.
+    </p>
+    <p>
+        De l'identité
+        <md>
+            <mrow>C + iS = e^{2i\varphi} (C - iS)</mrow>
+        </md>
+        on obtient par différentiation par rapport à <m>t</m>:
+        <!-- Original: (11) -->
+        <md>
+            <mrow xml:id="gram-1903-eq-11" number="yes">C' + iS' = e^{2i\varphi} (C' - iS') + 2i\varphi' (C - iS) e^{2i\varphi}.</mrow>
+        </md>
+    </p>
+    <p>
+        Quand <m>C = S = 0</m>, on aura donc:
+        <md>
+            <mrow>C'(\alpha) + iS'(\alpha) = e^{2i\varphi(\alpha)} \bigl(C'(\alpha) - iS'(\alpha)\bigr),</mrow>
+        </md>
+        d'où:
+        <!-- Original: (12) -->
+        <md>
+            <mrow xml:id="gram-1903-eq-12" number="yes">\frac{S'(\alpha)}{C'(\alpha)} = \operatorname{tg} \varphi(\alpha),</mrow>
+        </md>
+        formule qui m'a fourni un moyen de contrôle sur mon calcul.
+    </p>
+    <p>
+        Quand <m>C = 0</m>, <m>S \gtrless 0</m>, <m>e^{2i\varphi} = -1</m>, on trouve d'après <xref ref="gram-1903-eq-11"/>:
+        <!-- Original: (13) -->
+        <md>
+            <mrow xml:id="gram-1903-eq-13" number="yes">C'(\beta) = -\varphi'(\beta) S(\beta),</mrow>
+        </md>
+        tandisque <m>S = 0</m>, <m>C \gtrless 0</m>, <m>e^{2i\varphi} = 1</m> donne:
+        <!-- Original: (14) -->
+        <md>
+            <mrow xml:id="gram-1903-eq-14" number="yes">S'(\gamma) = \varphi'(\gamma) C(\gamma).</mrow>
+        </md>
+    </p>
+    <p>
+        Quand <m>t \gt 7</m>, <m>\varphi'(t)</m> est toujours négatif; on a donc pour les racines correspondantes le théorème suivant:
+    </p>
+    <!-- Original: unnumbered; an italic statement announced as "le théorème suivant", with no heading. -->
+    <theorem xml:id="gram-1903-thm-signs">
+        <statement>
+            <p>
+                <m>C'(\beta)</m> a toujours le même signe que <m>S(\beta)</m>; <m>S'(\gamma)</m> a le signe opposé à celui de <m>C(\gamma)</m>.
+            </p>
+        </statement>
+    </theorem>
+    <p>
+        <!-- The last S'(gamma) of this sentence shows no subscript; kept as printed. -->
+        Si donc <m>C(\gamma)</m> conserve le même signe pour deux valeurs consécutives de <m>\gamma</m>, savoir <m>\gamma_\nu</m> et <m>\gamma_{\nu+1}</m>, <m>S'(\gamma_{\nu+1})</m> aura elle-même le même signe que <m>S'(\gamma)</m>. Mais comme <m>S(\gamma_\nu) = S(\gamma_{\nu+1}) = 0</m>, il faut donc que <m>S(t)</m> ait passé par la valeur zéro
+        <!-- page 304 (PDF 316) -->
+        un nombre impair de fois dans cet intervalle. Autrement dit il se trouvera alors un nombre impair de racines réelles <m>\alpha</m> entre <m>\gamma_\nu</m> et <m>\gamma_{\nu+1}</m>; il y en aura donc au moins une comprise dans ces limites.
+    </p>
+    <p>
+        Ce théorème peut rendre de bons services dans la recherche numérique. Pour l'utiliser aussi dans la théorie, il faudrait d'abord trouver une méthode pour déterminer le signe de <m>C(\gamma)</m> sans calcul numérique, mais pour le moment cela paraît assez difficile. Pour les <m>\gamma</m> dans l'intervalle de 10 à 65, <m>C(\gamma)</m> est toujours positif. Cela tient probablement à ce fait que <m>C(t)</m> dans les plus grandes parties du dit intervalle est positif. Sans doute la raison en est que le premier terme de la somme <m>\sum_{1}^{n} n^{-\frac{1}{2}} \cos(t \log n)</m><!-- UNREADABLE: PDF page 316: the exponent shows 1 over 2 with no visible fraction bar and no visible minus sign (both hairlines worn, as in formula (2)); the minus is supplied, as this is the real part of the sum in formula (2). -->, savoir l'unité positive, produit un surplus en faveur des termes positifs. Si cela est juste, on peut inférer que l'équilibre ne s'établira que peu à peu, de sorte que la même règle sur la répartition des <m>\alpha</m> par rapport aux <m>\gamma</m> se maintiendra aussi pour les <m>\alpha</m> suivantes les plus rapprochées de <m>\alpha_{15}</m>.
     </p>
 </chapter>
