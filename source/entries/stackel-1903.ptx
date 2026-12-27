@@ -140,6 +140,7 @@
                     <mrow>x = nu \,.\, u', \qquad y = v \,.\, v', \qquad z = w \,.\, w',</mrow>
                 </md>
                 wo <m>v</m> und <m>w</m> nicht durch <m>n</m> teilbar sind, in der Weise, dass gleichzeitig:
+                <!-- The print of this display is faint: the fraction bars of x and z are barely visible, only that of y is clear; read as fractions over 2, as in the first case. -->
                 <md>
                     <mrow>x = \frac{-n^{n-1}u^n + v^n + w^n}{2}, \qquad y = \frac{n^{n-1}u^n - v^n + w^n}{2}, \qquad z = \frac{n^{n-1}u^n + v^n - w^n}{2}</mrow>
                 </md>
