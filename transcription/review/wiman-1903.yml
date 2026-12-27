@@ -1,0 +1,36 @@
+entry: wiman-1903
+decisions:
+  - pdf_page: 175
+    where: "§ 1 title: 'von Abel, Kronecker und Herrn Weber'"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    note: "Even at the largest zoom the mark after 'Abel' is a small round dot with no clear tail: a full stop or a comma that printed badly. It does not change the sense, so the comma that the list of names needs is kept, and a comment now says what the page shows."
+  - pdf_page: 178
+    where: "§ 2, footnote 1 (wiman-1903-fn-6): 'vom Grade δ', '(p-1)/δ' twice, 'ee_1δ'"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "This is the curled-back δ shape named in the conventions. Here it is the degree of a subfield and divides p-1, so it must be an integer; ∂ makes no sense. δ is right, and the file already has a comment on the glyph."
+  - pdf_page: 182
+    where: "§ 4, display 'g^{p-1} - 1 ≡ -p (mod p^2)'"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "The archive's full-size photograph settles it (zooms q182-gr-5, q182-gr-6). The exponent letter is cleanly inked: a short stem with an open arm to the right, with no closed bowl and no trace of a descender. That is an italic r, the same shape as the script-size r's in (10) on PDF 183 (q183-r-4). The clear superscript p's on the same page (g_1^{p-1} just below, q182-gr-p1; g^{p-1} in the later display, q182-gr-p2) all have a closed bowl and a descender. So the page prints g^{r-1}, a misprint for g^{p-1}. The transcription had silently read p. It now keeps r as printed, with a misprint comment. This rests on the photograph. The mathematics (Fermat's congruence, and the next displays) only says what was meant."
+  - pdf_page: 183
+    where: "§ 4, display defining K_0(ρ_1), first exponent q_{p-1-e_2}"
+    reviewers: [claude]
+    severity: minor
+    verdict: question
+    note: "There is no full-size photograph of this page, only the 150-dpi PDF. There the letter looks like an r with no descender (q183-r-2), as on PDF 182, where the photograph shows a printed r misprint. That makes a printed r likely here too, but this scan does not show it. The mathematics needs p (the next factor q_{p-1-2e_2}, and (10)), so the meaning is certain. The text keeps p with the existing comment, on the strength of the mathematics alone. Someone with a sharper image must decide whether it is a worn p (keep it) or a printed r (keep r as printed, with a misprint comment)."
+  - pdf_page: 186
+    where: "§ 4, last paragraph: 'für δ < e_1', '(ρ_1 : ρ_{g^δ})', '(ε : ε^{g^δ})'"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The same curled δ glyph. Here it is an integer exponent compared with e_1, so it must be δ; ∂ makes no sense. The file already has a comment on it."
+summary: "Four findings, all doubtful readings. The two δ findings are rejected, since by context δ must be an integer. The mark after 'Abel' in the § 1 title is kept as a comma, with a new comment saying what the page shows. The archive photograph of PDF 182 shows the exponent there is a printed r, a misprint for p, which is now kept as printed with a comment. One question is left: the same r-like letter on PDF 183, where there is no photograph. The mathematics needs p, so the meaning is not in doubt."
