@@ -84,7 +84,7 @@
                 <!-- Original: (6) -->
                 <mrow xml:id="goursat-1903-eq-6" number="yes">\varphi(a) = \Gamma(n)\Gamma(1 - n) \int_0^a \psi(y)dy = \frac{\pi}{\sin n\pi} \int_0^a \psi(y)dy;</mrow>
             </md>
-            on ne peut trouver de fonction <m>\psi(y)</m> vérifiant la relation précédente que si la fonction <m>\varphi(a)</m> est nulle pour <m>a = 0</m>, et, s'il en est ainsi, on a immédiatement, en prenaut les dérivées par rapport à la variable <m>a</m>,
+            on ne peut trouver de fonction <m>\psi(y)</m> vérifiant la relation précédente que si la fonction <m>\varphi(a)</m> est nulle pour <m>a = 0</m>, et, s'il en est ainsi, on a immédiatement, en prenaut<!-- Misprint kept as printed: "prenaut" for "prenant". --> les dérivées par rapport à la variable <m>a</m>,
             <md>
                 <!-- Original: (7) -->
                 <mrow xml:id="goursat-1903-eq-7" number="yes">\psi(a) = \frac{\sin n\pi}{\pi}\varphi'(a),</mrow>
@@ -116,7 +116,7 @@
             </md>
         </p>
         <p>
-            La première intégrale peut être calculée, car si si l'on pose
+            La première intégrale peut être calculée, car si si<!-- Misprint kept as printed: "si" is doubled. --> l'on pose
             <md>
                 <mrow>x' = \frac{y'}{1 + (y' - 1)t},</mrow>
             </md>

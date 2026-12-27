@@ -1,0 +1,24 @@
+entry: goursat-1903
+decisions:
+  - pdf_page: 143
+    where: "§ 1, text before display (7): \"en prenaut les dérivées\""
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The page prints \"prenaut\" (compare the correct \"prenant\" a few lines above, before display (6)); it is a misprint, not OCR damage, and is kept as printed."
+  - pdf_page: 143
+    where: "§ 1, text before display (7): \"prenaut\""
+    reviewers: []
+    severity: minor
+    verdict: fixed
+    cause: convention
+    note: "The misprint \"prenaut\" was kept as printed but had no comment saying so; added the misprint comment. The text is unchanged."
+  - pdf_page: 144
+    where: "§ 2, \"car si si l'on pose\""
+    reviewers: []
+    severity: minor
+    verdict: fixed
+    cause: convention
+    note: "The page prints the doubled \"si si\"; it was kept but had no comment saying so; added the misprint comment. The text is unchanged."
+summary: "The only finding ('prenaut' on PDF 143) is a real misprint on the page, so it is rejected and the word stays as printed. I added misprint comments to it and to the doubled 'si si' on PDF 144. The Claude reviewer found nothing else."
