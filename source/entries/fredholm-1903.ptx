@@ -1,8 +1,1190 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="fredholm-1903" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Sur une classe d'équations fonctionnelles</title>
+    <!-- Byline as printed: "par Ivar Fredholm à Stockholm". -->
     <author>Ivar Fredholm</author>
-    <p>
-        Not yet transcribed (printed pages 365-390).
-    </p>
+
+    <introduction>
+        <!-- page 365 (PDF 377) -->
+        <p>
+            Dans quelques travaux<!-- Original: footnote 1, page 365 --><fn xml:id="fredholm-1903-fn-abel"><pubtitle>Magazin for Naturvidenskaberne</pubtitle>, Kristiania 1823 et <pubtitle>Oeuvres complètes</pubtitle>.</fn> Abel s'est occupé avec le problème de déterminer une fonction <m>\varphi(x)</m> de manière qu'elle satisfasse à l'équation fonctionnelle
+            <!-- Original: (a) -->
+            <md>
+                <mrow xml:id="fredholm-1903-eq-a">\int f(x , y)\varphi(y)dy = \psi(x) \tag{a}</mrow>
+            </md>
+            <m>f(x , y)</m> et <m>\psi(x)</m> étant des fonctions données. Abel a résolu quelques cas particuliers de cette équation fonctionnelle dont il paraît avoir reconnu le premier l'importance. C'est pour cela que je propose d'appeler l'équation fonctionnelle <xref ref="fredholm-1903-eq-a" text="custom">(a)</xref> une <em>équation fonctionnelle abélienne.</em>
+        </p>
+        <p>
+            Dans cette note je ne m'occupe pas en premier lieu de l'équation abélienne mais de l'équation fonctionnelle
+            <!-- Original: (b) -->
+            <md>
+                <mrow xml:id="fredholm-1903-eq-b">\varphi(x) + \int_0^1 f(x , y)\varphi(y)dy = \psi(x), \tag{b}</mrow>
+            </md>
+            qui est étroitement liée à l'équation abélienne.
+        </p>
+        <p>
+            En effet, si on introduit au lieu de <m>f(x , y)</m> et <m>\psi(x)</m>, <m>\frac{1}{\lambda} f(x , y)</m> et <m>\frac{1}{\lambda}\psi(x)</m>, l'équation <xref ref="fredholm-1903-eq-b" text="custom">(b)</xref> s'écrit
+            <!-- Original: (c) -->
+            <md>
+                <mrow xml:id="fredholm-1903-eq-c">\lambda\varphi(x) + \int_0^1 f(x , y)\varphi(y)dy = \psi(x), \tag{c}</mrow>
+            </md>
+            équation qui se transforme en l'équation <xref ref="fredholm-1903-eq-a" text="custom">(a)</xref> en posant <m>\lambda = 0</m>. Ainsi la solution de l'équation <xref ref="fredholm-1903-eq-a" text="custom">(a)</xref> peut être considérée comme implicitement contenue dans la solution de l'équation <xref ref="fredholm-1903-eq-b" text="custom">(b)</xref>.
+        </p>
+        <!-- page 366 (PDF 378) -->
+        <p>
+            Quant à l'équation <xref ref="fredholm-1903-eq-b" text="custom">(b)</xref> elle me paraît mériter l'attention particulière des géomètres, car la plupart des problèmes de la Physique mathématique qui conduisent à des équations différentielles linéaires se traduisent par des équations fonctionnelles de la forme <xref ref="fredholm-1903-eq-b" text="custom">(b)</xref> ou de la forme
+            <md>
+                <mrow>\varphi(x_1 \ldots x_n) + \int \ldots \int f(x_1 \ldots x_n , \xi_1 \ldots \xi_n)\varphi(\xi_1 \ldots \xi_n)d\xi_1 \ldots d\xi_n = \psi(x_1 \ldots x_n).</mrow>
+            </md>
+        </p>
+        <p>
+            Pour le voir on n'a qu'à rappeler le problème de Dirichlet dans le cas où l'on cherche à représenter le potentiel inconnu par le potentiel de double couche, des problèmes analogues de la théorie du magnétisme et de la théorie de l'élasticité.
+        </p>
+        <p>
+            Le premier essai de résoudre une équation <xref ref="fredholm-1903-eq-b" text="custom">(b)</xref> a été fait par Neumann. En effet, la méthode célèbre de Neumann pour la résolution du problème de Dirichlet consiste en le développement de <m>\varphi(x)</m> suivant les puissances croissantes du paramètre <m>\frac{1}{\lambda}</m>. Mais le développement de Neumann, tout en convergeant dans le cas du problème de Dirichlet, ne peut pas converger dans le cas général.
+        </p>
+        <p>
+            Dans un travail important<!-- Original: footnote 1, page 366 --><fn xml:id="fredholm-1903-fn-volterra"><pubtitle>Annali di Matematica</pubtitle>, 1896.</fn> la méthode de Neumann a été appliquée avec succès par M. Volterra à l'équation fonctionnelle
+            <!-- Original: (c), the second display with this label (the first is on page 365) -->
+            <md>
+                <mrow xml:id="fredholm-1903-eq-c-volterra">\varphi(x) + \int_0^x f(x , y)\varphi(y)dy = \psi(x). \tag{c}</mrow>
+            </md>
+            Dans le même travail M. Volterra a aussi mis en évidence le rapport intime entre l'équation <xref ref="fredholm-1903-eq-c-volterra" text="custom">(c)</xref> et l'équation abélienne
+            <md>
+                <mrow>\int_0^x f(x , y)\varphi(y)dy = \psi(x).</mrow>
+            </md>
+        </p>
+        <p>
+            L'équation que je me propose à étudier dans le présent travail comprend comme cas particulier l'équation de M. Volterra, car en supposant, dans l'équation <xref ref="fredholm-1903-eq-b" text="custom">(b)</xref>, que <m>f(x , y)</m> soit nul pour <m>y \gt x</m>, on obtient immédiatement l'équation <xref ref="fredholm-1903-eq-c-volterra" text="custom">(c)</xref>.
+        </p>
+        <p>
+            Dans ce qui suit la fonction <m>f(x , y)</m> sera soumise à quelques restrictions. Je suppose que <m>f(x , y)</m> soit telle que, <m>\alpha</m> étant inférieur à l'unité, <m>(x - y)^\alpha f(x , y)</m> soit une fonction finie et intégrable. Ainsi je ne vais
+            <!-- page 367 (PDF 379) -->
+            pas traiter l'équation <xref ref="fredholm-1903-eq-b" text="custom">(b)</xref> dans toute sa généralité. Mais les restrictions que j'ai imposées à la fonction sont justifiées par les applications de l'équation <xref ref="fredholm-1903-eq-b" text="custom">(b)</xref> à la Physique mathématique auxquelles je me réserve de revenir dans un autre travail.
+        </p>
+    </introduction>
+
+    <!-- Original: § 1. -->
+    <section xml:id="fredholm-1903-section-1">
+        <!-- "équaton" (for "équation") as printed. -->
+        <title>Sur la formation et les propriétés du déterminant de l'équaton fonctionnelle fondamentale</title>
+
+        <!-- Original: 1. -->
+        <subsection xml:id="fredholm-1903-art-1">
+            <title/>
+            <p>
+                Supposons que <m>f(x , y)</m> soit une fonction finie et intégrable soit par rapport à une seule ou par rapport aux deux variables réelles <m>x</m> et <m>y</m> qui, pour fixer les idées, seront supposées positives et moindres que l'unité.
+            </p>
+            <p>
+                Dans ce cas il existe une quantité <m>D_f</m> qui joue par rapport à l'équation fonctionnelle <xref ref="fredholm-1903-eq-b" text="custom">(b)</xref> le même rôle que joue le déterminant par rapport à un système d'équation linéaires.
+            </p>
+            <p>
+                Pour définir <m>D_f</m> j'introduis la notation abrégée
+                <!-- Original: (1) -->
+                <md>
+                    <mrow xml:id="fredholm-1903-eq-1" number="yes">f\begin{pmatrix} x_1 , x_2 , \ldots , x_n \\ y_1 , y_2 , \ldots , y_n \end{pmatrix} = \begin{vmatrix} f(x_1 , y_1) \amp f(x_1 , y_2) \amp \ldots \amp f(x_1 , y_n) \\ f(x_2 , y_1) \amp f(x_2 , y_2) \amp \ldots \amp f(x_2 , y_n) \\ \ldots \amp \ldots \amp \ldots \amp \ldots \\ f(x_n , y_1) \amp f(x_n , y_2) \amp \ldots \amp f(x_n , y_n) \end{vmatrix}</mrow>
+                </md>
+                et je pose
+                <!-- Original: (2) -->
+                <md>
+                    <mrow xml:id="fredholm-1903-eq-2" number="yes">D_f \amp = 1 + \int_0^1 f(x , x)dx + \frac{1}{2!}\int_0^1\int_0^1 f\begin{pmatrix} x_1 , x_2 \\ x_1 , x_2 \end{pmatrix}dx_1 dx_2 + \ldots</mrow>
+                    <mrow number="no">\amp = \sum_{n=0}^{\infty} \frac{1}{n!}\int_0^1 \ldots \int_0^1 f\begin{pmatrix} x_1 , x_2 , \ldots , x_n \\ x_1 , x_2 , \ldots , x_n \end{pmatrix}dx_1 dx_2 \ldots dx_n.</mrow>
+                </md>
+            </p>
+        </subsection>
+
+        <!-- Original: 2. -->
+        <subsection xml:id="fredholm-1903-art-2">
+            <title/>
+            <p>
+                Pour démontrer la légitimité de cette expression nous n'avons que rappeler un théorème de M. Hadamard.<!-- Original: footnote 1, page 367 --><fn xml:id="fredholm-1903-fn-hadamard"><pubtitle>Bulletin des sciences mathématiques</pubtitle>, 1893, p. 242.</fn>
+            </p>
+            <p>
+                Le dit théorème nous apprend que la valeur absolue d'un déterminant donné est au plus égale à la racine carrée du terme principal dans le
+                <!-- page 368 (PDF 380) -->
+                déterminant obtenu en multipliant le déterminant donné avec son déterminant imaginaire conjugué.
+            </p>
+            <p>
+                Par conséquent, si <m>F</m> est la limite supérieure de <m>f(x , y)</m> on a
+                <md>
+                    <mrow>\left| f\begin{pmatrix} x_1 , x_2 , \ldots , x_n \\ y_1 , y_2 , \ldots , y_n \end{pmatrix} \right| \leqq \sqrt{n^n}F^n.</mrow>
+                </md>
+            </p>
+            <p>
+                Ainsi la série <m>D_f</m> converge comme la série entière
+                <md>
+                    <mrow>\sum_{n=0}^{\infty} \frac{\sqrt{n^n}}{n!} F^n.</mrow>
+                </md>
+            </p>
+        </subsection>
+
+        <!-- Original: 3. -->
+        <subsection xml:id="fredholm-1903-art-3">
+            <title/>
+            <p>
+                Il n'est pas sans intérêt de noter que la convergence s'améliore si on suppose chez <m>f(x , y)</m> une certaine espèce de continuité.
+            </p>
+            <p>
+                En effet, supposons qu'il existe une limite supérieure <m>A</m> des valeurs du quotient
+                <md>
+                    <mrow>\frac{f(x , y) - f(x , z)}{(y - z)^\alpha}.</mrow>
+                </md>
+            </p>
+            <p>
+                Alors on peut évidemment écrire
+                <md>
+                    <mrow>\left| f\begin{pmatrix} x_1 \ldots x_n \\ x_1 \ldots x_n \end{pmatrix} \right| \leqq \sqrt{n^n} A^n(x_1 - x_2)^\alpha(x_2 - x_3)^\alpha \ldots (x_{n-1} - x_n)^\alpha.</mrow>
+                </md>
+                Or, le premier membre étant une fonction symétrique des variables <m>x_1 \ldots x_n</m> il suffit évidemment pour en trouver le maximum de considérer celles qui remplissent les conditions
+                <md>
+                    <mrow>x_1 \gt x_2 \gt x_3 \gt \ldots \gt x_n.</mrow>
+                </md>
+            </p>
+            <p>
+                Dans ce cas la valeur maxima du produit
+                <md>
+                    <mrow>(x_1 - x_2)(x_2 - x_3) \ldots (x_{n-1} - x_n)</mrow>
+                </md>
+                est égale à
+                <md>
+                    <mrow>\frac{1}{n^n}.</mrow>
+                </md>
+            </p>
+            <p>
+                Par conséquent
+                <!-- The factorial sign under the first n is worn almost away (a speck at its lower left); read as n!, like the second fraction. -->
+                <md>
+                    <mrow>\frac{1}{n!}\int_0^1 \ldots \int_0^1 f\begin{pmatrix} x_1 \ldots x_n \\ x_1 \ldots x_n \end{pmatrix}dx_1 \ldots dx_n \lt \frac{(n^n)^{\frac{1}{2} - \alpha}}{n!} A^n.</mrow>
+                </md>
+            </p>
+        </subsection>
+
+        <!-- page 369 (PDF 381) -->
+        <!-- Original: 4. -->
+        <subsection xml:id="fredholm-1903-art-4">
+            <title/>
+            <p>
+                De la même manière que nous avons démontré la légitimité de l'expression de <m>D_f</m> on démontre celle des expressions suivantes que j'appelle les mineurs de <m>D_f</m>.
+            </p>
+            <p>
+                Je pose
+                <!-- Original: (3) -->
+                <md>
+                    <mrow xml:id="fredholm-1903-eq-3" number="yes">\amp D_f\begin{pmatrix} \xi_1 , \xi_2 , \ldots , \xi_n \\ \eta_1 , \eta_2 , \ldots , \eta_n \end{pmatrix}</mrow>
+                    <mrow number="no">\amp = f\begin{pmatrix} \xi_1 , \xi_2 , \ldots , \xi_n \\ \eta_1 , \eta_2 , \ldots , \eta_n \end{pmatrix} + \int_0^1 f\begin{pmatrix} \xi_1 \ldots \xi_n , x \\ \eta_1 \ldots \eta_n , x \end{pmatrix}dx</mrow>
+                    <mrow number="no">\amp + \frac{1}{2!}\int_0^1\int_0^1 f\begin{pmatrix} \xi_1 \ldots \xi_n , x_1 , x_2 \\ \eta_1 \ldots \eta_n , x_1 , x_2 \end{pmatrix}dx_1 dx_2 + \ldots</mrow>
+                    <mrow number="no">\amp = \sum_{\nu=0}^{\infty} \frac{1}{\nu!}\int_0^1 \ldots \int_0^1 f\begin{pmatrix} \xi_1 \ldots \xi_n , x_1 \ldots x_\nu \\ \eta_1 \ldots \eta_n , x_1 \ldots x_\nu \end{pmatrix}dx_1 \ldots dx_\nu.</mrow>
+                </md>
+            </p>
+        </subsection>
+
+        <!-- Original: 5. -->
+        <subsection xml:id="fredholm-1903-art-5">
+            <title/>
+            <p>
+                Les mineurs satisfont à des relations importantes que nous allons déduire maintenant.
+            </p>
+            <p>
+                Développant le déterminant
+                <md>
+                    <mrow>f\begin{pmatrix} \xi_1 , \xi_2 , \ldots , \xi_n , x_1 \ldots x_\nu \\ \eta_1 , \eta_2 , \ldots , \eta_n , x_1 \ldots x_\nu \end{pmatrix}</mrow>
+                </md>
+                suivant les éléments de la première ligne on trouve
+                <!-- Fourth line: the minus sign inside (- 1)^n is worn away (only the brackets and the 1 show); supplied. The lower row of its determinant is as printed. -->
+                <md>
+                    <mrow>\amp f\begin{pmatrix} \xi_1 , \xi_2 , \ldots , \xi_n , x_1 \ldots x_\nu \\ \eta_1 , \eta_2 , \ldots , \eta_n , x_1 \ldots x_\nu \end{pmatrix}</mrow>
+                    <mrow>\amp = f(\xi_1 , \eta_1)f\begin{pmatrix} \xi_2 \ldots \xi_n , x_1 \ldots x_\nu \\ \eta_2 \ldots \eta_n , x_1 \ldots x_\nu \end{pmatrix} - f(\xi_1 , \eta_2)f\begin{pmatrix} \xi_2 , \xi_3 \ldots \xi_n , x_1 \ldots x_\nu \\ \eta_1 , \eta_3 \ldots \eta_n , x_1 \ldots x_\nu \end{pmatrix} + \ldots</mrow>
+                    <mrow>\amp \quad - (- 1)^n f(\xi_1 , \eta_n)f\begin{pmatrix} \xi_2 \ldots \xi_n , x_1 \ldots x_\nu \\ \eta_1 \ldots \eta_{n-1} , x_1 \ldots x_\nu \end{pmatrix}</mrow>
+                    <mrow>\amp \quad + (- 1)^n f(\xi_1 , x_1)f\begin{pmatrix} \xi_2 \ldots \xi_n , x_1 \ldots x_\nu \\ \eta_1 \ldots \eta_{n-1} , \eta_n \ldots x_\nu \end{pmatrix} \ldots</mrow>
+                    <mrow>\amp \quad - (- 1)^{n+\nu} f(\xi_1 , x_\nu)f\begin{pmatrix} \xi_2 \ldots \xi_n , x_1 \ldots x_\nu \\ \eta_1 \ldots \eta_{n-1} , \eta_n \ldots x_{\nu-1} \end{pmatrix}.</mrow>
+                </md>
+            </p>
+            <!-- page 370 (PDF 382) -->
+            <p>
+                Multiplions les deux membres de cette identité par <m>dx_1 \ldots dx_\nu</m> et intégrons entre les limites <m>0</m> et <m>1</m>, nous aurons la formule
+                <!-- Second line: f(\xi , \eta_1) as printed, with no subscript on \xi. Third line: the leading minus sign and the brackets of f(\xi_1 , \eta_2) are too faint to see; the minus is supplied from the expansion above. -->
+                <md>
+                    <mrow>\amp \int_0^1 \ldots \int_0^1 f\begin{pmatrix} \xi_1 \ldots \xi_n , x_1 \ldots x_\nu \\ \eta_1 \ldots \eta_n , x_1 \ldots x_\nu \end{pmatrix}dx_1 \ldots dx_\nu</mrow>
+                    <mrow>\amp = f(\xi , \eta_1)\int_0^1 \ldots \int_0^1 f\begin{pmatrix} \xi_2 \ldots \xi_n , x_1 \ldots x_\nu \\ \eta_2 \ldots \eta_n , x_1 \ldots x_\nu \end{pmatrix}dx_1 \ldots dx_\nu</mrow>
+                    <mrow>\amp \quad - f(\xi_1 , \eta_2)\int_0^1 \ldots \int_0^1 f\begin{pmatrix} \xi_2 , \xi_3 \ldots \xi_n , x_1 \ldots x_\nu \\ \eta_1 , \eta_3 \ldots \eta_n , x_1 \ldots x_\nu \end{pmatrix}dx_1 \ldots dx_\nu + \ldots</mrow>
+                    <mrow>\amp \quad - \nu\int_0^1 \ldots \int_0^1 f(\xi_1 , \tau)f\begin{pmatrix} \tau , \xi_2 \ldots \xi_n , x_1 \ldots x_{\nu-1} \\ \eta_1 , \eta_2 \ldots \eta_n , x_1 \ldots x_{\nu-1} \end{pmatrix}d\tau dx_1 \ldots dx_{\nu-1}.</mrow>
+                </md>
+            </p>
+            <p>
+                Multipliant ensuite par <m>\frac{1}{\nu!}</m> et faisant la somme depuis <m>\nu = 0</m> jusqu'à <m>\nu = \infty</m> on arrive à la formule très-importante
+                <!-- Original: (4) -->
+                <!-- The lower half of page 370 is printed very faint; the subscripts f of D on the second line are not visible and are read as in the first line. -->
+                <md>
+                    <mrow xml:id="fredholm-1903-eq-4" number="yes">\amp D_f\begin{pmatrix} \xi_1 \ldots \xi_n \\ \eta_1 \ldots \eta_n \end{pmatrix} + \int_0^1 f(\xi_1 , \tau)D_f\begin{pmatrix} \tau , \xi_2 \ldots \xi_n \\ \eta_1 , \eta_2 \ldots \eta_n \end{pmatrix}d\tau</mrow>
+                    <mrow number="no">\amp = f(\xi_1 , \eta_1)D_f\begin{pmatrix} \xi_2 \ldots \xi_n \\ \eta_2 \ldots \eta_n \end{pmatrix} - f(\xi_1 , \eta_2)D_f\begin{pmatrix} \xi_2 , \xi_3 \ldots \xi_n \\ \eta_1 , \eta_3 \ldots \eta_n \end{pmatrix} + \ldots</mrow>
+                </md>
+            </p>
+            <p>
+                En commençant par développer le déterminant suivant les éléments de la première colonne on trouve de la même manière la formule
+                <!-- Original: (5); the label is worn away on the page (only a speck is left where it stood). It is supplied: the text cites (5) on page 374 and (5_1) on page 371 as the case n = 1 of this formula. The display is printed very faint; read as far as the marks allow, in the pattern of (4). -->
+                <!-- UNREADABLE: PDF page 382, the label (5) of this display, supplied -->
+                <md>
+                    <mrow xml:id="fredholm-1903-eq-5" number="yes">\amp D_f\begin{pmatrix} \xi_1 \ldots \xi_n \\ \eta_1 \ldots \eta_n \end{pmatrix} + \int_0^1 f(\tau , \eta_1)D_f\begin{pmatrix} \xi_1 , \xi_2 \ldots \xi_n \\ \tau , \eta_2 \ldots \eta_n \end{pmatrix}d\tau</mrow>
+                    <mrow number="no">\amp = f(\xi_1 , \eta_1)D_f\begin{pmatrix} \xi_2 \ldots \xi_n \\ \eta_2 \ldots \eta_n \end{pmatrix} - f(\xi_2 , \eta_1)D_f\begin{pmatrix} \xi_1 , \xi_3 \ldots \xi_n \\ \eta_2 , \eta_3 \ldots \eta_n \end{pmatrix} + \quad \text{etc.}</mrow>
+                </md>
+            </p>
+            <!-- page 371 (PDF 383) -->
+            <p>
+                Dans le cas <m>n = 1</m> ces deux formules deviennent
+                <md>
+                    <!-- Original: (4_1) -->
+                    <mrow xml:id="fredholm-1903-eq-4-1">D_f\begin{pmatrix} \xi \\ \eta \end{pmatrix} + \int_0^1 f(\xi , \tau)D_f\begin{pmatrix} \tau \\ \eta \end{pmatrix}d\tau = f(\xi , \eta)D_f, \tag{$4_1$}</mrow>
+                </md>
+                <md>
+                    <!-- Original: (5_1) -->
+                    <mrow xml:id="fredholm-1903-eq-5-1">D_f\begin{pmatrix} \xi \\ \eta \end{pmatrix} + \int_0^1 f(\tau , \eta)D_f\begin{pmatrix} \xi \\ \tau \end{pmatrix}d\tau = f(\xi , \eta)D_f. \tag{$5_1$}</mrow>
+                </md>
+            </p>
+        </subsection>
+
+        <!-- Original: 6. -->
+        <subsection xml:id="fredholm-1903-art-6">
+            <title/>
+            <p>
+                Introduisant dans <m>D_f</m> au lieu de <m>f(x , y)</m>, <m>\lambda f(x , y)</m> nous trouvons que <m>D_{\lambda f}</m> peut se développer suivant les puissances croissantes de <m>\lambda</m> dans une série qui, à cause du lemme de M. Hadamard, converge pour toute valeur de <m>\lambda</m>. Ainsi <m>D_{\lambda f}</m> est une fonction entière de <m>\lambda</m>.
+            </p>
+            <p>
+                En se rappelant les définitions de <m>D_f</m> et de ses mineurs on trouve immédiatement les relations
+                <!-- Original: (6) -->
+                <md>
+                    <mrow xml:id="fredholm-1903-eq-6" number="yes">\lambda^n \cdot \frac{d^n D_{\lambda f}}{d\lambda^n} = \int_0^1 \ldots \int_0^1 D_{\lambda f}\begin{pmatrix} x_1 \ldots x_n \\ x_1 \ldots x_n \end{pmatrix}dx_1 dx_2 \ldots dx_n</mrow>
+                </md>
+                qui subsistent pour <m>n = 1 , 2 , 3</m>, etc.
+            </p>
+            <p>
+                Ces relations nous permettent de parvenir à un résultat important. En effet, <m>D_{\lambda f}</m> étant une fonction entière de <m>\lambda</m> chaque racine de l'équation
+                <md>
+                    <mrow>D_{\lambda f} = 0</mrow>
+                </md>
+                a nécessairement une multiplicité finie.
+            </p>
+            <p>
+                Par conséquent, on ne peut pas trouver de valeur de <m>\lambda</m> pour laquelle <m>D_{\lambda f}</m> et toutes ses dérivées soient nulles.
+            </p>
+            <p>
+                En particulier si, pour <m>\lambda = 1</m>, <m>D_{\lambda f} = D_f = 0</m>, on peut toujours trouver un premier mineur de <m>D_f</m> qui n'est pas identiquement nul.
+            </p>
+        </subsection>
+    </section>
+
+    <!-- page 372 (PDF 384) -->
+    <!-- Original: § 2. -->
+    <section xml:id="fredholm-1903-section-2">
+        <title>Sur une classe de transformations fonctionnelles et leur inversion</title>
+
+        <!-- Original: 7. -->
+        <subsection xml:id="fredholm-1903-art-7">
+            <title/>
+            <p>
+                Considérons maintenant une équation fonctionnelle
+                <!-- Original: (7) -->
+                <md>
+                    <mrow xml:id="fredholm-1903-eq-7" number="yes">\varphi(x) + \int_0^1 f(x , s)\varphi(s)ds = \psi(x),</mrow>
+                </md>
+                où <m>\varphi(x)</m> est une fonction inconnue et <m>\psi(x)</m> une fonction finie et intégrable.
+            </p>
+            <p>
+                En considérant l'équation <xref ref="fredholm-1903-eq-7" text="custom">(7)</xref> comme transformant la fonction <m>\varphi(x)</m> en une nouvelle fonction <m>\psi(x)</m> j'écris cette même équation
+                <!-- Original: (7), the same label printed a second time -->
+                <md>
+                    <mrow xml:id="fredholm-1903-eq-7-s">S_f\varphi(x) = \psi(x), \tag{7}</mrow>
+                </md>
+                et je dis que la transformation <m>S_f</m> appartient à la fonction <m>f(x , y)</m>.
+            </p>
+            <p>
+                <em>Les transformations</em> <xref ref="fredholm-1903-eq-7" text="custom">(7)</xref> <em>forment une groupe.</em> En effet, considérons une autre transformation <m>S_g</m> appartenant à la fonction <m>g(x , y)</m> qui remplit les mêmes conditions d'intégrabilité etc. que <m>f(x , y)</m>.
+            </p>
+            <p>
+                Alors on trouve facilement qu'on peut poser
+                <md>
+                    <mrow>S_g\psi(x) = S_g S_f\varphi(x) = S_F\varphi(x)</mrow>
+                </md>
+                où
+                <md>
+                    <mrow>F(x , y) = g(x , y) + f(x , y) + \int_0^1 g(x , t)f(t , y)dt.</mrow>
+                </md>
+            </p>
+            <p>
+                Quant à l'inversion de l'équation <xref ref="fredholm-1903-eq-7" text="custom">(7)</xref> deux cas sont possibles: <m>D_f</m> est différent de zéro ou <m>D_f = 0</m>.
+            </p>
+        </subsection>
+
+        <!-- Original: 8. -->
+        <subsection xml:id="fredholm-1903-art-8">
+            <title/>
+            <p>
+                Supposons d'abord que le déterminant <m>D_f</m> soit différent de zéro et posons
+                <md>
+                    <mrow>g(x , y) = -\frac{D_f\begin{pmatrix} x \\ y \end{pmatrix}}{D_f}.</mrow>
+                </md>
+                Alors on trouve à cause de l'équation <xref ref="fredholm-1903-eq-5-1" text="custom"><m>(5_1)</m></xref> que <m>F</m> est identiquement nulle. Par conséquent, l'équation identique
+                <md>
+                    <mrow>S_g S_f\psi(x) = \psi(x)</mrow>
+                </md>
+                <!-- page 373 (PDF 385) -->
+                ayant lieu, <m>S_g</m> est la transformation inverse de <m>S_f</m>. Ainsi, s'il existe une solution de l'équation <xref ref="fredholm-1903-eq-7" text="custom">(7)</xref> elle est unique et donnée par l'équation
+                <md>
+                    <mrow>\varphi(x) = S_g\psi(x).</mrow>
+                </md>
+            </p>
+            <p>
+                D'autre côté, introduisons dans l'équation <xref ref="fredholm-1903-eq-7" text="custom">(7)</xref> au lieu de <m>\varphi(x)</m> <m>S_g\psi(x)</m> nous obtenons
+                <md>
+                    <mrow>S_f\varphi(x) = S_f S_g\psi(x) = S_F\psi(x)</mrow>
+                </md>
+                où <m>F</m>, à cause de l'équation <xref ref="fredholm-1903-eq-4-1" text="custom"><m>(4_1)</m></xref> est encore égale à zéro.
+            </p>
+            <p>
+                Par conséquent, nous pouvons énoncer le théorème:
+            </p>
+            <!-- Original: unnumbered italic statement, page 373 -->
+            <theorem xml:id="fredholm-1903-theorem-unique-solution">
+                <statement>
+                    <p>
+                        Si le déterminant <m>D_f</m> d'une équation fonctionnelle de la forme
+                        <md>
+                            <mrow>\varphi(x) + \int_0^1 f(x , s)\varphi(s)ds = \psi(x),</mrow>
+                        </md>
+                        où <m>f(x , s)</m> et <m>\psi(x)</m> sont des fonctions finies et intégrables, est différent de zéro, il existe une et une seule fonction <m>\varphi(x)</m> satisfaisant à cette équation.
+                    </p>
+                    <p>
+                        Cette fonction est donnée par l'équation:
+                        <md>
+                            <mrow>\varphi(x) = \psi(x) - \int_0^1 \frac{D_f\begin{pmatrix} x \\ y \end{pmatrix}}{D_f}\psi(y)dy.</mrow>
+                        </md>
+                    </p>
+                </statement>
+            </theorem>
+        </subsection>
+
+        <!-- Original: 9. -->
+        <subsection xml:id="fredholm-1903-art-9">
+            <title/>
+            <p>
+                Considérons maintenant le cas où <m>D_f</m> est nul.
+            </p>
+            <p>
+                Nous avons vu, dans ce cas, qu'il existe un premier mineur de <m>D_f</m> qui n'est pas identiquement nul.
+            </p>
+            <p>
+                Soit
+                <md>
+                    <mrow>D_f\begin{pmatrix} \xi_1 \ldots \xi_n \\ \eta_1 \ldots \eta_n \end{pmatrix}</mrow>
+                </md>
+                ce mineur. Parce que les mineurs d'ordre inférieur sont nuls, la formule <xref ref="fredholm-1903-eq-4" text="custom">(4)</xref> s'écrit
+                <md>
+                    <mrow>D_f\begin{pmatrix} \xi_1 \ldots \xi_n \\ \eta_1 \ldots \eta_n \end{pmatrix} + \int_0^1 f(\xi_1 , \tau)D_f\begin{pmatrix} \tau , \xi_2 \ldots \xi_n \\ \eta_1 , \eta_2 \ldots \eta_n \end{pmatrix}d\tau = 0.</mrow>
+                </md>
+            </p>
+            <!-- page 374 (PDF 386) -->
+            <p>
+                C'est à dire
+                <md>
+                    <mrow>\varphi(x) = D_f\begin{pmatrix} x , \xi_2 \ldots \xi_n \\ \eta_1 , \eta_2 \ldots \eta_n \end{pmatrix}</mrow>
+                </md>
+                est une solution de l'équation homogène
+                <!-- Original: (7') -->
+                <md>
+                    <mrow xml:id="fredholm-1903-eq-7-prime">\varphi(x) + \int_0^1 f(x , y)\varphi(y)dy = 0. \tag{7'}</mrow>
+                </md>
+            </p>
+            <p>
+                Pour en trouver toutes les solutions, désignons par <m>S_f</m> la transformation appartenant à <m>f</m> et soit <m>\varphi</m> une solution de l'équation
+                <md>
+                    <mrow>S_f\varphi(x) = 0.</mrow>
+                </md>
+                Apellons <m>S_g</m> la transformation <em>pseudo-inverse</em> de <m>S_f</m>, si
+                <md>
+                    <mrow>g(x , y) = -\frac{D_f\begin{pmatrix} x , \xi_1 \ldots \xi_n \\ y , \eta_1 \ldots \eta_n \end{pmatrix}}{D_f\begin{pmatrix} \xi_1 \ldots \xi_n \\ \eta_1 \ldots \eta_n \end{pmatrix}},</mrow>
+                </md>
+                les paramètres <m>\xi , \eta</m> étant choisis de manière que le dénominateur soit différent de zéro, ce qui, par hypothèse, est toujours possible.
+            </p>
+            <p>
+                Alors
+                <md>
+                    <mrow>S_g S_f\varphi(x) = S_F\varphi(x) = 0,</mrow>
+                </md>
+                où
+                <md>
+                    <mrow>F(x , y) = f(x , y) + g(x , y) + \int_0^1 g(x , \tau)f(\tau , y)d\tau.</mrow>
+                </md>
+                Or à cause de l'équation <xref ref="fredholm-1903-eq-5" text="custom">(5)</xref> on a
+                <!-- Original: (9); no display is labelled (8) in the article. -->
+                <!-- The large bracket prints as a lower left corner before the first term and a straight bar after the last. -->
+                <md>
+                    <mrow xml:id="fredholm-1903-eq-9">\amp F(x , y) \tag{9}</mrow>
+                    <mrow>\amp = \frac{1}{D_f\begin{pmatrix} \xi_1 \ldots \xi_n \\ \eta_1 \ldots \eta_n \end{pmatrix}} \biggl[ f(\xi_1 , y)D_f\begin{pmatrix} x , \xi_2 \ldots \xi_n \\ \eta_1 , \eta_2 \ldots \eta_n \end{pmatrix} - f(\xi_2 , y)D_f\begin{pmatrix} \xi_1 , x , \xi_3 \ldots \xi_n \\ \eta_1 , \eta_2 , \eta_3 \ldots \eta_n \end{pmatrix}</mrow>
+                    <mrow>\amp \qquad \ldots - (- 1)^n f(\xi_n , y)D_f\begin{pmatrix} \xi_1 \ldots x \\ \eta_1 \ldots \eta_n \end{pmatrix} \biggr]</mrow>
+                </md>
+                ou bien, en employant une notation abrégée
+                <!-- Original: (10). The upper limit of the sum is faint, read as n. -->
+                <md>
+                    <mrow xml:id="fredholm-1903-eq-10">F(x , y) = - \sum_{\nu=1}^{n} f(\xi_\nu , y)\Phi_\nu(x). \tag{10}</mrow>
+                </md>
+            </p>
+            <!-- page 375 (PDF 387) -->
+            <p>
+                Or, <m>\varphi(x)</m> satisfait à l'équation
+                <md>
+                    <mrow>S_F\varphi(x) = 0,</mrow>
+                </md>
+                par conséquent on a
+                <!-- Original: (11) -->
+                <md>
+                    <mrow xml:id="fredholm-1903-eq-11">\varphi(x) \amp = - \int_0^1 F(x , y)\varphi(y)dy = \sum_{\nu=1}^{n} \Phi_\nu(x)\int_0^1 f(\xi_\nu , y)\varphi(y)dy \tag{11}</mrow>
+                    <mrow>\amp = \sum_{\nu=1}^{n} A_\nu \Phi_\nu(x).</mrow>
+                </md>
+            </p>
+            <p>
+                On vérifie immédiatement que cette expression satisfait à l'équation
+                <md>
+                    <mrow>S_f\varphi(x) = 0</mrow>
+                </md>
+                quelles que soient les coefficients <m>A_\nu</m>.
+            </p>
+            <p>
+                Les <m>n</m> fonctions <m>\Phi_1 \ldots \Phi_n</m> sont linéairement indépendantes, car la formule <xref ref="fredholm-1903-eq-4" text="custom">(4)</xref> nous apprend que
+                <!-- First case "si \lambda \neq 0" as printed (the sense wants \lambda \neq \mu). -->
+                <md>
+                    <mrow>\int_0^1 f(\xi_\lambda , x)\Phi_\mu(x)dx = \begin{cases} 0 \amp \text{si} \quad \lambda \neq 0, \\ 1 \amp \text{si} \quad \lambda = \mu. \end{cases}</mrow>
+                </md>
+                Cela posé, l'hypothèse qu'il existe une relation linéaire entre les fonctions <m>\Phi_\nu</m> soit
+                <md>
+                    <mrow>a_1\Phi_1 + \ldots + a_n\Phi_n = 0,</mrow>
+                </md>
+                conduit à la contradiction
+                <md>
+                    <mrow>\int_0^1 \sum_{\nu=1}^{n} a_\nu f(\xi_\nu , x) \cdot \sum_{\nu=1}^{n} a_\nu \Phi_\nu(x)dx = \sum a_\nu^2 = 0.</mrow>
+                </md>
+            </p>
+            <p>
+                Ainsi, non seulement les fonctions <m>\Phi_\nu</m> mais encore les fonctions <m>f(\xi_\nu , x)</m> sont linéairement indépendantes.
+            </p>
+            <p>
+                Nous pouvons résumer les résultats obtenus en énonçant le théorème:
+            </p>
+            <!-- Original: unnumbered italic statement, page 375 -->
+            <theorem xml:id="fredholm-1903-theorem-homogeneous">
+                <statement>
+                    <p>
+                        La condition nécessaire et suffisante pour qu'il existe une solution différente de zéro de l'équation
+                        <md>
+                            <mrow>S_f\varphi(x) = 0</mrow>
+                        </md>
+                        c'est que <m>D_f = 0</m>. Si <m>n</m> est l'ordre du premier mineur de <m>D_f</m> qui soit différent de zéro, l'équation donnée possède <m>n</m> solutions linéairement indépendantes.
+                    </p>
+                </statement>
+            </theorem>
+            <!-- page 376 (PDF 388) -->
+            <p>
+                Cherchons maintenant les conditions de l'existence d'une solution de l'équation
+                <md>
+                    <mrow>S_f\varphi(x) = \psi(x)</mrow>
+                </md>
+                dans l'hypothèse que <m>D_f = 0</m> et les mineurs d'ordre inférieur à <m>n</m> soient nuls.
+            </p>
+            <p>
+                D'abord il faut démontrer une formule. Parce que la fonction
+                <md>
+                    <mrow>\alpha(x) = D_f\begin{pmatrix} x , a_2 \ldots a_n \\ b_1 , b_2 \ldots b_n \end{pmatrix}</mrow>
+                </md>
+                satisfait à l'équation
+                <md>
+                    <mrow>S_f\alpha(x) = 0,</mrow>
+                </md>
+                <m>\alpha(x)</m> est une fonction linéaire des fonctions <m>\Phi_\nu(x)</m>. En se rappelant que <m>\alpha(x)</m> satisfait aussi à l'équation
+                <md>
+                    <mrow>S_F\alpha(x) = 0</mrow>
+                </md>
+                où bien à l'équation
+                <md>
+                    <mrow>\alpha(x) = - \int_0^1 F(x , y)\alpha(y)dy</mrow>
+                </md>
+                on obtient immédiatement pour <m>\alpha(x)</m> l'expression
+                <!-- Original: (12). The display is faint: after \alpha(x) the page shows one bar and then a blank; read as "= -", like (13), which the derivation from (4) and (11) also requires. The limits of the sum are faint, read as \nu = 1 and n. -->
+                <md>
+                    <mrow xml:id="fredholm-1903-eq-12">\alpha(x) = - \sum_{\nu=1}^{n} \alpha(\xi_\nu)\Phi_\nu(x). \tag{12}</mrow>
+                </md>
+            </p>
+            <p>
+                Procédant d'une manière analogue avec la fonction
+                <md>
+                    <mrow>\beta(x) = D_f\begin{pmatrix} a_1 , a_2 \ldots a_n \\ x , b_2 \ldots b_n \end{pmatrix}</mrow>
+                </md>
+                on parvient à l'expression
+                <!-- Original: (13). Faint; the limits of the sum read as \nu = 1 and n. -->
+                <md>
+                    <mrow xml:id="fredholm-1903-eq-13">\beta(x) = - \sum_{\nu=1}^{n} \beta(\eta_\nu)\Psi_\nu(x), \tag{13}</mrow>
+                </md>
+                où nous avons posé pour abréger
+                <md>
+                    <mrow>\Psi_1(x) = - \frac{D_f\begin{pmatrix} \xi_1 , \xi_2 \ldots \xi_n \\ x , \eta_2 \ldots \eta_n \end{pmatrix}}{D_f\begin{pmatrix} \xi_1 \ldots \xi_n \\ \eta_1 \ldots \eta_n \end{pmatrix}}</mrow>
+                </md>
+                <!-- page 377 (PDF 389) -->
+                et ainsi de suite. On voit que ces <m>n</m> fonctions <m>\Psi</m> sont linéairement indépendantes.
+            </p>
+            <p>
+                Revenons maintenant à l'équation proposée et intégrons-la après l'avoir multipliée par
+                <md>
+                    <mrow>D_f\begin{pmatrix} a_1 , a_2 \ldots a_n \\ x , b_2 \ldots b_n \end{pmatrix}dx</mrow>
+                </md>
+                nous trouvons
+                <md>
+                    <mrow>\amp \int_0^1 \varphi(x)D_f\begin{pmatrix} a_1 , a_2 \ldots a_n \\ x , b_2 \ldots b_n \end{pmatrix}dx + \int_0^1\int_0^1 \varphi(y)f(x , y)D_f\begin{pmatrix} a_1 , a_2 \ldots a_n \\ x , b_2 \ldots b_n \end{pmatrix}dx dy</mrow>
+                    <mrow>\amp = \int_0^1 \psi(x)D_f\begin{pmatrix} a_1 , a_2 \ldots a_n \\ x , b_2 \ldots b_n \end{pmatrix}dx.</mrow>
+                </md>
+            </p>
+            <p>
+                Or, à cause de l'équation <xref ref="fredholm-1903-eq-4" text="custom">(4)</xref> on trouve que le premier membre est nul quelle que soit la fonction <m>\varphi(x)</m>.
+            </p>
+            <p>
+                Par conséquent <m>\psi(x)</m> doit satisfaire à l'équation
+                <!-- Original: (15); no display is labelled (14) in the article. The lower row b_1 \ldots b_n is as printed (b_2 \ldots b_n above). -->
+                <md>
+                    <mrow xml:id="fredholm-1903-eq-15">\int_0^1 \psi(x)D_f\begin{pmatrix} a_1 , a_2 \ldots a_n \\ x , b_1 \ldots b_n \end{pmatrix}dx = 0 \tag{15}</mrow>
+                </md>
+                quels que soient les paramètres <m>a</m> et <m>b</m>. Le nombre de conditions paraît être infini, mais à cause de l'équation <xref ref="fredholm-1903-eq-13" text="custom">(13)</xref> le nombre se réduit à <m>n</m> à savoir les <m>n</m> équations
+                <!-- Original: (15') -->
+                <md>
+                    <mrow xml:id="fredholm-1903-eq-15-prime">\int_0^1 \psi(x)\Psi_\nu(x)dx = 0. \qquad (\nu = 1 \ldots n) \tag{15'}</mrow>
+                </md>
+                Supposons ces conditions vérifiées et cherchons s'il existe, dans ce cas, une solution de l'équation <xref ref="fredholm-1903-eq-7" text="custom">(7)</xref>.
+            </p>
+            <p>
+                Appliquons pour ce but la transformation <m>S_g</m> aux deux membres de l'équation <xref ref="fredholm-1903-eq-7" text="custom">(7)</xref> nous aurons
+                <md>
+                    <mrow>S_g S_f\varphi(x) = S_F\varphi(x) = S_g\psi(x).</mrow>
+                </md>
+            </p>
+            <p>
+                Or,
+                <md>
+                    <mrow>S_F\varphi(x) = \varphi(x) - \sum_{\nu=1}^{n} A_\nu \Phi_\nu(x).</mrow>
+                </md>
+            </p>
+            <!-- page 378 (PDF 390) -->
+            <p>
+                Ainsi
+                <md>
+                    <mrow>\varphi(x) = S_g\psi(x) + \sum_{\nu=1}^{n} A_\nu \Phi_\nu(x).</mrow>
+                </md>
+            </p>
+            <p>
+                Cherchons maintenant si la valeur trouvée satisfait à l'équation <xref ref="fredholm-1903-eq-7" text="custom">(7)</xref>. Pour cela il suffit de voir si <m>\varphi(x) = S_g\psi(x)</m> satisfait à l'équation <xref ref="fredholm-1903-eq-7" text="custom">(7)</xref> car l'autre terme est une solution de l'équation homogène et peut être rejété. On a
+                <md>
+                    <mrow>S_f\varphi(x) = S_f S_g\psi(x) = S_G\psi(x)</mrow>
+                </md>
+                où à cause de l'équation <xref ref="fredholm-1903-eq-4" text="custom">(4)</xref> et de la définition des fonctions <m>\Psi_\nu</m> on a
+                <md>
+                    <mrow>G(x , y) = - \sum_{\nu=1}^{n} f(x , \eta_\nu)\Psi_\nu(y).</mrow>
+                </md>
+            </p>
+            <p>
+                Par conséquent on trouve à cause de l'équation <xref ref="fredholm-1903-eq-15" text="custom">(15)</xref>
+                <md>
+                    <mrow>\int_0^1 G(x , y)\psi(y)dy = 0</mrow>
+                </md>
+                et par suite
+                <md>
+                    <mrow>S_G\psi(x) = \psi(x)</mrow>
+                </md>
+                et
+                <md>
+                    <mrow>S_f\varphi(x) = \psi(x).</mrow>
+                </md>
+            </p>
+            <p>
+                Ainsi les conditions nécessaires et suffisantes pour que l'équation
+                <md>
+                    <mrow>S_f\varphi(x) = \psi(x)</mrow>
+                </md>
+                ait une solution s'expriment par les <m>n</m> équations <xref ref="fredholm-1903-eq-15" text="custom">(15)</xref>.
+            </p>
+        </subsection>
+
+        <!-- Original: 10. -->
+        <subsection xml:id="fredholm-1903-art-10">
+            <title/>
+            <p>
+                Le système d'équations
+                <!-- Original: (16) -->
+                <md>
+                    <mrow xml:id="fredholm-1903-eq-16">\varphi_\lambda(x) + \int_0^1 \sum_{\nu=1}^{n} f_{\lambda\nu}(x , y)\varphi_\nu(y)dy = \psi_\lambda(x) \qquad (\lambda = 1 \ldots n) \tag{16}</mrow>
+                </md>
+                peut être ramené à une seule équation du type précédent.
+            </p>
+            <!-- page 379 (PDF 391) -->
+            <p>
+                Pour le montrer, définissons une fonction <m>F(x , y)</m> pour des valeurs entre <m>0</m> et <m>n</m> par les <m>n^2</m> conditions
+                <md>
+                    <mrow>F(x , y) = f_{\lambda\nu}(x - \lambda + 1 , y - \nu + 1), \quad \text{pour} \quad 0 \lt \genfrac{}{}{0pt}{}{x - \lambda + 1}{y - \nu + 1} \lt 1</mrow>
+                </md>
+                et une fonction <m>\Psi</m> par les <m>n</m> conditions
+                <md>
+                    <mrow>\Psi(x) = \psi_\lambda(x - \lambda + 1), \ \text{pour} \ 0 \lt x - \lambda + 1 \lt 1.</mrow>
+                </md>
+            </p>
+            <p>
+                Si alors le déterminant de l'équation
+                <!-- Original: (17) -->
+                <md>
+                    <mrow xml:id="fredholm-1903-eq-17">\Phi(x) + \int_0^n F(x , y)\Phi(y)dy = \Psi(x) \tag{17}</mrow>
+                </md>
+                est différent de zéro on en obtient une solution <m>\Phi(x)</m> et une seule. Définissant ensuite les fonctions <m>\varphi_\lambda(x)</m> par les conditions
+                <md>
+                    <mrow>\Phi(x) = \varphi_\lambda(x - \lambda + 1), \ \text{pour} \ 0 \lt x - \lambda + 1 \lt 1</mrow>
+                </md>
+                on voit que ces fonctions satisfont au système proposé.
+            </p>
+            <p>
+                On voit aussi que c'est la seule solution qui puisse satisfaire au système donné car autrement il en résulterait une autre fonction <m>\Phi(x)</m> satisfaisant à l'équation <xref ref="fredholm-1903-eq-17" text="custom">(17)</xref>, ce qui n'est pas possible.
+            </p>
+        </subsection>
+    </section>
+
+    <!-- Original: § 3. -->
+    <section xml:id="fredholm-1903-section-3">
+        <title>Sur la première variation du déterminant <m>D_f</m></title>
+
+        <!-- The sign of variation in §§ 3-4 has the curled-back, ∂-like shape that conventions.md describes for δ; it is written \delta here by context (a first variation). -->
+        <!-- Original: 11. -->
+        <subsection xml:id="fredholm-1903-art-11">
+            <title/>
+            <p>
+                Calculons d'abord la première variation de
+                <md>
+                    <mrow>f\begin{pmatrix} x_1 \ldots x_n \\ x_1 \ldots x_n \end{pmatrix}.</mrow>
+                </md>
+                Si nous désignons par la notation
+                <md>
+                    <mrow>x_1 , x_2 \ldots (x_\lambda) \ldots x_n</mrow>
+                </md>
+                la suite des valeurs <m>x_1 , x_2 \ldots x_n</m> à l'exception de <m>x_\lambda</m>, nous pouvons écrire
+                <md>
+                    <mrow>\delta f\begin{pmatrix} x_1 \ldots x_n \\ x_1 \ldots x_n \end{pmatrix} = \sum_{\lambda\mu} (- 1)^{\lambda+\mu} f\begin{pmatrix} x_1 \ldots (x_\lambda) \ldots x_n \\ x_1 \ldots (x_\mu) \ldots x_n \end{pmatrix}\delta f(x_\lambda , x_\mu).</mrow>
+                </md>
+            </p>
+            <!-- page 380 (PDF 392) -->
+            <p>
+                Multiplions les deux membres par <m>dx_1 \ldots dx_n</m> et intégrons entre les limites <m>0</m> et <m>1</m>. En observant que la notation des variables est indifférente nous aurons évidemment
+                <md>
+                    <mrow>\amp \delta\int_0^1 \ldots \int_0^1 f\begin{pmatrix} x_1 \ldots x_n \\ x_1 \ldots x_n \end{pmatrix}dx_1 \ldots dx_n</mrow>
+                    <mrow>\amp = n\int_0^1 \ldots \int_0^1 f\begin{pmatrix} x_1 , x_2 \ldots x_{n-1} \\ x_1 , x_2 \ldots x_{n-1} \end{pmatrix}\delta f(x , x)dx\,dx_1 \ldots dx_{n-1}</mrow>
+                    <mrow>\amp \quad - n(n - 1)\int_0^1 \ldots \int_0^1 f\begin{pmatrix} y , x_1 \ldots x_{n-2} \\ x , x_1 \ldots x_{n-2} \end{pmatrix}\delta f(x , y)dx\,dy\,dx_1 \ldots dx_{n-2}.</mrow>
+                </md>
+            </p>
+            <p>
+                Multipliant par <m>\frac{1}{n!}</m> et faisant la somme depuis <m>n = 1</m> jusqu'à <m>\infty</m> nous obtenons
+                <md>
+                    <mrow>\delta D_f = \int_0^1 D_f\,\delta f(x , x)dx - \int_0^1\int_0^1 D_f\begin{pmatrix} y \\ x \end{pmatrix}\delta f(x , y)dx\,dy</mrow>
+                </md>
+                ou
+                <md>
+                    <mrow>\delta\log D_f = \int_0^1 \delta f(x , x)dx - \int_0^1\int_0^1 \frac{D_f\begin{pmatrix} y \\ x \end{pmatrix}}{D_f}\delta f(x , y)dx\,dy.</mrow>
+                </md>
+            </p>
+            <p>
+                On a évidemment
+                <md>
+                    <mrow>\delta f(x , y) - \int_0^1 \frac{D_f\begin{pmatrix} x \\ t \end{pmatrix}}{D_f}\delta f(t , y)dt = S_f^{-1}\delta f(x , y).</mrow>
+                </md>
+            </p>
+            <p>
+                Par conséquent on peut aussi écrire
+                <!-- Original: (18) -->
+                <md>
+                    <mrow xml:id="fredholm-1903-eq-18">\delta\log D_f = \int_0^1 [S_f^{-1}\delta f(x , y)]_{x=y}dx. \tag{18}</mrow>
+                </md>
+            </p>
+            <!-- page 381 (PDF 393) -->
+            <p>
+                En introduisant pour la transformation
+                <md>
+                    <mrow>\varphi(x) + \int_0^1 f(y , x)\varphi(y)dy</mrow>
+                </md>
+                la notation
+                <md>
+                    <mrow>T_f</mrow>
+                </md>
+                on obtient une autre expression de la variation logarithmique de <m>D_f</m> à savoir
+                <!-- Original: (18 bis) -->
+                <md>
+                    <mrow xml:id="fredholm-1903-eq-18-bis">\delta\log D_f = \int_0^1 [T_f^{-1}\delta f(x , y)]_{x=y}dx. \tag{18 bis}</mrow>
+                </md>
+            </p>
+        </subsection>
+    </section>
+
+    <!-- Original: § 4. -->
+    <section xml:id="fredholm-1903-section-4">
+        <title>Le théorème de multiplication</title>
+
+        <!-- Original: 12. -->
+        <subsection xml:id="fredholm-1903-art-12">
+            <title/>
+            <p>
+                Pour arriver au théorème de multiplication considérons deux transformations
+                <md>
+                    <mrow>S_f\varphi(x) \amp = \varphi(x) + \int_0^1 f(x , y)\varphi(y)dy,</mrow>
+                    <mrow>S_g\varphi(x) \amp = \varphi(x) + \int_0^1 g(x , y)\varphi(y)dy.</mrow>
+                </md>
+            </p>
+            <p>
+                Posons le produit de ces deux transformations
+                <md>
+                    <mrow>S_f S_g = S_F</mrow>
+                </md>
+                nous aurons
+                <md>
+                    <mrow>F(x , y) = f(x , y) + g(x , y) + \int_0^1 f(x , t)g(t , y)dt.</mrow>
+                </md>
+                Considérant de même les transformations
+                <md>
+                    <mrow>T_f\varphi(x) \amp = \varphi(x) + \int_0^1 f(y , x)\varphi(y)dy,</mrow>
+                    <mrow>T_g\varphi(x) \amp = \varphi(x) + \int_0^1 g(y , x)\varphi(y)dy</mrow>
+                </md>
+                nous aurons
+                <md>
+                    <mrow>T_g T_f = S_G</mrow>
+                </md>
+                <!-- page 382 (PDF 394) -->
+                où
+                <md>
+                    <mrow>G(x , y) = f(y , x) + g(y , x) + \int_0^1 f(y , t)g(t , x)dt = F(y , x).</mrow>
+                </md>
+            </p>
+            <p>
+                Nous avons trouvé
+                <md>
+                    <mrow>\delta\log D_F = \int_0^1 \delta F(x , x)dx - \int_0^1\int_0^1 \frac{D_F\begin{pmatrix} y \\ x \end{pmatrix}}{D_F}\delta F(x , y)dx\,dy</mrow>
+                </md>
+                formule qui peut s'écrire aussi <xref ref="fredholm-1903-eq-18" text="custom">(18)</xref>
+                <!-- Original: (19) -->
+                <md>
+                    <mrow xml:id="fredholm-1903-eq-19">\delta\log D_F = \int_0^1 [(S_f S_g)^{-1}\delta F(x , y)]_{x=y}dx \tag{19}</mrow>
+                </md>
+                ou encore
+                <!-- Original: (20) -->
+                <md>
+                    <mrow xml:id="fredholm-1903-eq-20">\delta\log D_F = \int_0^1 [(T_g T_f)^{-1}\delta F(x , y)]_{x=y}dx. \tag{20}</mrow>
+                </md>
+            </p>
+            <p>
+                Or
+                <md>
+                    <mrow>\delta F(x , y) \amp = \delta f(x , y) + \delta g(x , y) + \int_0^1 [f(x , t)\delta g(t , y) + g(t , y)\delta f(x , t)]dt</mrow>
+                    <mrow>\amp = T_g\delta f(x , y) + S_f\delta g(x , y),</mrow>
+                </md>
+                par conséquent en introduisant cette expression dans <xref ref="fredholm-1903-eq-19" text="custom">(19)</xref> et <xref ref="fredholm-1903-eq-20" text="custom">(20)</xref> on trouve
+                <md>
+                    <mrow>\delta\log D_F \amp = \int_0^1 [(T_g T_f)^{-1}T_g\delta f(x , y) + (S_f S_g)^{-1}S_f\delta g(x , y)]_{x=y}dx</mrow>
+                    <mrow>\amp = \int_0^1 [T_f^{-1}\delta f(x , y) + S_g^{-1}\delta g(x , y)]_{x=y}dx</mrow>
+                </md>
+                ou
+                <md>
+                    <mrow>\delta\log D_F = \delta\log D_f + \delta\log D_g.</mrow>
+                </md>
+            </p>
+            <p>
+                Il s'ensuit que
+                <md>
+                    <mrow>\log D_F - \log D_f - \log D_g</mrow>
+                </md>
+                <!-- page 383 (PDF 395) -->
+                ne dépend point des fonctions <m>f</m> et <m>g</m>. Alors, parce que pour <m>f = g = 0</m> on a <m>D_F = D_f = D_g = 1</m>, on arrive au théorème
+                <!-- Original: (21) -->
+                <md>
+                    <mrow xml:id="fredholm-1903-eq-21">D_F = D_f D_g. \tag{21}</mrow>
+                </md>
+            </p>
+        </subsection>
+    </section>
+
+    <!-- Original: § 5. -->
+    <section xml:id="fredholm-1903-section-5">
+        <title>Développements divers</title>
+
+        <!-- Original: 13. -->
+        <subsection xml:id="fredholm-1903-art-13">
+            <title/>
+            <p>
+                Nous avons vu que la fonction
+                <md>
+                    <mrow>\varphi(\xi , \eta) = \frac{D_f\begin{pmatrix} \xi \\ \eta \end{pmatrix}}{D_f}</mrow>
+                </md>
+                satisfait à l'équation
+                <!-- Original: (4_1), the label printed a second time (the first is on page 371); "dt" as printed. -->
+                <md>
+                    <mrow xml:id="fredholm-1903-eq-4-1-phi">\varphi(\xi , \eta) + \int_0^1 f(\xi , \tau)\varphi(\tau , \eta)dt = f(\xi , \eta). \tag{$4_1$}</mrow>
+                </md>
+            </p>
+            <p>
+                Cherchons un développement de la fonction <m>\varphi(\xi , \eta)</m> de la forme
+                <!-- Original: (22) -->
+                <md>
+                    <mrow xml:id="fredholm-1903-eq-22">\varphi(\xi , \eta) = \varphi_1(\xi , \eta) - \varphi_2(\xi , \eta) + \varphi_3(\xi , \eta) + \ldots \tag{22}</mrow>
+                </md>
+                où <m>\varphi_n(\xi , \eta)</m> soit de dimension <m>n</m> par rapport à <m>f</m>.
+            </p>
+            <p>
+                Introduisant cette série dans l'équation <xref ref="fredholm-1903-eq-4-1-phi" text="custom"><m>(4_1)</m></xref> on trouve, en égalant à zéro la somme des termes de la même dimension par rapport à <m>f</m>, les équations
+                <!-- "n = 2, 3, ." as printed, with one dot. "dt" as printed. -->
+                <md>
+                    <mrow>\varphi_1(\xi , \eta) \amp = f(\xi , \eta),</mrow>
+                    <mrow>\varphi_n(\xi , \eta) \amp = \int_0^1 f(\xi , \tau)\varphi_{n-1}(\tau , \eta)dt \qquad n = 2 , 3 , .</mrow>
+                </md>
+                d'où il vient
+                <md>
+                    <mrow>\varphi_n(\xi , \eta) = \int_0^1 \ldots \int_0^1 f(\xi , \tau_1)f(\tau_1 , \tau_2) \ldots f(\tau_{n-1} , \eta)d\tau_1 \ldots d\tau_{n-1}.</mrow>
+                </md>
+                Le développement ainsi trouvé converge pourvu que la limite supérieure de <m>f</m> soit assez petite.
+            </p>
+            <p>
+                Rappelons maintenant la formule <xref ref="fredholm-1903-eq-6" text="custom">(6)</xref> que nous pouvons écrire pour <m>n = 1</m>
+                <!-- The fraction bar is too faint to see. -->
+                <md>
+                    <mrow>\lambda\frac{d\log D_{\lambda f}}{d\lambda} = \int_0^1 \varphi(\xi , \xi)d\xi</mrow>
+                </md>
+                <!-- page 384 (PDF 396) -->
+                nous aurons, en introduisant pour <m>\varphi(\xi , \xi)</m> l'expression <xref ref="fredholm-1903-eq-22" text="custom">(22)</xref>, la formule
+                <md>
+                    <mrow>\log D_{\lambda f} \amp = \lambda\int_0^1 f(x , x)dx - \frac{\lambda^2}{2}\int_0^1\int_0^1 f(x , y)f(y , x)dx\,dy + \quad \text{etc.}</mrow>
+                    <mrow>\amp = - \sum_{n=1}^{\infty} \frac{(- \lambda)^n}{n}\int_0^1 \ldots \int_0^1 f(x_1 , x_2)f(x_2 , x_3) \ldots f(x_{n-1} , x_n)f(x_n , x_1)dx_1 \ldots dx_n</mrow>
+                </md>
+                ou bien, si la série dans le second membre converge pour <m>\lambda = 1</m>
+                <md>
+                    <mrow>\log D_f = \sum_{n=1}^{\infty} \frac{(- 1)^{n-1}}{n}\int_0^1 \ldots \int_0^1 f(x_1 , x_2)f(x_2 , x_3) \ldots f(x_{n-1} , x_n)f(x_n , x_1)dx_1 \ldots dx_n.</mrow>
+                </md>
+            </p>
+        </subsection>
+    </section>
+
+    <!-- Original: § 6. -->
+    <section xml:id="fredholm-1903-section-6">
+        <title>Le cas où <m>f(x , y)</m> devient infini de telle manière que <m>(x - y)^\alpha f(x , y)</m> reste fini</title>
+
+        <!-- Original: 14. -->
+        <subsection xml:id="fredholm-1903-art-14">
+            <title/>
+            <p>
+                Soit <m>f(x , y)</m> une fonction finie et intégrable, <m>i(x , y)</m> une fonction telle que <m>(x - y)^\alpha i(x , y)</m> soit fini et intégrable. Supposons que <m>D_f</m> soit nul ainsi que ses mineurs jusqu'à l'ordre <m>n</m>. Soit de plus
+                <md>
+                    <mrow>S_f S_i = S_i S_f,</mrow>
+                </md>
+                on a évidemment
+                <!-- Original: (23) -->
+                <md>
+                    <mrow xml:id="fredholm-1903-eq-23">S_i\Phi_\lambda(x) = \sum_{\mu=1}^{n} p_{\lambda\mu}\Phi_\mu(x), \qquad (\lambda = 1 , \ldots , n) \tag{23}</mrow>
+                </md>
+                <m>\Phi_1(x) \ldots \Phi_n(x)</m> étant les <m>n</m> solutions linéairement indépendantes de l'équation
+                <md>
+                    <mrow>S_f\varphi(x) = 0.</mrow>
+                </md>
+            </p>
+            <p>
+                Soit
+                <md>
+                    <mrow>T_f\varphi(x) = \varphi(x) + \int_0^1 f(y , x)\varphi(y)dy</mrow>
+                </md>
+                nous aurons
+                <!-- Original: (24). The index under the sum is printed n = 1 (compare \mu = 1 in (23)). -->
+                <md>
+                    <mrow xml:id="fredholm-1903-eq-24">T_i\Psi_\lambda(x) = \sum_{n=1}^{n} q_{\lambda\mu}\Psi_\mu(x) \qquad (\lambda = 1 , \ldots , n) \tag{24}</mrow>
+                </md>
+                <m>\Psi_1(x) \ldots \Psi_n(x)</m> étant les <m>n</m> solutions linéairement indépendantes de l'équation
+                <md>
+                    <mrow>T_f\Psi(x) = 0.</mrow>
+                </md>
+            </p>
+            <!-- page 385 (PDF 397) -->
+            <p>
+                Je dis que le déterminant des coefficients <m>p_{\lambda\mu}</m> est égal à celui des coefficients <m>q_{\lambda\mu}</m>.
+            </p>
+            <p>
+                Je le démontre en supposant que le déterminant des quantités
+                <md>
+                    <mrow>c_{\lambda\mu} = \int_0^1 \Phi_\lambda(x)\Psi_\mu(x)dx</mrow>
+                </md>
+                soit différent de zéro, un simple raisonnement par continuité permettant évidemment d'étendre la proposition au cas où le déterminant est nul.
+            </p>
+            <p>
+                Observant qu'on a identiquement
+                <md>
+                    <mrow>\int_0^1 \Psi(x)S_i\Phi(x)dx = \int_0^1 \Phi(x)T_i\Psi(x)dx</mrow>
+                </md>
+                on obtient en tenant compte des équations <xref ref="fredholm-1903-eq-23" text="custom">(23)</xref> et <xref ref="fredholm-1903-eq-24" text="custom">(24)</xref>
+                <md>
+                    <mrow>\sum_{\nu=1}^{n} c_{\nu\mu}p_{\lambda\nu} = \sum_{\nu=1}^{n} c_{\lambda\nu}q_{\mu\nu} \qquad (\lambda , \mu = 1 , \ldots , n)</mrow>
+                </md>
+                d'où résulte immédiatement le résultat cherché.
+            </p>
+        </subsection>
+
+        <!-- Original: 15. -->
+        <subsection xml:id="fredholm-1903-art-15">
+            <title/>
+            <p>
+                Désignons par <m>i(x , y)</m> une fonction à laquelle appartient la transformation <m>S_i</m>. Nous allons chercher les conditions dans lesquelles il existe une transformation inverse de <m>S_i</m> en supposant que <m>i(x , y)</m> devient infini de telle manière que <m>(x - y)^\alpha i(x , y)</m> reste fini, <m>\alpha</m> étant un nombre inférieur à l'unité.
+            </p>
+            <p>
+                Posons
+                <md>
+                    <mrow>i_\nu(x , y) = \int_0^1 \ldots \int_0^1 i(x , t_1)i(t_1 , t_2) \ldots i(t_{\nu-1} , y)dt_1 \ldots dt_{\nu-1}</mrow>
+                </md>
+                et
+                <md>
+                    <mrow>k(x , y) = - i(x , y) + i_2(x , y) - \ldots + (- 1)^{n-1}i_{n-1}(x , y)</mrow>
+                </md>
+                nous aurons
+                <md>
+                    <mrow>S_k S_i = S_i S_k = S_f</mrow>
+                </md>
+                où
+                <md>
+                    <mrow>f(x , y) = (- 1)^{n-1}i_n(x , y).</mrow>
+                </md>
+                Si on a choisi <m>n</m> tel que
+                <!-- "1 - a" (italic a, for \alpha) as printed. -->
+                <md>
+                    <mrow>n \gt \frac{1}{1 - a}</mrow>
+                </md>
+                <m>i_n(x , y)</m> ne devient plus infini.
+            </p>
+            <!-- page 386 (PDF 398) -->
+            <p>
+                Pour le démontrer observons qu'on peut écrire
+                <!-- Original: (25) -->
+                <md>
+                    <mrow xml:id="fredholm-1903-eq-25">\int_0^1 \frac{dt}{|x - t|^\alpha|t - y|^\beta} \lt \frac{\Psi(\alpha , \beta)}{|x - y|^{\alpha+\beta-1}} \tag{25}</mrow>
+                </md>
+                où <m>\Psi(\alpha , \beta)</m> est une fonction finie tant que
+                <md>
+                    <mrow>0 \lt \alpha \lt 1 , \ 0 \lt \beta \lt 1 , \ \alpha + \beta \lt 1.</mrow>
+                </md>
+                L'inégalité <xref ref="fredholm-1903-eq-25" text="custom">(25)</xref> se démontre facilement en faisant dans l'intégrale le changement de variable
+                <md>
+                    <mrow>t = x + (y - x)s.</mrow>
+                </md>
+                L'application répétée de l'inégalité <xref ref="fredholm-1903-eq-25" text="custom">(25)</xref> par rapport à l'inégalité
+                <md>
+                    <mrow>|i(x , y)| \lt \frac{a}{|x - y|^\alpha}</mrow>
+                </md>
+                conduit facilement au résultat que
+                <md>
+                    <mrow>|i_\nu(x , y)| \lt \frac{a_\nu}{|x - y|^{\nu\alpha-\nu+1}}</mrow>
+                </md>
+                tant que
+                <md>
+                    <mrow>\nu\alpha - \nu + 1 \lt 0</mrow>
+                </md>
+                c'est à dire tant que
+                <!-- "1 - a" (italic a, for \alpha) as printed, here and in the next display. -->
+                <md>
+                    <mrow>\nu \lt \frac{1}{1 - a}.</mrow>
+                </md>
+                Soit
+                <md>
+                    <mrow>\frac{1}{1 - a} - 1 \lt n - 1 \lt \frac{1}{1 - a}</mrow>
+                </md>
+                nous aurons
+                <!-- "(n-1)a-n+2" (italic a, for \alpha) as printed in the first exponent. -->
+                <md>
+                    <mrow>|i_n(x , y)| \lt \int_0^1 \frac{a_{n-1}a \, . \, dt}{|x - t|^{(n-1)a-n+2}|t - y|^\alpha}.</mrow>
+                </md>
+                De cette inégalité il vient qu'il existe une limite supérieure finie pour <m>i_n(x , y)</m>.
+            </p>
+        </subsection>
+
+        <!-- page 387 (PDF 399) -->
+        <!-- Original: 16. -->
+        <subsection xml:id="fredholm-1903-art-16">
+            <title/>
+            <p>
+                Les résultats ainsi obtenus s'étendent prèsque immédiatement à des transformations plus générales
+                <md>
+                    <mrow>S_i\varphi(x_1 \ldots x_n) = \varphi(x_1 \ldots x_n) + \int_0^1 \ldots \int_0^1 i(x_1 \ldots x_n ; y_1 \ldots y_n)\varphi(y_1 \ldots y_n)dy_1 \ldots dy_n</mrow>
+                </md>
+                en admettant que <m>i(x_1 \ldots x_n ; y_1 \ldots y_n)</m> devient infini de manière que
+                <!-- Printed very faint: the exponent of r and the closing bracket are barely visible; the exponent is read as \alpha, the letter the next line names. -->
+                <md>
+                    <mrow>r^\alpha \, . \, i(x_1 \ldots y_1 \ldots)</mrow>
+                </md>
+                reste fini, <m>\alpha</m> étant un nombre convenablement choisi, inférieur à <m>n</m>, et <m>r</m> la distance des points dont les coordonnées cartésiennes sont <m>x_1 \ldots x_n</m> et <m>y_1 \ldots y_n</m> respectivement.
+            </p>
+            <p>
+                On a en effet
+                <md>
+                    <mrow>\sum_{\nu=1}^{n} (x_\nu - y_\nu)^2 \gt n\sqrt[n]{\prod_{\nu=1}^{n} (x_\nu - y_\nu)^2}</mrow>
+                </md>
+                ou
+                <md>
+                    <mrow>r \geqq \sqrt{n}\prod_{\nu=1}^{n} |x_\nu - y_\nu|^{\frac{1}{n}}.</mrow>
+                </md>
+                Par conséquent il existe un nombre <m>a</m> tel que
+                <md>
+                    <mrow>|i| \leqq \frac{a}{\prod_{\nu=1}^{n} |x_\nu - y_\nu|^{\frac{\alpha}{n}}}.</mrow>
+                </md>
+            </p>
+            <p>
+                Nous définissons de la même manière qu'auparavant les fonctions <m>i_\nu</m>, c'est à dire nous posons
+                <md>
+                    <mrow>i_\nu(x_1 \ldots x_n) = \int_0^1 \ldots \int_0^1 i(x_1 \ldots x_n ; t_1 \ldots t_n)i_{\nu-1}(t_1 \ldots t_n)dt_1 \ldots dt_n.</mrow>
+                </md>
+                Par un raisonnement analogue à celui employé dans le cas précédent nous arrivons à l'inégalité
+                <!-- "\lambda a" (italic a, for \alpha) as printed in the exponent. -->
+                <md>
+                    <mrow>|i_\lambda(x_1 \ldots x_n , y_1 \ldots y_n)| \lt \frac{a_\nu}{\{\prod|x_\nu - y_\nu|\}^{\frac{\lambda a}{n}-\lambda+1}};</mrow>
+                </md>
+                et de cette inégalité nous tirons le résultat que <m>i_\lambda</m> ne devient infini si
+                <!-- "1 - a/n" (italic a, for \alpha) as printed. -->
+                <md>
+                    <mrow>\lambda \gt \frac{1}{1 - \frac{a}{n}}.</mrow>
+                </md>
+            </p>
+        </subsection>
+
+        <!-- page 388 (PDF 400) -->
+        <!-- Original: 17. -->
+        <subsection xml:id="fredholm-1903-art-17">
+            <title/>
+            <p>
+                Pour montrer comment ces résultats s'appliquent à la résolution d'une équation
+                <md>
+                    <mrow>S_i\varphi(x) = \psi(x)</mrow>
+                </md>
+                je me restreins, pour abréger l'écriture, au cas où <m>i</m> ne dépend que de deux variables.
+            </p>
+            <p>
+                Appliquant aux deux membres de l'équation proposée la transformation <m>S_k</m>, nous aurons
+                <md>
+                    <mrow>S_k S_i\varphi(x) = S_f\varphi(x) = S_k\psi(x).</mrow>
+                </md>
+            </p>
+            <p>
+                Ici <m>f</m> et <m>S_k\psi(x)</m> sont des fonctions finies et évidemment aussi intégrables. Par suite nous pouvons appliquer à l'équation
+                <!-- Original: (26) -->
+                <md>
+                    <mrow xml:id="fredholm-1903-eq-26">S_f\varphi(x) = S_k\psi(x) \tag{26}</mrow>
+                </md>
+                les procédés exposés dans le paragraphe <xref ref="fredholm-1903-section-2" text="custom">2</xref>.
+            </p>
+            <p>
+                Supposons, pour nous placer dans l'hypothèse la plus générale, que <m>D_f</m> soit nul ainsi que ses mineurs jusqu'à l'ordre <m>n</m> et employons les notations du <xref ref="fredholm-1903-section-2" text="custom">§ 2</xref>.
+            </p>
+            <p>
+                Nous avons en appliquant aux deux membres de l'équation <xref ref="fredholm-1903-eq-7" text="custom">(7)</xref> la transformation <em>pseudo-inverse</em> de <m>S_f</m>
+                <md>
+                    <mrow>S_g S_f\varphi(x) = S_F\varphi(x) = S_g S_k\psi(x)</mrow>
+                </md>
+                ou
+                <md>
+                    <mrow>\varphi(x) = S_g S_k\psi(x) + \sum_{\nu=1}^{n} c_\nu\Phi_\nu(x).</mrow>
+                </md>
+            </p>
+            <p>
+                S'il existe une solution de l'équation proposée on peut déterminer les coefficients <m>c_\nu</m> de manière que <m>S_i\varphi(x)</m> soit égale à <m>\psi(x)</m>.
+            </p>
+        </subsection>
+
+        <!-- Original: 18. -->
+        <subsection xml:id="fredholm-1903-art-18">
+            <title/>
+            <p>
+                Parmi les cas où cette détermination est possible il y a un qui me paraît mériter l'attention. C'est le cas où l'équation
+                <md>
+                    <mrow>S_i\varphi(x) = 0</mrow>
+                </md>
+                n'admet que la solution
+                <md>
+                    <mrow>\varphi(x) = 0.</mrow>
+                </md>
+                Nous avons évidemment
+                <!-- Printed faint; the subscripts are read as i, f, f, i. -->
+                <md>
+                    <mrow>S_i S_f = S_f S_i.</mrow>
+                </md>
+            </p>
+            <!-- page 389 (PDF 401) -->
+            <p>
+                Par conséquent
+                <!-- The index under the sum is printed n = 1, as in (24). -->
+                <md>
+                    <mrow>S_i\Phi_\lambda(x) = \sum_{n=1}^{n} p_{\lambda\mu}\Phi_\mu(x)</mrow>
+                </md>
+                où le déterminant des coefficients <m>p_{\lambda\mu}</m> est différent de zéro, les fonctions <m>\Phi_\mu</m> étant linéairement indépendantes et l'équation
+                <md>
+                    <mrow>S_i\varphi(x) = 0</mrow>
+                </md>
+                n'admettant que la solution <m>\varphi(x) = 0</m>.
+            </p>
+            <p>
+                Le déterminant des <m>p_{\lambda\mu}</m> n'étant pas nul le déterminant des <m>q_{\lambda\mu}</m> est aussi différent de zéro. Il s'ensuit que l'équation
+                <md>
+                    <mrow>T_i\varphi(x) = 0</mrow>
+                </md>
+                n'admet que la solution <m>\varphi(x) = 0</m> et que l'on a
+                <!-- Original: (27); the two lines are joined by a brace on the right. -->
+                <md>
+                    <mrow xml:id="fredholm-1903-eq-27">\left. \begin{aligned} S_k\Phi_\lambda(x) \amp = 0, \\ T_k\Psi_\lambda(x) \amp = 0. \end{aligned} \right\} \qquad (\lambda = 1 , \ldots , n) \tag{27}</mrow>
+                </md>
+            </p>
+            <p>
+                Cela posé, mettant
+                <md>
+                    <mrow>\varphi_0(x) = S_g S_k\psi(x)</mrow>
+                </md>
+                nous aurons
+                <!-- \psi_\nu (lower-case) in the integral as printed; \Psi_\nu elsewhere. -->
+                <md>
+                    <mrow>S_f\varphi_0(x) \amp = S_f S_g S_k\psi(x) = S_G S_k\psi(x)</mrow>
+                    <mrow>\amp = S_k\psi(x) - \sum_{\nu=1}^{n} f(x , \eta_\nu)\int_0^1 \psi_\nu(x)S_k\psi(x)dx.</mrow>
+                </md>
+                Or on a identiquement
+                <md>
+                    <mrow>\int_0^1 \psi_\nu(x)S_k\psi(x)dx = \int_0^1 \psi(x)T_k\psi_\nu(x)dx = 0.</mrow>
+                </md>
+            </p>
+            <p>
+                Par suite
+                <md>
+                    <mrow>S_f\varphi_0(x) - S_k\psi(x) = 0</mrow>
+                </md>
+                ou
+                <md>
+                    <mrow>S_k\bigl(S_i\varphi_0(x) - \psi(x)\bigr) = 0</mrow>
+                </md>
+                d'où on conclut
+                <!-- The closing bracket after S_i\varphi_0(x is not printed (a gap stands where it belongs); kept as printed. -->
+                <md>
+                    <mrow>S_i\varphi_0(x =\psi(x) + \sum_{\nu=1}^{n} a_\nu\Phi_\nu(x)</mrow>
+                </md>
+                les <m>a_\nu</m> étant des nombres connus.
+            </p>
+            <!-- page 390 (PDF 402) -->
+            <p>
+                Posant maintenant
+                <md>
+                    <mrow>\varphi(x) = \varphi_0(x) + \sum_{\nu=1}^{n} c_\nu\Phi_\nu(x)</mrow>
+                </md>
+                on obtient
+                <md>
+                    <mrow>S_i\varphi(x) = \psi(x) + \sum_{\nu=1}^{n} a_\nu\Phi_\nu(x) + \sum_{\nu=1}^{n}\sum_{\lambda=1}^{n} p_{\lambda\nu}c_\lambda\Phi_\nu(x).</mrow>
+                </md>
+            </p>
+            <p>
+                Or, le déterminant des coefficients <m>p_{\lambda\nu}</m> n'étant pas nul on peut évidemment déterminer les <m>c_\nu</m> de manière que l'on ait
+                <md>
+                    <mrow>S_i\varphi(x) = \psi(x).</mrow>
+                </md>
+            </p>
+            <p>
+                C. Q. F. D.
+            </p>
+        </subsection>
+    </section>
 </chapter>
