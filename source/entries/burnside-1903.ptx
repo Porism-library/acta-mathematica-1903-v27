@@ -1,8 +1,228 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="burnside-1903" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>On soluble irreducible groups of linear substitutions in a prime number of variables</title>
+    <!-- Byline as printed: "by W. Burnside of Greenwich, England." -->
     <author>W. Burnside</author>
-    <p>
-        Not yet transcribed (printed pages 217-224).
-    </p>
+
+    <!-- page 217 (PDF 229) -->
+    <!-- The foot of p. 217 prints "Acta mathematica. 27. Imprimé le 8 janvier 1903." and the signature "28": printer's matter, left out. -->
+    <!-- Factor groups are printed with a vertical bar (G|J); on several pages the bar is faint or broken (G J, H I) and is written | throughout. -->
+    <introduction>
+        <p>
+            It is well known that if a transitive permutation group of prime degree is soluble it must be cyclical or metacyclical; so that if the degree be <m>p</m>, the order of the group is <m>pr</m>, where <m>r</m> is equal to or is a factor of <m>p - 1</m>.
+        </p>
+        <p>
+            I propose here to consider the corresponding question for an irreducible group of linear substitutions in a prime number of variables; and in particular to determine the numbers which may be the order of such a group when it is soluble.
+        </p>
+    </introduction>
+
+    <!-- Original: 1. -->
+    <section xml:id="burnside-1903-art-1">
+        <title/>
+        <p>
+            A group of linear substitutions in <m>p</m> variables is called irreducible when it is impossible to find <m>q ({\lt} p)</m> linear functions of the variables which are transformed among themselves by every operation of the group. It has recently been shown by Herr Frobenius<!-- Original: footnote 1, page 217 --><fn xml:id="burnside-1903-fn-frobenius"><pubtitle>Berliner Sitzungsberichte</pubtitle>, 1896, p. 1382.</fn> that if a group <m>G</m>, of finite order, is isomorphic (simply or multiply) with an irreducible group of linear substitutions in <m>p</m> variables, then <m>p</m> must be a factor of the order of <m>G</m>.
+        </p>
+        <p>
+            A group of linear substitutions in <m>p</m> symbols, which is of finite order and Abelian, is always completely reducible<!-- Original: footnote 2, page 217 --><fn xml:id="burnside-1903-fn-abelian">I am not aware whether a separate proof of this statement has been published; but it is contained as a special case in Herr Frobenius's investigations in the <pubtitle>Berliner Sitzungsberichte</pubtitle> on the representation of a group by means of linear substitutions.</fn>; <em>i. e.</em>, a set of <m>p</m> independent
+            <!-- page 218 (PDF 230) -->
+            linear functions of the variables can always be found each of which is changed into a multiple of itself by every operation of the group.
+        </p>
+        <p>
+            If an irreducible group <m>G</m> in <m>p</m> variables, where <m>p</m> is a prime, has a self-conjugate subgroup <m>H</m>, then <m>H</m> must be either irreducible or Abelian. In fact, if <m>H</m> is reducible, new variables may be chosen which are transformed among themselves in sets of <m>n_1 , n_2 , \ldots , n_r</m> by <m>H</m>, where
+            <md>
+                <mrow>n_1 + n_2 + \ldots + n_r = p .</mrow>
+            </md>
+        </p>
+        <p>
+            Since <m>H</m> is a self-conjugate subgroup of <m>G</m>, every operation of <m>G</m> must replace the variables of one of these sets by linear functions either of themselves or of the variables of another set; and since <m>G</m> is irreducible, it must contain operations replacing the variables of any one set by linear functions of those of any other set. Hence <m>n_1 , n_2 \ldots , n_r</m> must all be equal, and since <m>p</m> is prime they are all therefore unity; in other words <m>H</m> must be Abelian.
+        </p>
+    </section>
+
+    <!-- Original: 2. -->
+    <section xml:id="burnside-1903-art-2">
+        <title/>
+        <p>
+            Suppose now that <m>G</m> is a soluble irreducible group in <m>p</m> variables, where <m>p</m> is a prime. Let <m>I</m> denote the self-conjugate subgroup of <m>G</m> which is constituted of its self-conjugate operations. Every operation of <m>I</m> replaces each variable by the same multiple of itself; and <m>I</m> is therefore necessarily cyclical. If <m>n</m> is its order, any one of its operations may be represented by
+            <md>
+                <mrow>(\omega z_1 , \omega z_2 , \ldots , \omega z_p)</mrow>
+            </md>
+            where <m>\omega</m> is an <m>n^{\text{th}}</m> root of unity.
+        </p>
+        <p>
+            Let <m>J</m> be the greatest self-conjugate Abelian subgroup of <m>G</m>, so that <m>J</m> contains <m>I</m>, and suppose first that <m>J</m> contains operations which do not belong to <m>I</m>. Choose new variables so that <m>J</m> is represented as completely reduced, and let
+            <!-- Display very faintly printed (PDF 230, zoomed at 600 dpi): the parentheses, the epsilons and z's show; the last subscripts are read as p, as in the text that follows and in the same display on p. 220. -->
+            <md>
+                <mrow>(\varepsilon_1 z_1 , \varepsilon_2 z_2 , \ldots , \varepsilon_p z_p)</mrow>
+            </md>
+            be any operation of <m>J</m>, which does not belong to <m>I</m>; so that <m>\varepsilon_1 , \varepsilon_2 , \ldots , \varepsilon_p</m> are roots of unity which are not all the same. If, for every operation of <m>J</m>,
+            <!-- Display very faintly printed (PDF 230): the last subscript is read as r, as the text after it requires (epsilon_{r+s}). -->
+            <md>
+                <mrow>\varepsilon_1 = \varepsilon_2 = \ldots = \varepsilon_r ,</mrow>
+            </md>
+            while <m>\varepsilon_{r+s} (s = 1 , 2 , \ldots p - r)</m> is not equal to <m>\varepsilon_1</m> for every operation, then every operation of <m>G</m> must either transform <m>z_1 , z_2 , \ldots , z_r</m> linearly among themselves, or must change them into linear functions of another distinct
+            <!-- page 219 (PDF 231) -->
+            set of <m>r</m> <m>z</m>'s. Since <m>p</m> is a prime and <m>G</m> is irreducible, this is impossible if <m>r</m> is greater than unity. Hence no two <m>\varepsilon</m>'s are the same for every operation of <m>J</m>. There is therefore no linear functions of the <m>z</m>'s, except the <m>p</m> <m>z</m>'s themselves, which is changed into a multiple of itself by every operation of <m>J</m>. Every operation of <m>G</m> must therefore permute the <m>z</m>'s among themselves, at the same time multiplying them by certain constant factors. If <m>S</m> and <m>T</m> are two operations of <m>G</m> which, apart from these factors, give the same permutation of the <m>z</m>'s, then <m>ST^{-1}</m> replaces each <m>z</m> by a multiple of itself and therefore belongs to <m>J</m>. Hence the factor group <m>G|J</m> is simply isomorphic with a permutation group of the <m>p</m> <m>z</m>'s. Since <m>G</m> is irreducible this permutation group must be transitive; and since <m>G</m> is soluble the permutation group must be soluble. It is therefore a cyclical or a metacyclical group of degree <m>p</m>. If the order of <m>J</m> be <m>m</m>, the order of <m>G</m> is <m>prm</m>, while <m>r</m> is equal to or is a factor of <m>p - 1</m>.
+        </p>
+        <p>
+            Also, if <m>G</m> is transformed so that <m>J</m> shall be completely reduced, every operation of <m>G</m> is of the form
+            <md>
+                <mrow>z'_i = \omega_i z_{ai+b} ,</mrow>
+                <mrow>(i = 1 , 2 , \ldots , p)</mrow>
+            </md>
+            where the <m>\omega</m>'s are roots of unity, and the suffixes are reduced, mod. <m>p</m>. A group of linear substitutions in which every operation replaces each symbol by a multiple of itself or of another symbol, I call a permutation group <em>with factors</em>. The result of the present section then is that when <m>I</m> is not the greatest self-conjugate Abelian subgroup of <m>G</m>, it is possible to represent <m>G</m> as a cyclical or metacyclical permutation group with factors.
+        </p>
+    </section>
+
+    <!-- Original: 3. -->
+    <section xml:id="burnside-1903-art-3">
+        <title/>
+        <p>
+            It remains to consider the case in which the group <m>I</m>, formed of the self-conjugate operations of <m>G</m>, is the greatest Abelian self-conjugate subgroup contained in <m>G</m>. Of the self-conjugate subgroups of <m>G</m> which contain <m>I</m>, let <m>H</m> be one whose order is as small as possible. The order of <m>H|I</m> is then a power of a prime. Since by supposition <m>H</m> is not Abelian, it must be irreducible. The order of <m>H|I</m> being a power of a prime, it must have self-conjugate operations other than identity. Hence <m>H</m> must have an Abelian self-conjugate subgroup containing and of greater order than <m>I</m>. Let <m>J</m> be the subgroup of greatest order of this kind contained in <m>H</m>. The operations of <m>J</m> cannot all multiply each <m>z</m> by the same
+            <!-- page 220 (PDF 232) -->
+            factor, for they would then all be self-conjugate in <m>G</m>. Hence the operations of <m>J</m> are not all self-conjugate in <m>H</m>; and therefore <m>H</m> is an actual subgroup of, and is not identical with, <m>G</m>.
+        </p>
+        <p>
+            Since <m>H</m> is irreducible and has an Abelian self-conjugate subgroup <m>J</m>, whose operations are not all self-conjugate, it can be represented as a cyclical or metacyclical permutation group with factors; and since the order of <m>H|I</m> is the power of a prime, that of <m>H|J</m>, which is at once a factor of <m>p(p - 1)</m> and of the order of <m>H|I</m>, must be <m>p</m>. Hence <m>H</m> can be represented as a cyclical permutation group with factors.
+        </p>
+        <p>
+            Now <m>G</m> can certainly not be so represented. For in such a group the totality of the operations which replace each symbol by a multiple of itself constitute an Abelian self-conjugate subgroup; and if every one of these operations replaces each symbol by the same multiple of itself, <m>G</m> would not be irreducible. Hence since <m>H</m>, which is a self-conjugate subgroup of <m>G</m>, can be represented as a permutation group with factors while <m>G</m> cannot, it must be possible to represent <m>H</m> in more than one way as such a group.
+        </p>
+        <p>
+            Let
+            <md>
+                <mrow>(\varepsilon_1 z_1 , \varepsilon_2 z_2 , \ldots , \varepsilon_p z_p)</mrow>
+            </md>
+            represent any operation <m>P</m> of <m>J</m> which does not belong to <m>I</m>, so that <m>\varepsilon_1 , \varepsilon_2 , \ldots , \varepsilon_p</m> are roots of unity which are not all equal to each other. Further let
+            <!-- UNREADABLE: PDF page 232, display of the operation S, very faintly printed. Seen at 1000 dpi: "(α_1 z_2, α_2 z_3, ..., α_. _1 z_. , α z ..)"; the subscripts of the last two terms and the closing parenthesis are lost. Supplied as α_{p-1} z_p, α_p z_1, from the text that follows (α_1, ..., α_{p-1}; z_1, α_1 z_2, α_1 α_2 z_3, ...). -->
+            <md>
+                <mrow>(\alpha_1 z_2 , \alpha_2 z_3 , \ldots , \alpha_{p-1} z_p , \alpha_p z_1)</mrow>
+            </md>
+            be an operation <m>S</m> of <m>H</m>, not belonging to <m>J</m>. It may be assumed without loss of generality that <m>\alpha_1 , \alpha_2 , \ldots , \alpha_{p-1}</m> are all unity; for this is equivalent to taking <m>z_1 , \alpha_1 z_2 , \alpha_1 \alpha_2 z_3 , \ldots</m> as variables in the place of <m>z_1 , z_2 , z_3 , \ldots</m>, and does not affect the form of the operations of <m>J</m>. The operation <m>S</m> may therefore be written in the form
+            <!-- UNREADABLE: PDF page 232, display very faintly printed. Seen at 1000 dpi: "(z_. , z_. , ...., z_. , η z_.)."; only the z's, the commas, the dots and η show. The subscripts are supplied from the operation S above; η is the letter of the conditions on p. 221. -->
+            <md>
+                <mrow>(z_2 , z_3 , \ldots , z_p , \eta z_1) .</mrow>
+            </md>
+        </p>
+        <p>
+            Let
+            <!-- Display very faintly printed (PDF 232, 600 dpi): the subscripts of the second and last terms are partly lost and are read as 2 and p. -->
+            <md>
+                <mrow>\zeta = \beta_1 z_1 + \beta_2 z_2 + \ldots + \beta_p z_p</mrow>
+            </md>
+            be one of a second set of <m>p</m> linear functions of the <m>z</m>'s which are permuted among themselves with factors by <m>H</m>. When the operation <m>P</m> is carried out on the <m>z</m>'s, <m>\zeta</m> becomes
+            <!-- Display very faintly printed (PDF 232, 600 dpi): the last term shows "β ε z" with its subscripts lost, read as p, as in the display of ζ. -->
+            <md>
+                <mrow>\zeta' = \beta_1 \varepsilon_1 z_1 + \beta_2 \varepsilon_2 z_2 + \ldots + \beta_p \varepsilon_p z_p ,</mrow>
+            </md>
+            <!-- page 221 (PDF 233) -->
+            and this is not a multiple of <m>\zeta</m>. Hence when all the operations of <m>J</m> are carried out on the variables the number of distinct linear functions which arise from <m>\zeta</m>, no one of which is a multiple of any other, is equal to the order of <m>J|I</m>. This is a power of <m>p</m> in any case, and must be equal to <m>p</m> if, as supposed, <m>H</m> can be represented as a permutation group with factors in the <m>\zeta</m>'s.
+        </p>
+        <p>
+            Since the order of <m>J|I</m> is <m>p</m>, the <m>p^{\text{th}}</m> power of <m>P</m> must belong to <m>I</m>. Hence <m>P</m> must be of the form
+            <md>
+                <mrow>(\varepsilon_1 \alpha^{a_1} z_1 , \varepsilon_1 \alpha^{a_2} z_2 , \ldots , \varepsilon_1 \alpha^{a_p} z_p) ,</mrow>
+            </md>
+            where <m>\alpha</m> is a <m>p^{\text{th}}</m> root of unity.
+        </p>
+        <p>
+            Further <m>P^{-1} S^{-1} P S</m> must for the same reason belong to <m>I</m>, and therefore <m>a_{i+1} - a_i</m> is independent of <m>i</m>. The operation <m>P</m> is therefore of the form
+            <md>
+                <mrow>(\varepsilon_1 z_1 , \varepsilon_1 \alpha z_2 , \varepsilon_1 \alpha^2 z_3 , \ldots , \varepsilon_1 \alpha^{p-1} z_p) .</mrow>
+            </md>
+        </p>
+        <p>
+            The <m>p</m> linear functions that arise from <m>\zeta</m> by the operations of <m>J</m> are therefore
+            <!-- UNREADABLE: PDF page 233, first line of the display very faintly printed. Seen at 900 dpi: "Σ (limits 1 and p) β α [exponent lost but for a 1 near its end] z ,". The subscripts of β and z and the exponent of α are supplied as β_i, z_i and t(i-1), from the operation P above and the range of t below. -->
+            <md>
+                <mrow>\sum_1^p \beta_i \alpha^{t(i-1)} z_i ,</mrow>
+                <mrow>(t = 0 , 1 , \ldots , p - 1) .</mrow>
+            </md>
+        </p>
+        <p>
+            These must be permuted among themselves with factors by <m>S</m>. They are also permuted by <m>P</m>; and therefore it must be possible to determine <m>m</m> so that <m>SP^m</m> changes one of the <m>\zeta</m>'s, and therefore all of them, into a multiple of itself. The conditions that <m>\zeta</m> may be changed into a multiple of itself by <m>SP^m</m> are
+            <!-- Display faintly printed (PDF 233, 850 dpi). The first fraction shows only fragments, read as β_2/β_1, from the pattern of those that follow. The numerator of the third fraction is read as β_4. -->
+            <md>
+                <mrow>\frac{\beta_2}{\beta_1} = \frac{\beta_3}{\beta_2} \alpha^{-m} = \frac{\beta_4}{\beta_3} \alpha^{-2m} = \ldots = \frac{\beta_p}{\beta_{p-1}} \alpha^{2m} = \eta^{-1} \frac{\beta_1}{\beta_p} \alpha^m .</mrow>
+            </md>
+        </p>
+        <p>
+            When <m>m</m> is assigned these equations determine the ratios of the <m>\beta</m>'s uniquely, and give
+            <!-- UNREADABLE: PDF page 233, display faintly printed. Seen at 1200 dpi: the numerator of the fraction shows only specks, the denominator β_1; the exponent of α shows a bar over a 2 (the 1 of 1/2 lost), then "m i(i-1)". The numerator is supplied as β_{i+1} and the fraction as 1/2, as in the display of ζ_{m,n} on p. 222. The exponent of η shows a stem with a stroke at its top right, read as p, as on p. 222. -->
+            <md>
+                <mrow>\frac{\beta_{i+1}}{\beta_1} = \alpha^{\frac{1}{2} m i (i-1)} \eta^p .</mrow>
+            </md>
+        </p>
+        <!-- page 222 (PDF 234) -->
+        <p>
+            Hence if
+            <!-- UNREADABLE: PDF page 222 (PDF 234), display faintly printed. Seen at 1200 dpi: "ζ_{m,n} = Σ (lower limit i = 0; above it only a 1) α^{[1 over 2] m(i - 1), + i n [faint]} η^p z_{i+1},". The upper limit is supplied as p - 1 (the sets have p terms, i from 0). The exponent of α is read as (1/2) m i(i-1) + in; its middle part is broken. The exponent of η prints clearly as p, with a speck high above it. -->
+            <md>
+                <mrow>\zeta_{m,n} = \sum_{i=0}^{p-1} \alpha^{\frac{1}{2} m i (i-1) + in} \eta^p z_{i+1} ,</mrow>
+            </md>
+            each of the <m>p</m> sets of <m>p</m> linear functions
+            <md>
+                <mrow>\zeta_{m,0} , \zeta_{m,1} , \ldots , \zeta_{m,p-1} ,</mrow>
+                <mrow>(m = 0 , 1 , \ldots , p - 1)</mrow>
+            </md>
+            is such that <m>H</m> can be represented as a permutation group with factors in terms of them. Further, these and the <m>z</m>'s themselves are the only sets of linear functions of the <m>z</m>'s in respect of which <m>H</m> can be so represented. There are therefore just <m>p + 1</m> sets of linear functions in terms of which <m>H</m> can be represented as a permutation group with factors.
+        </p>
+        <p>
+            Since the <m>p^{\text{th}}</m> powers of both <m>S</m> and <m>P</m> belong to <m>I</m>, the factor group <m>H|I</m> is a non-cyclical group of order <m>p^2</m>. <m>H</m> has therefore <m>p + 1</m> self-conjugate Abelian subgroups of index <m>p</m> containing <m>I</m>; and the <m>p + 1</m> sets of linear functions give the variables in terms of which each of these subgroups can be represented in completely reduced form.
+        </p>
+    </section>
+
+    <!-- Original: 4. -->
+    <section xml:id="burnside-1903-art-4">
+        <title/>
+        <p>
+            To every operation of <m>G</m> there corresponds an isomorphism of <m>H</m>, and therefore also of <m>H|I</m>. The totality of the operations of <m>G</m>, which give the identical isomorphism of <m>H|I</m>, constitute a self-conjugate subgroup <m>K</m> of <m>G</m>; and I have shown elsewhere<!-- Original: footnote 1, page 222 --><fn xml:id="burnside-1903-fn-theory"><pubtitle>Theory of Groups of finite order</pubtitle> (Cambridge), p. 253.</fn> that the order of <m>K|H</m> is a power of <m>p</m>. But <m>J</m> is a self-conjugate subgroup of <m>K</m>, and from <xref ref="burnside-1903-art-2" text="custom">§ 2</xref> it follows that the order of <m>K|J</m> is equal to or is a factor of <m>p(p - 1)</m>. Moreover the order of <m>H|J</m> has been shewn to be <m>p</m>. Hence <m>K</m> must be identical with <m>H</m>, and therefore the only operations of <m>G</m> which give the identical isomorphism of <m>H|I</m> are those of <m>H</m>. The factor group <m>G|H</m> is therefore simply isomorphic with a (soluble) subgroup of the group of isomorphisms of a non-cyclical Abelian group, order <m>p^2</m>. Moreover this group of isomorphisms can leave no subgroup of order <m>p</m> of the Abelian group, order <m>p^2</m>, invariant; for if it did, <m>H</m> would have a subgroup of index <m>p</m>, containing <m>I</m>, and self-conjugate in <m>G</m>, which is not the case. Hence the group of isomorphisms, with which <m>G|H</m> is simply isomorphic, must contain at least one operation which permutes the <m>p + 1</m> subgroups
+            <!-- page 223 (PDF 235) -->
+            of order <m>p</m> of the Abelian group, order <m>p^2</m>, regularly. Now the operations of the group of isomorphisms of a non-cyclical Abelian group of order <m>p^2</m>, may be divided into sets which (I) permute the <m>p + 1</m> subgroups of order <m>p</m> regularly, (II) leave one such subgroup invariant and permute the remaining <m>p</m> cyclically, (III) leave every operation of one subgroup invariant, change every operation of a second subgroup into a power of itself and permute the remaining subgroups cyclically; and (IV) change every operation into its <m>x^{\text{th}}</m> <m>(x = 1 , 2 , \ldots , p - 1)</m> power.
+        </p>
+        <p>
+            Gierster's<!-- Original: footnote 1, page 223 --><fn xml:id="burnside-1903-fn-gierster"><pubtitle>Math. Ann.</pubtitle> Vol. XVIII, pp. 319<ndash/>365.</fn> discussion of the modular group shows that no group containing operations from sets (I) and (II) can be soluble. Hence, since <m>G|H</m> contains operations belonging to (I), it can have none belonging to (II). Suppose now that <m>G</m> has an operation <m>A</m>, given by
+            <!-- The range "(i=1.2,...,p)" is set in small type at the right; its first separator prints as a point, read as a comma. -->
+            <md>
+                <mrow>z'_i = \sum_1^p a_{ij} z_j \qquad (i = 1 , 2 , \ldots , p)</mrow>
+            </md>
+            which gives rise to an isomorphism of <m>H|I</m> belonging to (III). We may then suppose that
+            <md>
+                <mrow>A^{-1} P A = P^x R ,</mrow>
+                <mrow>A^{-1} S A = S R' ,</mrow>
+            </md>
+            where <m>R</m> and <m>R'</m> belong to <m>I</m>. The resulting conditions for the coefficients in <m>A</m> are found to be
+            <md>
+                <mrow>a_{i,j} (\alpha^{x(i-1)} - k \alpha^j) = 0 ,</mrow>
+                <mrow>a_{i,j} - l a_{i+1,j+1} = 0 ,</mrow>
+            </md>
+            where <m>k</m> and <m>l</m> are the same for all <m>i</m>'s and <m>j</m>'s. These conditions are inconsistent, unless <m>x</m> is unity; in which case the isomorphism is the identical isomorphism. Again if <m>A</m> gives rise to an isomorphism belonging to set (IV), we have
+            <md>
+                <mrow>A^{-1} P A = P^x R ,</mrow>
+                <mrow>A^{-1} S A = S^x R' ,</mrow>
+            </md>
+            and the resulting conditions for the <m>a_{i,j}</m>'s are
+            <md>
+                <mrow>a_{i,j} (\alpha^{x(i-1)} - k \alpha^j) = 0 ,</mrow>
+                <mrow>a_{i,j} - l a_{i+x,j+1} = 0 .</mrow>
+            </md>
+        </p>
+        <!-- page 224 (PDF 236) -->
+        <p>
+            These again are inconsistent unless <m>x^2 \equiv 1</m>, mod. <m>p</m>. Hence <m>G|H</m> contains no operation of set (III) and the only operation it can contain of set (IV) is the one which replaces every operation by its inverse. Finally therefore every operation of <m>G|H</m> must either permute the <m>p + 1</m> subgroups of order <m>p</m> regularly, or must leave them all invariant; and the subgroup of <m>G|H</m> which leaves them all invariant consists either of the identical operation only or is of order two. The order of <m>G|H</m> is therefore a factor of <m>2(p + 1)</m>. The order of <m>G</m> itself is then <m>p^2 s n</m>, where <m>s</m> is a factor of <m>2(p + 1)</m> and <m>n</m> is the order of the subgroup constituted by the self-conjugate operations of <m>G</m>. It should be noticed that <m>n</m> is necessarily divisible by <m>p</m>, since <m>P^{-1} S^{-1} P S</m>, which multiplies each <m>z</m> by <m>\alpha</m>, belongs to <m>I</m>.
+        </p>
+    </section>
+
+    <!-- Original: 5. (Summary). The heading is run in, in italics, between parentheses. -->
+    <section xml:id="burnside-1903-art-5">
+        <title>(Summary)</title>
+        <p>
+            Soluble irreducible groups of linear substitutions in a prime number of variables may, from the preceding investigation, be divided into two classes according as they do or do not contain self-conjugate Abelian subgroups other than that formed of their self-conjugate operations.
+        </p>
+        <p>
+            Those of the first class are multiply isomorphic with a cyclical or metacyclical permutation group of prime degree in respect of the self-conjugate Abelian subgroup of greatest order which they contain. The order of such a group is <m>prm</m>, where <m>p</m> is the number of variables, <m>r</m> a factor of <m>p - 1</m> and <m>m</m> the order of the greatest self-conjugate Abelian subgroup. It can be represented as a cyclical or metacyclical permutation group with factors. A group with no self-conjugate operations, except identity, necessarily belongs to this class.
+        </p>
+        <p>
+            Those of the second class are multiply isomorphic, in respect of the subgroup formed of their self-conjugate operations, with a soluble subgroup of the holomorph of a non-cyclical Abelian group, order <m>p^2</m>. The order of such a group is <m>p^2 s n</m>; where <m>p</m> is the number of variables, <m>s</m> a factor of <m>2(p + 1)</m>, and <m>n</m> (which must be divisible by <m>p</m>) is the order of the subgroup formed of the self-conjugate operations. Such a group cannot be represented as a permutation group with factors.
+        </p>
+    </section>
 </chapter>
