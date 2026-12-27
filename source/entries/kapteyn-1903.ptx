@@ -1,8 +1,390 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="kapteyn-1903" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Sur l'intégration des différentielles binômes</title>
+    <!-- Byline as printed: "par W. Kapteyn à Utrecht." -->
     <author>W. Kapteyn</author>
-    <p>
-        Not yet transcribed (printed pages 329-338).
-    </p>
+
+    <!-- page 329 (PDF 341) -->
+    <introduction>
+        <p>
+            En désignant par <m>y</m> une fonction algébrique de la variable <m>x</m>, définie par l'équation algébrique irréductible
+            <md>
+                <mrow>\varphi(x , y) = 0</mrow>
+            </md>
+            Abel a démontré que, si l'intégrale <m>\int y dx</m> est elle-même une fonction algébrique de <m>x</m>, elle est exprimable par une fonction entière en <m>y</m> dont les coefficients sont des fonctions rationnelles de <m>x</m>. Dans les pages suivantes nous nous proposons de faire une application de ce théorème remarquable qui compte avec quelques autres théorèmes de l'éminent mathématicien Norwégien, parmi les sources les plus fertiles du calcul intégral.
+        </p>
+    </introduction>
+
+    <!-- Original: 1. -->
+    <section xml:id="kapteyn-1903-art-1">
+        <title/>
+        <p>
+            Supposons que l'équation <m>\varphi(x , y) = 0</m> se réduise à la forme
+            <!-- Original: (1) -->
+            <md>
+                <mrow xml:id="kapteyn-1903-eq-1" number="yes">y^q = F(x)</mrow>
+            </md>
+            <m>q</m> étant un nombre entier et <m>F(x)</m> une fonction rationnelle de <m>x</m>; dans ce cas le théorème cité nous apprend que, si l'intégrale <m>\int y dx</m> est une fonction algébrique, on aura
+            <!-- Original: (2) -->
+            <md>
+                <mrow xml:id="kapteyn-1903-eq-2" number="yes">\int y dx = y f(x) + \text{const.}</mrow>
+            </md>
+            où <m>f(x)</m> représente une fonction rationnelle de <m>x</m>. Evidemment l'équation <xref ref="kapteyn-1903-eq-2"/> ne sera pas remplie si l'on choisit pour <m>F(x)</m> la fonction rationnelle
+            <!-- page 330 (PDF 342) -->
+            la plus générale. Cherchons donc la forme la plus générale de <m>F(x)</m> qui s'accorde avec la condition <xref ref="kapteyn-1903-eq-2"/>. Pour y parvenir, différentions les équations <xref ref="kapteyn-1903-eq-1"/> et <xref ref="kapteyn-1903-eq-2"/> et eliminons <m>\frac{dy}{dx}</m>. De cette manière on obtient
+            <!-- Original: (3) -->
+            <md>
+                <mrow xml:id="kapteyn-1903-eq-3" number="yes">\frac{q\left(1 - \frac{df(x)}{dx}\right)}{f(x)} = \frac{\frac{dF(x)}{dx}}{F(x)}</mrow>
+            </md>
+            ou
+            <!-- Original: (3') -->
+            <!-- The print of (3') is faint (PDF 342): the fraction bars do not show and the equals sign shows a single bar; read 1/f(x) = (1/q) d/dx lg[...], as the next displays use it. -->
+            <md>
+                <mrow xml:id="kapteyn-1903-eq-3p">\frac{1}{f(x)} = \frac{1}{q} \frac{d}{dx} \lg \left[f(x)^q F(x)\right]. \tag{3'}</mrow>
+            </md>
+        </p>
+        <p>
+            Posons, dans cette équation pour <m>f(x)^q F(x)</m> la fonction rationnelle la plus générale
+            <!-- In the second line no B is printed before the product, and the lower limit shows only "1"; the exponent is faint (PDF 342). -->
+            <md>
+                <mrow>f(x)^q F(x) \amp = B(x - a_1)^{\alpha_1} (x - a_2)^{\alpha_2} \ldots (x - a_l)^{\alpha_l}</mrow>
+                <mrow>\amp = \prod_{1}^{i=l} (x - a_i)^{\alpha_i}</mrow>
+            </md>
+            où <m>B , a_1 , a_2 , \ldots , a_l</m> représentent des constantes arbitraires et <m>\alpha_1 , \alpha_2 , \ldots , \alpha_l</m> des nombres entiers positifs ou négatifs. En substituant cette valeur dans l'équation <xref ref="kapteyn-1903-eq-3"/> celle-ci se réduira à
+            <!-- As printed (PDF 342): the numerator of the first sum has the shape of italic a (a_i), the same glyph as in its denominator, where alpha_i is expected. In the last fraction the subscript of a in the denominator does not show (faded); read a_i. -->
+            <md>
+                <mrow>\frac{1}{f(x)} = \frac{1}{q} \sum_{i=1}^{i=l} \frac{a_i}{x - a_i} = \sum_{i=1}^{i=l} \frac{A_i}{x - a_i}</mrow>
+            </md>
+            qui fera connaître la forme la plus générale de <m>f(x)</m> s'accordant avec la forme adoptée pour <m>f(x)^q F(x)</m>. Cela posé, l'équation <xref ref="kapteyn-1903-eq-3"/> donne la forme cherchée de la fonction <m>F(x)</m>.
+        </p>
+        <p>
+            En effet, on aura
+            <md>
+                <mrow>\frac{d}{dx} \lg F(x) = q \sum_{i=1}^{i=l} \frac{A_i}{x - a_i} + q \frac{d}{dx} \lg \sum_{i=1}^{i=l} \frac{A_i}{x - a_i}</mrow>
+            </md>
+            ou, par intégration
+            <md>
+                <mrow>F(x) = C^q \left(\sum_{i=1}^{i=l} \frac{A_i}{x - a_i}\right)^q \prod_{i=1}^{i=l} (x - a_i)^{q A_i},</mrow>
+            </md>
+            <m>C^q</m> désignant une constante arbitraire.
+        </p>
+        <!-- page 331 (PDF 343) -->
+        <p>
+            De cette discussion il résulte que si <m>y</m> satisfait à une équation de la forme <xref ref="kapteyn-1903-eq-1"/> et si la fonction <m>\int y dx</m> est algébrique, <m>y</m> doit admettre la forme
+            <!-- Original: (4) -->
+            <md>
+                <mrow xml:id="kapteyn-1903-eq-4" number="yes">y = C \sum_{i=1}^{i=l} \frac{A_i}{x - a_i} \prod_{i=1}^{i=l} (x - a_i)^{A_i}</mrow>
+            </md>
+            où <m>q A_i</m> représente un nombre entier.
+        </p>
+        <p>
+            Cette condition nécessaire est aussi suffisante, car si <m>y</m> admet la forme précédente, on aura
+            <!-- Original: (5) -->
+            <md>
+                <mrow xml:id="kapteyn-1903-eq-5" number="yes">\int y dx = C \prod_{i=1}^{i=l} (x - a_i)^{A_i}.</mrow>
+            </md>
+        </p>
+    </section>
+
+    <!-- Original: 2. -->
+    <section xml:id="kapteyn-1903-art-2">
+        <title/>
+        <p>
+            D'après les considérations précédentes, pour savoir si l'intégrale <m>\int y dx</m>, où <m>y</m> satisfait à une équation <xref ref="kapteyn-1903-eq-1"/>, est algébrique, on n'a qu'à examiner si <m>y</m> est réductible à la forme <xref ref="kapteyn-1903-eq-4"/> ou non.
+        </p>
+        <p>
+            C'est ce que nous allons faire pour l'expression binôme
+            <!-- Original: (6) -->
+            <md>
+                <mrow xml:id="kapteyn-1903-eq-6" number="yes">y = (x - \alpha)^m (\beta + \gamma x + \ldots + \lambda x^n)^p</mrow>
+            </md>
+            en supposant
+        </p>
+        <p>
+            1<degree/> que l'équation
+            <!-- Original: (7) -->
+            <md>
+                <mrow xml:id="kapteyn-1903-eq-7" number="yes">\beta + \gamma x + \ldots + \lambda x^n = 0</mrow>
+            </md>
+            n'admet que des racines inégales <m>a_1 , a_2 , \ldots , a_n</m>;
+        </p>
+        <p>
+            2<degree/> que <m>\alpha</m> est une constante différente de ces racines;
+        </p>
+        <p>
+            3<degree/> que <m>m</m> et <m>n</m> sont des nombres entiers, dont le dernier est positif;
+        </p>
+        <p>
+            4<degree/> que <m>p</m> est un nombre fractionnaire, dont le dénominateur est le nombre entier <m>q</m>.
+        </p>
+        <p>
+            D'après ces suppositions on voit que l'expression <xref ref="kapteyn-1903-eq-6"/> satisfait à une équation de la forme <xref ref="kapteyn-1903-eq-1"/>.
+        </p>
+        <p>
+            Comme les quantités <m>a_i</m> dans la formule <xref ref="kapteyn-1903-eq-4"/> sont toutes différentes, supposons qu'ils contiennent les racines de l'équation <xref ref="kapteyn-1903-eq-7"/> et encore une série <m>a_{n+1} , a_{n+2} , \ldots , a_l</m> d'autres.
+        </p>
+        <p>
+            En identifiant maintenant la fonction <xref ref="kapteyn-1903-eq-6"/> avec
+            <md>
+                <mrow>C\left(\frac{A_1}{x - a_1} + \frac{A_2}{x - a_2} + \ldots + \frac{A_n}{x - a_n} + \frac{A_{n+1}}{x - a_{n+1}} + \ldots + \frac{A_l}{x - a_l}\right)</mrow>
+                <mrow>\times (x - a_1)^{A_1} (x - a_2)^{A_2} \ldots (x - a_n)^{A_n} (x - a_{n+1})^{A_{n+1}} \ldots (x - a_l)^{A_l}</mrow>
+            </md>
+            <!-- page 332 (PDF 344) -->
+            il est évident que cette expression doit rester invariable quand on permute les racines <m>a_1 , a_2 , \ldots , a_n</m> de toutes les manières possibles.
+        </p>
+        <p>
+            Il s'ensuit qu'on doit avoir
+            <md>
+                <mrow>A_1 = A_2 = \ldots = A_n.</mrow>
+            </md>
+            Or, parce que
+            <md>
+                <mrow>\beta + \gamma x + \ldots + \lambda x^n = \lambda(x - a_1)(x - a_2) \ldots (x - a_n)</mrow>
+            </md>
+            on aura
+            <!-- As printed (PDF 344): the last term inside the logarithm is gamma x^n, where lambda x^n is expected. -->
+            <md>
+                <mrow>\frac{1}{x - a_1} + \frac{1}{x - a_2} + \ldots + \frac{1}{x - a_n} = \frac{d}{dx} \lg (\beta + \gamma x + \ldots + \gamma x^n);</mrow>
+            </md>
+            par suite la forme précédente se réduira à
+            <!-- delta: the coefficient of x^2 (beta + gamma x + delta x^2 + ...); conventions leave delta / partial to be flagged. -->
+            <md>
+                <mrow>\frac{C}{\lambda^{A_1}} \biggl[A_1 \frac{\gamma + 2\delta x + \ldots + n\lambda x^{n-1}}{\beta + \gamma x + \ldots + \lambda x^n} + \frac{A_{n+1}}{x - a_{n+1}} + \ldots + \frac{A_l}{x - a_l}\biggr]</mrow>
+                <mrow>\times (\beta + \gamma x + \ldots + \lambda x^n)^{A_1} (x - a_{n+1})^{A_{n+1}} \ldots (x - a_l)^{A_l}.</mrow>
+            </md>
+        </p>
+        <p>
+            Cette forme ne saurait être identique avec la fonction <xref ref="kapteyn-1903-eq-6"/> à moins que
+            <md>
+                <mrow>A_1 = 1 + p.</mrow>
+            </md>
+        </p>
+        <p>
+            En effet, on voit d'abord que <m>A_1</m> doit être différent de zéro, parce que dans le cas contraire les deux membres de l'identité supposée ne présenteraient pas les mêmes points critiques. On trouvera donc
+            <md>
+                <mrow>(x - \alpha)^m = \frac{C}{\lambda^{A_1}} \biggl[A_1 \frac{\gamma + 2\delta x + \ldots + n\lambda x^{n-1}}{\beta + \gamma x + \ldots + \lambda x^n} + \frac{A_{n+1}}{x - a_{n+1}} + \ldots + \frac{A_l}{x - a_l}\biggr]</mrow>
+                <mrow>\times (\beta + \gamma x + \ldots + \lambda x^n)^{A_1 - p - 1} (x - a_{n+1})^{A_{n+1}} \ldots (x - a_l)^{A_l}.</mrow>
+            </md>
+        </p>
+        <p>
+            Remarquons ensuite, que le premier membre de cette équation est indépendant de <m>a_1 , a_2 , \ldots , a_n</m>; il faut donc que l'ordre <m>A_1 - p - 1</m> des zéros ou des poles <m>a_1 , a_2 , \ldots , a_n</m> du second membre soit aussi zéro. En introduisant cette égalité, l'équation précédente s'écrit
+            <!-- The dot after (1 + p) is printed on the line, as a multiplication sign; written \cdot. As printed (PDF 344), the factor (beta + gamma x + ... + lambda x^n) of the second line has no exponent. -->
+            <md>
+                <mrow>(x - \alpha)^m = \frac{C}{\lambda^{1+p}} \biggl[(1 + p) \cdot \frac{\gamma + 2\delta x + \ldots + n\lambda x^{n-1}}{\beta + \gamma x + \ldots + \lambda x^n} + \frac{A_{n+1}}{x - a_{n+1}} + \ldots + \frac{A_l}{x - a_l}\biggr]</mrow>
+                <mrow>\times (\beta + \gamma x + \ldots + \lambda x^n)(x - a_{n+1})^{A_{n+1}} \ldots (x - a_l)^{A_l}.</mrow>
+            </md>
+        </p>
+        <!-- page 333 (PDF 345) -->
+        <p>
+            Le premier membre étant ici une fonction rationnelle, les quantités <m>A_{n+1} , \ldots , A_l</m> doivent représenter des nombres entiers; et comme le premier membre admet un zéro ou un pôle d'ordre <m>m</m>, selon que <m>m</m> est un nombre positif ou négatif, il faut que le second membre présente le même caractère.
+        </p>
+        <p>
+            Posons, pour satisfaire à la dernière condition
+            <md>
+                <mrow>a_{n+1} = \alpha</mrow>
+            </md>
+            et
+            <!-- The original prints the not-equal sign as an equals sign crossed by a vertical stroke; written \neq. -->
+            <md>
+                <mrow>A_{n+1} \neq 0.</mrow>
+            </md>
+            Dans cette supposition on aura
+            <!-- The print is faint (PDF 345): "A_{n+1}", a gap where no sign shows, "1", a short bar standing high (the upper bar of an equals sign), "m". Read A_{n+1} - 1 = m; the reading A_{n+1} = 1 + m says the same, as (I) and (8) use it. -->
+            <md>
+                <mrow>A_{n+1} - 1 = m.</mrow>
+            </md>
+        </p>
+        <p>
+            Si, au contraire <m>A_{n+1} = 0</m>, le second membre ne saurait admettre le point <m>\alpha</m> comme pôle, tandis qu'un zéro d'ordre <m>m</m> ne serait pas impossible. Il faut donc distinguer deux cas et examiner sous quelles conditions les identités suivantes peuvent exister.
+            <!-- Original: (I) -->
+            <!-- As printed (PDF 345): the denominator of (1 + m)/(x - a) has the shape of italic a, where the second line prints alpha in (x - alpha). -->
+            <md>
+                <mrow xml:id="kapteyn-1903-eq-I">1 = \frac{C}{\lambda^{1+p}} \biggl[(1 + p) \frac{\gamma + 2\delta x + \ldots + n\lambda x^{n-1}}{\beta + \gamma x + \ldots + \lambda x^n} + \frac{1 + m}{x - a} + \frac{A_{n+2}}{x - a_{n+2}} + \ldots + \frac{A_l}{x - a_l}\biggr] \tag{I}</mrow>
+                <mrow>\times (\beta + \gamma x + \ldots + \lambda x^n)(x - \alpha)(x - a_{n+2})^{A_{n+2}} \ldots (x - a_l)^{A_l}</mrow>
+            </md>
+            et
+            <!-- Original: (II) -->
+            <md>
+                <mrow xml:id="kapteyn-1903-eq-II">(x - \alpha)^m = \frac{C}{\lambda^{1+p}} \biggl[(1 + p) \frac{\gamma + 2\delta x + \ldots + n\lambda x^{n-1}}{\beta + \gamma x + \ldots + \lambda x^n} + \frac{A_{n+2}}{x - a_{n+2}} + \ldots + \frac{A_l}{x - a_l}\biggr] \tag{II}</mrow>
+                <mrow>\times (\beta + \gamma x + \ldots + \lambda x^n)(x - a_{n+2})^{A_{n+2}} \ldots (x - a_l)^{A_l}</mrow>
+            </md>
+            <m>m</m> étant un nombre positif dans la dernière de ces équations. Comme les premiers membres de ces équations ne présentent plus de zéros ou de pôles dans les points <m>a_{n+2} , \ldots , a_l</m>, il faut que l'ordre des zéros ou des pôles <m>a_{n+2} , \ldots , a_l</m> dans les seconds membres soit aussi zéro.
+        </p>
+        <p>
+            Par suite
+            <!-- As printed (PDF 345): the last member is A_{l-1}, with l-1 as its subscript. -->
+            <md>
+                <mrow>A_{n+2} - 1 = \ldots = A_{l-1} = 0.</mrow>
+            </md>
+            Si donc on pose
+            <!-- The subscript of the last A is worn (PDF 345): a single low mark, read as i, as in the same polynomial on the next page. -->
+            <md>
+                <mrow>(x - a_{n+2}) \ldots (x - a_l) = x^i + A_1 x^{i-1} + \ldots + A_i</mrow>
+            </md>
+            <!-- page 334 (PDF 346) -->
+            les équations <xref ref="kapteyn-1903-eq-I" text="custom">(I)</xref> et <xref ref="kapteyn-1903-eq-II" text="custom">(II)</xref> se réduisent aux suivantes
+            <!-- Original: (8) -->
+            <!-- As printed (PDF 346): the denominator of (1 + m)/(x - a) has the shape of italic a, where the third line prints alpha in (x - alpha). -->
+            <md>
+                <mrow xml:id="kapteyn-1903-eq-8" number="yes">1 = \frac{C}{\lambda^{1+p}} \biggl[(1 + p) \frac{\gamma + 2\delta x + \ldots + n\lambda x^{n-1}}{\beta + \gamma x + \ldots + \lambda x^n} + \frac{1 + m}{x - a}</mrow>
+                <mrow>\qquad + \frac{i x^{i-1} + (i - 1) A_1 x^{i-2} + \ldots + A_{i-1}}{x^i + A_1 x^{i-1} + \ldots + A_i}\biggr]</mrow>
+                <mrow>\times (\beta + \gamma x + \ldots + \lambda x^n)(x - \alpha)(x^i + A_1 x^{i-1} + \ldots + A_i)</mrow>
+            </md>
+            et
+            <!-- Original: (9) -->
+            <!-- As printed (PDF 346): the left member is (x - a)^m, with the shape of italic a, where (II) prints (x - alpha)^m. The last term of the numerator is A_i, as printed. -->
+            <md>
+                <mrow xml:id="kapteyn-1903-eq-9" number="yes">(x - a)^m = \frac{C}{\lambda^{1+p}} \biggl[(1 + p) \frac{\gamma + 2\delta x + \ldots + n\lambda x^{n-1}}{\beta + \gamma x + \ldots + \lambda x^n}</mrow>
+                <mrow>\qquad + \frac{i x^{i-1} + (i - 1) A_1 x^{i-2} + \ldots + A_i}{x^i + A_1 x^{i-1} + \ldots + A_i}\biggr]</mrow>
+                <mrow>\times (\beta + \gamma x + \ldots + \lambda x^n)(x^i + A_1 x^{i-1} + \ldots + A_i).</mrow>
+            </md>
+        </p>
+        <p>
+            La discussion précédente suppose que le polynôme <m>x^i + A_1 x^{i-1} + \ldots + A_i</m> n'admet que des racines simples <m>a_{n+2} , \ldots , a_l</m> différentes de <m>a_1 , a_2 , \ldots , a_n</m> et <m>\alpha</m>. Or, l'équation <xref ref="kapteyn-1903-eq-8"/> ne saurait être remplie par un polynôme
+            <md>
+                <mrow>x^i + A_1 x^{i-1} + \ldots + A_i</mrow>
+            </md>
+            à racines multiples. En effet pour une telle racine ce polynôme et sa dérivée s'évanouissant simultanément, le second membre se réduirait à zéro ce qui serait absurde.
+        </p>
+        <p>
+            De même ce polynôme ne saurait admettre une racine simple <m>a_1 , a_2 , \ldots , a_n</m>. Quant à l'équation <xref ref="kapteyn-1903-eq-9"/> il est également impossible que le polynôme admettrait une racine multiple différente de <m>\alpha</m>, ou les racines simples <m>a_1 , a_2 , \ldots , a_n</m>.
+        </p>
+        <p>
+            On conclura donc que l'intégrale <m>\int y dx</m> étant algébrique, il doit être possible de satisfaire à une des équations <xref ref="kapteyn-1903-eq-8"/> ou <xref ref="kapteyn-1903-eq-9"/> par un polynôme <m>x^i + A_1 x^{i-1} + \ldots + A_i</m> ne contenant point de racine <m>\alpha</m>.
+        </p>
+        <p>
+            Réciproquement, si la condition <xref ref="kapteyn-1903-eq-8"/> est vérifiée, l'intégrale s'écrit d'après <xref ref="kapteyn-1903-eq-5"/>
+            <!-- Original: (10) -->
+            <!-- As printed (PDF 346): (x - a)^{1+m}, with the shape of italic a, where alpha is expected. -->
+            <md>
+                <mrow xml:id="kapteyn-1903-eq-10" number="yes">\int y dx = \frac{C}{\lambda^{1+p}} (\beta + \gamma x + \ldots + \lambda x^n)^{1+p} (x - a)^{1+m} (x^i + A_1 x^{i-1} + \ldots + A_i)</mrow>
+            </md>
+            <!-- page 335 (PDF 347) -->
+            et, si la condition <xref ref="kapteyn-1903-eq-9"/> est remplie
+            <!-- Original: (11) -->
+            <!-- As printed (PDF 347): the last term of the first parenthesis is gamma x^n, where lambda x^n is expected. -->
+            <md>
+                <mrow xml:id="kapteyn-1903-eq-11" number="yes">\int y dx = \frac{C}{\lambda^{1+p}} (\beta + \gamma x + \ldots + \gamma x^n)^{1+p} (x^i + A_1 x^{i-1} + \ldots + A_i).</mrow>
+            </md>
+        </p>
+    </section>
+
+    <!-- Original: 3. -->
+    <section xml:id="kapteyn-1903-art-3">
+        <title/>
+        <p>
+            En appliquant la méthode précédente au cas ordinaire
+            <md>
+                <mrow>y = x^m (a + b x^n)^p</mrow>
+            </md>
+            on obtiendra aisément les résultats suivants.
+        </p>
+        <p>
+            L'intégrale <m>\int y dx</m> sera seulement algébrique dans les deux cas suivants
+        </p>
+        <p>
+            1<degree/> si
+            <md>
+                <mrow>\frac{m + 1}{n} + p = -1 - r \qquad (r = 0 , 1 , 2 , \ldots)</mrow>
+            </md>
+            et alors
+            <!-- As printed (PDF 347): the first denominator of the second line is m + 1 + (x - 1)n, where the first line has (r - 1)n. -->
+            <md>
+                <mrow>\int y dx = \frac{x^{1+m}}{(1 + m) a} (a + b x^n)^{1+p} \biggl[\frac{n}{m + 1 + rn} \cdot \frac{2n}{m + 1 + (r - 1)n} \cdot \frac{rn}{m + 1 + n} \frac{b^r}{a^r} x^{nr}</mrow>
+                <mrow>\qquad + \frac{2n}{m + 1 + (x - 1)n} \cdot \frac{rn}{m + 1 + n} \frac{b^{r-1}}{a^{r-1}} x^{n(r-1)} + \ldots + 1\biggr]</mrow>
+            </md>
+        </p>
+        <p>
+            2<degree/> si
+            <md>
+                <mrow>\frac{m + 1}{n} = 1 + r \qquad (r = 0 , 1 , 2 , \ldots)</mrow>
+            </md>
+            et alors
+            <md>
+                <mrow>\int y dx = \frac{1}{n(1 + p + r) b} (a + b x^n)^{1+p} \biggl[x^{rn} - \frac{r}{p + r} \cdot \frac{a}{b} x^{(r-1)n}</mrow>
+                <mrow>\qquad + \frac{r - 1}{p + r - 1} \cdot \frac{r}{p + r} \frac{a^2}{b^2} x^{(r-2)n} - \ldots + (-1)^r \frac{1}{p + 1} \cdot \frac{2}{p + 2} \cdot \frac{r}{p + r} \frac{a^r}{b^r}\biggr].</mrow>
+            </md>
+        </p>
+    </section>
+
+    <!-- Original: 4. -->
+    <section xml:id="kapteyn-1903-art-4">
+        <title/>
+        <p>
+            En supposant
+            <md>
+                <mrow>y = x^m (a + b x^n + c x^{2n})^p</mrow>
+            </md>
+            on trouvera que l'intégrale est seulement algébrique en trois cas. Les résultats sont ici plus compliqués et se présentent sous les formes suivantes.
+        </p>
+        <p>
+            1<degree/> Si
+            <md>
+                <mrow>\frac{m + 1}{n} + 2p = -2 - r \qquad (r = 1 , 2 , 3 , \ldots)</mrow>
+            </md>
+            <!-- page 336 (PDF 348) -->
+            et si les <m>r + 1</m> équations linéaires à <m>r</m> inconnues
+            <md>
+                <mrow>\amp ncA_n + (1 + p) nb = 0,</mrow>
+                <mrow>\amp 2ncA_{2n} + (2 + p) nbA_n - (1 + m + rn) a = 0,</mrow>
+                <mrow>\amp 3ncA_{3n} + (3 + p) nbA_{2n} - [1 + m + (r - 1)n] aA_n = 0,</mrow>
+                <mrow>\amp \cdots\cdots\cdots\cdots\cdots\cdots\cdots\cdots\cdots\cdots</mrow>
+                <mrow>\amp rncA_{rn} + (r + p) nbA_{(r-1)n} - (1 + m + 2n) aA_{(r-2)n} = 0,</mrow>
+                <mrow>\amp \qquad (1 + r + p) nbA_{rn} - (1 + m + n) aA_{(r-1)n} = 0</mrow>
+            </md>
+            sont compatibles, on aura
+            <md>
+                <mrow>\int y dx = \frac{1}{(1 + m) a A_{rn}} (a + b x^n + c x^{2n})^{1+p} x^{1+m} (x^{rn} + A_n x^{(r-1)n} + \ldots + A_{rn}).</mrow>
+            </md>
+        </p>
+        <p>
+            2<degree/> Si
+            <md>
+                <mrow>\frac{m + 1}{n} = 2 + r \qquad (r = 1 , 2 , 3 , \ldots)</mrow>
+            </md>
+            et si les <m>r + 1</m> équations linéaires à <m>r</m> inconnues
+            <md>
+                <mrow>\amp (2p + r + 1) cA_n + (p + r + 1) b = 0,</mrow>
+                <mrow>\amp (2p + r) cA_{2n} + (p + r) bA_n + ra = 0,</mrow>
+                <mrow>\amp (2p + r - 1) cA_{3n} + (p + r - 1) bA_{2n} + (r - 1) aA_n = 0,</mrow>
+                <mrow>\amp \cdots\cdots\cdots\cdots\cdots\cdots\cdots\cdots\cdots\cdots</mrow>
+                <mrow>\amp (2p + 2) cA_{rn} + (p + 2) bA_{(r-1)n} + 2aA_{(r-2)n} = 0,</mrow>
+                <mrow>\amp (p + 1) bA_{rn} + aA_{(r-1)n} = 0</mrow>
+            </md>
+            sont compatibles, on aura
+            <md>
+                <mrow>\int y dx = \frac{1}{(2p + r + 2) n} (a + b x^n + c x^{2n})^{1+p} (x^{rn} + A_n x^{(r-1)n} + \ldots + A_{rn}).</mrow>
+            </md>
+        </p>
+        <p>
+            3<degree/> Si
+            <!-- The denominator 2 of the first fraction is broken in the print (PDF 348), only its top shows; read 2. The range (k_1 = 1, 2, .., 2k) is worn but legible. -->
+            <md>
+                <mrow>\amp p = -\frac{2k + 1}{2}, \amp \amp (k = 1 , 2 , 3 , \ldots)</mrow>
+                <mrow>\amp m = k_1 n - 1, \amp \amp (k_1 = 1 , 2 , \ldots , 2k)</mrow>
+                <mrow>\amp r = 2k - 1</mrow>
+            </md>
+            <!-- page 337 (PDF 349) -->
+            on aura
+            <md>
+                <mrow>\int y dx = \frac{C}{c^{1+p}} (a + b x^n + c x^{2n})^{1+p} (x^{rn} + A_n x^{(r-1)n} + \ldots + A_{rn})</mrow>
+            </md>
+            où les quantités <m>\frac{C}{c^{1+p}} , A_n , A_{2n} , \ldots , A_{rn}</m> satisfont aux <m>r + 1</m> équations linéaires, dont tous les seconds membres à l'exception d'un seul, sont zéro
+            <!-- As printed (PDF 349): the third equation has x/2, where the others have r/2. -->
+            <md>
+                <mrow>\amp - cA_n + \frac{r}{2} b = 0,</mrow>
+                <mrow>\amp - 2cA_{2n} + \left(\frac{r}{2} - 1\right) bA_n + ra = 0,</mrow>
+                <mrow>\amp - 3cA_{3n} + \left(\frac{x}{2} - 2\right) bA_{2n} + (r - 1) aA_n = 0,</mrow>
+                <mrow>\amp \cdots\cdots\cdots\cdots\cdots\cdots\cdots\cdots\cdots\cdots</mrow>
+                <mrow>\amp - (r - k_1 + 2) cA_{(r-k_1+2)n} + \left(-\frac{r}{2} + k_1 - 1\right) bA_{(r-k_1+1)n} + k_1 aA_{(r-k_1)n} = \frac{c^{1+p}}{nC},</mrow>
+                <mrow>\amp \cdots\cdots\cdots\cdots\cdots\cdots\cdots\cdots\cdots\cdots</mrow>
+                <mrow>\amp - rcA_{rn} + \left(\frac{r}{2} - r + 1\right) bA_{(r-1)n} + 2aA_{(r-2)n} = 0,</mrow>
+                <mrow>\amp \qquad - \frac{r}{2} bA_{rn} + aA_{(r-1)n} = 0.</mrow>
+            </md>
+        </p>
+        <p>
+            Pour plus de détails nous renverrons à notre mémoire sur ce sujet, inséré dans les <pubtitle>Comptes Rendus de l'Académie des sciences d'Amsterdam</pubtitle>, 2e série, t. 17, p. 92.<!-- XREF: Kapteyn's memoir in the Comptes Rendus of the Amsterdam Academy, not in this book --><!-- The original prints "2e" with a superscript e; PreTeXt has no superscript in text. -->
+        </p>
+        <!-- page 338 (PDF 350) is blank. -->
+    </section>
 </chapter>
