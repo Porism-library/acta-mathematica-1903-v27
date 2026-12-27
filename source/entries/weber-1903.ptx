@@ -241,7 +241,8 @@
             </md>
         </p>
         <p>
-            Diese Reihe ist freilich im allgemeinen divergent, da die <em>Bernoulli'schen Zahlen <m>B_n</m></em>, für die man aus <xref ref="weber-1903-eq-12"/> auch den Ausdruck
+            <!-- "Bernouilli'schen" is misprinted so on PDF 243 (for Bernoulli'schen, as on PDF 244); kept as printed. -->
+            Diese Reihe ist freilich im allgemeinen divergent, da die <em>Bernouilli'schen Zahlen <m>B_n</m></em>, für die man aus <xref ref="weber-1903-eq-12"/> auch den Ausdruck
             <md>
                 <mrow>B_n = \frac{2\Pi(2n)}{(2\pi)^{2n}} \sum_{h=1}^{\infty} \frac{1}{h^{2n}}</mrow>
             </md>

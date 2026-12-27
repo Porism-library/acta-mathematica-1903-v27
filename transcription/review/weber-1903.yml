@@ -1,0 +1,10 @@
+entry: weber-1903
+decisions:
+  - pdf_page: 243
+    where: "Part III, paragraph after (13): \"da die Bernoulli'schen Zahlen B_n\""
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "The page prints the misprint \"Bernouilli'schen\" in italics (checked at 300 dpi); the transcription had silently corrected it. Now kept as printed, with a comment."
+summary: "The single finding was real: the misprinted name \"Bernouilli'schen\" on PDF 243 had been silently corrected. It is now kept as printed, with a comment. No other changes."
