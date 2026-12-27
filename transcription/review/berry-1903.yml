@@ -1,0 +1,31 @@
+entry: berry-1903
+decisions:
+  - pdf_page: 174
+    where: "case m = 3, display after 'whence'"
+    reviewers: [claude]
+    severity: meaning
+    verdict: rejected
+    cause: already-right
+    note: "This line sits in a band of faded print (the 'or' is barely visible), and the thin double bars of ≧ have worn away. Every unfaded sign on the page (m = 4 lines, (12), (13)) prints ≧. The mathematics needs ≧: from 6h + 9t ≧ 8, h = 2 or t = 1 already suffices, so h > 2 or t > 1 would be false. The colon-like mark after 2 is a semicolon whose tail has faded. The file already reads h ≧ 2 ; or t ≧ 1 and its comment records what the page shows."
+  - pdf_page: 174
+    where: "case m = 5, first display (after 'If m = 5, then')"
+    reviewers: [claude]
+    severity: meaning
+    verdict: rejected
+    cause: already-right
+    note: "The whole line is faded: 6h prints as 'oh' and 9t as '9/', so the fine bars under the signs are lost as well. The values come from (12) and (13) with n = 5, m = 5: 32 − 10 = 22 and 20 − 0 = 20, both with ≧. The file's ≧ is right and its comment describes the scan."
+  - pdf_page: 174
+    where: "case m = 5, display after 'whence', last alternative"
+    reviewers: [claude]
+    severity: meaning
+    verdict: rejected
+    cause: already-right
+    note: "The end of the line ('or t ≧ 3') is in the faded band: the 'or' is barely visible too. 9t ≧ 22 gives t ≧ 3, and t > 3 would wrongly leave out t = 3. The file's ≧ is right and its comment records the plain-looking sign."
+  - pdf_page: 174
+    where: "case m = 5, display after 'whence', after the third alternative"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: settled
+    note: "The mark after 't ≧ 2' is where the line fades out (the 'or' that follows is faint), and it reads as a comma whose tail has worn off. The same separator is a comma in the m = 4 line and between the other alternatives on this line. It does not change the sense, so the comma stays."
+summary: "Four findings, all on the faded lines of PDF 174, all rejected. The plain-looking > signs are ≧ with worn bars: the mathematics needs ≧, and the file's comments already record what the scan shows. The full stop after t ≧ 2 is a comma that has faded. The transcription is unchanged. Bash was not available in this session, so ./scan zoom could not be run: these decisions come from the whole-page image of PDF 174 and from checking the arithmetic."
