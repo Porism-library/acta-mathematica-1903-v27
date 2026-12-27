@@ -1,0 +1,40 @@
+entry: painleve-1903
+decisions:
+  - pdf_page: 23
+    where: "no 9, principal proposition, first of the 5 systems"
+    reviewers: [claude]
+    severity: meaning
+    verdict: fixed
+    cause: glyph
+    glyphs: ["V", "U"]
+    note: "The exponent prints as e^U, rounded like the U of X = e^U on the third row. The mathematics needs U as well: with e^V, X, Y and Z would all depend on V alone. Compare the tableau on p. 40, X = e^u σ(v−a)/σ(v). Set to e^U."
+  - pdf_page: 23
+    where: "no 9, principal proposition (and Picard's theorem, no 40, PDF 63)"
+    pdf_pages: [23, 63]
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: pretext-limit
+    note: "new rule: both statements are set as theorem blocks and both contain a display, so q cannot wrap them. The block stands in for the guillemets, and a comment over each block already records them. Inline quotations stay <q> (PDF 60). Added to conventions.md."
+  - pdf_page: 32
+    where: "no 18, display of the logarithmic derivative, ζ(v − ·)"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: glyph
+    glyphs: ["a", "\\alpha"]
+    note: "The letter has the same shape as ζ(α) beside it and as ζ(v − α) in the next display, which the file already read as α. The text names the constant α. Set to α and updated the comment. The a in σ(v − a) in the running text is not contested and stays as printed."
+  - pdf_page: 32
+    where: "no 18, footnote 1, 'α et β sont nuls'"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "A small footnote glyph that is α or a misprinted a. Either way it names the constant α that the text determines, so neither the mathematics nor the sense changes. Kept α. The reviewer's own confidence is low."
+  - pdf_page: 33
+    where: "no 18, display t_1 = t σ(v−a)/σ(v) e^{βv}, (t_1 = e^u"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    note: "The closing parenthesis is broken off in printing, like the subscript of the exponent (only a dot is left). This is worn type, not text the author left out, and the entry supplies worn marks with a comment elsewhere (PDF 34). A comment here already says the parenthesis is supplied. The exponent is kept as it shows."
+summary: "Two glyphs fixed: e^U, not e^V, in the first of the five systems of the principal proposition (PDF 23), and α in ζ(v − α) (PDF 32). The guillemets, the footnote α and the supplied parenthesis are rejected. A new conventions rule says how statements printed between guillemets are marked up."
