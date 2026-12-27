@@ -79,7 +79,7 @@
         <p>
             Voici ce que l'on peut dire à ce sujet; considérons toujours les quantités <m>\omega</m>, en nombre limité, que nous avons définies, et choisissons de toutes les manières possibles les entiers positifs ou négatifs <m>m_i</m>, tels que <m>A</m> soit inférieur à <m>\varphi(N)</m>; nous définissons ainsi un nombre limité de quantités <xref ref="borel-1903-eq-3"/>; si nous désignons par <m>\psi(N)</m> le module de la plus petite d'entre elles, en excluant celles qui sont nulles, on aura sûrement
             <md>
-                <mrow>|m_1\omega_1 + \ldots + m_q\omega_q| \geqq \psi(N)</mrow>
+                <mrow>|m_1\omega_1 + \ldots + m_q\omega_q| \geq \psi(N)</mrow>
             </md>
             dans le cas où la relation <xref ref="borel-1903-eq-1"/> n'est pas satisfaite. Donc <em>la connaissance des deux fonctions <m>\varphi(N)</m> et <m>\psi(N)</m> permettrait de résoudre sûrement le problème qui nous occupe, par un nombre limité d'opérations, fixé d'avance.</em>
         </p>
