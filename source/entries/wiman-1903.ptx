@@ -9,6 +9,7 @@
     <!-- Proper names (Abel, Weber, Crelle, Holmboe, Kronecker, Hilbert, Lagrange, Galois) are printed in small capitals throughout; set in ordinary case. "Oeuvres" is letter-spaced. -->
     <!-- Original: § 1. -->
     <section xml:id="wiman-1903-sec-1">
+        <!-- After "Abel" the page shows a small round mark, a full stop or a comma whose tail did not print; read as the comma the list of names needs. -->
         <title>Referat über die Arbeiten von Abel, Kronecker und Herrn Weber</title>
         <p>
             Wie lebhaft sich Abel für das Problem der algebraischen Auflösung der Gleichungen interessiert hat, ist aus wiederholten Äusserungen in seinen Briefen ersichtlich.<!-- Original: footnote 1, page 163 --><fn xml:id="wiman-1903-fn-1">In einem Briefe an Holmboe (<pubtitle>Oeuvres</pubtitle> II, p. 260) bezeichnet er diese Aufgabe als sein <q>Thème favori</q>.</fn> Zunächst war es ihm gelungen den ersten vollständigen Beweis zu erbringen, dass die allgemeinen Gleichungen von höherem als dem vierten Grade nicht durch Radikale auflösbar oder, wie wir mit Herrn Weber sagen wollen, nicht metacyklisch sind. Durch eine Vertiefung der hierbei angewandten Methode wollte er alsdann zeigen, wie man alle metacyklischen Gleichungen aufstellen kann.<!-- Original: footnote 2, page 163 --><fn xml:id="wiman-1903-fn-2">Hier lassen wir unerörtert die wichtigen Klassen von <em>speciellen</em> metacyklischen Gleichungen, welche Abel entdeckt hat, wie die nach ihm benannten Abel'schen, sowie die damit verwandten Gleichungen der komplexen Multiplikation.</fn> Seine diesbezüglichen Untersuchungen waren leider bei seinem frühzeitigen Tode unvollendet. So hat er die wichtigen Sätze, vermittelst deren die Aufgabe auf primitive metacyklische Gleichungen von Primzahlpotenzgrad reduziert wird, ohne Beweis hinterlassen (<pubtitle>Oeuvres</pubtitle> II, p. 222). Bezüglich der metacyklischen Gleichungen vom 5. Grade hat er in einem Briefe an Crelle (<pubtitle>Oeuvres</pubtitle> II, p. 266) die allgemeine Gestalt der Wurzeln angegeben. Eine entsprechende Darstellung für die Wurzeln einer metacyklischen Gleichung
@@ -196,9 +197,9 @@
                 <mrow xml:id="wiman-1903-eq-9" number="yes">(\varepsilon, x)^{1-g^{p-1}} = k_0^{g^{p-1-e_2}}k_1^{g^{p-1-2e_2}} \ldots k_{\frac{p-1}{e_2}-1}</mrow>
             </md>
             Wir wählen <m>g</m>, was immer möglich ist, so, dass
-            <!-- The p of the exponent p-1 prints broken, like an r without descender; read p, as in the next displays. -->
+            <!-- Misprint kept as printed: the exponent reads r-1 (a clean italic r in the archive photograph, with no bowl and no descender); p-1 is meant, as in the next displays. -->
             <md>
-                <mrow>g^{p-1} - 1 \equiv -p \pmod{p^2}.</mrow>
+                <mrow>g^{r-1} - 1 \equiv -p \pmod{p^2}.</mrow>
             </md>
             Es sei nämlich für eine besondere Primitivzahl <m>g_1</m> nach <m>p</m>
             <md>
