@@ -1,8 +1,1728 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="painleve-1903" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Sur les fonctions qui admettent un théorème d'addition</title>
+    <!-- Byline as printed: "par Paul Painlevé à Paris". -->
     <author>Paul Painlevé</author>
-    <p>
-        Not yet transcribed (printed pages 1-54).
-    </p>
+
+    <!-- The original prints no heading over nos 1-4: an untitled section holds them. -->
+    <section xml:id="painleve-1903-preliminaires">
+    <title/>
+    <!-- page 1 (PDF 13) -->
+    <!-- Original: 1. -->
+    <subsection xml:id="painleve-1903-art-1">
+        <title/>
+        <p>
+            Comme point de départ de sa doctrine des fonctions elliptiques, Weierstrass a pris le théorème suivant: <em>Toute fonction <m>x = \varphi(u)</m> qui admet un théorème d'addition se ramène algébriquement à une fonction uniforme, méromorphe et doublement périodique de <m>u</m>, ou à une dégénérescence d'une telle fonction.</em> Autrement dit, <m>\varphi(u)</m> est une fonction algébrique de <m>\wp(u , g_2 ; g_3)</m> ou de <m>e^{gu}</m> ou de <m>u</m>.
+        </p>
+        <p>
+            En tête de sa théorie des fonctions abéliennes, Weierstrass a inscrit une proposition analogue:
+        </p>
+        <!-- Original: unnumbered italic statement, page 1 -->
+        <theorem xml:id="painleve-1903-theorem-abelian">
+            <statement>
+                <p>
+                    Tout système de <m>n</m> fonctions (indépendantes<!-- Original: footnote 1, page 1 --><fn xml:id="painleve-1903-fn-independantes">J'entends par là que les <m>n</m> fonctions ne sont liées par aucune relation identique.</fn>) à <m>n</m> variables qui admet un théorème d'addition est une combinaison algébrique de <m>n</m> fonctions abéliennes (ou dégénérescences) à <m>n</m> arguments et aux mêmes périodes.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Cette proposition, qui a été souvent invoquée par les élèves de Weierstrass, n'a pas seulement une importance considérable dans la théorie des fonctions abéliennes; elle intervient encore dans de nombreuses questions intéressant les surfaces algébriques, les équations différentielles, etc.
+        </p>
+        <p>
+            Malheureusement, la démonstration de l'illustre géomètre allemand n'a été ni enseignée<!-- Original: footnote 2, page 1 --><fn xml:id="painleve-1903-fn-cours">Dans le seul de ses cours (cours manuscrit) où il soit fait allusion à cette démonstration, Weierstrass précise le théorème et annonce qu'il l'établira dans les leçons suivantes. Mais le manuscrit porte alors que Weierstrass, malade, a interrompu son cours; quand il le reprend quelques semaines plus tard, il poursuit le développement de la théorie des fonctions abéliennes, sans revenir sur le théorème en question.</fn> ni publiée; il n'en subsiste aucune trace dans ses manuscrits; elle est aujourd'hui perdue.
+        </p>
+        <!-- page 2 (PDF 14) -->
+        <p>
+            L'importance et la beauté de ce théorème rendaient bien désirable qu'il fût enfin établi. Mais, si, dans le cas d'une variable indépendante, la démonstration en est aisée, elle présente, dès que le nombre des variables est égal à 2, de très profondes difficultés. Celle que j'ai développée dans mes leçons de Stockholm (pages 292<ndash/>340)<!-- XREF: Painlevé, Leçons de Stockholm, not in this book --> est rigoureuse, mais longue et compliquée; depuis lors, sans en changer le principe, je suis parvenu à l'alléger très notablement. C'est cette démonstration, sous sa forme nouvelle, qui fait l'objet du présent mémoire. J'espère qu'elle paraîtra claire et élémentaire. Je ne crois pas d'ailleurs qu'elle soit susceptible de simplifications importantes.
+        </p>
+    </subsection>
+
+    <!-- Original: 2. -->
+    <subsection xml:id="painleve-1903-art-2">
+        <title>Enoncé du théorème d'addition</title>
+        <p>
+            Je commencerai par préciser l'énoncé même du théorème.
+        </p>
+        <p>
+            D'après la définition de Weierstrass, un système de deux fonctions (<em>indépendantes</em>) de deux variables, soit <m>x = \varphi(u , v)</m>, <m>y = \psi(u , v)</m>, admet <em>un théorème d'addition</em>, si les valeurs de <m>x , y</m> pour <m>u = u_0 + u_1</m>, <m>v = v_0 + v_1</m>, s'expriment <em>algébriquement</em> à l'aide des valeurs <m>(x_0 , y_0)</m> et <m>(x_1 , y_1)</m> de <m>(x , y)</m> pour <m>u = u_0</m>, <m>v = v_0</m> d'une part, et <m>u = u_1</m>, <m>v = v_1</m> d'autre part.
+        </p>
+        <p>
+            D'une façon plus explicite, les fonctions <m>x = \varphi(u , v)</m>, <m>y = \psi(u , v)</m> étant quelconques, si on pose
+            <md>
+                <mrow>x \amp = \varphi(u_0 + u_1 , v_0 + v_1), \amp y \amp = \psi(u_0 + u_1 , v_0 + v_1),</mrow>
+                <mrow>x_0 \amp = \varphi(u_0 , v_0), \amp y_0 \amp = \psi(u_0 , v_0),</mrow>
+                <mrow>x_1 \amp = \varphi(u_1 , v_1), \amp y_1 \amp = \psi(u_1 , v_1),</mrow>
+            </md>
+            il est loisible de tirer <m>u_0 , v_0 , u_1 , v_1</m> des quatre dernières équations et de porter dans les deux premières. Soit:
+            <md>
+                <mrow>x = A(x_0 , y_0 , x_1 , y_1), \qquad y = B(x_0 , y_0 , x_1 , y_1)</mrow>
+            </md>
+            les expressions ainsi trouvées. Le couple de fonctions <m>\varphi(u , v)</m>, <m>\psi(u , v)</m> admet un théorème d'addition si <m>A</m> et <m>B</m> sont <em>algébriques</em> en <m>x_0 , y_0 , x_1 , y_1</m>.
+        </p>
+        <p>
+            La définition est la même pour <m>n</m> fonctions de <m>n</m> variables.
+        </p>
+    </subsection>
+
+    <!-- Original: 3. -->
+    <subsection xml:id="painleve-1903-art-3">
+        <title>Rappel de quelques propriétés des fonctions abéliennes</title>
+        <p>
+            Considérons un système de <m>(n + 1)</m> séries <m>\theta</m> à <m>n</m> arguments <m>u_1 , \ldots , u_n</m> et aux mêmes périodes (d'ailleurs arbitraires). Les quotients de <m>n</m> de ces séries <m>\theta</m> par la
+            <!-- page 3 (PDF 15) -->
+            <m>(n + 1)^{\text{e}}</m> définissent <m>n</m> fonctions à <m>n</m> variables, méromorphes et <m>2n</m> fois périodiques, et on peut toujours choisir les séries <m>\theta</m> de manière que ces <m>n</m> fonctions <m>x_1(u_1 , \ldots , u_n) , \ldots , x_n(u_1 , \ldots , u_n)</m>, soient indépendantes. Ces <m>n</m> fonctions (où on a au préalable effectué sur les <m>u</m> une substitution linéaire <em>quelconque</em>) formeront, par définition, <em>un système fondamental de fonctions abéliennes</em><!-- Original: footnote 1, page 3 --><fn xml:id="painleve-1903-fn-jacobienne">On sait que, pour <m>n \geqq 4</m>, ces fonctions sont plus générales que celles qui sont définies par l'inversion jacobienne dans la théorie des courbes algébriques.</fn> à <m>n</m> variables; les périodes <em>y</em> sont laissées quelconques;<!-- Original: footnote 2, page 3 --><fn xml:id="painleve-1903-fn-riemann">Ces périodes satisfont toujours aux conditions classiques de Riemann.</fn> quand on les choisit telles que le nombre des systèmes (distincts) de périodes soit moindre que <m>2n</m>, les fonctions <m>x_1(u_1 , \ldots , u_n) , \ldots , x_n(u_1 , \ldots , u_n)</m> forment un système de fonctions abéliennes <em>dégénéré</em>.
+        </p>
+        <p>
+            Toute fonction méromorphe <m>X(u_1 , \ldots , u_n)</m> à <m>2n</m> systèmes de périodes <em>distincts</em> s'exprime <em>algébriquement</em> à l'aide des fonctions <m>x_1 , \ldots , x_n</m> d'un système de fonctions abéliennes aux mêmes périodes. C'est ce qui résulte des travaux de Weierstrass, de MM. Picard, Poincaré et (dans le cas de deux variables) d'une belle méthode synthétique de M. Appell.<!-- Original: footnote 3, page 3 --><fn xml:id="painleve-1903-fn-appell">J'ai fait connaître récemment une démonstration très directe et très élémentaire de ce théorème (<pubtitle>Comptes-Rendus de l'Académie des Sciences de Paris</pubtitle>, 14 avril 1902).</fn>
+        </p>
+        <p>
+            On sait enfin que tout système de fonctions abéliennes (dégénéré ou non) admet <em>un théorème d'addition</em> et qu'il vérifie un système différentiel de la forme:
+            <!-- Original: (1) -->
+            <md>
+                <mrow xml:id="painleve-1903-eq-1" number="yes">du_i = P_i(x_1 , \ldots , x_n)dx_1 + Q_i(x_1 , \ldots , x_n)dx_2 + \ldots + T_i(x_1 , \ldots , x_n)dx_n</mrow>
+                <mrow>(i = 1 , 2 , \ldots , n),</mrow>
+            </md>
+            où les <m>P_i , \ldots , T_i</m> sont algébriques en <m>x_1 , \ldots , x_n</m>, et où les seconds membres sont des différentielles totales exactes. Si les fonctions abéliennes forment un système fondamental à périodes quelconques, le système <xref ref="painleve-1903-eq-1"/> dépend algébriquement d'un nombre de constantes (<em>modules</em>) égal au nombre des périodes <em>arbitraires</em>. Pour des valeurs arbitraires de ces modules, les <m>n</m> intégrales <m>\int P_i dx_1 + Q_i dx_2 + \ldots + T_i dx_n</m> admettent <m>2n</m> systèmes de périodes <em>distincts;</em> pour des valeurs exceptionnelles des modules, ce nombre s'abaisse et les fonctions correspondantes <m>x_1(u_1 , \ldots , u_n) , \ldots , x_n(u_1 , \ldots , u_n)</m> sont des fonctions abéliennes <em>dégénérées</em>.
+        </p>
+        <!-- page 4 (PDF 16) -->
+        <p>
+            Ces remarques faites, le théorème de Weierstrass prend la forme précise qui suit:
+        </p>
+        <!-- Original: unnumbered italic statement, page 4 -->
+        <theorem xml:id="painleve-1903-theorem-weierstrass-n">
+            <statement>
+                <p>
+                    Si <m>n</m> fonctions de <m>n</m> variables admettent un théorème d'addition, ce sont des combinaisons algébriques des <m>n</m> fonctions d'un système fondamental de fonctions abéliennes (dégénéré ou non).
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Pour abréger, je développerai la démonstration du théorème dans le cas de deux variables. Mais elle s'étend d'elle-même à un nombre quelconque de variables.
+        </p>
+    </subsection>
+
+    <!-- Original: 4. -->
+    <subsection xml:id="painleve-1903-art-4">
+        <title>Cas de deux variables</title>
+        <p>
+            Dans le cas de deux variables <m>u , v</m>, les systèmes dégénérés de fonctions abéliennes peuvent (moyennant une substitution linéaire convenable effectuée sur <m>u , v</m>) recevoir la forme suivante, ainsi qu'il ressort de la dégénérescence des séries <m>\theta</m> (à deux arguments):
+            <!-- Original: (2) -->
+            <!-- As printed: sigma(u - a) with an italic a, and "(alpha c^te arbitraire)" with a Greek alpha (PDF 16, zoomed). -->
+            <md>
+                <mrow xml:id="painleve-1903-eq-2" number="yes">\left|\begin{array}{lll} x = \wp(u), \amp y = e^v \dfrac{\sigma(u - a)}{\sigma(u)}, \amp (\alpha\ \text{c}^{\text{te}}\ \text{arbitraire}) \\[1ex] x = \wp(u), \amp y = v + \varepsilon\zeta(u), \amp (\varepsilon = 0\ \text{ou}\ 1) \\ x = e^u, \amp y = e^v, \amp \\ x = u, \amp y = e^v, \amp \\ x = u, \amp y = v. \amp \end{array}\right.</mrow>
+            </md>
+        </p>
+        <p>
+            On sait d'ailleurs que les fonctions abéliennes de deux variables se confondent avec les fonctions hyperelliptiques de genre 2. Autrement dit, on peut prendre, comme couple fondamental de fonctions abéliennes <m>x(u , v)</m>, <m>y(u , v)</m>, les fonctions:
+            <md>
+                <mrow>x = \xi + \eta, \qquad y = \xi\eta,</mrow>
+            </md>
+            où <m>\xi , \eta</m> vérifient le système:
+            <!-- Original: (3) -->
+            <md>
+                <mrow xml:id="painleve-1903-eq-3" number="yes">\left|\begin{aligned} \amp \frac{d\xi}{\sqrt{R(\xi)}} + \frac{d\eta}{\sqrt{R(\eta)}} = du, \\ \amp \frac{\xi d\xi}{\sqrt{R(\xi)}} + \frac{\eta d\eta}{\sqrt{R(\eta)}} = dv. \end{aligned}\right. \qquad R(\xi) \equiv a_5\xi^5 + a_4\xi^4 + \ldots + a_0.</mrow>
+            </md>
+        </p>
+        <p>
+            Le théorème de Weierstrass, dans le cas de deux variables, se laisse donc énoncer ainsi:
+        </p>
+        <!-- Original: unnumbered italic statement, pages 4-5 -->
+        <theorem xml:id="painleve-1903-theorem-weierstrass-2">
+            <statement>
+                <p>
+                    Si un couple de fonctions <m>X(u , v)</m>, <m>Y(u , v)</m> admet un théorème d'addition, <m>X</m> et <m>Y</m> sont des combinaisons algébriques soit de deux fonctions hyper<!-- page 5 (PDF 17) -->elliptiques non dégénérées (aux mêmes périodes), soit d'un des couples <m>x , y</m> définis par le tableau <xref ref="painleve-1903-eq-2"/>, où les arguments <m>u , v</m> ont subi une transformation linéaire convenable.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Rappelons enfin que les fonctions hyperelliptiques définies par <xref ref="painleve-1903-eq-3"/> dégénèrent dans le cas (et seulement dans le cas) où <m>R(\xi)</m> a des racines égales ou est de degré inférieur à 5.<!-- Original: footnote 1, page 5 --><fn xml:id="painleve-1903-fn-voir-36">Voir les nºs<xref ref="painleve-1903-art-36" text="custom">36</xref><ndash/><xref ref="painleve-1903-art-37" text="custom">37</xref>.</fn>
+        </p>
+    </subsection>
+    </section>
+
+    <section xml:id="painleve-1903-differentielles-totales">
+    <title>Introduction d'un système de différentielles totales</title>
+    <!-- Original: 5. -->
+    <subsection xml:id="painleve-1903-art-5">
+        <title/>
+        <p>
+            Je vais établir maintenant la relation étroite qui existe entre le théorème de Weierstrass et le problème de l'inversion des systèmes de différentielles totales (algébriques).
+        </p>
+        <p>
+            Soit <m>\varphi(u , v) , \psi(u , v)</m> un couple de fonctions analytiques<!-- Original: footnote 2, page 5 --><fn xml:id="painleve-1903-fn-analytiques">Il n'est pas nécessaire de supposer les fonctions <em>analytiques</em>. Si <m>\varphi(u , v) , \psi(u , v)</m> sont des fonctions continues, à dérivées premières continues, des variables réelles <m>(u , v)</m>, et admettent (pour <m>u , v , u_0 , v_0</m> réels) un théorème d'addition, elles sont sûrement analytiques, d'après le raisonnement même qui suit.</fn> indépendantes qui admet un théorème d'addition, et soit:
+            <!-- Original: (4) -->
+            <md>
+                <mrow xml:id="painleve-1903-eq-4" number="yes">x \amp = \varphi(u + u_0 , v + v_0), \amp y \amp = \psi(u + u_0 , v + v_0),</mrow>
+                <mrow>x_0 \amp = \varphi(u_0 , v_0), \amp y_0 \amp = \psi(u_0 , v_0).</mrow>
+            </md>
+            On a:
+            <!-- Original: (5) -->
+            <md>
+                <mrow xml:id="painleve-1903-eq-5" number="yes">x = A(x_0 , y_0 , u , v), \qquad y = B(x_0 , y_0 , u , v),</mrow>
+            </md>
+            <m>A</m> et <m>B</m> désignant des fonctions algébriques de <m>x_0 , y_0</m>. Si, entre les égalités <xref ref="painleve-1903-eq-5"/> et les égalités:
+            <!-- The derivative sign is the round d of the font (partial); conventions leave delta/partial open. -->
+            <md>
+                <mrow>\frac{\partial x}{\partial u} = A'_u, \qquad \frac{\partial x}{\partial v} = A'_v, \qquad \frac{\partial y}{\partial u} = B'_u, \qquad \frac{\partial y}{\partial v} = B'_v,</mrow>
+            </md>
+            on élimine <m>x_0 , y_0</m>, on forme un système différentiel:
+            <!-- Original: (6) -->
+            <md>
+                <mrow xml:id="painleve-1903-eq-6" number="yes">\left|\begin{aligned} \amp \frac{\partial x}{\partial u} = p(x , y , u , v), \amp \amp \frac{\partial x}{\partial v} = q(x , y , u , v), \\ \amp \frac{\partial y}{\partial u} = p_1(x , y , u , v), \amp \amp \frac{\partial y}{\partial v} = q_1(x , y , u , v), \end{aligned}\right.</mrow>
+            </md>
+            <!-- page 6 (PDF 18) -->
+            où <m>p , q , p_1 , q_1</m> sont <em>algébriques</em> en <m>x , y</m>, et dont l'intégrale générale est donnée par <xref ref="painleve-1903-eq-5"/>. Mais, d'autre part, on serait parvenu au même système <xref ref="painleve-1903-eq-6"/> en éliminant <m>u_0 , v_0</m>, et par suite <m>u , v</m>, entre les équations <xref ref="painleve-1903-eq-4"/> et les équations dérivées <m>\frac{\partial x}{\partial u} = \varphi'_u(u + u_0 , v + v_0)</m>, etc. Les fonctions <m>p , q , p_1 , q_1</m>, sont donc <em>indépendantes de <m>u , v</m></em>. Comme enfin, du système <xref ref="painleve-1903-eq-6"/>, on peut tirer <m>\frac{\partial u}{\partial x} , \frac{\partial u}{\partial y} , \frac{\partial v}{\partial x} , \frac{\partial v}{\partial y}</m>, à savoir: <m>\frac{\partial u}{\partial x} = \dfrac{\frac{\partial y}{\partial v}}{\frac{\partial x}{\partial u}\frac{\partial y}{\partial v} - \frac{\partial x}{\partial v}\frac{\partial y}{\partial u}}</m>, etc., il est loisible de donner à ce système la forme:
+            <!-- Original: (7) -->
+            <md>
+                <mrow xml:id="painleve-1903-eq-7" number="yes">du = P(x , y)dx + Q(x , y)dy, \qquad dv = P_1(x , y)dx + Q_1(x , y)dy,</mrow>
+            </md>
+            où les seconds membres sont des <em>différentielles totales</em> exactes (<em>algébriques</em>).
+        </p>
+        <p>
+            Inversement, donnons-nous <em>a priori</em> un tel système <xref ref="painleve-1903-eq-7"/>, et supposons que <em>l'intégrale générale <m>x(u , v) , y(u , v)</m> de ce système dépende algébriquement des deux constantes d'intégration, soit <m>a , b</m></em>. Il est clair que les fonctions <m>x(u , v) , y(u , v)</m> admettent un théorème d'addition. Substituons, en effet, à <m>a , b</m> les valeurs <m>x_0 , y_0</m> de <m>x , y</m> pour <m>u = 0</m>, <m>v = 0</m>, valeurs qui dépendent algébriquement de <m>a , b</m>; nous avons:
+            <md>
+                <mrow>x = A(x_0 , y_0 , u , v), \qquad y = B(x_0 , y_0 , u , v),</mrow>
+            </md>
+            <m>A</m> et <m>B</m> étant algébriques en <m>x_0 , y_0</m>. Mais d'autre part si <m>x = \varphi(u , v)</m>, <m>y = \psi(u , v)</m> est une solution particulière du système <xref ref="painleve-1903-eq-7"/>, l'intégrale générale est donnée par <m>x = \varphi(u + u_0 , v + v_0)</m>, <m>y = \psi(u + u_0 , v + v_0)</m>; d'où il suit (en remarquant que <m>u , v</m> et <m>u_0 , v_0</m> jouent un rôle symétrique) que les fonctions <m>\varphi , \psi</m> admettent un théorème d'addition.<!-- Original: footnote 1, page 6 --><fn xml:id="painleve-1903-fn-substitution-lineaire">Il est clair d'après cela que si <m>x(u , v) , y(u , v)</m> admettent un théorème d'addition, il en va de même pour les fonctions obtenues en effectuant sur <m>u , v</m> une substitution linéaire.</fn>
+        </p>
+        <p>
+            D'après cela, le théorème de Weierstrass peut être remplacé par le suivant: <em>quand l'intégrale générale <m>x(u , v) , y(u , v)</m> d'un système</em> <xref ref="painleve-1903-eq-7"/> <em>dépend algébriquement des constantes initiales <m>x_0 , y_0</m>, ces fonctions se ramènent algébriquement à un couple de fonctions hyperelliptiques (aux mêmes périodes), dégénéré ou non.</em>
+        </p>
+    </subsection>
+
+    <!-- page 7 (PDF 19) -->
+    <!-- Original: 6. -->
+    <subsection xml:id="painleve-1903-art-6">
+        <title>Substitution au théorème de Weierstrass d'un théorème équivalent</title>
+        <p xml:id="painleve-1903-p-singularite-non-polaire">
+            Précisons encore cette équivalence. Puisque la fonction <m>x(u , v)</m> dépend algébriquement des constantes <m>x_0 , y_0</m>, elle vérifie une relation:
+            <md>
+                <mrow>x^n + R_{n-1}(x_0 , y_0 , u , v)x^{n-1} + \ldots + R_0(x_0 , y_0 , u , v) = 0</mrow>
+            </md>
+            où les <m>R</m> sont <em>rationnels</em> en <m>x_0 , y_0</m>, analytiques en <m>u , v</m>. Je dis que les <m>R</m> sont des fonctions <em>méromorphes</em> de <m>u , v</m>. En effet, supposons que les <m>R</m> admettent une singularité <em>non polaire</em> <m>u = \alpha</m>, <m>v = \beta</m>; ce sera une singularité d'une quelconque des fonctions <m>x(u , v)</m> définies par le système <xref ref="painleve-1903-eq-7"/>; la fonction <m>x = \varphi(u + u_0 , v + v_0)</m> admettrait donc, quels que fussent <m>u_0 , v_0</m>, la singularité fixe <m>u = \alpha</m>, <m>v = \beta</m>, ce qui est absurde.
+        </p>
+        <p>
+            La fonction <m>x(u , v)</m> est donc une fonction à un nombre fini, soit <m>m</m>, de branches <m>(m \leq n)</m>; si <m>x_1 , x_2 , \ldots , x_m</m> désignent ses <m>m</m> branches, posons:
+            <md>
+                <mrow>\rho_1 \amp = x_1(u + u_0 , v + v_0) + \ldots + x_m(u + u_0 , v + v_0)</mrow>
+                <mrow>\amp \equiv x_1(x_0 , y_0 , u , v) \quad + \ldots + x_m(x_0 , y_0 , u , v);</mrow>
+            </md>
+            <m>\rho_1</m> est une fonction <em>méromorphe</em> des <m>u , v</m> qui dépend des deux constantes arbitraires <m>x_0 , y_0</m> (ou <m>u_0 , v_0</m>) et peut recevoir les deux formes:
+            <md>
+                <mrow>\rho_1 = F(x_0 , y_0 , u , v) = G(u + u_0 , v + v_0),</mrow>
+            </md>
+            <em><m>F</m> dépendant algébriquement de <m>x_0 , y_0</m></em>.
+        </p>
+        <p>
+            La même remarque s'applique aux autres fonctions symétriques de <m>x_1 , \ldots , x_m</m>,
+            <md>
+                <mrow>\rho_2 = \sum x_1x_2 , \ldots , \rho_m = x_1x_2 \ldots x_m ,</mrow>
+            </md>
+            ainsi qu'aux fonctions symétriques analogues <m>r_i(x_0 , y_0 , u , v)</m> des branches de <m>y(u , v)</m>. Parmi ces fonctions symétriques <m>\rho_j , r_i</m>, il y en a deux au moins, soit <m>X(x_0 , y_0 , u , v)</m> et <m>Y(x_0 , y_0 , u , v)</m>, qui sont deux fonctions <em>distinctes</em><!-- Original: footnote 1, page 7 --><fn xml:id="painleve-1903-fn-seule-constante">Autrement, <m>x</m> et <m>y</m> ne dépendraient que d'une <em>seule</em> constante arbitraire.</fn> de <m>x_0 , y_0</m>. Si, entre <m>x , y , X , Y</m>, on élimine <m>x_0 , y_0</m>, on voit que <m>x , y</m> se trouvent exprimés algébriquement à l'aide de <m>X , Y</m>, les variables <m>u , v</m> figurant analytiquement. Mais on serait arrivé aux mêmes expressions en éliminant <m>u_0 , v_0</m> (c'est à dire <m>u + u_0 , v + v_0</m>) entre <m>x , y , X , Y</m>: il suit de là que <m>x</m> et <m>y</m> d'expriment<!-- As printed (PDF 19, zoomed): "d'expriment" for "s'expriment". --> algébriquement à l'aide de <m>X , Y</m>, sans que <m>u , v</m> figurent.
+        </p>
+        <!-- page 8 (PDF 20) -->
+        <p>
+            Moyennant une transformation <em>algébrique</em> convenable effectuée sur <m>x , y</m>, <em>il est donc loisible de supposer que les fonctions <m>x(u , v) , y(u , v)</m> sont uniformes et méromorphes.</em>
+        </p>
+    </subsection>
+
+    <!-- Original: 7. -->
+    <subsection xml:id="painleve-1903-art-7">
+        <title/>
+        <p>
+            Enfin, dans les équations <xref ref="painleve-1903-eq-7"/>, on peut, comme il est bien connu, exprimer <em>rationnellement</em> <m>P , Q , P_1 , Q_1</m> à l'aide de <m>x , y</m> et d'une irrationnelle unique <m>z(x , y)</m>, définie par une relation algébrique
+            <!-- Original: (8) -->
+            <md>
+                <mrow xml:id="painleve-1903-eq-8" number="yes">S(x , y , z) = 0,</mrow>
+            </md>
+            cela de telle façon qu'inversement <m>z</m> s'exprime rationnellement en <m>x , y , P , Q , P_1 , Q_1</m>. Comme <m>P</m> ou <m>\frac{\partial u}{\partial x}</m> se déduit rationnellement de <m>\frac{\partial x}{\partial u} , \frac{\partial x}{\partial v} , \frac{\partial y}{\partial u} , \frac{\partial y}{\partial v}</m>, ainsi que <m>Q , P_1 , Q_1</m>, la fonction <m>z(u , v)</m> est uniforme et méromorphe en même temps que <m>x(u , v) , y(u , v)</m>. De plus, soit <m>x_0 , y_0 , z_0</m> les valeurs de <m>x , y , z</m> pour <m>u = 0</m>, <m>v = 0</m>, valeurs liées par la condition:
+            <!-- Original: (9) -->
+            <md>
+                <mrow xml:id="painleve-1903-eq-9" number="yes">S(x_0 , y_0 , z_0) = 0;</mrow>
+            </md>
+            à un système <m>x_0 , y_0 , z_0 , u , v</m> correspond une détermination <em>unique</em> des fonctions <m>x(u , v , x_0 , y_0 , z_0)</m> , <m>y(u , v , x_0 , y_0 , z_0)</m> , <m>z(u , v , x_0 , y_0 , z_0)</m>, et puisque <m>x , y , z</m> sont des fonctions algébriques de <m>x_0 , y_0</m>, ce sont des fonctions <em>rationnelles</em> des constantes <m>x_0 , y_0 , z_0</m>, liées par <xref ref="painleve-1903-eq-9"/>.
+        </p>
+        <p>
+            Nous sommes amenés ainsi à considérer les systèmes <xref ref="painleve-1903-eq-7"/> de la forme:
+            <!-- Original: (10) -->
+            <md>
+                <mrow xml:id="painleve-1903-eq-10" number="yes">\left\{\begin{aligned} du \amp = P (x , y , z)dx + Q (x , y , z)dy, \\ dv \amp = P_1(x , y , z)dx + Q_1(x , y , z)dy, \end{aligned}\right.</mrow>
+            </md>
+            dont les seconds membres sont des différentielles totales attachées à la surface algébrique <m>S</m>, et tels que les fonctions <m>x(u , v) , y(u , v) , z(u , v)</m>, définies par <xref ref="painleve-1903-eq-10"/>, soient des fonctions méromorphes de <m>u , v</m>, <em>rationnelles en <m>x_0 , y_0 , z_0</m></em>.
+        </p>
+        <p>
+            D'ailleurs, si l'intégrale générale <m>x(u , v) , y(u , v) , z(u , v)</m> d'un système <xref ref="painleve-1903-eq-10"/> renferme <em>rationnellement</em> les constantes <m>x_0 , y_0 , z_0</m> [liées par <m>S(x_0 , y_0 , z_0) = 0</m>], il résulte aussitôt du raisonnement de la <xref ref="painleve-1903-p-singularite-non-polaire" text="custom">page 7</xref> que ce sont des fonctions méromorphes de <m>u , v</m>. Le problème qui se pose est donc le suivant:
+        </p>
+        <!-- Original: unnumbered italic statement, page 8 -->
+        <problem xml:id="painleve-1903-problem-inversion">
+            <statement>
+                <p>
+                    <em>Etudier les fonctions inverses de deux intégrales de différentielles totales attachées à une surface algébrique <m>S(x , y , z) = 0</m>, dans l'hypothèse où ces fonctions dépendent <alert>rationnellement</alert> des constantes initiales <m>x_0 , y_0 , z_0</m> [liées par la condition <m>S(x_0 , y_0 , z_0) = 0</m>].</em>
+                </p>
+            </statement>
+        </problem>
+    </subsection>
+    <!-- page 9 (PDF 21) -->
+    <!-- Original: 8. -->
+    <subsection xml:id="painleve-1903-art-8">
+        <title>Difficulté du nouveau problème</title>
+        <p>
+            Un premier cas qui se trouve dès maintenant élucidé d'après les résultats classiques, est celui où <em>les intégrales <m>I = \int P dx + Q dy</m>, <m>J = \int P_1 dx + Q_1 dy</m> admettent au moins quatre couples (distincts) de périodes.</em><!-- Original: footnote 1, page 9 --><fn xml:id="painleve-1903-fn-quatre-couples">Il est aisé de montrer directement que deux fonctions uniformes de <m>u , v</m> (<em>indépendantes</em>) ne peuvent admettre plus de quatre couples de périodes (distincts) sans être des constantes; le théorème s'établit comme le théorème analogue dans le cas d'une seule variable, mais il résulte aussitôt de ce qui suit.</fn> Les fonctions inverses <m>x(u , v) , y(u , v)</m>, si elles sont uniformes et méromorphes, sont alors quatre fois périodiques, et se confondent nécessairement avec un couple de fonctions <em>hyperelliptiques</em> de <m>u , v</m>.
+        </p>
+        <p>
+            Le seul cas qui reste à discuter est celui où <em>les intégrales</em>
+            <md>
+                <mrow>I = \int P dx + Q dy, \qquad J = \int P_1 dx + Q_1 dy</mrow>
+            </md>
+            <em>ont moins de quatre couples de périodes distincts.</em>
+        </p>
+        <p>
+            Avant d'aller plus loin, insistons sur quelques remarques qui feront mieux comprendre la difficulté du problème.
+        </p>
+        <p>
+            Si les fonctions <m>x(u , v) , y(u , v)</m> renferment rationnellement <m>(x_0 , y_0 , z_0)</m>, nous savons qu'elles sont à coup sûr uniformes et méromorphes. <em>Mais il faut bien se garder de croire que la réciproque est vraie.</em>
+        </p>
+        <p>
+            Tout d'abord, alors même que le nombre des couples de périodes n'est pas inférieur à 4, les fonctions <m>x(u , v) , y(u , v)</m> peuvent être uniformes sans être méromorphes. Pour s'en convaincre, il suffit de jeter les yeux sur l'exemple:
+            <!-- Original: (11) -->
+            <md>
+                <mrow xml:id="painleve-1903-eq-11" number="yes">du = \frac{dx}{\sqrt{4x^3 - g_2x - g_3}} , \qquad dv = \frac{dy}{\sqrt{4y^3 - \gamma_2y - \gamma_3}} - \frac{\lambda[\eta_1 + \omega_1x]dx}{\sqrt{4x^3 - g_2x - g_3}} .</mrow>
+            </md>
+            Représentons par <m>\wp(u)</m> la fonction <m>\wp</m> de Weierstrass qui correspond aux invariants <m>g_2 , g_3</m>; par <m>\wp_1</m> celle qui correspond aux invariants <m>\gamma_2 , \gamma_3</m>; par <m>2\omega_1 , 2\omega_2</m> les périodes de <m>\wp</m>, par <m>2\omega'_1 , 2\omega'_2</m> celles de <m>\wp_1</m>. Les fonctions <m>x(u , v) , y(u , v)</m> définies par <xref ref="painleve-1903-eq-11"/> se déduisent (en augmentant <m>u , v</m> de constantes arbitraires) du couple:
+            <md>
+                <mrow>x = \wp(u), \qquad y = \wp_1[v + \lambda\eta_1u - \lambda\omega_1\zeta(u)],</mrow>
+            </md>
+            fonctions de <m>u , v</m> qui sont uniformes mais admettent une infinité de <em>points</em>
+            <!-- page 10 (PDF 22) -->
+            <em>essentiels</em> correspondant aux pôles de <m>\zeta(u)</m>. Les quatre couples de périodes sont ici:
+            <md>
+                <mrow>2\omega_1 , \amp \quad 0 \quad , \amp 2\omega_2 , \amp \quad 0 \quad ,</mrow>
+                <mrow>0 \quad , \amp 2\omega'_1 , \amp i\pi\lambda , \amp 2\omega'_2 ,</mrow>
+            </md>
+            et si <m>\omega_1 , \omega_2 , \omega'_1 , \omega'_2 , \lambda</m> sont quelconques, ces périodes ne satisfont pas à la condition de Riemann.
+        </p>
+    </subsection>
+
+    <!-- Original: 9. -->
+    <subsection xml:id="painleve-1903-art-9">
+        <title/>
+        <p>
+            Au moins, du moment que le nombre des couples de périodes n'est pas inférieur à 4, les fonctions <m>x(u , v) , y(u , v)</m> ne peuvent être méromorphes sans être hyperelliptiques, et par suite sans renfermer rationnellement les constantes <m>(x_0 , y_0 , z_0)</m>. Il n'en va plus de même quand le nombre des couples de périodes est moindre que 4: tout d'abord, les fonctions <m>x(u , v) , y(u , v)</m> peuvent encore être uniformes sans être méromorphes; mais, de plus, <em>elles peuvent être méromorphes et renfermer sous forme transcendante les constantes</em> <m>(x_0 , y_0 , z_0)</m>. C'est ce qui apparaît aussitôt sur les deux exemples:
+            <!-- Original: (12) -->
+            <md>
+                <mrow xml:id="painleve-1903-eq-12" number="yes">du = \frac{dx}{x}, \qquad dv = \frac{dy}{y} + \frac{dx}{(x - 1)^2},</mrow>
+            </md>
+            <!-- Original: (13) -->
+            <md>
+                <mrow xml:id="painleve-1903-eq-13" number="yes">du = \frac{dx}{x}, \qquad dv = \frac{dy}{y} - dx;</mrow>
+            </md>
+            le premier système est vérifié par le couple
+            <!-- Original: (14) -->
+            <md>
+                <mrow xml:id="painleve-1903-eq-14" number="yes">x = e^u, \qquad y = e^{v + \frac{1}{e^u - 1}},</mrow>
+            </md>
+            le second par le couple
+            <!-- Original: (15) -->
+            <md>
+                <mrow xml:id="painleve-1903-eq-15" number="yes">x = e^u, \qquad y = e^{v + e^u};</mrow>
+            </md>
+            le couple <xref ref="painleve-1903-eq-14"/> présente des singularités essentielles; le couple <xref ref="painleve-1903-eq-15"/> est méromorphe mais l'intégrale générale correspondante s'écrit:
+            <md>
+                <mrow>x = x_0e^u, \qquad y = y_0e^{v + x_0(e^u - 1)}</mrow>
+            </md>
+            et renferme <m>x_0</m> sous forme transcendente. Pour les systèmes <xref ref="painleve-1903-eq-12"/> et <xref ref="painleve-1903-eq-13"/> la correspondance entre <m>x , y</m> et <m>x_0 , y_0</m> est <em>biuniforme mais non birationnelle:</em> le nombre des couples de périodes est égal à 2.
+        </p>
+        <p>
+            Ces remarques font nettement comprendre pourquoi il sera indispensable, par la suite, de supposer non seulement que <m>x , y , z</m> sont des fonctions
+            <!-- page 11 (PDF 23) -->
+            <em>uniformes et méromorphes</em> de <m>u , v</m> mais encore qu'elles renferment <alert>rationnellement</alert> <m>(x_0 , y_0 , z_0)</m>.
+        </p>
+        <p>
+            D'une façon précise, le théorème de Weierstrass sera établi si nous établissons cette proposition<!-- Original: footnote 1, page 11 --><fn xml:id="painleve-1903-fn-picard-memoire">Dans ses mémorables travaux sur les fonctions algébriques de deux variables, qui ont donné un tel essor aux recherches de toute nature intéressant les surfaces algébriques, M. Picard (<pubtitle>Mémoire couronné</pubtitle>, p. 99<ndash/>116) a indiqué une démonstration de ce théorème. C'est même, à ma connaissance, la seule démonstration qui ait été tentée du théorème de Weierstrass, (ou plus exactement, d'une proposition équivalente). Mais l'analyse de l'illustre géomètre Français présente des lacunes qui ne me semblent pouvoir être comblées sans une discussion analogue à celle qu'on trouvera développée aux <xref ref="painleve-1903-polaire-non-logarithmique" text="custom">pages 25<ndash/>38</xref>; or c'est cette discussion qui constitue toute la difficulté de la démonstration que je propose.</fn>:
+        </p>
+        <!-- Original: unnumbered italic statement, page 11, printed between guillemets (» ... «) -->
+        <theorem xml:id="painleve-1903-theorem-proposition-principale">
+            <statement>
+                <p>
+                    Soit <m>u = I(x , y , z)</m>, <m>v = J(x , y , z)</m> deux intégrales de différentielles totales attachées à la surface algébrique <m>S(x , y , z) = 0</m> et qui possèdent au plus trois couples de périodes. Si les fonctions inverses <m>x(u , v) , y(u , v) , z(u , v)</m> renferment rationnellement les constantes initiales <m>(x_0 , y_0 , z_0)</m>, ce sont des fonctions hyperelliptiques dégénérées; <em>autrement dit, ce sont des combinaisons rationnelles d'un des 5 systèmes:</em>
+                    <md>
+                        <mrow>X \amp = e^V \frac{\sigma(V - a)}{\sigma(V)} , \amp Y \amp = \wp(V), \amp Z \amp = \wp'(V),</mrow>
+                        <mrow>X \amp = U + \alpha\zeta(V), \amp Y \amp = \wp(V), \amp Z \amp = \wp'(V),</mrow>
+                        <mrow>X \amp = e^U, \amp Y \amp = e^V, \amp Z \amp = 0,</mrow>
+                        <mrow>X \amp = U, \amp Y \amp = e^V, \amp Z \amp = 0,</mrow>
+                        <mrow>X \amp = U, \amp Y \amp = V, \amp Z \amp = 0,</mrow>
+                    </md>
+                    <em>où <m>U , V</m> désignent deux combinaisons linéaires convenables de <m>u , v</m>.</em>
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Ce théorème cesse d'être exact si les fonctions <m>x(u , v) , y(u , v)</m> sont <em>uniformes</em> et même <em>méromorphes</em>, mais sont des fonctions <em>transcendantes</em> (uniformes mais non rationnelles) de <m>(x_0 , y_0 , z_0)</m>.
+        </p>
+        <p>
+            Pour démontrer ce théorème, je commencerai par établir que les intégrales <m>u = I</m>, <m>v = J</m> qu'il nous faut considérer présentent au moins <em>une courbe polaire</em>.
+        </p>
+    </subsection>
+    </section>
+
+    <!-- page 12 (PDF 24) -->
+    <section xml:id="painleve-1903-courbes-polaires">
+    <title>Des courbes polaires des intégrales <m>I = \int P dx + Q dy</m>, <m>J = \int P_1 dx + Q_1 dy</m></title>
+    <!-- Original: 10. -->
+    <subsection xml:id="painleve-1903-art-10">
+        <title>Rappel de quelques définitions</title>
+        <p>
+            Soit <m>I = \int P dx + Q dy</m> une intégrale de différentielle totale attachée à la surface algébrique:
+            <!-- Original: (16) -->
+            <md>
+                <mrow xml:id="painleve-1903-eq-16" number="yes">S(x , y , z) = 0.</mrow>
+            </md>
+            Par définition, <m>P</m> et <m>Q</m> sont rationnels en <m>x , y , z</m>, et quand, dans <m>P , Q</m>, on remplace <m>z</m> en <m>x , y</m>, l'expression <m>P dx + Q dy</m> est une différentielle exacte. Les diverses déterminations de la quantité:
+            <md>
+                <mrow>I = \int_{x_0 , y_0 , z_0}^{x , y , z} P(x , y , z)dx + Q(x , y , z)dy</mrow>
+            </md>
+            qui correspondent à un point <m>(x , y , z)</m> de <m>S</m> ne diffèrent que par des constantes d'addition, qui sont les <em>périodes</em> de l'intégrale.
+        </p>
+        <p>
+            On appelle <em>courbe polaire</em> de l'intégrale toute courbe tracée sur <m>S</m> telle que <m>I</m> devienne infinie en un point arbitraire de cette courbe: une courbe polaire est nécessairement algébrique. Par définition, l'intégrale <m>I</m> admet une courbe polaire à l'infini si, après une transformation homographique arbitraire effectuée sur <m>S</m>, l'intégrale admet une courbe polaire que le retour aux premières variables rejette à l'infini.
+        </p>
+        <p>
+            D'après cela, si <m>I</m> possède une courbe polaire <m>C</m>, il est loisible de la supposer à distance finie: soit <m>R(x , y , z) = 0</m> une surface algébrique dont l'intersection avec <m>S</m> contient la courbe <m>C</m>. La transformation <m>X = R(x , y , z)</m> fait correspondre à <m>S</m> une surface <m>S_1(X , y , z) = 0</m>, et, si les axes <m>Ox , Oy , Oz</m> ont été choisis quelconques, la correspondance entre <m>S</m> et <m>S_1</m> est <em>birationnelle</em>.<!-- Original: footnote 1, page 12 --><fn xml:id="painleve-1903-fn-cordes">Il suffit, en effet, que pour une valeur arbitraire (non exceptionnelle) <m>X_0</m> de <m>X</m>, la courbe <m>X_0 = R(x , y , z)</m> de <m>S</m> n'ait pas une infinité de cordes parallèles à <m>Ox</m>: si donc on ne choisit pas les axes <m>Oxyz</m> d'une façon exceptionnelle, à un point <m>y , z</m> de la courbe <m>S_1(X_0 , y , z) = 0</m>, autrement dit à un point <m>(X , y , z)</m> de la surface <m>S_1</m>, correspond une seule valeur de <m>x</m>.</fn> Moyennant une transformation birationnelle effectuée sur <m>S</m>, on peut donc toujours faire en sorte que la courbe polaire considérée soit située dans le plan <m>x = 0</m> (sans se réduire à une parallèle à <m>Oz</m>), et toute branche de l'intégrale
+            <!-- page 13 (PDF 25) -->
+            <m>I</m> qui devient infini sur cette courbe sera développable, dans le voisinage de la courbe polaire, sous la forme:
+            <!-- Original: (17) -->
+            <md>
+                <mrow xml:id="painleve-1903-eq-17" number="yes">I = \frac{A_0(y)}{X^m} + \frac{A_1(y)}{X^{m-1}} + \ldots + \frac{A_{m-1}(y)}{X} + \alpha\log X + A_m(y) + A_{m+1}(y)X + \ldots,</mrow>
+            </md>
+            avec
+            <md>
+                <mrow>x = X^l;</mrow>
+            </md>
+            <m>l , m</m> sont deux entiers <m>(l > 0 , m \geqq 0)</m>, les <m>A</m> des fonctions <em>algébriques</em> de <m>y</m>; <m>\alpha</m> <em>une constante numérique</em>. Pour <m>y = y_0</m> [abstraction faite d'un nombre fini de valeurs exceptionnelles <m>y_0</m>], les <m>A</m> sont holomorphes, et la série <xref ref="painleve-1903-eq-17"/> converge pour <m>|X|</m> suffisamment petit.
+        </p>
+        <p>
+            La courbe polaire est dite <em>logarithmique</em> si <m>\alpha \neq 0</m><!-- The original's not-equal sign is the old form, an equals sign crossed by a vertical stroke; set as \neq. -->, <em>non-logarithmique</em> si <m>\alpha = 0</m>; <m>\alpha</m> est le <em>résidu</em> de l'intégrale relatif à la courbe polaire <m>X = 0</m>; la période <m>2i\pi\alpha</m> de <m>I</m> est dite <em>période polaire</em>. Enfin, la somme des résidus des diverses branches de <m>I</m> relatifs à toutes les courbes polaires (à distance finie ou infinie) <em>est nulle</em>.
+        </p>
+        <p>
+            Quand l'intégrale <m>I</m> n'admet de courbes polaires ni à distance finie, ni à l'infini, l'intégrale abélienne <m>\int P(x , y_0 , z)dx</m>, attachée à la courbe <m>S(x , y_0 , z) = 0</m>, est une intégrale <em>de première espèce</em>, (du moment que la valeur <m>y_0</m> n'est pas choisie d'une manière exceptionnelle). Il suit de là (comme il est bien connu) que cette intégrale a au moins deux périodes dont le rapport est imaginaire. Une remarque analogue s'applique à l'intégrale abélienne <m>\int Q(x_0 , y , z)dy</m>. L'intégrale <m>I</m> a, dans ce cas, au moins deux périodes de rapport imaginaire.
+        </p>
+    </subsection>
+
+    <!-- Original: 11. -->
+    <subsection xml:id="painleve-1903-art-11">
+        <title>De l'existence d'une courbe polaire pour les intégrales <m>I , J</m></title>
+        <p>
+            Ceci rappelé, soit <m>I = \int P dx + Q dy</m>, <m>J = \int P_1 dx + Q_1 dy</m> deux intégrales de différentielles totales attachées à <m>S</m> et <em>possédant au plus trois couples de périodes distincts</em>. Je dis qu'<em>une au moins des deux intégrales admet une courbe polaire.</em><!-- Original: footnote 1, page 13 --><fn xml:id="painleve-1903-fn-pq1">La démonstration supposera toutefois que les deux intégrales <m>I , J</m> ne sont pas fonctions l'une de l'autre, autrement dit que <m>PQ_1 - Q_1P</m> n'est pas identiquement nul: mais le cas <m>PQ_1 - Q_1P \equiv 0</m> ne nous intéresse pas ici.</fn>
+        </p>
+        <p>
+            Il est loisible (en combinant linéairement <m>I</m> et <m>J</m>) de faire en sorte qu'une au moins des périodes de <m>I</m> et une des périodes de <m>J</m> soient nulles.<!-- Original: footnote 2, page 13 --><fn xml:id="painleve-1903-fn-combinaison">A moins toutefois que toutes les périodes d'une combinaison <m>\alpha I + \beta J</m> ne soient nulles; mais <m>\alpha I + \beta J</m> serait alors rationnelle en <m>x , y , z</m> et admettrait une courbe polaire.</fn>
+        </p>
+        <!-- page 14 (PDF 26) -->
+        <p>
+            Supposons maintenant que <m>I</m> n'admette pas de courbe polaire (à distance finie ou infinie). D'après une remarque précédente, <m>I</m> (qui a au plus deux périodes) a sûrement deux périodes de rapport imaginaire, soit <m>2\omega_1 , 2\omega_2</m>: posons
+            <md>
+                <mrow>X = \wp(u , 2\omega_1 , 2\omega_2), \qquad u = I = \int P dx + Q dy;</mrow>
+            </md>
+            <m>X</m> est une fonction uniforme de <m>(x , y , z)</m>, qui, pour <m>y_0</m> pris au hasard, est une fonction algébrique de <m>x</m>, (puisque <m>\int P(x , y_0 , z)dx</m> est une intégrale abélienne de première espèce), et qui, pour <m>x_0</m> pris au hasard, est une fonction algébrique de <m>y</m>; <m>X</m> est donc une fonction rationnelle de <m>x , y , z</m>, qu'il est loisible, par une transformation <em>birationnelle</em><!-- Original: footnote 1, page 14 --><fn xml:id="painleve-1903-fn-voir-note-12">Voir la <xref ref="painleve-1903-fn-cordes" text="custom">note 1 de la page 12</xref>.</fn> effectuée sur <m>S</m>, de faire coïncider avec <m>x</m>. Pour la même raison, soit <m>2\omega'_1 , 2\omega'_2</m> les périodes de <m>J</m>, et soit
+            <md>
+                <mrow>Y = \wp(v , 2\omega'_1 , 2\omega'_2) = \wp_1, \qquad v = \int P_1 dx + Q_1 dy;</mrow>
+            </md>
+            <m>Y</m> est une fonction rationnelle<!-- Original: footnote 2, page 14 --><fn xml:id="painleve-1903-fn-simple-fonction">Cette fonction ne se réduit pas à une simple fonction de <m>x</m>, car autrement les intégrales <m>I(x , y , z) , J(x , y , z)</m> seraient fonctions l'une de l'autre.</fn> de <m>x , y , z</m>, qu'il est loisible de faire coïncider avec <m>y</m>. Une transformation birationnelle effectuée sur <m>S</m> ramène donc <m>I</m> et <m>J</m> à la forme:
+            <!-- As printed (PDF 26): no integral sign before either fraction. -->
+            <md>
+                <mrow>I = \frac{dx}{\sqrt{4x^3 - g_2x - g_3}} , \qquad J = \frac{dy}{\sqrt{4y^3 - g'_2y - g'_3}} ,</mrow>
+            </md>
+            système à quatre couples de périodes distincts, à savoir les périodes:
+            <md>
+                <mrow>2\omega_1 , \amp 2\omega_2 , \amp 0 \quad , \amp 0 \amp \quad \text{pour } I,</mrow>
+                <mrow>0 \quad , \amp 0 \quad , \amp 2\omega'_1 , \amp 2\omega'_2 \amp \quad \text{pour } J;</mrow>
+            </md>
+            résultat absurde, puisque, par hypothèse <m>I , J</m> admettent au plus trois couples le<!-- As printed (PDF 26): "le" for "de". --> périodes.
+        </p>
+        <p>
+            <em>Une au moins des intégrales <m>I , J</m>, dont il nous faut étudier l'inversion, possède donc des courbes polaires (à distance finie ou infinie).</em> C'est l'examen approfondi de ces courbes polaires qui va nous conduire au but que nous poursuivons. Mais avant d'entrer dans cette discussion, je traiterai au préalable l'inversion de <m>I , J</m> dans deux cas particuliers très simples.
+        </p>
+    </subsection>
+    </section>
+
+    <!-- page 15 (PDF 27) -->
+    <section xml:id="painleve-1903-premier-cas-particulier">
+    <title>Examen d'un premier cas particulier</title>
+    <!-- Original: 12. -->
+    <subsection xml:id="painleve-1903-art-12">
+        <title/>
+        <p>
+            Je traiterai en premier lieu le problème suivant:
+        </p>
+        <!-- Original: unnumbered italic statement, page 15 -->
+        <problem xml:id="painleve-1903-problem-premier-cas">
+            <statement>
+                <p>
+                    <em>Déterminer tous les cas où les fonctions <m>x(u , v) , y(u , v) , z(u , v)</m> définies par le système</em>
+                    <!-- Original: (18) -->
+                    <!-- As printed (PDF 27, zoomed): "du" in the first line, where dx is meant. -->
+                    <md>
+                        <mrow xml:id="painleve-1903-eq-18" number="yes">\left\{\begin{aligned} u \amp = \int P (x , y , z)du + Q (x , y , z)dy \equiv I(x , y , z), \\ v \amp = \int P_1(x , y , z)dx + Q_1(x , y , z)dy \equiv J(x , y , z), \\ \amp \qquad\qquad S(x , y , z) = 0, \end{aligned}\right.</mrow>
+                    </md>
+                    <em>sont <alert>rationnelles en <m>u</m></alert> et uniformes en <m>v</m>.</em>
+                </p>
+            </statement>
+        </problem>
+        <p>
+            Ecrivons le système <xref ref="painleve-1903-eq-18"/> sous la forme:
+            <!-- Original: (19) -->
+            <md>
+                <mrow xml:id="painleve-1903-eq-19" number="yes">\frac{\partial x}{\partial u} = A(x , y , z), \qquad \frac{\partial y}{\partial u} = B(x , y , z),</mrow>
+            </md>
+            <!-- Original: (20) -->
+            <md>
+                <mrow xml:id="painleve-1903-eq-20" number="yes">\frac{\partial x}{\partial v} = A_1(x , y , z), \qquad \frac{\partial y}{\partial v} = B_1(x , y , z),</mrow>
+            </md>
+            et cherchons à satisfaire d'abord aux équations <xref ref="painleve-1903-eq-19"/> en y remplaçant <m>x , y , z</m> par des fonctions rationnelles de <m>u</m> d'un certain degré <m>q</m>. Pour une valeur convenable de <m>q</m>, les conditions ainsi trouvées sont, par hypothèse, compatibles, et l'intégrale générale de <xref ref="painleve-1903-eq-19"/> se met sous la forme:
+            <!-- Original: (21) -->
+            <md>
+                <mrow xml:id="painleve-1903-eq-21" number="yes">x = R(u - a , b), \qquad y = R_1(u - a , b), \qquad z = R_2(u - a , b),</mrow>
+            </md>
+            les fractions rationnelles <m>R , R_1 , R_2</m> de <m>(u - a)</m> dépendant <em>algébriquement</em> d'une seconde<!-- Original: footnote 1, page 15 --><fn xml:id="painleve-1903-fn-disposer-ab">On peut disposer de <m>a , b</m> de façon que, pour <m>u = 0</m>, <m>x , y</m> et <m>z</m> prennent les valeurs arbitraires <m>x_0 , y_0 , z_0</m>, liées par la condition <m>S(x_0 , y_0 , z_0) = 0</m>.</fn> arbitraire <m>b</m>.
+        </p>
+        <p>
+            Il reste à déterminer <m>a , b</m> (fonctions inconnues de <m>v</m>) de façon que les deux équations <xref ref="painleve-1903-eq-20"/> soient aussi vérifiées. Or des équations <xref ref="painleve-1903-eq-21"/> on peut tirer:
+            <!-- Original: (22) -->
+            <md>
+                <mrow xml:id="painleve-1903-eq-22" number="yes">u - a(v) = G(x , y), \qquad b(v) = H(x , y)</mrow>
+            </md>
+            <m>G , H</m> désignant des fonctions <em>algébriques</em> de <m>x , y</m>. Si on pose: <m>y_1 = H(x , y)</m>,
+            <!-- page 16 (PDF 28) -->
+            la seconde équation <xref ref="painleve-1903-eq-22"/> donne: <m>v = \psi(y_1)</m>, d'où <m>dv = \psi'(y_1)dy_1</m>, <m>\psi'(y_1)</m> étant nécessairement <em>algébrique</em> en <m>y_1</m>. Comme la fonction <m>y_1(v)</m>, par hypothèse n'admet qu'une nombre fini de branches, elle est (d'après un théorème classique) <em>algébrique en <m>v</m>, ou en <m>e^{gv}</m>, ou en <m>\wp(x , g_2 , g_3)</m></em><!-- As printed (PDF 28, zoomed): x inside the wp, where v is meant (the next line has wp(v, g_2, g_3)). -->, [<m>g , g_2 , g_3</m> constantes numériques], et inversement une des trois expressions <m>v , e^{gv} , \wp(v , g_2 , g_3)</m> est algébrique en <m>y_1</m>, c'est-à-dire en <m>x , y</m>. Si on veut encore,
+        </p>
+        <p>
+            1º ou bien l'intégrale <m>v = J(x , y , z)</m> n'a pas de périodes; <m>J</m> est alors rationnelle en <m>x , y , z</m>, soit <m>J = R(x , y , z)</m>;
+        </p>
+        <p>
+            2º ou bien <m>J</m> n'a qu'une période,<!-- Original: footnote 1, page 16 --><fn xml:id="painleve-1903-fn-cycles-fermes">Il ne faut pas oublier que les périodes des intégrales <m>I , J</m>, attachées à la surface <m>S</m>, correspondent essentiellement à des cycles <em>fermés</em> sur <m>S</m>. Soit par exemple, <m>du = dx + \sqrt{y}dy</m>, <m>dv = \frac{dy}{y}</m>, <m>S \equiv y - z^2 = 0</m>. <!-- A display in the original; a footnote holds no display. -->L'intégrale <m>v = J</m>, attachée à <m>S</m>, <em>a comme période <m>4i\pi</m> et non <m>2i\pi</m></em>, car il faut que <m>y</m> tourne deux fois autour du point <m>y = 0</m> pour que <m>z</m> reprenne la même valeur. Les fonctions uniformes <m>x = u - \frac{2}{3}e^{\frac{3v}{2}}</m>, <m>y = e^v</m> admettent le couple de périodes <m>2\omega = 0</m> (pour <m>u</m>), <m>2\omega_1 = 4i\pi</m> (pour <m>v</m>), (et non pas <m>2\omega_1 = 2i\pi</m>).</fn> soit <m>2\omega_1</m>, qu'il est loisible (en multipliant <m>v</m> par <m>\frac{i\pi}{\omega_1}</m>) de supposer égale à <m>2i\pi</m>, et l'expression <m>e^J</m> (qui est <em>uniforme</em> en <m>x , y , z</m>) est algébrique en <m>x , y</m>; <m>e^J</m> est donc rationnelle en <m>x , y , z</m>, soit <m>e^J = \rho(x , y , z)</m>;
+        </p>
+        <p>
+            3º ou bien enfin <m>J</m> est dénué de courbes polaires et n'a que deux<!-- Original: footnote 2, page 16 --><fn xml:id="painleve-1903-fn-primitif">Le système de périodes <m>2\omega_1 , 2\omega_2</m> est bien entendu supposé <em>primitif</em>. La remarque de la <xref ref="painleve-1903-fn-cycles-fermes" text="custom">note 1</xref> s'applique encore. Par exemple, soit: <m>du = dx + \sqrt{y - e_1}\,dy</m>, <m>dv = \frac{dy}{\sqrt{2(y - e_1)(y - e_2)(y - e_3)}}</m><!-- As printed (PDF 28, zoomed): a 2 under the radical, where 4 might be expected (the next line has 4). -->, <m>S \equiv z - \sqrt{y - e_1} - \sqrt{4(y - e_1)(y - e_2)(y - e_3)} = 0</m>, <m>(e_1 + e_2 + e_3 = 0)</m>; <!-- Displays in the original; a footnote holds no display. -->si <m>2\omega_1 , 2\omega_2</m> sont les périodes de la fonction <m>\wp(v , e_1 , e_2 , e_3)</m>, les périodes de <m>J</m> sont <m>2\omega_1</m> et <m>4\omega_2</m> (et non pas <m>2\omega_1 , 2\omega_2</m>).</fn> périodes <m>2\omega_1 , 2\omega_2</m> (dont le rapport est imaginaire); la fonction <m>\wp(J , 2\omega_1 , 2\omega_2)</m>, uniforme en <m>x , y , z</m>, est algébrique en <m>x , y</m>, donc <em>rationnelle en <m>x , y , z</m></em>, soit <m>\wp = \rho(x , y , z)</m>.
+        </p>
+        <!-- page 17 (PDF 29) -->
+        <p>
+            J'ajoute qu'en posant <m>Y = \rho(x , y , z)</m>, on peut, moyennant une transformation <em>birationnelle</em>,<!-- Original: footnote 1, page 17 --><fn xml:id="painleve-1903-fn-voir-note-12-b">Voir la <xref ref="painleve-1903-fn-cordes" text="custom">note 1, p. 12</xref>.</fn> effectuée sur <m>S</m>, supposer que <em><m>\rho</m> coïncide avec <m>Y</m></em>; la différentielle <m>dv</m> est alors une des trois différentielles suivantes:
+            <md>
+                <mrow>dv = dy, \qquad dv = \frac{dy}{y}, \qquad dv = \frac{dy}{\sqrt{4y^3 - g_2y - g_3}};</mrow>
+            </md>
+            dans le dernier cas, <m>\sqrt{4y^3 - g_2y - g_3}</m> s'exprime rationnellement en <m>x , y , z</m>.
+        </p>
+        <p>
+            Discutons ces trois hypothèses, en remarquant immédiatement que les intégrales <m>u = I</m>, <m>v = J</m> ne sauraient admettre de couple de périodes de la forme <m>(2\omega , 0)</m>, puisque les fonctions <m>x , y , z</m> de <m>u , v</m> sont rationnelles en <m>u</m>.
+        </p>
+    </subsection>
+
+    <!-- Original: 13. -->
+    <subsection xml:id="painleve-1903-art-13">
+        <title>Premier sous-cas: <m>dv = dy</m></title>
+        <p>
+            D'après la remarque précédente, <m>u</m> doit être sans période; c'est donc (comme <m>v</m>) une fonction rationnelle de <m>(x , y , z)</m>. Inversement, les fonctions <m>x , y , z</m> de <m>u , v</m>, à la fois <em>uniformes</em> et <em>algébriques</em>, sont <em>rationnelles</em>. La surface <m>S</m> correspond birationnellement à un plan.
+        </p>
+    </subsection>
+
+    <!-- Original: 14. -->
+    <subsection xml:id="painleve-1903-art-14">
+        <title>Deuxième sous-cas: <m>dv = \frac{dy}{y}</m></title>
+        <p>
+            En remplaçant <m>u</m> par <m>u - \alpha v</m>, (<m>\alpha</m> désignant une constante convenable), on peut faire en sorte que <m>I , J</m> admettent le couple de périodes <m>(0 , 2i\pi)</m>: les fonctions <m>x , y , z</m> de <m>u , v</m> sont alors uniformes en <m>e^v</m>. De plus, <m>I</m> n'a plus de périodes; car si <m>I , J</m> possédaient le couple de périodes <m>(2\omega , 2mi\pi)</m>, ils posséderaient aussi le couple <m>(2\omega , 0)</m>. <em>L'intégrale <m>u = I</m> est donc (comme <m>e^v</m>) rationnelle en <m>(x , y , z)</m></em>, et réciproquement les fonctions uniformes <m>x , y , z</m> de <m>u , e^v</m> sont <em>rationnelles en <m>u , e^v = \theta</m></em>. La surface <m>S</m> correspond birationnellement à un plan.
+        </p>
+    </subsection>
+
+    <!-- Original: 15. -->
+    <subsection xml:id="painleve-1903-art-15">
+        <title>Troisième sous-cas: <m>dv = \frac{dy}{\sqrt{4y^3 - g_2y - g_3}}</m></title>
+        <p>
+            Je représente par <m>2\omega , 2\omega'</m> deux périodes de <m>u = I</m> qui correspondent aux périodes de <m>2\omega_1 , 2\omega_2</m> de <m>J</m>, et je considère l'expression <m>\alpha\zeta(v) + \beta v</m>, où les constantes <m>\alpha , \beta</m> sont choisies de façon que <m>(\alpha\eta_1 + \beta\omega_1)</m> et <m>(\alpha\eta_2 + \beta\omega_2)</m> soient égaux respectivement à <m>\omega</m> et <m>\omega'</m>. Je pose ensuite
+            <md>
+                <mrow>u_1 = u - \alpha\zeta(v) - \beta v,</mrow>
+            </md>
+            <!-- page 18 (PDF 30) -->
+            c'est-à-dire:
+            <md>
+                <mrow>du_1 = du + [\alpha\wp(v) - \beta]dv = P dx + Q dy + \frac{dy}{\sqrt{4y^3 - g_2y - g_3}}[\alpha y - \beta].</mrow>
+            </md>
+            Les deux intégrales <m>u_1 = I_1</m>, <m>v = J</m> sont encore attachées à la surface <m>S</m> (puisque <m>\sqrt{4y^3 - g_2y - g_3}</m> est rationnel en <m>x , y , z</m>), et elles admettent les deux couples de périodes:
+            <md>
+                <mrow>0 \amp , \amp 0 \amp \quad \text{pour} \quad u_1,</mrow>
+                <mrow>2\omega_1 \amp , \amp 2\omega_2 \amp \quad \text{pour} \quad v.</mrow>
+            </md>
+            Les fonctions <m>x , y , z</m> de <m>u_1 , v</m> sont encore <alert>rationnelles</alert> en <m>u_1</m>, <em>uniformes</em> en <m>v</m>, et elles ne changent pas quand on augmente <m>v</m> de <m>2\omega_1</m> ou de <m>2\omega_2</m>. Enfin, si les intégrales <m>I_1 , J</m> admettent un troisième couple de périodes, soit <m>(2\Omega , 2m\omega_1 + 2n\omega_2)</m>, elles admettent aussi le couple <m>(2\Omega , 0)</m>, ce qui exige que <m>2\Omega</m> soit nul. <em>L'intégrale <m>u_1 = I_1</m> est donc (comme <m>\wp(v)</m>) rationnelle en <m>(x , y , z)</m></em>. Inversement, les fonctions <m>x , y , z</m> de <m>u , v</m>, <em>uniformes et algébriques</em> en <m>u_1 , \wp(v) , \wp'(v)</m>, sont <em>rationnelles en <m>u_1 , \wp(v) , \wp'(v)</m></em>. La surface <m>S</m> correspond birationnellement au cylindre <m>Z^2 = 4Y^3 - g_2Y - g_2</m><!-- As printed (PDF 30, zoomed): g_2 twice; g_3 is meant. --> de l'espace <m>(X , Y , Z)</m>.
+        </p>
+        <p>
+            En substituant <m>u - \beta v</m> à <m>u</m>, et en divisant ensuite <m>u</m> par <m>\alpha</m> (si <m>\alpha \neq 0</m>), on fait <m>\beta = 0</m> et <m>\alpha = 1</m>. On voit donc qu'après une substitution linéaire convenable effectuée sur <m>u</m>, <em>les fonctions <m>x , y , z</m> de <m>u , v</m> sont rationnelles en <m>\wp(v) , \wp'(v)</m> et en <m>U = u + \varepsilon\zeta(v)</m>, (<m>\varepsilon = 0</m> ou 1)</em>, et cela de telle façon qu'inversement <m>\wp(v) , \wp'(v)</m> et <m>U</m> s'expriment rationnellement en <m>(x , y , z)</m>.
+        </p>
+    </subsection>
+
+    <!-- Original: 16. -->
+    <subsection xml:id="painleve-1903-art-16">
+        <title>Conclusions</title>
+        <p>
+            La discussion précédente se résume ainsi:
+        </p>
+        <p>
+            Quand les fonctions <m>x(u , v) , y(u , v) , z(u , v)</m> définies par un système <xref ref="painleve-1903-eq-18"/> sont rationnelles en <m>u</m> et uniformes en <m>v</m>, une transformation birationnelle effectuée sur <m>S</m> et la substitution à <m>u</m> d'une combinaison linéaire en <m>u , v</m>, ramènent le système <xref ref="painleve-1903-eq-18"/> à une des trois formes:
+            <!-- Original: (I), (II), (III) -->
+            <md>
+                <mrow xml:id="painleve-1903-eq-16-I">du \amp = dx, \amp dv \amp = dy, \amp z \amp = 0, \tag{I}</mrow>
+                <mrow xml:id="painleve-1903-eq-16-II">du \amp = dx, \amp \alpha dv \amp = \frac{dy}{y}, \amp z \amp = 0, \tag{II}</mrow>
+                <mrow xml:id="painleve-1903-eq-16-III">du \amp = dx + \frac{\varepsilon y dy}{z}, \amp dv \amp = \frac{dy}{z}, \amp z^2 \amp = 4y^3 - g_2y - g_3. \tag{III}</mrow>
+            </md>
+            <md>
+                <mrow>(\alpha , g_2 , g_3\ \text{constantes numériques}, \ \varepsilon = 0\ \text{ou}\ 1).</mrow>
+            </md>
+            <!-- page 19 (PDF 31) -->
+            Les fonctions <m>x , y , z</m> sont rationnelles en <m>u , v</m> dans le cas <xref ref="painleve-1903-eq-16-I" text="custom">(I)</xref>, en <m>u , e^{\alpha v}</m> dans le cas <xref ref="painleve-1903-eq-16-II" text="custom">(II)</xref>, en <m>\{u - \varepsilon\zeta(v)\} , \wp(v) , \wp'(v)</m> dans le cas <xref ref="painleve-1903-eq-16-III" text="custom">(III)</xref>. Elles dépendent d'ailleurs <em>rationnellement</em> des constantes initiales <m>(x_0 , y_0 , z_0)</m>; la chose est évidente dans les deux premiers cas; dans le troisième, il suffit de vérifier<!-- Original: footnote 1, page 19 --><fn xml:id="painleve-1903-fn-verification-inutile">Cette vérification est inutile, si on se rappelle que les fonctions <xref ref="painleve-1903-eq-16-IV" text="custom">(IV)</xref> sont les quotients de trois séries <m>\theta(u , v)</m> dégénérées [voir le nº <xref ref="painleve-1903-art-4" text="custom">4</xref>].</fn> que les fonctions
+            <!-- Original: (IV) -->
+            <md>
+                <mrow xml:id="painleve-1903-eq-16-IV">y = \wp(v), \qquad x = u - \varepsilon\zeta(v) \tag{IV}</mrow>
+            </md>
+            admettent un théorème d'addition. Or posons
+            <md>
+                <mrow>x_1 = x(u + u_0 , v + v_0), \qquad y_1 = y(v + v_0), \qquad x_0 = x(u_0 , v_0), \qquad y_0 = y(v_0),</mrow>
+                <mrow>R(y) = 4y^3 - g_2y - g_3;</mrow>
+            </md>
+            on trouve:
+            <md>
+                <mrow>y_1 \amp = -(y + y_0) + \frac{1}{4}\left[\frac{\sqrt{R(y)} - \sqrt{R(y_0)}}{y - y_0}\right]^2,</mrow>
+                <mrow>x_1 \amp = \phantom{-}(x + x_0) - \frac{\varepsilon}{2}\left[\frac{\sqrt{R(y)} - \sqrt{R(y_0)}}{y - y_0}\right].</mrow>
+            </md>
+        </p>
+        <p>
+            Enfin, la surface <m>S</m> correspond <em>birationnellement</em>, dans les cas <xref ref="painleve-1903-eq-16-I" text="custom">(I)</xref>, <xref ref="painleve-1903-eq-16-II" text="custom">(II)</xref> à un plan et dans le cas <xref ref="painleve-1903-eq-16-III" text="custom">(III)</xref> au cylindre <m>z^2 = 4y^3 - g_2y - g_3</m>.
+        </p>
+    </subsection>
+    </section>
+
+    <section xml:id="painleve-1903-second-cas-particulier">
+    <title>Examen d'un second cas particulier</title>
+    <!-- Original: 17. -->
+    <subsection xml:id="painleve-1903-art-17">
+        <title/>
+        <p>
+            Le second problème que je traiterai maintenant s'énonce ainsi:
+        </p>
+        <!-- Original: unnumbered italic statement, page 19 -->
+        <problem xml:id="painleve-1903-problem-second-cas">
+            <statement>
+                <p>
+                    <em>Determiner tous les cas où les fonctions <m>x(u , v) , y(u , v) , z(u , v)</m>, définies par le système</em>
+                    <!-- Original: (18), the label of the system of no 12 printed again -->
+                    <md>
+                        <mrow xml:id="painleve-1903-eq-18-bis">\left\{\begin{aligned} u \amp = \int P(x , y , z)dx + Q(x , y , z)dy \equiv I, \\ v \amp = \int P_1(x , y , z)dx + Q_1(x , y , z)dy \equiv J, \\ \amp \qquad\qquad S(x , y , z) = 0 \end{aligned}\right. \tag{18}</mrow>
+                    </md>
+                    <em>sont <alert>rationnelles en <m>e^u</m></alert> et méromorphes en <m>v</m>. L'intégrale <m>J</m> est supposée dénuée de courbes polaires.</em>
+                </p>
+            </statement>
+        </problem>
+        <!-- page 20 (PDF 32) -->
+        <p>
+            Il est loisible d'admettre (et c'est ce que nous ferons) que <m>2i\pi</m> est <em>la plus petite période</em> des fonctions <m>x(u , v_0) , y(u , v_0) , z(u , v_0)</m>. Autrement, on multiplierait <m>u</m> par un entier convenable.
+        </p>
+        <p>
+            Ecrivons le système <xref ref="painleve-1903-eq-18-bis" text="custom">(18)</xref> sous la forme <xref ref="painleve-1903-eq-19"/>, <xref ref="painleve-1903-eq-20"/> [<xref ref="painleve-1903-art-12" text="custom">page 15</xref>], posons <m>t = e^u</m>, et cherchons à satisfaire aux deux premières équations:
+            <!-- Original: (23) -->
+            <md>
+                <mrow xml:id="painleve-1903-eq-23" number="yes">t\frac{\partial x}{\partial t} = A(x , y , z), \qquad t\frac{\partial y}{\partial t} = B(x , y , z)</mrow>
+            </md>
+            en y remplaçant <m>x , y , z</m> par des fractions rationnelles en <m>t</m> d'un certain degré <m>q</m>. Pour une valeur convenable de <m>q</m>, les conditions ainsi formées sont compatibles et donnent pour l'intégrale générale de <xref ref="painleve-1903-eq-23"/> les expressions:
+            <!-- Original: (24) -->
+            <md>
+                <mrow xml:id="painleve-1903-eq-24" number="yes">x = R(at , b), \qquad y = R_1(at , b), \qquad z = R_2(at , b),</mrow>
+            </md>
+            les fonctions rationnelles <m>R , R_1 , R_2</m> de <m>at</m> dépendant <em>algébriquement</em> d'une seconde indéterminée <m>b</m>. Il reste à disposer des fonctions <m>a(v) , b(v)</m> de façon à satisfaire aux équations <xref ref="painleve-1903-eq-20"/>. Or des égalités <xref ref="painleve-1903-eq-24"/>, on tire:
+            <!-- Original: (25) -->
+            <md>
+                <mrow xml:id="painleve-1903-eq-25" number="yes">a(v)t = G(x , y), \quad b(v) = H(x , y), \quad [G , H\ \text{algébriques en}\ x , y].</mrow>
+            </md>
+            D'après le raisonnement des <xref ref="painleve-1903-art-12" text="custom">pages 16, 17</xref>, la seconde égalité <xref ref="painleve-1903-eq-25"/> montre que l'intégrale <m>J(x , y , z)</m>, qui, par hypothèse, n'a pas de courbe polaire, coïncide, moyennant une transformation <em>birationnelle</em> effectuée sur <m>S</m>, avec l'intégrale elliptique <m>\int\frac{dy}{\sqrt{4y^3 - g_2y - g_3}}</m>; le radical <m>\sqrt{4y^3 - g_2y - g_3}</m> s'exprime rationnellement en <m>x , y , z</m>.
+        </p>
+    </subsection>
+
+    <!-- Original: 18. -->
+    <subsection xml:id="painleve-1903-art-18">
+        <title/>
+        <p>
+            Soit <m>2\omega , 2\omega'</m> deux périodes de <m>u = I</m> qui correspondent aux deux périodes<!-- The page shows a stray mark like a footnote numeral after "périodes"; the only footnote of the page is the one at "déterminons" (PDF 32). --> <m>2\omega_1 , 2\omega_2</m> de <m>J</m>. Considérons la fonction elliptique de seconde espèce <m>\frac{\sigma(v - a)}{\sigma(v)}e^{\beta v}</m>, et déterminons<!-- Original: footnote 1, page 20 --><fn xml:id="painleve-1903-fn-unite">Si <m>\omega = \omega' = 0</m>, <m>\alpha</m> et <m>\beta</m> sont nuls, et la fonction de seconde espèce se réduit à l'unité.</fn> [ce qui est toujours possible] <m>\alpha</m> et <m>\beta</m> de façon que les multiplicateurs de cette fonction soient <m>e^{-2\omega} , e^{-2\omega'}</m>; sa dérivée logarithmique est:
+            <!-- Latin a in sigma(v - a) and zeta(v - a), alpha elsewhere, as the glyphs read on 800-dpi zooms (PDF 32); the text calls the constant alpha. See notes. -->
+            <md>
+                <mrow>\zeta(v - a) - \zeta(v) + \beta \equiv \beta - \zeta(\alpha) - \frac{1}{2}\left[\frac{\wp'(\alpha) + \wp'(v)}{\wp(\alpha) - \wp(v)}\right].</mrow>
+            </md>
+            Posons:
+            <md>
+                <mrow>du_1 = du + \{\zeta(v - \alpha) - \zeta(v) + \beta\}dv,</mrow>
+            </md>
+            <!-- page 21 (PDF 33) -->
+            c'est-à-dire:
+            <!-- The page shows a dot over the first equals sign (a speck), and the closing parenthesis and the subscript of the exponent of the second formula are broken off: "(t_1 = e^u" with a dot (PDF 33). The parenthesis is supplied; the exponent is kept as it shows. -->
+            <md>
+                <mrow>t_1 = t\frac{\sigma(v - a)}{\sigma(v)}e^{\beta v}, \qquad (t_1 = e^{u})</mrow>
+            </md>
+            La différentielle:
+            <md>
+                <mrow>du_1 = \int P dx + Q dy + \frac{dy}{\sqrt{4y^3 - g_2y - g_3}}\left[\beta - \zeta(\alpha) + \frac{1}{2}\,\frac{\wp'(\alpha) + \sqrt{4y^3 - g_2y - g_3}}{y - \wp(\alpha)}\right]</mrow>
+            </md>
+            est encore attachée à la surface <m>S</m>, et les intégrales <m>u_1 = I_1</m>, <m>v = J</m> admettent les couples de périodes:
+            <md>
+                <mrow>0 \amp , \amp 0 \amp \quad \text{pour} \quad I_1,</mrow>
+                <mrow>2\omega_1 \amp , \amp 2\omega_2 \amp \quad \text{pour} \quad J.</mrow>
+            </md>
+            Les fonctions <m>x , y , z</m> de <m>u_1 , v</m> sont rationnelles<!-- Original: footnote 1, page 21 --><fn xml:id="painleve-1903-fn-plus-petite-periode">Par hypothèse, <m>2i\pi</m> est la plus petite période des fonctions <m>x(u , v_0) , y(u , v_0)</m>, <m>z(u , v_0)</m>; il en est de même évidemment quand on remplace <m>u</m> par <m>u_1 + F(v_0)</m>.</fn> en <m>t_1 = e^{u_1}</m>, méromorphes en <m>v</m>, et ne changent pas quand on augmente <m>v</m> de <m>2\omega_1</m> ou de <m>2\omega_2</m>; <em>elles sont donc rationnelles en <m>t_1 , \wp(v) , \wp'(v)</m></em>. De plus, tout couple de périodes de <m>u_1 , v</m> est de la forme <m>(2\omega , 2m\omega_1 + 2n\omega_2)</m>, et, par suite, si on veut, de la forme <m>(2\omega , 0)</m>; ce qui exige que <m>2\omega</m> soit un multiple de <m>2i\pi</m>. Il suit de là que <m>t_1</m> est (comme <m>\wp(v)</m> et <m>\wp'(v)</m>) une fonction rationnelle de <m>x , y , z</m>; car <m>t_1</m> est à la fois uniforme et algébrique en <m>x , y , z</m>.
+        </p>
+    </subsection>
+
+    <!-- Original: 19. -->
+    <subsection xml:id="painleve-1903-art-19">
+        <title/>
+        <p>
+            Nous arrivons donc à la conclusion suivante:
+        </p>
+        <!-- Original: unnumbered italic statement, page 21 -->
+        <theorem xml:id="painleve-1903-theorem-second-cas">
+            <statement>
+                <p>
+                    L'intégrale <m>v = J</m> du système <xref ref="painleve-1903-eq-18-bis" text="custom">(18)</xref> étant dénuée de courbe polaire, les fonctions <m>x , y , z</m> de <m>u , v</m> définies par ce système, <mdash/> si elles sont rationnelles en <m>e^u</m> et méromorphes en <m>v</m> <mdash/>, sont des combinaisons rationnelles de <m>\wp(v) , \wp'(v)</m>, et <m>U = e^{(ru + \beta v)} \times \frac{\sigma(v - a)}{\sigma(v)}</m>, <em>[<m>r</m> désigne un entier, <m>\alpha , \beta</m> des constantes numériques, ainsi que les invariants <m>g_2 , g_3</m> de <m>\wp(v)</m>]. Inversement <m>\wp(v) , \wp(v)</m><!-- As printed (PDF 33): no prime on the second wp. --> et <m>U</m> s'expriment rationnellement en <m>(x , y , z)</m>.</em>
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Si on veut encore, une transformation birationnelle effectuée sur <m>S</m> et la substitution à <m>u</m> d'une combinaison linéaire en <m>u , v</m>, ramènent le système <xref ref="painleve-1903-eq-18-bis" text="custom">(18)</xref> à la forme:
+            <!-- Original: (18), the label printed a third time -->
+            <md>
+                <mrow xml:id="painleve-1903-eq-18-ter">\left\{\begin{aligned} \amp du = \frac{dx}{x} + \frac{dy}{z}\left[\zeta(\alpha) + \frac{1}{2}\,\frac{\wp'(\alpha) + z}{\wp(\alpha) - y}\right], \qquad dv = \frac{dy}{z}, \\ \amp \qquad\qquad z^2 = 4y^3 - g_2y - g_3; \end{aligned}\right. \tag{18}</mrow>
+            </md>
+            la première équation, pour <m>\alpha = 0</m>, se réduit à <m>du = \frac{dx}{x}</m>.
+        </p>
+        <!-- page 22 (PDF 34) -->
+        <p>
+            La surface <m>S</m> est une transformée birationnelle du cylindre:
+            <md>
+                <mrow>z^2 = 4y^3 - g_2y - g_3.</mrow>
+            </md>
+        </p>
+        <p>
+            Enfin, il est aisé de voir que, dans le cas que nous venons de traiter, les fonctions <m>x(u , v) , y(u , v) , z(u , v)</m> renferment <em>rationnellement</em> les constantes initiales <m>(x_0 , y_0 , z_0)</m>. Il suffit de vérifier<!-- Original: footnote 1, page 22 --><fn xml:id="painleve-1903-fn-voir-note-19">Voir la <xref ref="painleve-1903-fn-verification-inutile" text="custom">note 1 p. 19</xref>.</fn> que les fonctions
+            <!-- UNREADABLE: PDF page 34, the exponent of e in the first formula is worn to a mark (u is supplied, as in the tableau of no 4); the fraction bar and the second equals sign are also worn and are supplied. -->
+            <md>
+                <mrow>x = e^{u}\frac{\sigma(v - a)}{\sigma(v)}, \qquad y = \wp(v)</mrow>
+            </md>
+            admettent un théorème d'addition.<!-- Original: footnote 2, page 22 --><fn xml:id="painleve-1903-fn-courbes-polaires-j">On aurait traité aussi facilement le problème qui fait l'objet de ce chapitre sans supposer que l'intégrale <m>v = J</m> soit dénuée de <em>courbes polaires</em>. Il aurait fallu considérer, en outre du cas étudié plus haut (<xref ref="painleve-1903-art-17" text="custom">p. 20</xref>), les deux cas [nºs <xref ref="painleve-1903-art-13" text="custom">13</xref>, <xref ref="painleve-1903-art-14" text="custom">14</xref>] où on a: <m>dv = dy</m>, ou <m>\alpha dv = \frac{dy}{y}</m>. On trouve aussitôt qu'une transformation birationnelle effectuée sur <m>S</m> et une substitution linéaire effectuée sur <m>u , v</m> ramènent le système <xref ref="painleve-1903-eq-18-bis" text="custom">(18)</xref> [quand les fonctions <m>x , y , z</m> de <m>u , v</m> dont<!-- As printed (PDF 34): "dont" for "sont". --> <em>méromorphes</em>] à une des deux formes: <m>u + a = \log x + \alpha y + \beta y^2 + \ldots + \lambda y^n</m>, <m>v + b = y</m>, <m>u + a = \log x + \frac{\alpha}{y^j} + \frac{y}{y^{j-1}} + \ldots + \frac{\delta}{y} + \varepsilon y + \ldots + \lambda y^m</m><!-- The numerator of the second fraction has the straight tail of y, not the loop of gamma (PDF 34, 800 dpi); the one before y is the curled delta (or partial) glyph, read as delta. --><!-- Displays in the original; a footnote holds no display. -->, <m>v + b = \log y</m>, <m>a , b</m> constantes arbitraires, <m>j , m , n</m> entiers <m>\geq 0</m>. Mais si on veut de plus que <m>x(u , v) , y(u , v)</m> admettent un théorème d'addition, il faut que l'expression de <m>u + a</m> se réduise à <m>\log x</m>; <m>x</m> et <m>y</m> sont alors des fonctions <em>rationnelles</em> soit de <m>e^u , v</m>, soit de <m>e^u , e^v</m>.</fn> Or appelons <m>x_1 , y_1</m> ce que deviennent ces fonctions quand on y remplace <m>u , v</m> par <m>(u + u_0) , (v + v_0)</m>, et appelons de même <m>x_0 , y_0</m> les valeurs de <m>x , y</m> pour <m>u = u_0</m>, <m>v = v_0</m>. On trouve aussitôt [en posant <m>R(y) \equiv 4y^3 - g_2y - g_3</m>]:
+            <!-- The numerator of the first fraction is faint: read x x_0 (PDF 34). -->
+            <md>
+                <mrow>x_1 \amp = \frac{xx_0}{2\sigma(\alpha)}\left\{\frac{\sqrt{R(y)}}{(y - y_0)(y - \wp(\alpha))} - \frac{\sqrt{R(y_0)}}{(y - y_0)(y_0 - \wp(\alpha))} - \frac{\wp'(\alpha)}{[y - \wp(\alpha)][y_0 - \wp(\alpha)]}\right\},</mrow>
+                <mrow>y_1 \amp = -y - y_0 + \frac{1}{4}\left[\frac{\sqrt{R(y)} - \sqrt{R(y_0)}}{y - y_0}\right]^2.</mrow>
+            </md>
+        </p>
+        <!-- page 23 (PDF 35) -->
+        <p>
+            Ces deux cas particuliers traités, je vais passer à la discussion du cas général. Pour alléger cette discussion, j'en détacherai deux lemmes presque intuitifs concernant les fonctions méromorphes.
+        </p>
+    </subsection>
+    </section>
+
+    <section xml:id="painleve-1903-deux-lemmes">
+    <title>Deux lemmes relatifs aux fonctions méromorphes</title>
+    <!-- Original: 20. -->
+    <subsection xml:id="painleve-1903-art-20">
+        <title/>
+        <!-- Original: Lemme A. (statement set in roman) -->
+        <lemma xml:id="painleve-1903-lemma-a">
+            <title>A</title>
+            <statement>
+                <p>
+                    Soit <m>x = \varphi(u , v)</m> une fonction méromorphe<!-- Original: footnote 1, page 23 --><fn xml:id="painleve-1903-fn-lemme-algebrique">Si <m>\varphi(u , v)</m> est une fonction quelconque, le lemme subsiste, à condition de remplacer dans l'énoncé le mot <em>rationnelle</em> par le mot <em>algébrique</em>.</fn> de <m>u , v</m>, telle que le changement de variable <m>v = R_1(u , v_1)</m> [<m>R_1</m> algébrique en <m>u , v_1</m>], la transforme en une fonction <m>\varphi_1(u , v_1)</m> <em>algébrique en <m>u</m></em>. Supposons de plus qu'il existe une seconde transformation analogue <m>v = R_2(u , v_2)</m>, telle que <m>x = \varphi_2(u , v_2)</m> soit aussi algébrique en <m>u</m>: les deux transformations sont seulement assujetties à la restriction que de l'égalité: <m>R_1(u , v_1) = R_2(u , v_2)</m> on puisse tirer <m>u</m>, soit <m>u = \rho(v_1 , v_2)</m>, <m>\rho</m> ne se réduisant pas à une constante. Dans ces conditions, je dis que <m>x(u , v)</m> <em>est une fonction rationnelle de <m>u , v</m></em>.
+                </p>
+            </statement>
+        </lemma>
+        <p>
+            Il me suffit évidemment de démontrer que la fonction <m>x = \psi(v_1 , v_2)</m> est algébrique, car je reviendrai à la fonction <m>x = \varphi(u , v)</m> en remplaçant, dans <m>\psi</m>, les variables <m>v_1</m> et <m>v_2</m> par deux fonctions algébriques de <m>u , v</m>. Or dans la fonction <m>\varphi_2(u , v_2)</m>, algébrique en <m>u</m>, remplaçons <m>u</m> par <m>\rho(v_1 , v_2)</m>; puisque <m>\rho</m> est algébrique, le résultat <m>x = \psi(v_1 , v_2)</m> est algébrique en <m>v_1</m>. En permutant le rôle de <m>v_1 , v_2</m>, on verrait de même que <m>\psi</m> est algébrique en <m>v_2</m>. C. Q. F. D.
+        </p>
+        <p>
+            En particulier, considérons la transformation
+            <!-- Original: (29); (26) to (28) are not printed: the run jumps from (25) to (29), so the labels are written by hand from here on. -->
+            <md>
+                <mrow xml:id="painleve-1903-eq-29">v = \alpha(u + h)^{\frac{n}{m}} + \beta(u + h)^{\frac{n-1}{m}} + \ldots + \lambda(u + h)^{\frac{i+1}{m}} + w(u + h)^{\frac{i}{m}}, \tag{29}</mrow>
+                <mrow>(m , n , i\ \text{entiers}, \ m > 0 , \ i \geqq 0 , \ n \geqq i),</mrow>
+            </md>
+            où <m>h</m> est une constante arbitraire dont peuvent dépendre <m>\alpha , \beta , \ldots , \lambda</m>; admettons que, <em>pour <m>h</m> quelconque</em>, cette transformation change <m>x = \varphi(u , v)</m> en une fonction <m>x = \Phi(u , w)</m> <em>algébrique en <m>u</m>:</em> il suffit de donner à <m>h</m> deux valeurs particulières arbitraires <m>h_1 , h_2</m>, de poser <m>w = v_1</m> pour <m>h = h_1</m>, <m>w = v_2</m> pour <m>h = h_2</m>, et d'appliquer la proposition précédente pour voir que <m>x(u , v)</m> est rationnel en <m>u , v</m>. Il n'y a d'exception que si l'égalité:
+            <md>
+                <mrow>\alpha_1(u + h_1)^{\frac{n}{m}} + \ldots + v_1(u + h_1)^{\frac{i}{m}} = \alpha_2(u + h_2)^{\frac{n}{m}} + \ldots + v_2(u + h_2)^{\frac{i}{m}}</mrow>
+            </md>
+            <!-- page 24 (PDF 36) -->
+            ne définit pas <m>u</m> en fonction de <m>v_1 , v_2</m>; autrement dit, si la valeur
+            <md>
+                <mrow>v_1 = v_2\left(\frac{u + h_2}{u + h_1}\right)^{\frac{i}{m}}</mrow>
+                <mrow>+ \frac{\alpha_2(u + h_2)^{\frac{n}{m}} + \ldots + \lambda_2(u + h_2)^{\frac{i+1}{m}} - \alpha_1(u + h_1)^{\frac{n}{m}} - \ldots - \lambda_1(u + h_1)^{\frac{i+1}{m}}}{(u + h_1)^{\frac{i}{m}}}</mrow>
+            </md>
+            ne dépend pas de <m>u</m>. Ce cas exceptionnel ne saurait évidemment se présenter que <em>si <m>i</m> est nul, <m>m</m> égal à 1 et <m>\alpha</m> indépendant de <m>h</m>;</em> en particulier, si <m>n \leqq m</m>, l'exception ne se présente que dans le cas où la transformation <xref ref="painleve-1903-eq-29" text="custom">(29)</xref> se réduit à la suivante:<!-- Original: footnote 1, page 24 --><fn xml:id="painleve-1903-fn-h-parasite">Si la transformation <m>v = au + v_1</m> change <m>\varphi(u , v)</m> en une fonction <m>\varphi_1(u , v_1)</m> algébrique en <m>u</m>, il en est de même évidemment de la transformation <m>v = a(u + h) + v_2</m>, qui substitue à <m>v_1</m> l'expression <m>(ah + v_2)</m>; la présence de <m>h</m> est, dans ce cas, purement parasite.</fn>
+            <!-- Original: (30) -->
+            <md>
+                <mrow xml:id="painleve-1903-eq-30">v = \alpha(u + h) + w, \qquad (\alpha\ \text{numérique}). \tag{30}</mrow>
+            </md>
+        </p>
+        <p>
+            Nous aboutissons donc à ce lemme:
+        </p>
+        <!-- Original: Lemme A. (restated, in italics) -->
+        <lemma xml:id="painleve-1903-lemma-a-bis">
+            <title>A</title>
+            <statement>
+                <p>
+                    Si une fonction méromorphe <m>x = \varphi(u , v)</m> devient, après une transformation <xref ref="painleve-1903-eq-29" text="custom">(29)</xref> où <m>h</m> est arbitraire, une fonction <m>\Phi(u , w)</m> algébrique en <m>u</m>, c'est une fonction rationnelle de <m>u , v</m>, sauf peut-être dans le cas où <m>i</m> est nul. Si, dans la transformation <xref ref="painleve-1903-eq-29" text="custom">(29)</xref>, <m>n</m> est au plus égal à <m>m</m>, <m>\varphi(u , v)</m> est rationnelle en <m>u , v</m>, à moins que la transformation <xref ref="painleve-1903-eq-29" text="custom">(29)</xref> ne se réduise à la transformation <xref ref="painleve-1903-eq-30" text="custom">(30)</xref>.
+                </p>
+            </statement>
+        </lemma>
+    </subsection>
+
+    <!-- Original: 21. -->
+    <subsection xml:id="painleve-1903-art-21">
+        <title/>
+        <!-- Original: Lemme B. (first part set in roman, second part in italics) -->
+        <lemma xml:id="painleve-1903-lemma-b">
+            <title>B</title>
+            <statement>
+                <p>
+                    Si une fonction <m>x = \varphi(u)</m>, uniforme dans le domaine d'un point <m>u = a</m>, s'exprime par une combinaison algébrique de plusieurs fonctions <m>\varphi_1(u) , \ldots , \varphi_h(u)</m>, algébroïdes<!-- Original: footnote 2, page 24 --><fn xml:id="painleve-1903-fn-algebroide">On sait qu'une fonction <m>f(u)</m> est dite <em>algébroïde</em> pour <m>u = a</m> si elle est développable, dans le voisinage de <m>u = a</m>, suivant les puissances croissantes de <m>(u - a)^{\frac{1}{n}}</m>, (<m>n</m> entier <m>> 0</m>), les premières puissances pouvant être négatives; <m>f(u)</m> est <em>fractionnaire ou méromorphe</em> pour <m>u = a</m> si <m>u = a</m> est un pôle de <m>f(u)</m>. On dit que <m>f(u)</m> est algébroïde pour <m>u = \infty</m> si la fonction <m>f_1(u_1) \equiv f\left(\frac{1}{u_1}\right)</m> est algébroïde pour <m>u_1 = 0</m>.</fn> pour <m>u = a</m>, <m>\varphi(u)</m> est holomorphe pour <m>u = a</m> ou admet <m>u = a</m> comme pôle.
+                </p>
+                <!-- page 25 (PDF 37) -->
+                <p>
+                    <em>En particulier,</em> si <m>\varphi(u)</m> est méromorphe dans tout le plan et s'exprime algébriquement à l'aide de plusieurs fonctions <m>\varphi_1(u) , \ldots , \varphi_h(u)</m>, algébroïdes pour <m>u = \infty</m>, <m>\varphi(u)</m> est une fraction rationnelle.
+                </p>
+            </statement>
+        </lemma>
+        <p>
+            Ce lemme est évident; <m>u = a</m> ne peut être qu'un point <em>algébrique</em> <mdash/> donc un point régulier ou un pôle <mdash/> de la fonction <m>\varphi(u)</m> uniforme dans le voisinage de <m>u = a</m>.
+        </p>
+    </subsection>
+    </section>
+
+    <section xml:id="painleve-1903-polaire-non-logarithmique">
+    <title>Examen d'une courbe polaire non logarithmique</title>
+    <!-- Original: 22. -->
+    <subsection xml:id="painleve-1903-art-22">
+        <title/>
+        <p>
+            Nous allons aborder maintenant l'étude générale du cas où <em>les fonctions inverses <m>x(u , v) , y(u , v) , z(u , v)</m> des différentielles totales</em>
+            <md>
+                <mrow>u = I(x , y , z), \qquad v = J(x , y , z)</mrow>
+            </md>
+            <em>renferment rationnellement les constantes <m>x_0 , y_0 , z_0</m></em>, en supposant seulement qu'une au moins des intégrales <m>I , J</m> admet (à distance finie ou infinie) <em>une courbe polaire</em>.
+        </p>
+        <p>
+            C'est la discussion des intégrales <m>I , J</m> dans le voisinage d'une courbe polaire qui constituera toute la difficulté de cette étude.<!-- Original: footnote 1, page 25 --><fn xml:id="painleve-1903-fn-valeurs-quelconques">Comme on peut augmenter <m>u , v</m> de constantes arbitraires, il est loisible (et c'est ce que nous ferons, pour simplifier l'écriture) de supposer, que <m>u = 0</m>, <m>v = 0</m> sont des <em>valeurs quelconques;</em> autrement dit, nous admettrons qu'on a préalablement remplacé <m>u , v</m> par <m>u + a</m>, <m>v + b</m>, les constantes <m>a , b</m> étant arbitrairement choisies (et non exceptionnelles). Dans ces conditions, les fonctions <m>x(u , v) , y(u , v) , z(u , v)</m> pour <m>v = 0</m>, ne se réduisent pas toutes trois à des constantes, et la même remarque s'applique à <m>u = 0</m>. De plus, on sait que <m>x(u + h , v + k)</m> s'exprime rationnellement à l'aide de <m>U_1(u) = x(u , k)</m>, <m>U_2(u) = y(u , k)</m>, <m>U_3(u) = z(u , k)</m> et de <m>V_1(v) = x(h , v)</m>, <m>V_2(v) = y(h , v)</m>, <m>V_3(v) = z(h , v)</m>; soit <m>x(u + h , y + k) = R(U_1 , U_2 , U_3 , V_1 , V_2 , V_3)</m><!-- As printed (PDF 37): y + k for v + k. A display in the original; a footnote holds no display. -->; pour <m>h = k = 0</m> et <m>u , v</m> arbitraires, les valeurs de <m>U_1 , U_2 , U_3 , V_1 , V_2 , V_3</m> ne donnent pas à <m>R</m> la forme <m>\frac{0}{0}</m>, et la même remarque s'applique à <m>y , z</m>.</fn> Nous pouvons, moyennant une transformation birationnelle effectuée sur <m>S</m>, faire en sorte [voir le nº <xref ref="painleve-1903-art-10" text="custom">10</xref>] que la courbe polaire considérée <m>\Gamma</m> soit située à distance finie dans le plan <m>x = 0</m>, sans se réduire à une droite parallèle à <m>Oz</m><!-- The page prints the axis as "oz", with a small o (PDF 37). -->. Plaçons-nous d'abord dans le cas où <m>\Gamma</m> est une <em>courbe polaire non-logarithmique</em> pour une détermination <m>(I_1 , J_1)</m> du couple d'intégrales <m>(I , J)</m>.
+        </p>
+        <!-- page 26 (PDF 38) -->
+        <p>
+            Les deux branches en question de <m>I , J</m> sont développables sous la forme:
+            <!-- Original: (31), (32) -->
+            <md>
+                <mrow xml:id="painleve-1903-eq-31">u = I = \frac{A_0(y)}{X^m} + \frac{A_1(y)}{X^{m-1}} + \ldots + \frac{A_{m-1}(y)}{X} + A_m(y) + A_{m+1}(y)X + \ldots, \tag{31}</mrow>
+                <mrow xml:id="painleve-1903-eq-32">v = J = \frac{B_0(y)}{X^n} + \frac{B_1(y)}{X^{n-1}} + \ldots + \frac{B_{n-1}(y)}{X} + B_n(y) + B_{n+1}(y)X + \ldots, \tag{32}</mrow>
+            </md>
+            avec
+            <md>
+                <mrow>x = X^l \quad (l\ \text{entier} \geqq 1);</mrow>
+            </md>
+            les <m>A , B</m> sont des fonctions algébriques de <m>y</m>, holomorphes pour une valeur <em>quelconque</em> (non exceptionnelle) <m>y_0</m> de <m>y</m>, et les développements <xref ref="painleve-1903-eq-31" text="custom">(31)</xref>, <xref ref="painleve-1903-eq-32" text="custom">(32)</xref>, pour <m>y = y_0</m>, convergent quand <m>|x|</m> est suffisamment petit; <m>m</m> et <m>n</m> sont deux entiers positifs dont un au moins n'est pas nul; il est loisible de supposer <m>m \geqq n</m> et <m>m > 0</m>.
+        </p>
+        <p>
+            Ceci posé, éliminons <m>X</m> entre les équations <xref ref="painleve-1903-eq-31" text="custom">(31)</xref> et <xref ref="painleve-1903-eq-32" text="custom">(32)</xref>. Posons: <m>u_1 = (u + h)^{\frac{1}{m}}</m>, (<m>h</m> constante arbitraire); le développement de <m>u_1</m> peut s'écrire:
+            <md>
+                <mrow>u_1 = \frac{a_0(y)}{X} + a_1(y) + a_2(y)X + \ldots,</mrow>
+            </md>
+            et en remplaçant <m>X</m> en fonction de <m>u_1</m> dans l'égalité <xref ref="painleve-1903-eq-32" text="custom">(32)</xref>, il vient:
+            <!-- Original: (33) -->
+            <md>
+                <mrow xml:id="painleve-1903-eq-33">v = \alpha(y)u_1^n + \beta(y)u_1^{n-1} + \ldots + \nu(y)u_1 + \varpi(y) + \frac{\rho(y)}{u_1} + \ldots, \tag{33}</mrow>
+            </md>
+            la série (pour <m>y = y_0</m>) convergeant si <m>|u_1|</m> est suffisamment grand.
+        </p>
+        <p>
+            <em>Deux cas sont à distinguer suivant que dans le développement</em> <xref ref="painleve-1903-eq-33" text="custom">(33)</xref> <em>tous les coefficients <m>\alpha , \beta , \ldots</m> jusqu'à <m>\varpi</m> inclusivement sont ou non indépendants de <m>y</m>.</em>
+        </p>
+    </subsection>
+
+    <!-- Original: sub-heading "Premier cas." over no 23; see notes (Renumbered divisions). -->
+    <!-- Original: 23. -->
+    <subsection xml:id="painleve-1903-art-23">
+        <title>Premier cas</title>
+        <p>
+            Supposons que les coefficients <m>\alpha(y) , \beta(y) , \ldots , \varpi(y)</m> ne soient pas tous des constantes; soit <m>\lambda</m> le premier de ces coefficients qui dépende effectivement de <m>y</m>, et soit <m>\lambda(y)u_1^k</m> le terme correspondant de la série <xref ref="painleve-1903-eq-33" text="custom">(33)</xref>. Posons:
+            <md>
+                <mrow>u = -h + u_1^m, \qquad v = \alpha u_1^n + \beta u_1^{n-1} + \ldots + wu_1^k, \qquad (k \geqq 0).</mrow>
+            </md>
+            <!-- page 27 (PDF 39) -->
+            Les fonctions <m>x , y , z</m> de <m>u , v</m> deviennent des fonctions méromorphes de <m>u_1 , w</m> qui vérifient (pour les grandes valeurs de <m>u_1</m>) les relations:
+            <!-- Original: (34) -->
+            <md>
+                <mrow xml:id="painleve-1903-eq-34">u_1 = \frac{a_0(y)}{X} + a_1(y) + a_2(y)X + \ldots, \quad w = \lambda(y) + \frac{\mu(y)}{u_1} + \ldots, \quad [\lambda'(y) \neq 0]. \tag{34}</mrow>
+            </md>
+            Soit <m>y_0</m> une valeur <em>arbitraire</em> de <m>y</m> (valeur pour laquelle les fonctions algébriques <m>a_0(y) , a_1(y) , \ldots , \lambda(y) , \mu(y) , \ldots</m> sont holomorphes et <m>a_0</m> différent de zéro); pour <m>u_1 = \infty</m> et <m>y = y_0</m>, <m>w</m> prend la valeur <m>w_0 = \lambda(y_0)</m>, <em>variable avec <m>y_0</m></em>. Pour plus de clarté, remplaçons <m>u_1</m> par <m>\frac{1}{u'}</m>; le système
+            <md>
+                <mrow>u' = X\left[\frac{1}{a_0(y)} + b_1(y)X + b_2(y)X^2 + \ldots\right], \qquad w = \lambda(y) + \mu(y)u' + \ldots</mrow>
+            </md>
+            définit un couple de fonctions <m>X(u' , w) , y(u' , w)</m> qui pour <m>u' = 0</m>, <m>w = w_0</m> sont <em>holomorphes</em> et prennent les valeurs <m>X = 0</m>, <m>y = y_0</m>. Les fonctions méromorphes <m>x = X^l</m> et <m>y</m> de <m>(u_1 , w)</m> sont donc <em>rationnelles</em> en <m>u_1</m>.
+        </p>
+        <p>
+            Ceci revient à dire que la transformation:
+            <!-- Original: (29), the label printed again over this form of the transformation -->
+            <md>
+                <mrow xml:id="painleve-1903-eq-29-bis">v = \alpha(u + h)^{\frac{n}{m}} + \beta(u + h)^{\frac{n-1}{m}} + \ldots + w(u + h)^k \tag{29}</mrow>
+                <mrow>(m \geqq n \geqq k \geqq 0 , \quad h\ \text{constante arbitraire})</mrow>
+            </md>
+            <!-- As printed (PDF 39, 800 dpi): the last exponent is k, not k/m. -->
+            change les fonctions méromorphes <m>x , y</m> de <m>u , v</m> en deux fonctions de <m>u , w</m> qui sont <em>algébriques en <m>u</m></em>. Il résulte alors du lemme <xref ref="painleve-1903-lemma-a-bis" text="custom">A</xref> que <m>x</m> et <m>y</m> (par suite <m>z</m>) sont <em>rationnelles en <m>u , v</m></em>, à moins que la transformation <xref ref="painleve-1903-eq-29-bis" text="custom">(29)</xref> ne se réduise à la forme: <m>v = \alpha(u + h) + w</m>, (<m>\alpha</m> constante numérique). Il suffit alors de remplacer l'intégrale <m>J</m> par la combinaison <m>w = I - \alpha J</m> pour que les fonctions <m>x , y , z</m> soient <em>rationnelles en <m>u</m></em>. D'où cette conclusion:
+        </p>
+        <!-- Original: unnumbered italic statement, page 27 -->
+        <theorem xml:id="painleve-1903-theorem-premier-cas-non-log">
+            <statement>
+                <p>
+                    Dans le cas qui nous occupe, les fonctions <m>x , y , z</m> sont <alert>rationnelles</alert> en <m>u</m>, après qu'on a remplacé <m>v</m> par une combinaison linéaire convenable de <m>u , v</m>.
+                </p>
+            </statement>
+        </theorem>
+    </subsection>
+
+    <!-- Original: sub-heading "Deuxième cas." over no 24 -->
+    <!-- Original: 24. -->
+    <subsection xml:id="painleve-1903-art-24">
+        <title>Deuxième cas</title>
+        <p>
+            Supposons maintenant que dans le développement <xref ref="painleve-1903-eq-33" text="custom">(33)</xref> tous les coëfficients <m>\alpha , \beta , \ldots</m> jusqu'à <m>\varpi</m> inclusivement soient indépendants de <m>y</m>. Posons encore:
+            <md>
+                <mrow>u = -h + u_1^m, \qquad v = \alpha u_1^n + \beta u_1^{n-1} + \ldots + \nu u_1 + w.</mrow>
+            </md>
+        </p>
+        <!-- page 28 (PDF 40) -->
+        <p>
+            Si je montre que les fonctions <em>méromorphes</em> <m>x , y , z</m> de <m>u_1 , w</m> sont rationnelles en <m>u</m>, rien n'est changé à la conclusion précédente. Or les fonctions <m>x = \varphi(u , v)</m>, <m>y = \psi(u , v)</m> admettant un théorème d'addition, les fonctions
+            <md>
+                <mrow>x = \varphi(u_1^m - h , \alpha u_1^n + \ldots + w) \equiv \varphi_1(u_1 , w)</mrow>
+            </md>
+            et
+            <!-- The closing parenthesis is broken in the print (PDF 40); supplied. -->
+            <md>
+                <mrow>y = \psi(u_1^m - h , \alpha u_1^n + \ldots + w) \equiv \psi_1(u_1 , w)</mrow>
+            </md>
+            s'expriment algébriquement<!-- Original: footnote 1, page 28 --><fn xml:id="painleve-1903-fn-voir-note-25">Voir la <xref ref="painleve-1903-fn-valeurs-quelconques" text="custom">note 1, p. 25</xref>.</fn> à l'aide des quatre fonctions <em>méromorphes</em> à une variable:
+            <md>
+                <mrow>U_1(u_1) \amp = \varphi(u_1^m , \alpha u_1^n + \ldots + \nu u_1), \amp U_2(u_1) \amp = \psi(u_1^m , \alpha u_1^n + \ldots + \nu u_1),</mrow>
+                <mrow>V_1(w) \amp = \varphi(h , w), \amp V_2(w) \amp = \psi(h , w).</mrow>
+            </md>
+            Pour que <m>\varphi_1</m> et <m>\psi_1</m> soient rationnels en <m>u_1</m>, il faut et il suffit que <m>U_1 , U_2</m> le soient: c'est ce que je vais établir.
+        </p>
+        <p>
+            Remarquons d'abord qu'inversement <m>U_1 , U_2</m> peuvent s'exprimer algébriquement à l'aide de <m>V_1 , V_2</m> et de <m>x = \varphi_1</m>, <m>y = \psi_1</m>. Ceci posé, soit <m>\sigma(y)</m> le premier des coefficients <m>\varpi , \rho , \ldots</m> du développement <xref ref="painleve-1903-eq-33" text="custom">(33)</xref> qui dépend effectivement de <m>y</m>, et soit <m>\frac{\sigma(y)}{u_1^k}</m> le terme de <xref ref="painleve-1903-eq-33" text="custom">(33)</xref> correspondant.<!-- Original: footnote 2, page 28 --><fn xml:id="painleve-1903-fn-terme-existe">Un tel terme existe toujours; autrement, <m>v</m> serait fonction de <m>u_1</m>, et <m>PQ_1 - QP_1</m> identiquement nul.</fn> Faisons la substitution:
+            <!-- The first numerator and the fraction bars are faint (PDF 40): read rho, as in the formulas for W_1, W_2 below. -->
+            <md>
+                <mrow>w = \frac{\rho}{u_1} + \ldots + \frac{w'}{u_1^k}.</mrow>
+            </md>
+            Les égalités <xref ref="painleve-1903-eq-31" text="custom">(31)</xref>, <xref ref="painleve-1903-eq-32" text="custom">(32)</xref> équivalent alors aux suivantes:
+            <md>
+                <mrow>u_1 = \frac{a_0(y)}{X} + a_1 + \ldots, \qquad w' = \sigma(y) + \frac{\tau(y)}{u_1} + \ldots, \qquad [\sigma'(y) \neq 0],</mrow>
+            </md>
+            et ce dernier système définit un couple de fonctions <m>X(u_1 , w) , y(u_1 , w)</m> qui, pour <m>u_1 = \infty</m>, <m>w' = w'_0</m> (<em><m>w'_0</m> arbitraire</em>), sont holomorphes et prennent les valeurs <m>X = 0</m>, <m>y = y_0</m>. D'autre part, <m>V_1 , V_2</m> deviennent des fonctions <m>W_1(u_1 , w') \equiv V_1\left(\frac{\rho}{u_1} + \ldots + \frac{w'}{u_1^k}\right)</m>, <m>W_2(u_1 , w') \equiv V_2\left(\frac{\rho}{u_1} + \ldots + \frac{w'}{u_1^k}\right)</m> qui admettent
+            <!-- page 29 (PDF 41) -->
+            <m>u_1 = \infty</m> comme point régulier ou comme pôle. Les fonctions méromorphes <m>U_1(u_1) , U_2(u_1)</m> apparaissent ainsi comme des combinaisons algébriques de quatre fonctions <m>W_1 , W_2 , x , y</m> de <m>(u_1 , w')</m> qui (<m>w'</m> étant quelconque) sont algébroïdes pour <m>u_1 = \infty</m>: d'après le lemme (<xref ref="painleve-1903-lemma-b" text="custom">B</xref>), <m>U_1</m> et <m>U_2</m> sont rationnelles en <m>u_1</m>. C. Q. F. D.
+        </p>
+        <p>
+            La conclusion, dans le second cas, est la même que dans le premier. <em>Si donc il existe une courbe polaire non logarithmique, les fonctions <m>x , y , z</m> sont rationnelles en <m>u</m>, après qu'on a remplacé <m>v</m> par une combinaison linéaire convenable de <m>u , v</m>.</em>
+        </p>
+    </subsection>
+    </section>
+
+    <section xml:id="painleve-1903-polaire-logarithmique">
+    <title>Examen d'une courbe polaire logarithmique</title>
+    <!-- Original: 25. -->
+    <subsection xml:id="painleve-1903-art-25">
+        <title/>
+        <p>
+            Plaçons-nous maintenant dans l'hypothèses<!-- As printed (PDF 41). --> où la courbe polaire <m>x = 0</m> est logarithmique pour une au moins des deux branches <m>I , J</m> considérées. Les résidus correspondants <m>\alpha , \beta</m> de <m>I , J</m> ne sont pas nuls tous deux, soit <m>\beta \neq 0</m>; en substituant <m>\beta I - \alpha J</m> à <m>I</m> et <m>\frac{J}{\beta}</m> à <m>J</m>, on peut supposer <m>\alpha = 0</m>, <m>\beta = 1</m>. Dans ces conditions, le couple <m>I , J</m> se développe sous la forme suivante [voir le nº <xref ref="painleve-1903-art-10" text="custom">10</xref>]
+            <!-- Original: (35), (36) -->
+            <md>
+                <mrow xml:id="painleve-1903-eq-35">u = I(x , y , z) = \frac{A_0}{X^m} + \frac{A_1}{X^{m-1}} + \ldots + \frac{A_{m-1}}{X} + A_m + A_{m+1}X + \ldots, \tag{35}</mrow>
+                <mrow xml:id="painleve-1903-eq-36">v = J(x , y , z) = \frac{B_0}{X^n} + \frac{B_1}{X^{n-1}} + \ldots + \frac{B_{n-1}}{X} + \log X + B_n + B_{n+1}X + \ldots \tag{36}</mrow>
+            </md>
+        </p>
+        <p>
+            Dans ces conditions, les fonctions méromorphes <m>x , y , z</m> de <m>u , v</m> ne changent pas quand on augmente <m>v</m> de <m>2i\pi</m>, et sont, par suite, des fonctions <em>uniformes</em> de <m>\theta = e^v</m>, fonctions dont les seules singularités essentielles possibles, dans le champ des <m>\theta</m>, sont <m>\theta = 0</m>, <m>\theta = \infty</m>.
+        </p>
+        <p>
+            Je représenterai systématiquement, dans ce qui suit, par <m>\varphi(u , v) , \psi(u , v)</m> les fonctions <m>x , y</m> de <m>(u , v)</m>, par <m>\varphi_1(u , \theta) , \psi_1(u , \theta)</m> les fonctions <m>x , y</m> de <m>(u , \theta)</m>; on a:
+            <md>
+                <mrow>\varphi_1(u , \theta) \equiv \varphi(u , \log\theta), \qquad \psi_1(u , \theta) \equiv \psi(u , \log\theta).</mrow>
+            </md>
+        </p>
+        <!-- page 30 (PDF 42) -->
+        <p>
+            Je représenterai<!-- Original: footnote 1, page 30 --><fn xml:id="painleve-1903-fn-theta-un">Voir la <xref ref="painleve-1903-fn-valeurs-quelconques" text="custom">note 1, p. 25</xref>. A la valeur <m>v = 0</m>, correspond la valeur <m>\theta = 1</m>. Les fonctions <m>V_1(v) , V_2(v)</m> ne sont pas toutes deux des constantes, et ne peuvent, par suite, se réduire simultanément à des fractions rationnelles.</fn> par <m>V_1(v) , V_2(v)</m> les fonctions <m>\varphi(0 , v) , \psi(0 , v)</m>, et par <m>T_1(\theta) , T_2(\theta)</m> les fonctions <em>uniformes</em> <m>V_1(\log\theta) , V_2(\log\theta)</m>. D'après le théorème d'addition, <m>\varphi(u , v)</m> et <m>\psi(u , v)</m> s'expriment algébriquement à l'aide de <m>\varphi(u , 0)</m>, <m>\psi(u , 0)</m> et de <m>V_1(v) , V_2(v)</m>; pour démontrer que <m>x</m> et <m>y</m> sont des fonctions rationnelles de <m>\theta = e^v</m>, il suffit de démontrer que <em><m>T_1 , T_2</m> sont rationnelles en <m>\theta</m></em>. Mais le théorème d'addition définit encore <em>algébriquement</em>
+            <md>
+                <mrow>\varphi_1(u + u_0 , \overline{\theta\theta_0}) , \ \psi_1(u + u_0 , \overline{\theta\theta_0})</mrow>
+            </md>
+            à l'aide de <m>\varphi_1(u , \theta) , \psi_1(u , \theta) , \varphi_1(u_0 , \theta_0) , \psi_1(u_0 , \theta_0)</m>; en particulier, si on fait <m>u = u_0 = 0</m>, on voit que <m>T_1(\overline{\theta\theta_0}) , T_2(\overline{\theta\theta_0})</m> s'expriment <em>algébriquement</em> à l'aide de <m>T_1(\theta) , T_2(\theta) , T_1(\theta_0) , T_2(\theta_0)</m>; il en résulte notamment que <m>T_1\left(\frac{1}{\theta}\right)</m>, <m>T_2\left(\frac{1}{\theta}\right)</m> s'expriment algébriquement à l'aide de <m>T_1(\theta) , T_2(\theta)</m>. Si donc <m>T_1 , T_2</m> n'admettent pas la valeur <m>\theta = 0</m> comme singularité essentielle, il en va de même pour la valeur <m>\theta = \infty</m>. Autrement dit, si les fonctions <m>T_1(\theta) , T_2(\theta)</m> sont <em>méromorphes</em>, elles sont nécessairement <em>rationnelles</em>. D'où cette conclusion:
+        </p>
+        <!-- Original: unnumbered italic statement, page 30 -->
+        <theorem xml:id="painleve-1903-theorem-t-meromorphes">
+            <statement>
+                <p>
+                    Pour établir que les fonctions <m>x , y</m> de <m>u , \theta = e^v</m> sont <alert>rationnelles</alert> en <m>\theta</m>, il suffit de prouver que <m>T_1(\theta) , T_2(\theta)</m> sont méromorphes.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Ceci posé, distinguons deux cas suivant que l'entier <m>m</m> est positif ou nul.
+        </p>
+    </subsection>
+
+    <!-- Original: sub-heading "Premier cas: m > 0." over nos 26-28 -->
+    <!-- Original: 26. -->
+    <subsection xml:id="painleve-1903-art-26">
+        <title>Premier cas: <m>m > 0</m></title>
+        <p>
+            Posons <m>u_1 = (u + h)^{\frac{1}{m}}</m>, tirons <m>X</m> de l'équation <xref ref="painleve-1903-eq-35" text="custom">(35)</xref> et portons dans l'équation <xref ref="painleve-1903-eq-36" text="custom">(36)</xref>, en remarquant que
+            <md>
+                <mrow>\log X = -\log u_1 + \frac{1}{m}\log A_0(y) + \frac{a_1(y)}{u_1} + \frac{a_2(y)}{u_1^2} + \ldots</mrow>
+                <mrow>(A_0 , a_1 , a_2 , \ldots\ \text{algébriques en}\ y).</mrow>
+            </md>
+            <!-- page 31 (PDF 43) -->
+            Il vient
+            <!-- Original: (37) -->
+            <md>
+                <mrow xml:id="painleve-1903-eq-37">v = \alpha u_1^n + \beta u_1^{n-1} + \ldots + \nu u_1 - \log u_1 + \varpi + \frac{\rho}{u_1} + \ldots . \tag{37}</mrow>
+            </md>
+            Je dis d'abord que <em>tous les coëfficients <m>\alpha(y) , \beta(y) , \ldots , \nu(y)</m> sont des constantes.</em>
+        </p>
+        <p>
+            Supposons en effet qu'il en soit autrement; soit <m>\lambda</m> le premier des coëfficients <m>\alpha , \beta , \ldots , \nu</m> qui dépend effectivement de <m>y</m>, et soit <m>\lambda u_1^k</m> le terme correspondant du développement <xref ref="painleve-1903-eq-37" text="custom">(37)</xref>. Faisons le changement de variables:
+            <md>
+                <mrow>u = u_1^m - h, \qquad v = \alpha u_1^n + \beta u_1^{n-1} + \ldots + wu_1^k \quad (k \geqq 1);</mrow>
+            </md>
+            je vais montrer que les fonctions <em>méromorphes</em> <m>x , y , z</m> de <m>u_1 , w</m> sont (pour <m>w</m> quelconque) <em>rationnelles en <m>u_1</m></em>; le lemme <xref ref="painleve-1903-lemma-a-bis" text="custom">A</xref> conduit dès lors à cette conclusion absurde<!-- Original: footnote 1, page 31 --><fn xml:id="painleve-1903-fn-independantes-v">Les fonctions <m>x , y , z</m> de <m>u , v</m> ne changent pas quand on augmente <m>v</m> de <m>2i\pi</m>, et ne peuvent être rationnelles en <m>v</m> sans être indépendantes de <m>v</m>.</fn> que les fonctions <m>x , y , z</m> de <m>u , v</m> sont <em>rationnelles</em>.
+        </p>
+        <p>
+            A cet effet, substituons à la variable <m>w</m> la variable <m>v_1</m> définie par l'égalité:
+            <md>
+                <mrow>v = \alpha u_1^n + \beta u_1^{n-1} + \ldots + v_1u_1^k - \log u_1,</mrow>
+            </md>
+            ce qui entraîne
+            <md>
+                <mrow>w = v_1 - \frac{\log u_1}{u_1^k},</mrow>
+            </md>
+            et posons<!-- Original: footnote 2, page 31 --><fn xml:id="painleve-1903-fn-phi-psi-uniformes"><m>\Phi</m> et <m>\Psi</m> sont uniformes mais peuvent admettre <m>u_1 = \infty</m>, <m>u_1 = 0</m>, <m>v_1 = \infty</m> comme points essentiels.</fn>: <m>x = \Phi(u_1 , v_1)</m>, <m>y = \Psi(u_1 , v_1)</m>; les égalités <xref ref="painleve-1903-eq-35" text="custom">(35)</xref> et <xref ref="painleve-1903-eq-36" text="custom">(36)</xref> prennent la forme:
+            <!-- The equals signs and the brackets of the last condition are faint (PDF 43). -->
+            <md>
+                <mrow>u_1 = \frac{b_1(y)}{X} + b_2(y) + b_3(y)X + \ldots, \qquad v_1 = \lambda(y) + \frac{\mu(y)}{u_1} + \ldots, \qquad (\lambda'(y) \neq 0).</mrow>
+            </md>
+            et si <m>c</m> désigne la valeur (<em>arbitraire</em>) <m>\lambda(y_0)</m>, les deux dernières équations définissent un couple <m>X(u_1 , v) , y(u_1 , v)</m> qui pour <m>u_1 = \infty</m>, <m>v_1 = c</m> est holomorphe et prend les valeurs <m>X = 0</m>, <m>y = y_0</m>. Les fonctions <m>\Phi , \Psi</m> sont
+            <!-- page 32 (PDF 44) -->
+            donc <em>holomorphes</em> pour <m>u_1 = \infty</m>, <m>v_1 = c</m>, et quand on donne à <m>u_1</m> de grandes valeurs, à <m>v_1</m> des valeurs voisines de <m>c</m>, <m>\Phi</m> et <m>\Psi</m> diffèrent très peu de 0 et <m>y_0</m>.
+        </p>
+        <p>
+            Revenons maintenant à la variable <m>w</m>, et soit <m>x = \Phi_1(u_1 , w)</m>, <m>y = \Psi_1(u_1 , w)</m>; on a:
+            <md>
+                <mrow>\Phi_1 = \Phi\left(u_1 , w + \frac{\log u_1}{u_1^k}\right) = \Phi(u_1 , w + \varepsilon),</mrow>
+            </md>
+            <m>\varepsilon</m> tendant vers zéro<!-- Original: footnote 1, page 32 --><fn xml:id="painleve-1903-fn-determination-log">Les fonctions <m>\Phi_1(u , w)</m>, <m>\Psi_1(u , w)</m> sont uniformes; il est donc loisible, dans <m>\frac{\log u_1}{u_1^k}</m>, de prendre la détermination de <m>\log u_1</m> telle que sa partie imaginaire soit comprise entre 0 et <m>2\pi</m>.</fn> avec <m>\frac{1}{u_1}</m>. Donnons à <m>w</m> la valeur constante <m>c</m>; la fonction <m>\Phi_1(u_1 , h) = \Phi(u_1 , h + \varepsilon)</m><!-- As printed (PDF 44): h, where the sentence has just named the constant c. --> diffère très peu de zéro quand <m>u_1</m> tend arbitrairement vers l'infini; elle est donc holomorphe pour <m>u_1 = \infty</m>, et, comme elle est méromorphe, c'est une fonction rationnelle de <m>u_1</m>. La même conclusion s'applique à <m>y</m>, donc à <m>z</m>, résultat absurde. C. Q. F. D.
+        </p>
+    </subsection>
+
+    <!-- Original: 27. -->
+    <subsection xml:id="painleve-1903-art-27">
+        <title/>
+        <p>
+            Ce point établi, je vais montrer que, (moyennant une transformation linéaire effectuée sur <m>u , v</m>), <m>x , y , z</m> <em>sont, dans le cas qui nous occupe, rationnelles en <m>u</m> et <m>\theta = e^v</m></em>.
+        </p>
+        <p>
+            Puisque <m>\alpha , \beta , \ldots , \nu</m> sont des constantes, posons:
+            <!-- Original: (38) -->
+            <md>
+                <mrow xml:id="painleve-1903-eq-38">v = \alpha u_1^n + \beta u_1^{n-1} + \ldots + \nu u_1 + \log\tau \equiv H(u_1) + \log\tau, \qquad u = u_1^m - h; \tag{38}</mrow>
+            </md>
+            <m>x = \varphi(u , v)</m> et <m>y = \psi(u , v)</m> deviennent des fonctions uniformes de <m>u_1 , \tau</m> dont les seules singularités essentielles possibles sont <m>u_1 = \infty</m>, <m>\tau = 0</m>, <m>\tau = \infty</m>, et qui, en vertu du théorème d'addition, s'expriment algébriquement<!-- Original: footnote 2, page 32 --><fn xml:id="painleve-1903-fn-forme-zero-zero">Ces expressions algébriques en <m>U_1 , U_2 , T_1 , T_2</m> ne sauraient être de la forme <m>\frac{0}{0}</m>, du moment que les valeurs <m>u = 0</m>, <m>v = 0</m> sont <em>quelconques</em> (voir la <xref ref="painleve-1903-fn-valeurs-quelconques" text="custom">note 1, p. 25</xref>). La même remarque s'applique à tous les raisonnements analogues.</fn> à l'aide des quatre fonctions:
+            <md>
+                <mrow>U_1 \amp = \varphi[u_1^m - h , H(u_1)], \amp U_2 \amp = \psi[u_1^m - h , H(u_1)],</mrow>
+                <mrow>T_1(\tau) \amp = \varphi(0 , \log\tau), \amp T_2(\tau) \amp = \psi(0 , \log\tau).</mrow>
+            </md>
+            <!-- page 33 (PDF 45) -->
+            Inversement, <m>T_1(\tau) , T_2(\tau)</m> s'expriment algébriquement à l'aide de <m>x(u_1 , \tau)</m>, <m>y(u_1 , \tau)</m> (et de <m>U_1 , U_2</m>). Les fonctions <m>T_1(\tau) , T_2(\tau)</m> sont donc <em>méromorphes</em> (et par suite <em>rationnelles</em>) si les fonctions <m>x(u_1 , \tau) , y(u_1 , \tau)</m> sont méromorphes; à ces dernières, substituons les fonctions <m>x(t , \tau) , y(t , \tau)</m> obtenues en posant <m>u_1 = \frac{t}{\tau}</m><!-- The denominator is a small worn glyph (PDF 45, 900 dpi), read tau (the text then replaces tau by t/u_1). -->, fonctions qui ne sauraient présenter de singularités essentielles en dehors de <m>t = \infty</m>, <m>\tau = 0</m>, <m>\tau = \infty</m>.<!-- Original: footnote 1, page 33 --><fn xml:id="painleve-1903-fn-u1-tau">Si les fonctions <m>x(t , \tau) , y(t , \tau) , z(t , \tau)</m> sont méromorphes, il en est de même sûrement des fonctions obtenues en remplaçant <m>t</m> par <m>u_1\tau</m>.</fn> Je dis que <m>\tau = 0</m> n'est pas un point essentiel de ces fonctions, ou, si on veut, en remplaçant <m>\tau</m> par <m>\frac{t}{u_1}</m>, que <m>u_1 = \infty</m> <em>est un point régulier ou un pôle des fonctions <m>x(u_1 , t)</m>, <m>y(u_1 , t)</m></em>. Pour nous en rendre compte, changeons <m>\log\tau</m> en <m>\log t - \log u_1</m> dans l'équation <xref ref="painleve-1903-eq-38" text="custom">(38)</xref>: on voit que <m>x(u_1 , t) , y(u_1 , t)</m> s'expriment algébriquement à l'aide de <m>T_1(t) , T_2(t) , U'_1 , U'_2</m>, si <m>U'_1 , U'_2</m> désignent les fonctions déduites de <m>U_1 , U_2</m> en y remplaçant <m>H(u_1)</m> par <m>H(u_1) - \log u_1</m>; à savoir:
+            <md>
+                <mrow>U'_1 = \varphi[u_1^m - h , H(u_1) - \log u_1], \qquad U'_2 = \psi[u_1^m - h , H(u_1) - \log u_1].</mrow>
+            </md>
+            Tout revient donc à démontrer que <m>u_1 = \infty</m> <em>n'est pas un point essentiel de <m>U'_1(u_1) , U'_2(u_1)</m></em>.
+        </p>
+        <p>
+            Admettons, pour un instant, ce résultat. Alors, <m>T_1(t) , T_2(t)</m> sont nécessairement rationnels, et comme <m>U_1 , U_2</m> s'expriment algébriquement à l'aide de <m>U'_1 , U'_2 , T_1(u_1) , T_2(u_1)</m>, les fonctions méromorphes <m>U_1(u_1) , U_2(u_1)</m> sont aussi rationnelles. Il suit de là que les fonctions <m>x(u_1 , \tau) , y(u_1 , \tau)</m> sont rationnelles en <m>u_1 , \tau</m>; par conséquent, <m>x(u , v) , y(u , v)</m> deviennent des fonctions algébriques de <m>u</m> quand on y fait le changement de variables
+            <md>
+                <mrow>v = \alpha(u + h)^{\frac{n}{m}} + \beta(u + h)^{\frac{n-1}{m}} + \ldots + \nu(u + h)^{\frac{1}{m}} + w;</mrow>
+            </md>
+            mais, d'après le lemme <xref ref="painleve-1903-lemma-a-bis" text="custom">A</xref>, ceci exige que <m>x , y , z</m> soient rationnels en <m>u , v</m> (résultat absurde), à moins que la relation entre <m>v</m> et <m>w</m> ne soit de la forme: <m>v = \alpha u + w</m>. En substituant à <m>v</m> la combinaison <m>v - \alpha u</m>, on voit que <em>les fonctions <m>x , y , z</m> de <m>(u , v)</m> sont rationnelles en <m>u</m> et en <m>\theta = e^v</m></em>. C. Q. F. D.
+        </p>
+    </subsection>
+    <!-- page 34 (PDF 46) -->
+    <!-- Original: 28. -->
+    <subsection xml:id="painleve-1903-art-28">
+        <title/>
+        <p>
+            Il nous reste donc seulement à démontrer que <m>U'_1(u_1) , U'_2(u_1)</m> sont holomorphes ou rationnels pour <m>u_1 = \infty</m>. Or écrivons les relations entre <m>X , y , u_1 , t</m>, déduites des équations <xref ref="painleve-1903-eq-35" text="custom">(35)</xref>, <xref ref="painleve-1903-eq-36" text="custom">(36)</xref>, <xref ref="painleve-1903-eq-37" text="custom">(37)</xref>; ces relations sont de la forme:
+            <!-- Original: (39); the label is faint at the left margin (PDF 46). The curled letter delta (or partial) is read as delta. -->
+            <md>
+                <mrow xml:id="painleve-1903-eq-39">\left|\begin{aligned} \amp u_1 = \frac{b_0(y)}{X} + b_1(y) + b_2(y)X + \ldots, \\ \amp t = e^{\varpi}\left[1 + \frac{\rho}{u_1} + \ldots\right] \equiv \delta(y) + \frac{\eta(y)}{u_1} + \ldots \qquad (\delta \not\equiv 0), \end{aligned}\right. \tag{39}</mrow>
+            </md>
+            soit <m>\varkappa(y)</m> le premier des coefficients <m>\delta , \eta , \ldots</m> qui dépende effectivement de <m>y</m> et soit <m>\frac{\varkappa(y)}{u_1^j}</m> le terme correspondant du développement <xref ref="painleve-1903-eq-39" text="custom">(39)</xref>. Faisons un dernier changement de variables:
+            <md>
+                <mrow>t = \delta + \frac{\eta}{u_1} + \ldots + \frac{t'}{u_1^j}, \qquad (\delta \neq 0);</mrow>
+            </md>
+            les relations:
+            <!-- The first numerator and the equals signs are faint (PDF 46): read b_0(y), as in (39). -->
+            <md>
+                <mrow>u_1 = \frac{b_0(y)}{X} + b_1(y) + b_2(y)X + \ldots, \qquad t' = \varkappa(y) + \frac{\lambda(y)}{u_1} + \ldots, \quad (\varkappa'(y) \not\equiv 0)</mrow>
+            </md>
+            nous montrent, d'après un raisonnement déjà fait, que les fonctions <m>x , y</m> de <m>(u_1 , t')</m> sont holomorphes pour <m>u_1 = \infty</m>; mais ces fonctions s'expriment algébriquement à l'aide de <m>U'_1 , U'_2</m>, et des fonctions <m>T'_1 , T'_2</m> de <m>u_1 , t'</m> obtenues en remplaçant dans <m>T_1 , T_2</m> la variable <m>t</m> par l'expression
+            <md>
+                <mrow>t = \delta + \frac{\eta}{u_1} + \ldots + \frac{t'}{u_1^j};</mrow>
+            </md>
+            <m>T'_1</m> et <m>T'_2</m> sont holomorphes (ou fractionnaires) pour <m>u_1 = \infty</m>; car l'argument <m>t</m> pour <m>u_1 = \infty</m> (et <m>t'</m> quelconque) s'y réduit<!-- Original: footnote 1, page 34 --><fn xml:id="painleve-1903-fn-j-nul">Si <m>j = 0</m>, autrement dit si <m>\delta'(y) \not\equiv 0</m>, <m>t</m> coïncide avec <m>t'</m> et <m>T'_1 , T'_2</m> ne dépendent que de <m>t</m>.</fn> à <m>\delta \neq 0</m>. Inversement, d'ailleurs, <m>U'_1</m> et <m>U'_2</m> s'expriment algébriquement à l'aide des quatre fonctions <m>x(u_1 , t') , y(u_1 , t') , T'_1 , T'_2</m>, toutes quatre algébroïdes pour <m>u_1 = \infty</m>; <em>le point <m>u_1 = \infty</m> n'est donc pas un point essentiel de <m>U'_1(u'_1) , U'_2(u_1)</m></em><!-- As printed (PDF 46): the prime on the first argument. -->. La discussion du cas <m>m > 0</m> est achevée.
+        </p>
+    </subsection>
+
+    <!-- page 35 (PDF 47) -->
+    <!-- Original: sub-heading "Deuxième cas: m = 0." over nos 29-31 -->
+    <!-- Original: 29. -->
+    <subsection xml:id="painleve-1903-art-29">
+        <title>Deuxième cas: <m>m = 0</m></title>
+        <p>
+            Supposons d'abord <em>que <m>n</m> soit nul en même temps que <m>m</m></em>, (autrement dit que <m>I , J</m> ne deviennent infinies que <em>logarithmiquement</em> sur la courbe polaire). Ecrivons les deux égalités:
+            <!-- Original: (40), (41) -->
+            <md>
+                <mrow xml:id="painleve-1903-eq-40">u \amp = A_0(y) + A_1(y)X + A_2(y)X^2 + \ldots . \tag{40}</mrow>
+                <mrow xml:id="painleve-1903-eq-41">v \amp = \log X + B_0(y) + B_1(y)X + \ldots \tag{41}</mrow>
+            </md>
+            Posons <m>\theta = e^v</m>, et montrons que <em><m>x , y , z</m> sont des fonctions méromorphes de <m>u , \theta</m>, par suite</em> [nº <xref ref="painleve-1903-art-25" text="custom">25</xref>] <em>des fonctions <alert>rationnelles</alert> de <m>\theta</m></em>. L'équation <xref ref="painleve-1903-eq-41" text="custom">(41)</xref> devient:
+            <!-- Original: (42) -->
+            <md>
+                <mrow xml:id="painleve-1903-eq-42">\theta = X[c_0(y) + c_1(y)X + c_2(y)X^2 + \ldots], \qquad c_0 \equiv e^{B_0(y)} \not\equiv 0; \tag{42}</mrow>
+            </md>
+            en portant dans <xref ref="painleve-1903-eq-40" text="custom">(40)</xref> la valeur de <m>X</m> tirée de <xref ref="painleve-1903-eq-42" text="custom">(42)</xref>, on trouve:
+            <md>
+                <mrow>u = \alpha(y) + \beta(y)\theta + \ldots + \lambda(y)\theta^j + \ldots .</mrow>
+            </md>
+            Soit <m>\lambda</m> le premier des coëfficients <m>\alpha , \beta , \ldots , \lambda , \ldots</m> qui dépende effectivement de <m>y</m>. La transformation:
+            <md>
+                <mrow>u = \alpha + \beta\theta + \ldots + u_1\theta^j</mrow>
+            </md>
+            conduit aux relations suivantes entre <m>u_1 , \theta , X , y</m>:
+            <md>
+                <mrow>u_1 = \lambda(y) + \mu(y)\theta + \nu(y)\theta^2 + \ldots, \qquad \theta = X[c_0 + c_1X + \ldots], \qquad [\lambda'(y) \not\equiv 0],</mrow>
+            </md>
+            et d'après un raisonnement déjà employé, ces équations sont vérifiées par un couple: <m>X(u_1 , \theta) , y(u_1 , \theta)</m>, holomorphe pour <m>u_1 = u_1^0</m>, <m>\theta = 0</m>. Les fonctions <m>x(u_1 , \theta) , y(u_1 , \theta)</m>, sont donc holomorphes pour <m>\theta = 0</m>; mais d'autre part, elles s'expriment algébriquement<!-- Original: footnote 1, page 35 --><fn xml:id="painleve-1903-fn-voir-note-25-b">Voir la <xref ref="painleve-1903-fn-valeurs-quelconques" text="custom">note 1, p. 25</xref>.</fn> à l'aide des quatre fonctions:
+            <md>
+                <mrow>U_1 = \varphi(\alpha + \beta\theta + \ldots + u_1\theta^j , 0), \qquad U_2 = \psi(\alpha + \beta\theta + \ldots + u_1\theta^j , 0),</mrow>
+                <mrow>T_1 = \varphi(0 , \log\theta), \qquad T_2 = \psi(0 , \log\theta),</mrow>
+            </md>
+            et inversement <m>T_1 , T_2</m> s'expriment algébriquement à l'aide des fonctions <m>U_1 , U_2 , x(u_1 , \theta) , y(u_1 , \theta)</m> qui <em>toutes les quatre</em><!-- Original: footnote 2, page 35 --><fn xml:id="painleve-1903-fn-evidente">La chose est évidente pour <m>U_1 , U_2</m> puisque les fonctions <m>x = \varphi(u , v) , y = \psi(u , v)</m> sont méromorphes.</fn> <em>sont holomorphes ou</em>
+            <!-- page 36 (PDF 48) -->
+            <em>fractionnaires pour <m>\theta = 0</m></em>. Les fonctions uniformes <m>T_1(\theta) , T_2(\theta)</m> ne sauraient donc admettre <m>\theta = 0</m> comme point essentiel, et sont des fonctions méromorphes (par suite rationnelles) de <m>\theta</m>. Il en est donc de même des fonctions <m>x , y , z</m> de <m>u , \theta</m>. C. Q. F. D.
+        </p>
+    </subsection>
+
+    <!-- Original: 30. -->
+    <subsection xml:id="painleve-1903-art-30">
+        <title/>
+        <p>
+            Je vais établir maintenant que le cas précédent est le seul possible si <m>m</m> est nul, autrement dit que <em><m>n</m> est nécessairement nul avec <m>m</m></em>. Admettons en effet qu'il en soit autrement et voyons que l'hypothèse est absurde.
+        </p>
+        <p>
+            Soit donc <m>m = 0</m>, <m>n > 0</m>. Nous distinguerons ce cas en deux sous-cas suivant que <m>A_0(y)</m> est ou non une constante.
+        </p>
+        <!-- Original: centred sub-heading "Premier sous-cas: m = 0, n > 0, A'_0(y) ≢ 0." inside no 30 -->
+        <paragraphs xml:id="painleve-1903-premier-sous-cas">
+            <title>Premier sous-cas: <m>m = 0 , n > 0 , A'_0(y) \not\equiv 0</m></title>
+            <p>
+                Ecrivons les deux égalités
+                <!-- Original: (43), (44) -->
+                <md>
+                    <mrow xml:id="painleve-1903-eq-43">u = A_0(y) + A_1(y)X + A_2(y)X^2 + \ldots, \quad [A'_0(y) \not\equiv 0], \tag{43}</mrow>
+                    <mrow xml:id="painleve-1903-eq-44">v = \frac{B_0(y)}{X^n} + \frac{B_1(y)}{X^{n-1}} + \ldots + \frac{B_{n-1}(y)}{X} + \log X + B_n(y) + B_{n+1}(y)X + \ldots, \tag{44}</mrow>
+                    <mrow>(n > 0);</mrow>
+                </md>
+                soit <m>y_0</m> une valeur quelconque (non exceptionnelle) de <m>y</m>, et <m>u_0</m> la valeur correspondante de <m>A_0</m>; si nous donnons à <m>u</m>, dans <xref ref="painleve-1903-eq-43" text="custom">(43)</xref>, la valeur (<em>arbitraire</em>) <m>u_0</m>, nous pouvons en tirer <m>y</m> sous la forme:
+                <md>
+                    <mrow>y = y_0 + gX + hX^2 + \ldots,</mrow>
+                </md>
+                et en portant dans <xref ref="painleve-1903-eq-44" text="custom">(44)</xref> il vient:
+                <!-- Original: (45); the label and the relation sign of the second line are worn (PDF 48): the sign is read as =. -->
+                <md>
+                    <mrow xml:id="painleve-1903-eq-45">\left|\begin{aligned} v \amp = \frac{B_0(y_0)}{X^n} + \frac{C_1}{X^{n-1}} + \ldots + \frac{C_{n-1}}{X} + \log X + C_n + C_{n+1}X + \ldots , \\ \amp = \frac{B_0(y_0)}{X^n}(1 + \varepsilon), \end{aligned}\right. \tag{45}</mrow>
+                </md>
+                quand <m>X</m> tend vers zéro <em>arbitrairement</em>, <m>v</m> tend vers l'infini arbitrairement<!-- Original: footnote 1, pages 36-37 (the note runs over to page 37) --><fn xml:id="painleve-1903-fn-cercle">Posons <m>w = \frac{v}{B_0(y_0)} = \rho(\cos\omega + i\sin\omega)</m>, <m>X = r(\cos\varphi + i\sin\varphi)</m>, <m>\log X = \log r + i\varphi</m>, (<m>\varphi</m> restant compris expressément entre 0 et <m>3\pi</m>); dans ces conditions, <m>\varepsilon</m> tend vers zéro <!-- the footnote continues on page 37 (PDF 49) -->avec <m>X</m>; d'une façon précise, <m>\eta</m> désignant une quantité positive prise d'avance aussi petite qu'on veut, on a: <m>|\varepsilon| \lt \eta</m>, dès que <m>|X|</m> est inférieur à une certaine quantité <m>\mu</m>, et par suite: <m>w = \frac{1}{r^n}(\cos n\varphi - i\sin n\varphi)\lambda(\cos a + i\sin a)</m>, avec <m>1 - \eta \leqq \lambda \leqq 1 + \eta</m>, <m>-\eta \leqq \sin a \leqq \eta</m>; <!-- A display in the original; a footnote holds no display. -->si donc <m>x</m> varie de <m>\mu</m> à 0 et <m>\varphi</m> de 0 à <m>3\pi</m>, on voit que <m>w</m> coïncide avec tous les points extérieurs à un cercle décrit de l'origine comme centre avec un rayon égal à <m>\frac{1 + \eta}{\mu^n}</m>: <m>v</m> coïncide avec tous les points dont le module dépasse <m>|B_0(y_0)|\frac{(1 + \eta)}{\mu^n}</m>.</fn>
+                <!-- page 37 (PDF 49) -->
+                d'après l'égalité <xref ref="painleve-1903-eq-45" text="custom">(45)</xref>; donc si, pour <m>u = u_0</m>, <m>v</m> tend arbitrairement vers l'infini, la fonction uniforme <m>x = X^l(u_0 , v)</m> tend vers zéro, <m>y</m> tend vers <m>y_0</m>. Les fonctions méromorphes <m>x , y , z</m> de <m>u , v</m> seraient donc rationnelles en <m>v</m>, ce qui est absurde. C. Q. F. D.
+            </p>
+        </paragraphs>
+    </subsection>
+
+    <!-- Original: sub-heading "Second sous-cas: m = 0, n > 0, A'_0(y) ≡ 0." over no 31 -->
+    <!-- Original: 31. -->
+    <subsection xml:id="painleve-1903-art-31">
+        <title>Second sous-cas: <m>m = 0 , n > 0 , A'_0(y) \equiv 0</m></title>
+        <p>
+            Il est loisible d'admettre que la valeur constante <m>A_0</m> est nulle (en augmentant <m>u</m> d'une constante) et d'écrire:
+            <!-- Original: (46) -->
+            <md>
+                <mrow xml:id="painleve-1903-eq-46">\left|\begin{aligned} \amp u = X^q\{A_q(y) + XA_{q+1}(y) + \ldots\}, \qquad q > 0, \\ \amp v = \frac{B_0(y)}{X^n} + \frac{B_1(y)}{X^{n-1}} + \ldots + \frac{B_{n-1}(y)}{X} + \log X + B_n(y) + B_{n+1}(y)X + \ldots \end{aligned}\right. \tag{46}</mrow>
+            </md>
+            Si nous remplaçons <m>u</m> par <m>u_1^q</m>, et si nous tirons <m>X</m> de la première équation <xref ref="painleve-1903-eq-46" text="custom">(46)</xref>, il vient [en remarquant que <m>\log u_1 = \log X + a_0(y) + a_1(y)X + \ldots</m>]:
+            <!-- Original: (47) -->
+            <md>
+                <mrow xml:id="painleve-1903-eq-47">v = \frac{\alpha}{u_1^n} + \frac{\beta}{u_1^{n-1}} + \ldots + \frac{\nu}{u_1} + \log u_1 + \varpi + \rho u_1 + \ldots . \tag{47}</mrow>
+            </md>
+            Soit <m>\lambda</m> le premier des coëfficients <m>\alpha , \beta , \ldots , \varpi , \ldots</m> qui dépend effectivement de <m>y</m>, et soit <m>\frac{\lambda}{u_1^k}</m> le terme correspondant du développement <xref ref="painleve-1903-eq-47" text="custom">(47)</xref>, (<m>k > 0</m> ou <m>\lt 0</m> ou <m>= 0</m>). Posons:
+            <!-- Original: (48) -->
+            <md>
+                <mrow xml:id="painleve-1903-eq-48">v = \log u_1 + \frac{\alpha}{u_1^n} + \frac{\beta}{u_1^{n-1}} + \ldots + \frac{w}{u_1^k}, \qquad (k > 0\ \text{ou} = 0\ \text{ou} \lt 0); \tag{48}</mrow>
+            </md>
+        </p>
+        <!-- page 38 (PDF 50) -->
+        <p>
+            on peut écrire
+            <md>
+                <mrow>v = \frac{\alpha}{u_1^n}(1 + \varepsilon),</mrow>
+            </md>
+            <m>\varepsilon</m> tendant vers zéro (pour <m>w = w_0</m>) quand <m>u_1</m> tend vers l'infini sur une direction quelconque, et (d'après la <xref ref="painleve-1903-fn-cercle" text="custom">note 1 de la page 36</xref>), quand <m>u_1</m> tend vers zéro arbitrairement, <m>v</m> tend arbitrairement vers l'infini.
+        </p>
+        <p>
+            D'autre part, <m>X , y , u_1 , w</m> vérifient deux relations de la forme:
+            <md>
+                <mrow>u_1 \amp = X[C_0(y) + C_1(y)X + C_2(y)X^2 + \ldots], \amp \amp (C_0 = \sqrt[q]{A_q},\ \text{etc})</mrow>
+                <mrow>w \amp = \lambda(y) + u_1\mu(y) + u_1^2\nu(y) + \ldots, \amp \amp \lambda'(y) \not\equiv 0,</mrow>
+            </md>
+            et, d'après un raisonnement constamment employé, ces relations montrent que les fonctions <m>x = X^l</m> et <m>y</m> de <m>u_1 , w</m> sont holomorphes pour <m>u_1 = 0</m>, <m>w = w_0</m>.
+        </p>
+        <p>
+            Mais les fonctions <m>x , y</m> de <m>u_1 , w</m> s'expriment algébriquement à l'aide des quatre fonctions: <m>U_1 = \varphi(u_1^q , 0)</m>, <m>U_2 = \psi(u_1^q , 0)</m>, et <m>V'_1 , V'_2</m>, si <m>V'_1 , V'_2</m> désignent les fonctions <m>V_1 = \varphi(0 , v)</m>, <m>V_2 = \psi(0 , v)</m>, où on a remplacé <m>v</m> par l'expression <m>v = \log u_1 + \frac{\alpha}{u_1^n} + \ldots + \frac{w}{u_1^k}</m>; réciproquement <m>V'_1 , V'_2</m> s'expriment algébriquement à l'aide des fonctions <m>U_1 , U_2 , x(u_1 , w) , y(u_1 , w)</m> qui sont toutes les quatre, holomorphes ou fractionnaires pour <m>u_1 = 0</m>; <m>V'_1</m> et <m>V'_2</m> sont donc aussi holomorphes ou fractionnaires pour <m>u_1 = 0</m>. Or, quand <m>u_1</m> tend vers zéro, la variable <m>v = \frac{\alpha}{u_1^n}(1 + \varepsilon)</m> tend vers l'infini <em>arbitrairement;</em> les fonctions <em>méromorphes</em> <m>V_1(v) , V_2(v)</m> sont donc bien déterminées quand <m>v</m> croît indéfiniment; ce sont, par suite, des fractions rationnelles de <m>v</m>; résultat absurde. C. Q. F. D.
+        </p>
+    </subsection>
+    </section>
+
+    <section xml:id="painleve-1903-consequences">
+    <title>Conséquences de la double discussion précédente. Théorème définitif</title>
+    <!-- Original: 32. -->
+    <subsection xml:id="painleve-1903-art-32">
+        <title/>
+        <p>
+            Les conclusions des nºs <xref ref="painleve-1903-art-23" text="custom">23</xref>, <xref ref="painleve-1903-art-24" text="custom">24</xref>, <xref ref="painleve-1903-art-27" text="custom">27</xref>, <xref ref="painleve-1903-art-29" text="custom">29</xref>, <xref ref="painleve-1903-art-30" text="custom">30</xref> et <xref ref="painleve-1903-art-31" text="custom">31</xref> se résument ainsi:
+        </p>
+        <p>
+            Après une transformation linéaire convenable effectuée sur <m>u , v</m>,
+        </p>
+        <!-- page 39 (PDF 51) -->
+        <p>
+            1º <em>ou bien les fonctions <m>x , y , z</m> de <m>u , v</m> sont rationnelles en <m>u</m>;</em>
+        </p>
+        <p>
+            2º <em>ou bien les fonctions <m>x , y , z</m> sont rationnelles en <m>e^u</m>, et les intégrales <m>I , J</m> ne peuvent devenir infinies que logarithmiquement.</em>
+        </p>
+        <p>
+            Le cas 1º a été étudié aux nºs <xref ref="painleve-1903-art-12" text="custom">12</xref><ndash/><xref ref="painleve-1903-art-16" text="custom">16</xref>.
+        </p>
+        <p>
+            Dans le cas 2º, <m>I</m> et <m>J</m> admettent le couple de périodes polaires <m>(2i\pi , 0)</m>. Si <m>J</m> ne présente pas de courbes polaires, on rentre dans l'hypothèse qui fait l'objet des nºs <xref ref="painleve-1903-art-17" text="custom">17</xref><ndash/><xref ref="painleve-1903-art-19" text="custom">19</xref>. Si <m>J</m> présente une courbe polaire, cette courbe est nécessairement logarithmique, et si le couple de résidus correspondants est <m>\alpha , \beta</m>, (<m>\beta \neq 0</m>), il suffit de remplacer <m>u</m> par <m>u - \frac{\alpha}{\beta}v</m> et <m>v</m> par <m>\frac{v}{\beta}</m> pour que <m>I</m> et <m>J</m> admettent les deux couples de périodes polaires <m>(2i\pi , 0)</m> et <m>(0 , 2i\pi)</m>. Dans ces conditions, <em><m>x , y , z</m> sont rationnelles en <m>t = e^u</m>, <m>\theta = e^v</m></em>.
+        </p>
+        <p>
+            Inversement, <m>t</m> et <m>\theta</m> sont <em>algébriques</em> en <m>x , y , z</m>. Je dis qu'on peut toujours faire en sorte que <em><m>t</m> et <m>\theta</m> soient rationnelles en <m>x , y , z</m></em>. Tout d'abord, les résidus de <m>I</m> (et de <m>J</m>) sont réels et commensurables, et en multipliant <m>I</m> (ou <m>J</m>) par un certain entier, on peut les supposer entiers, premiers entre eux: la plus petite période de <m>I</m> (et aussi de <m>J</m>) est alors <m>2i\pi</m>. A la période <m>2i\pi</m> de <m>I</m> correspond une période <m>2mi\pi</m> de <m>J</m>; en remplaçant <m>J</m> par <m>J_1 = J - mI</m>, on annule <m>m</m>; seulement, la plus petite période de <m>J_1</m> peut n'être plus <m>2i\pi</m>, mais <m>2i\pi k</m>, (<m>k</m> entier); l'entier <m>k</m> entre alors en facteur dans tous les résidus de <m>J_1</m>, soit <m>J_2 = \frac{J_1}{k}</m>; à la période <m>2i\pi</m> de <m>J_2</m> correspond une période <m>2i\pi l</m> de <m>I</m>; je remplace <m>I</m> par <m>I_1 = I - lJ_2</m>, et les intégrales <m>I_1 , J_2</m> admettent les couples primitifs de périodes:
+            <md>
+                <mrow>\begin{pmatrix} 2i\pi , \amp 0 \\ 0 \ , \amp 2i\pi \end{pmatrix};</mrow>
+            </md>
+            <m>e^{J_1}</m><!-- As printed (PDF 51, 900 dpi): J_1, where I_1 is meant. --> et <m>e^{J_2}</m> sont rationnels en <m>x , y , z</m>. Autrement dit, <em>après une substitution linéaire convenable effectuée sur <m>u , v</m>, les quantités <m>e^u , e^v</m> sont rationnelles en <m>x , y , z</m>, et inversement les fonctions uniformes <m>x , y , z</m> de <m>e^u , e^v</m> sont rationnelles en <m>e^u , e^v</m></em>.
+        </p>
+        <p>
+            Dans le dernier cas que nous venons d'élucider, la surface <m>S(x , y , z) = 0</m> correspond <em>birationnellement</em> à un plan.
+        </p>
+    </subsection>
+
+    <!-- Original: 33. -->
+    <subsection xml:id="painleve-1903-art-33">
+        <title>Théorème définitif</title>
+        <p>
+            Le théorème que nous avions en vue se trouve dès lors complètement démontré. Nous l'énoncerons ainsi:
+        </p>
+        <!-- page 40 (PDF 52) -->
+        <!-- Original: unnumbered statement, page 40 (its first sentence in roman, the rest in italics) -->
+        <theorem xml:id="painleve-1903-theorem-definitif">
+            <statement>
+                <p>
+                    <em>Considérons deux intégrales de différentielles totales, qui ne soient point fonctions l'une de l'autre, attachées à une surface algébrique <m>S(x , y , z) = 0</m>,</em> et dont une au moins admet une courbe polaire; soit:
+                    <!-- Original: (Σ); the label is faint (PDF 52) -->
+                    <md>
+                        <mrow xml:id="painleve-1903-eq-sigma-majuscule">\left|\begin{aligned} u \amp = \int P (x , y , z)dx + Q (x , y , z)dy \equiv I(x , y , z), \\ v \amp = \int P_1(x , y , z)dx + Q_1(x , y , z)dy \equiv J(x , y , z). \end{aligned}\right. \tag{$\Sigma$}</mrow>
+                    </md>
+                    Si les fonctions <m>x(u , v) , y(u , v) , z(u , v)</m> définies par l'inversion du système <xref ref="painleve-1903-eq-sigma-majuscule" text="custom">(<m>\Sigma</m>)</xref> renferment rationnellement les constantes initiales <m>x_0 , y_0 , z_0</m> (liées par la condition <m>S(x_0 , y_0 , z_0) = 0</m>), ces fonctions, moyennant une substitution linéaire convenable effectuée sur <m>u , v</m>, sont des combinaisons rationnelles d'un des systèmes de fonctions qui suivent:
+                    <!-- Original: (T). The fourth line is faint (PDF 52) and is read as shown. -->
+                    <md>
+                        <mrow xml:id="painleve-1903-eq-tableau-t">\left|\begin{array}{l} \begin{array}{lll} X = u, \amp Y = v, \amp Z = 0, \\ X = u, \amp Y = e^v, \amp Z = 0, \\ X = e^u, \amp Y = e^v, \amp Z = 0, \end{array} \\ \left.\begin{array}{lll} X = u - \varepsilon\zeta(v), \amp Y = \wp(v), \amp Z = \wp'(v), \\ X = e^u\dfrac{\sigma(v - a)}{\sigma(v)}, \amp Y = \wp(v), \amp Z = \wp'(v), \end{array}\right\} \begin{array}{c} \varepsilon = 0\ \text{ou}\ 1, \\ \alpha , g_2 , g_3\ \text{constantes} \\ \text{numériques.} \end{array} \end{array}\right. \tag{T}</mrow>
+                    </md>
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Comme les intégrales <m>I , J</m> présentent sûrement une courbe polaire [voir le nº <xref ref="painleve-1903-art-11" text="custom">11</xref>] quand le nombre des périodes est inférieur à 4, on voit que le théorème peut s'énoncer encore ainsi:
+        </p>
+        <!-- Original: unnumbered italic statement, page 40 -->
+        <theorem xml:id="painleve-1903-theorem-definitif-hyperelliptiques">
+            <statement>
+                <p>
+                    Quand les fonctions <m>x , y , z</m> de <m>u , v</m> définies par l'inversion de deux intégrales (distinctes) de différentielles totales attachées à <m>S</m> renferment rationnellement les constantes initiales <m>x_0 , y_0 , z_0</m>, ce sont des fonctions hyperelliptiques (aux mêmes périodes) dégénérées<!-- Original: footnote 1, page 40 --><fn xml:id="painleve-1903-fn-quotients-theta">Les systèmes de fonctions qui figurent dans le tableau <xref ref="painleve-1903-eq-tableau-t" text="custom">(T)</xref> sont des quotients de fonctions <m>\theta</m> (à deux variables) dégénérées [voir le nº <xref ref="painleve-1903-art-4" text="custom">4</xref>].</fn> ou non.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            C'est le théorème auquel nous avons ramené celui de Weierstrass [nº <xref ref="painleve-1903-art-7" text="custom">7</xref>].
+        </p>
+        <p>
+            De plus, <em><m>X , Y , Z</m> s'expriment rationnellement en fonction de <m>x , y , z</m></em>. La surface <m>S</m> correspond birationnellement à un plan dans les trois premiers cas [où <m>Z = 0</m>], et au cylindre <m>Z^2 = 4Y^3 - g_2Y - g_3</m> dans les deux derniers.
+        </p>
+        <!-- page 41 (PDF 53) -->
+        <p>
+            Remarquons que les coordonnées <m>X , Y , Z</m> de ce cylindre se laissent mettre <em>de trois manières distinctes</em> sous la forme de fonctions hyperelliptiques dégénérées, à savoir:
+            <md>
+                <mrow>Y = \wp(v), \qquad Z = \wp'(v)</mrow>
+            </md>
+            avec
+            <!-- The first equals sign is worn (PDF 53); supplied. -->
+            <md>
+                <mrow>X = u, \quad \text{ou} \quad X = u - \zeta(v), \quad \text{ou} \quad X = e^u\frac{\sigma(v - a)}{\sigma(v)};</mrow>
+            </md>
+            à chacune de ces représentations correspond un groupe <em>permutable</em> à deux paramètres de transformations birationnelles de la surface en elle-même, groupe obtenu en augmentant <m>u , v</m> de constantes arbitraires.
+        </p>
+        <p>
+            Enfin, donnons une dernière forme aux conclusions auxquelles nous venons de parvenir:
+        </p>
+        <!-- Original: unnumbered statement, page 41 (its first sentence in italics, the rest in roman) -->
+        <theorem xml:id="painleve-1903-theorem-formes-sigma">
+            <statement>
+                <p>
+                    Quand les fonctions <m>x , y , z</m> de <m>u , v</m> définies par l'inversion de deux intégrales de différentielles totales quelconques attachées à <m>S</m> renferment rationnellement les constantes <m>x_0 , y_0 , z_0</m> et admettent au plus trois couples de périodes distincts, <em>le système <xref ref="painleve-1903-eq-sigma-majuscule" text="custom">(<m>\Sigma</m>)</xref>, moyennant une transformation birationnelle effectuée sur la surface <m>S</m> et une substitution linéaire effectuée sur <m>u , v</m>, se ramène à une des formes:</em>
+                    <!-- Original: (σ) -->
+                    <md>
+                        <mrow xml:id="painleve-1903-eq-sigma">\left|\begin{array}{c} \begin{array}{ll} dU = dX, \amp dV = dY, \ Z = 0, \\[1ex] dU = dX, \amp dV = \dfrac{dY}{Y}, \ Z = 0, \\[1ex] dU = \dfrac{dX}{X}, \amp dV = \dfrac{dY}{Y}, \ Z = 0, \\[1ex] dU = dX + \varepsilon\dfrac{YdY}{Z}, \amp dV = \dfrac{dY}{Z}, \ Z^2 = 4Y^3 - g_2Y - g_3, \\[1ex] dU = \dfrac{dX}{X} + \dfrac{dY}{Z}\left[\zeta(\alpha) + \dfrac{\wp'(\alpha) + Z}{2[\wp(\alpha) - Y]}\right], \amp dV = \dfrac{dY}{Z}, \ Z^2 = 4Y^3 - g_2Y - g_3. \end{array} \\[1ex] (\varepsilon = 0\ \text{ou}\ 1; \ g_2 , g_3 , \alpha\ \text{constantes numériques}). \end{array}\right. \tag{$\sigma$}</mrow>
+                    </md>
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Quand <m>\alpha</m> tend vers zéro, le dernier système <xref ref="painleve-1903-eq-sigma" text="custom">(<m>\sigma</m>)</xref> tend vers le suivant:
+            <!-- Original: (49) -->
+            <md>
+                <mrow xml:id="painleve-1903-eq-49">dU = \frac{dX}{X}, \qquad dV = \frac{dY}{\sqrt{4Y^3 - g_2Y - g_3}}. \tag{49}</mrow>
+            </md>
+        </p>
+    </subsection>
+    <!-- page 42 (PDF 54) -->
+    <!-- Original: 34. -->
+    <subsection xml:id="painleve-1903-art-34">
+        <title>Comparaisons avec les fonctions inverses des intégrales hyperelliptiques</title>
+        <p>
+            Les fonctions hyperelliptiques de genre 2, soit <m>\xi(u , v) , \eta(u , v) , \zeta(u , v)</m>, se laissent définir par le système:
+            <!-- Original: (τ) -->
+            <md>
+                <mrow xml:id="painleve-1903-eq-tau">\left|\begin{aligned} du \amp = \frac{\xi_1 d\xi_1}{\sqrt{H(\xi_1)}} + \frac{\xi_2 d\xi_2}{\sqrt{H(\xi_2)}} , \\ dv \amp = \frac{d\xi_1}{\sqrt{H(\xi_1)}} + \frac{d\xi_2}{\sqrt{H(\xi_2)}} \end{aligned}\right. \tag{$\tau$}</mrow>
+            </md>
+            avec:
+            <md>
+                <mrow>\left\{\begin{array}{l} \qquad H(\xi) \equiv a_5\xi^5 + a_4\xi^4 + \ldots + a_1\xi + a_0 , \\ \xi = \xi_1 + \xi_2 , \qquad \eta = \xi_1\xi_2 , \qquad \zeta = \sqrt{H(\xi_1)} + \sqrt{H(\xi_2)} . \end{array}\right.</mrow>
+            </md>
+            Le système <xref ref="painleve-1903-eq-tau" text="custom">(<m>\tau</m>)</xref> dégénère quand le coefficient <m>a_5</m> de <m>H</m> s'annule ou quand <m>H</m> a des racines multiples. D'après le théorème précédent, une transformation birationnelle effectuée sur <m>x , y , z</m> et une transformation linéaire effectuée sur <m>u , v</m> ramènent alors <xref ref="painleve-1903-eq-tau" text="custom">(<m>\tau</m>)</xref> à une des formes <xref ref="painleve-1903-eq-sigma" text="custom">(<m>\sigma</m>)</xref>. Démontrons rapidement la réciproque: c'est-à-dire que <em>tout système</em> <xref ref="painleve-1903-eq-sigma" text="custom">(<m>\sigma</m>)</xref> <em>est réductible à un système</em> <xref ref="painleve-1903-eq-tau" text="custom">(<m>\tau</m>)</xref> <em>dégénéré</em>.
+        </p>
+        <p>
+            Tout d'abord, il suffit de faire <m>H \equiv 1</m>, puis <m>H(\xi) \equiv \xi^2</m>, puis <m>H(\xi) \equiv \xi(\xi - 1)</m>, pour obtenir trois systèmes <xref ref="painleve-1903-eq-tau" text="custom">(<m>\tau</m>)</xref> qui équivalent respectivement aux trois premiers systèmes <xref ref="painleve-1903-eq-sigma" text="custom">(<m>\sigma</m>)</xref>.
+        </p>
+        <p>
+            Quant au quatrième, il ne saurait correspondre qu'à un système <xref ref="painleve-1903-eq-tau" text="custom">(<m>\tau</m>)</xref> formé d'intégrales elliptiques de <em>première</em> et de <em>seconde</em> espèce. Considérons donc le système:
+            <!-- Original: (τ₁) -->
+            <md>
+                <mrow xml:id="painleve-1903-eq-tau-1">\left|\begin{array}{ll} du = \dfrac{\xi_1 d\xi_1}{\sqrt{R(\xi_1)}} + \dfrac{\xi_2 d\xi_2}{\sqrt{R(\xi_2)}} , \amp R(\xi) \equiv 4\xi^3 - g_2\xi - g_3 , \\[2ex] dv = \dfrac{d\xi_1}{\sqrt{R(\xi_1)}} + \dfrac{d\xi_2}{\sqrt{R(\xi_2)}} , \amp \xi = \xi_1 + \xi_2 , \quad \eta = \xi_1\xi_2 , \quad \zeta = \sqrt{R(\xi_1)} + \sqrt{R(\xi_2)} . \end{array}\right. \tag{$\tau_1$}</mrow>
+            </md>
+            Il est clair que <m>v(x , y , z)</m> admet les périodes <m>2\omega_1 , 2\omega_2</m>;<!-- Original: footnote 1, page 42 --><fn xml:id="painleve-1903-fn-cycle-ferme">Puisque le point <m>(\xi , \eta , \zeta)</m> décrit un cycle fermé quand <m>\xi_1</m> et <m>\sqrt{R(\xi_1)}</m> reprennent les mêmes valeurs, <m>\xi_2</m> et <m>\sqrt{R(\xi_2)}</m> ne variant pas.</fn> mais allons voir dans un instant que ces périodes sont <em>primitives</em>. Posons:
+            <md>
+                <mrow>\xi_1 = \wp(v_1), \qquad \xi_2 = \wp(v_2), \qquad Y = \wp(v) = \wp(v_1 + v_2),</mrow>
+            </md>
+            <!-- page 43 (PDF 55) -->
+            d'où:
+            <!-- The relation sign at the start of the second line is worn (PDF 55): read =. -->
+            <md>
+                <mrow>Y \amp = -(\xi_1 + \xi_2) + \frac{1}{4}\left\{\frac{\sqrt{R(\xi_1)} - \sqrt{R(\xi_2)}}{\xi_1 - \xi_2}\right\}^2</mrow>
+                <mrow>\amp = \rho(\xi , \eta , \zeta), \quad (\rho\ \text{rationnel});</mrow>
+            </md>
+            <m>\sqrt{R(Y)} = \wp'(v_1 + v_2)</m> s'exprime de même rationnellement en <m>\xi , \eta , \zeta</m>. On a ensuite:
+            <md>
+                <mrow>u = -[\zeta(v_1) + \zeta(v_2)] + \text{const.} = -\zeta(v) + \frac{1}{2}\left[\frac{\sqrt{R(\xi_1)} - \sqrt{R(\xi_2)}}{\xi_1 - \xi_2}\right] + \text{const.}</mrow>
+            </md>
+            La transformation rationnelle:
+            <md>
+                <mrow>X = \frac{1}{2}\left[\frac{\sqrt{R(\xi_1)} - \sqrt{R(\xi_2)}}{\xi_1 - \xi_2}\right] = \rho_1(\xi , \eta , \zeta), \qquad Y = -\xi + X^2</mrow>
+            </md>
+            ramène donc <xref ref="painleve-1903-eq-tau-1" text="custom">(<m>\tau_1</m>)</xref> au système:
+            <!-- Original: (σ₁) -->
+            <md>
+                <mrow xml:id="painleve-1903-eq-sigma-1">du = dX + \frac{YdY}{\sqrt{R(Y)}}, \qquad dv = \frac{dY}{\sqrt{R(Y)}}, \quad \text{avec} \quad S(X , Y , \zeta) = 0. \tag{$\sigma_1$}</mrow>
+            </md>
+            toutes les périodes de <m>v</m> dérivent sûrement des périodes <m>2\omega_1 , 2\omega_2</m>, puisque <m>Y</m> et <m>\sqrt{R(Y)}</m> reprennent les mêmes valeurs quand le point <m>(\xi , \eta , \zeta)</m> décrit un cycle fermé. Il suit de là que <m>\xi , \eta , \zeta</m> sont uniformes, donc rationnels, en <m>X , Y , \sqrt{R(Y)}</m>. Une transformation <em>birationnelle</em> ramène ainsi <xref ref="painleve-1903-eq-tau-1" text="custom">(<m>\tau_1</m>)</xref> à <xref ref="painleve-1903-eq-sigma-1" text="custom">(<m>\sigma_1</m>)</xref> et la surface<!-- Original: footnote 1, page 43 --><fn xml:id="painleve-1903-fn-picard-101">Ce résultat a déjà été établi par M. Picard, Mém. couronné <pubtitle>Sur les fonctions algébriques de deux variables</pubtitle> [p. 101<ndash/>104].</fn> <m>S'</m> au cylindre <m>Z^2 = 4Y^3 - g_2Y - g_3</m>, si <m>S'</m> désigne la surface que définissent dans l'espace <m>(\xi , \eta , \zeta)</m> les égalités:
+            <md>
+                <mrow>\xi = \xi_1 + \xi_2, \qquad \eta = \xi_1\xi_2, \qquad \zeta = \sqrt{4\xi_1^3 - g_2\xi_1 - g_3} + \sqrt{4\xi_2^3 - g_2\xi_2 - g_3}.</mrow>
+            </md>
+        </p>
+        <p>
+            Remarquons qu'en remplaçant <m>u</m> par <m>\frac{u}{a}</m> et <m>X</m> par <m>\frac{X}{a}</m>, on ramène <xref ref="painleve-1903-eq-tau-1" text="custom">(<m>\tau_1</m>)</xref> à la forme:
+            <!-- Original: (σ′). Latin a here and in u/a, X/a; alpha in "pour alpha = 0", as the glyphs read (PDF 55). -->
+            <md>
+                <mrow xml:id="painleve-1903-eq-sigma-prime">du = dX + \frac{aYdY}{Z}, \qquad dv = \frac{dY}{Z}, \qquad Z^2 = R(Y), \tag{$\sigma'$}</mrow>
+            </md>
+            système qui comprend en particulier (pour <m>\alpha = 0</m>) le quatrième système <xref ref="painleve-1903-eq-sigma" text="custom">(<m>\sigma</m>)</xref> où <m>\varepsilon = 0</m>. Mais pour <m>\alpha = 0</m> la transformation de passage de <xref ref="painleve-1903-eq-sigma-prime" text="custom">(<m>\sigma'</m>)</xref> à <m>\tau_1</m> devient illusoire. Le quatrième système <xref ref="painleve-1903-eq-sigma" text="custom">(<m>\sigma</m>)</xref> où <m>\varepsilon</m> est nul ne correspond donc à aucun système <xref ref="painleve-1903-eq-tau-1" text="custom">(<m>\tau_1</m>)</xref>, mais il dégénère d'un transformé birationnel de <m>\tau_1</m>.
+        </p>
+    </subsection>
+    <!-- page 44 (PDF 56) -->
+    <!-- Original: 35. -->
+    <subsection xml:id="painleve-1903-art-35">
+        <title/>
+        <p>
+            Passons au dernier système <xref ref="painleve-1903-eq-sigma" text="custom">(<m>\sigma</m>)</xref> qui ne peut correspondre qu'à un système <xref ref="painleve-1903-eq-tau" text="custom">(<m>\tau</m>)</xref> formé d'intégrales elliptiques de <em>première</em> et de <em>troisième</em> espèce. Considérons donc le système:
+            <!-- Original: (τ₂). The denominators of the first line are faint (PDF 56). -->
+            <md>
+                <mrow xml:id="painleve-1903-eq-tau-2">\left|\begin{array}{ll} du = \dfrac{\wp'(\lambda)d\xi_1}{(\xi_1 - \wp(\lambda))\sqrt{R(\xi_1)}} + \dfrac{\wp'(\lambda)d\xi_2}{(\xi_2 - \wp(\lambda))\sqrt{R(\xi_2)}} , \amp R(\xi) \equiv 4\xi^3 - g_2\xi - g_3 , \\[2ex] dv = \dfrac{d\xi_1}{\sqrt{R(\xi_1)}} + \dfrac{d\xi_2}{\sqrt{R(\xi_2)}} , \amp \xi = \xi_1 + \xi_2 , \quad \eta = \xi_1\xi_2 , \quad \zeta = \sqrt{R(\xi_1)} + \sqrt{R(\xi_2)} . \end{array}\right. \tag{$\tau_2$}</mrow>
+            </md>
+            Posons, comme tout-à-l'heure,
+            <md>
+                <mrow>\xi_1 = \wp(v_1), \qquad \xi_2 = \wp(v_2), \qquad Y = \wp(v) = \wp(v_1 + v_2), \qquad \sqrt{R(Y)} = \wp'(v);</mrow>
+            </md>
+            <m>Y</m> et <m>\sqrt{R(Y)}</m> sont encore rationnels en <m>\xi , \eta , \zeta</m>. On a ensuite:
+            <md>
+                <mrow>e^u \amp = \frac{\sigma(v_1 - \lambda)}{\sigma(v_1 + \lambda)}\,\frac{\sigma(v_2 - \lambda)}{\sigma(v_2 + \lambda)}\,e^{2\zeta(\lambda)(v_1 + v_2)}</mrow>
+                <mrow>\amp = e^{2\zeta(\lambda)v}\frac{\sigma(v)}{\sigma(v + 2\lambda)}\,\frac{\sigma(v_1 - \lambda)\sigma(v_2 - \lambda)\sigma(v_1 + v_2 + 2\lambda)}{\sigma(v_1 + \lambda)\sigma(v_2 + \lambda)\sigma(v_1 + v_2)} \equiv e^{2\zeta(\lambda)v}\frac{\sigma(v)}{\sigma(v + 2\lambda)}\chi(v_1 , v_2),</mrow>
+            </md>
+            <m>\chi</m> désignant une fonction elliptique (symétrique) de <m>v_1 , v_2</m>, aux périodes <m>2\omega_1 , 2\omega_2</m>, c'est-à-dire une fonction rationnelle de <m>(\xi , \eta , \zeta)</m>, soit <m>\chi = \rho_1(\xi , \eta , \zeta)</m>. La transformation rationnelle: <m>X = \rho_1(\xi , \eta , \zeta)</m>, <m>Y = \rho(\xi , \eta , \zeta)</m> ramène donc <xref ref="painleve-1903-eq-tau-2" text="custom">(<m>\tau_2</m>)</xref> au système:
+            <md>
+                <mrow>du = \frac{dX}{X} + \{2\zeta(\lambda) + \zeta(v) - \zeta(v + 2\lambda)\}dv, \qquad dv = \frac{dY}{\sqrt{R(Y)}},</mrow>
+            </md>
+            ou, si on veut, en posant <m>\alpha = -2\lambda</m> et en remplaçant <m>u</m> par <m>u_1 - 2v\zeta(\lambda)</m>, à la forme
+            <!-- Original: (σ″); the parentheses of the label are faint (PDF 56). -->
+            <md>
+                <mrow xml:id="painleve-1903-eq-sigma-second">du_1 = \frac{dX}{X} + \frac{dY}{\sqrt{R(Y)}}\left[\zeta(\alpha) + \frac{\wp'(\alpha) + \sqrt{R(Y)}}{2[\wp(\alpha) - Y]}\right], \qquad dv = \frac{dY}{\sqrt{R(Y)}}, \tag{$\sigma''$}</mrow>
+            </md>
+            c'est-à-dire au cinquième système <xref ref="painleve-1903-eq-sigma" text="custom">(<m>\sigma</m>)</xref>. Le raisonnement fait au numéro précédent montre que <m>2\omega_1 , 2\omega_2</m> sont des périodes primitives de l'intégrale <m>v(\xi , \eta , \zeta)</m>, et que, par suite, <m>\xi , \eta , \zeta</m> sont rationnels en <m>X , Y , \sqrt{R(Y)}</m>. Le système <xref ref="painleve-1903-eq-tau-2" text="custom">(<m>\tau_2</m>)</xref> est ainsi ramené <em>birationnellement</em> au dernier système <xref ref="painleve-1903-eq-sigma" text="custom">(<m>\sigma</m>)</xref> le plus général, à cela près que pour <m>\alpha = 0 +</m> période, (c'est-à-dire pour <m>\lambda = \frac{1}{2}</m> période), la transformation de passage entre <xref ref="painleve-1903-eq-tau-2" text="custom">(<m>\tau_2</m>)</xref> et <xref ref="painleve-1903-eq-sigma-second" text="custom">(<m>\sigma''</m>)</xref> devient
+            <!-- page 45 (PDF 57) -->
+            illusoire. Le système <xref ref="painleve-1903-eq-49" text="custom">(49)</xref> n'est donc équivalent à aucun système <xref ref="painleve-1903-eq-tau-2" text="custom">(<m>\tau_2</m>)</xref>, mais il dégénère d'un transformé birationnel de <xref ref="painleve-1903-eq-tau-2" text="custom">(<m>\tau_2</m>)</xref>.
+        </p>
+        <p>
+            La transformation de passage de <xref ref="painleve-1903-eq-sigma-second" text="custom">(<m>\sigma''</m>)</xref> à <xref ref="painleve-1903-eq-tau-2" text="custom">(<m>\tau_2</m>)</xref> nous fait connaître une nouvelle correspondance birationnelle entre le cylindre <m>Z^2 = R(Y)</m> et la surface <m>S'</m>.
+        </p>
+    </subsection>
+
+    <!-- Original: 36. -->
+    <subsection xml:id="painleve-1903-art-36">
+        <title>Discussion d'une méthode de démonstration proposée par M. Picard</title>
+        <p>
+            M. Picard a indiqué<!-- Original: footnote 1, page 45 --><fn xml:id="painleve-1903-fn-voir-note-11">Voir la <xref ref="painleve-1903-fn-picard-memoire" text="custom">note 1, pag. 11</xref>.</fn> du théorème de Weierstrass une démonstration qui repose sur les principes intuitifs suivants:
+        </p>
+        <p>
+            Considérons trois fonctions uniformes <m>x(u , v) , y(u , v) , z(u , v)</m> définies par l'inversion de deux intégrales de différentielles totales <m>u = I</m>, <m>v = J</m> attachées à la surface algébrique <m>S(x , y , z) = 0</m>; soit
+            <!-- Original: (50) -->
+            <md>
+                <mrow xml:id="painleve-1903-eq-50">du = P(x , y , z)dx + Q(x , y , z)dy, \qquad dv = P_1(x , y , z)dx + Q_1(x , y , z)dy. \tag{50}</mrow>
+            </md>
+            Introduisons deux autres intégrales de différentielles totales attachées à la surface <m>\Sigma(\xi , \eta , \zeta) = 0</m>, soit
+            <!-- Original: (51) -->
+            <md>
+                <mrow xml:id="painleve-1903-eq-51">\left|\begin{aligned} I_1 \amp = \int H(\xi , \eta , \zeta)d\xi + K(\xi , \eta , \zeta)d\eta , \\ J_1 \amp = \int H_1(\xi , \eta , \zeta)d\xi + K_1(\xi , \eta , \zeta)d\eta , \end{aligned}\right. \tag{51}</mrow>
+            </md>
+            telles que chacun de leurs couples de périodes soit égal à un couple de périodes des deux premières. Les fonctions <m>x , y , z</m> de <m>\xi , \eta , \zeta</m> obtenues en remplaçant <m>u</m> et <m>v</m> par <m>I_1</m> et <m>J_1</m> sont évidemment des fonctions <em>uniformes</em> du point <m>(\xi , \eta , \zeta)</m> de <m>\Sigma</m>; quand, de plus, les fonctions <m>x(u , v) , y(u , v) , z(u , v)</m> sont <em>méromorphes</em>, les singularités <em>essentielles</em> des fonctions <m>x , y , z</m> de <m>(\xi , \eta , \zeta)</m> (s'il en existe) sont nécessairement distribuées suivant les courbes <em>polaires</em> de <m>I_1 , J_1</m>. Enfin, quand les fonctions <m>\xi , \eta , \zeta</m> de <m>u , v</m>, obtenues en posant <m>u = I_1</m>, <m>v = J_1</m>, sont elles-mêmes <em>uniformes</em> et quand les couples de périodes sont les mêmes pour <m>(I , J)</m> et pour <m>(I_1 , J_1)</m>, la correspondance entre <m>(x , y , z)</m> et <m>(\xi , \eta , \zeta)</m> est <em>biuniforme</em>.
+        </p>
+        <p>
+            Ceci posé, plaçons-nous dans l'hypothèse où les fonctions <m>x(u , v)</m>, <m>y(u , v)</m>, <m>z(u , v)</m>, définies par le système <xref ref="painleve-1903-eq-50" text="custom">(50)</xref>, non seulement sont <em>méromorphes</em>, mais renferment <em>rationnellement</em> les constantes d'intégration <m>(x_0 , y_0 , z_0)</m>. M. Picard se propose d'établir qu'on peut choisir pour système <xref ref="painleve-1903-eq-51" text="custom">(51)</xref> un système <em>hyperelliptique</em>, tel que la correspondance entre <m>(x , y , z)</m> et <m>(\xi , \eta , \zeta)</m> soit non seulement <alert>biuniforme</alert> mais <alert>birationnelle</alert>. La démonstration (voir le nº <xref ref="painleve-1903-art-8" text="custom">8</xref>)
+            <!-- page 46 (PDF 58) -->
+            n'a besoin d'être faite que dans le cas où les fonctions <m>x(u , v) , y(u , v)</m>, <m>z(u , v)</m> ont au plus trois couples de périodes distincts.
+        </p>
+    </subsection>
+
+    <!-- Original: 37. -->
+    <subsection xml:id="painleve-1903-art-37">
+        <title/>
+        <p>
+            L'illustre géomètre distingue deux cas principaux, suivant qu'il existe ou non des périodes polaires. Pour plus de clarté, discutons le premier cas dans l'hypothèse particulièrement simple où les couples de périodes se réduisent à deux, tous deux logarithmiques, soit les couples <m>\begin{pmatrix} 2i\pi , \amp 0 \\ 0 \ , \amp 2i\pi \end{pmatrix}</m>, correspondant respectivement à deux courbes polaires <m>C_1</m> et <m>C_2</m>.
+        </p>
+        <p>
+            M. Picard introduit alors le système <xref ref="painleve-1903-eq-tau" text="custom">(<m>\tau</m>)</xref> dégénéré, [loc. cit. p. 113, 114]:
+            <!-- Original: (52) -->
+            <md>
+                <mrow xml:id="painleve-1903-eq-52">\left|\begin{array}{ll} du = \dfrac{ad\xi_1}{(\xi_1 - a^2)\sqrt{\xi_1}} + \dfrac{ad\xi_2}{(\xi_2 - a^2)\sqrt{\xi_2}} , \amp \xi = \xi_1 + \xi_2 , \qquad \eta = \xi_1\xi_2 , \\[2ex] dv = \dfrac{bd\xi_1}{(\xi_1 - b^2)\sqrt{\xi_1}} + \dfrac{bd\xi_2}{(\xi_2 - b^2)\sqrt{\xi_2}} , \amp \zeta = \sqrt{\xi_1} + \sqrt{\xi_2} . \end{array}\right. \tag{52}</mrow>
+            </md>
+            Les fonction suniformes<!-- As printed (PDF 58): the space falls after "fonction". --> de <m>x , y , z</m> de <m>\xi , \eta , \zeta</m> ne sauraient admettre de singularités essentielles en dehors des quatre courbes polaires <m>\xi_1 = a^2</m>, <m>\xi_1 = b^2</m>, <m>\xi_2 = a^2</m>, <m>\xi_2 = b^2</m>. M. Picard <em>admet</em><!-- Original: footnote 1, page 46 --><fn xml:id="painleve-1903-fn-picard-se-borne">M. Picard se borne à dire (à la notation près) [loc. cit. p. 107 et 114] que, si <m>\xi_1</m> tend vers <m>a^2</m> (le radical <m>\sqrt{\xi_1}</m> ayant un signe convenable), la période polaire est pour <m>u</m> égale à <m>2\pi i</m>. <q>Donc quand <m>\xi_1</m> tend vers <m>a^2</m>, <m>\sqrt{\xi_1}</m> ayant un certain signe, quels que soient d'ailleurs <m>\xi_2</m> et <m>\sqrt{\xi_2}</m>, le point <m>(x , y , z)</m> tendra vers un point de la courbe logarithmique <m>C_1</m>.</q><!-- The quotation is printed between guillemets » ... ». --></fn> que le point <m>(x , y , z)</m> tend vers un point <em>déterminé</em> de la courbe polaire <m>C_1</m>, quand <m>\xi_1</m> tend vers <m>a^2</m>, <em><m>\sqrt{\xi_1}</m> ayant un certain signe</em>, (<m>\xi_2</m> et <m>\sqrt{\xi_2}</m> étant invariables et quelconques). En s'appuyant sur le fait que <m>(x_0 , y_0 , z_0)</m> figurent rationnellement dans <m>x(u , v) , y(u , v)</m> <m>z(u , v)</m>, il montre ensuite qu'il en va de même pour l'autre signe de <m>\sqrt{\xi_1}</m>, et il en conclut que les fonctions <m>x , y , z</m> de <m>\xi , \eta , \zeta</m> sont dénuées de singularités essentielles et par suite rationnelles.
+        </p>
+        <p>
+            En réalité, ce qui est quasi-évident c'est que le point <m>(x , y , z)</m> est très voisin d'une courbe polaire de <m>S</m> dès que <m>\xi_1</m> est voisin de <m>a^2</m>, mais <em>il n'en résulte nullement que <m>(x , y , z)</m> tende vers un point déterminé</em>. Prenons, par exemple, le système:
+            <!-- Original: (53) -->
+            <md>
+                <mrow xml:id="painleve-1903-eq-53">du = \frac{dx}{x}, \qquad dv = \frac{dy}{y} + dx\left[\frac{1}{x^2} - 1\right], \tag{53}</mrow>
+            </md>
+            <!-- page 47 (PDF 59) -->
+            qui définit les fonctions <em>méromorphes:</em> <m>x = e^u</m>, <m>y = e^{v + e^u + e^{-u}}</m>; les relations entre <m>x , y</m> et <m>\xi_1 , \xi_2</m> sont ici:
+            <!-- The first "x =" is worn (PDF 59); supplied. -->
+            <md>
+                <mrow>x = c\frac{(\sqrt{\xi_1} - a)(\sqrt{\xi_2} - a)}{(\sqrt{\xi_1} + a)(\sqrt{\xi_2} + a)}, \qquad y = c'\frac{(\sqrt{\xi_1} - b)(\sqrt{\xi_2} - b)}{(\sqrt{\xi_1} + b)(\sqrt{\xi_2} + b)}e^{x + \frac{1}{x}}</mrow>
+                <mrow>(c , c'\ \text{constantes arbitraires});</mrow>
+            </md>
+            <m>x</m> tend vers 0 ou <m>\infty</m> suivant que <m>\sqrt{\xi_1}</m> tend vers <m>+a</m> ou <m>-a</m>, mais, <em>dans l'un et l'autre cas, <m>y(\xi_1 , \xi_2)</m> est complètement indéterminée.</em>
+        </p>
+        <p>
+            Il est donc indispensable de démontrer que <m>(x , y , z)</m> <em>tend vsrs<!-- As printed (PDF 59). --> un point déterminé</em> quand <m>\sqrt{\xi_1}</m> tend vers une des valeurs <m>a , -a</m>, et <em>cette démonstration ne peut être faite sans invoquer l'hypothèse que <m>x(u , v) , y(u , v)</m> renferment rationnellement <m>(x_0 , y_0 , z_0)</m></em>.<!-- Original: footnote 1, page 47 --><fn xml:id="painleve-1903-fn-transformation-picard">La transformation <m>X = \frac{(\sqrt{\xi_1} - a)(\sqrt{\xi_2} - a)}{(\sqrt{\xi_1} + a)(\sqrt{\xi_2} + a)}</m>, <m>Y = \frac{(\sqrt{\xi_1} - b)(\sqrt{\xi_2} - b)}{(\sqrt{\xi_1} + b)(\sqrt{\xi_2} + b)}</m> ramène le système <xref ref="painleve-1903-eq-52" text="custom">(52)</xref> à la forme: <m>du = \frac{dX}{X}</m>, <m>dv = \frac{dY}{Y}</m>. Le raisonnement de M. Picard revient à <em>admettre</em> que (un couple de résidus de <m>I , J</m> étant <m>+1</m> et 0) la valeur <m>X = 0</m> est un point non essentiel pour les fonctions uniformes <m>x , y , z</m> de <m>X , Y</m>, et à <em>démontrer</em> qu'il en va de même pour <m>X = \infty</m>. Or la discussion qui fait l'objet des nºs <xref ref="painleve-1903-art-25" text="custom">25</xref><ndash/><xref ref="painleve-1903-art-31" text="custom">31</xref> n'a d'autre but que d'établir le fait admis ici.</fn>
+        </p>
+        <p>
+            La même objection s'applique au raisonnement [loc. cit. p. 106, 108] qui concerne le cas où un seul des trois couples de périodes est supposé polaire.
+        </p>
+    </subsection>
+
+    <!-- Original: 48. (as printed, for 38: the run goes 37, "48", 39) -->
+    <subsection xml:id="painleve-1903-art-38">
+        <title/>
+        <p>
+            <em>Quand il n'existe pas de périodes polaires</em>, M. Picard s'appuie seulement sur l'hypothèse que les fonctions <m>x(u , v) , y(u , v) , z(u , v)</m> sont <em>méromorphes</em> et il arrive à cette conclusion [p. 110<ndash/>114] que ce sont alors des fonctions hyperelliptiques dégénérées. Or l'exemple:
+            <!-- Original: (54) -->
+            <md>
+                <mrow xml:id="painleve-1903-eq-54">du = -\frac{dx}{x^2}, \qquad dv = \frac{dy}{\sqrt{4y^3 - g_2y - g_3}} + \frac{2dx}{x^3} \tag{54}</mrow>
+            </md>
+            qui engendre les fonctions méromorphes
+            <!-- The second formula is worn (PDF 59): the parentheses are faint; read wp(v + u^2), which the system (54) gives. -->
+            <md>
+                <mrow>x = \frac{1}{u}, \qquad y = \wp(v + u^2),</mrow>
+            </md>
+            suffit à mettre cette conclusion en défaut.
+        </p>
+        <!-- page 48 (PDF 60) -->
+        <p>
+            Tout d'abord, la discussion de la courbe polaire non logarithmique (telle qu'elle est exposée aux pages 112<ndash/>113) prête à la même objection que je viens de mettre en évidence pour une courbe logarithmique. Mais de plus cette discussion repose essentiellement sur le lemme suivant qu'énonce tout d'abord M. Picard (p. 110 et 112): <q>Quand les fonctions <m>x(u , v) , y(u , v)</m> sont uniformes (sans toutefois être algébriques), toute courbe polaire non logarithmique laisse finie une combinaison linéaire de <m>u , v</m>.</q><!-- The quotation is printed between guillemets » ... ». --> Or dans l'exemple <xref ref="painleve-1903-eq-54" text="custom">(54)</xref>, où <m>x(u , v) , y(u , v)</m> sont <em>méromorphes</em>, aucune combinaison linéaire de <m>u , v</m> ne reste finie pour <m>x = 0</m>. Pour démontrer ce lemme, il est nécessaire de s'appuyer sur le fait que les constantes <m>(x_0 , y_0 , z_0)</m> figurent <em>rationnellement</em> dans <m>x(u , v) , y(u , v) , z(u , v)</m>, et cette démonstration me paraît exiger une discussion entièrement identique à celle des nºs <xref ref="painleve-1903-art-22" text="custom">22</xref><ndash/><xref ref="painleve-1903-art-24" text="custom">24</xref>.
+        </p>
+        <p>
+            En définitive, <mdash/> et sans insister sur d'autres objections qui compliqueraient encore le raisonnement <mdash/> la méthode de M. Picard, si intéressante qu'elle soit en elle-même, soulève (en outre de difficultés nouvelles) les mêmes difficultés qui ont exigé plus haut la discussion des nºs <xref ref="painleve-1903-art-22" text="custom">22</xref><ndash/><xref ref="painleve-1903-art-31" text="custom">31</xref>, la seule partie un peu délicate de notre démonstration.
+        </p>
+    </subsection>
+    </section>
+
+    <section xml:id="painleve-1903-cas-uniforme">
+    <title>Sur le cas où les fonctions <m>x(u , v) , y(u , v) , z(u , v)</m> sont uniformes sans renfermer rationnellement les constantes <m>(x_0 , y_0 , z_0)</m></title>
+    <!-- Original: 39. -->
+    <subsection xml:id="painleve-1903-art-39">
+        <title/>
+        <p>
+            Il est impossible, après les considérations précédentes, de ne pas se poser ce problème:
+        </p>
+        <!-- Original: unnumbered italic statement, page 48 -->
+        <problem xml:id="painleve-1903-problem-uniformes">
+            <statement>
+                <p>
+                    <em>Quand les fonctions inverses <m>x(u , v) , y(u , v) , z(u , v)</m> de deux intégrales de différentielles totales sont uniformes, quelle est la nature de ces fonctions?</em>
+                </p>
+            </statement>
+        </problem>
+        <p>
+            Ce difficile problème se rattache évidemment à l'étude des équations différentielles à intégrale générale uniforme. Je me bornerai à énoncer ici les résultats auxquels conduit la méthode que j'ai appliquée aux équations du second ordre.<!-- Original: footnote 1, page 48 --><fn xml:id="painleve-1903-fn-bulletin">Voir le <pubtitle>Bulletin de la soc. math. de France</pubtitle> (tome 28, p. 201<ndash/>211) et les <pubtitle>Acta mathematica</pubtitle> (tome 25, p. 1<ndash/>80).</fn>
+        </p>
+        <p>
+            Par hypothèse, les constantes <m>x_0 , y_0 , z_0</m> figurent sous forme transcendante dans <m>x(u , v)</m>, <m>y(u , v) , z(u , v)</m>. Mais je montre (et c'est là toute la difficulté
+            <!-- page 49 (PDF 61) -->
+            de la question) qu'on <em>peut toujours choisir les deux constantes arbitraires de façon qu'une d'elles entre algébriquement dans <m>x , y , z</m></em>. Il est dès lors aisé d'élucider la nature des transcendantes <m>x , y , z</m> de <m>(u , v)</m> et même de traiter ce problème plus général:
+        </p>
+        <!-- Original: unnumbered italic statement, page 49 -->
+        <problem xml:id="painleve-1903-problem-nombre-fini">
+            <statement>
+                <p>
+                    <em>Quand les fonctions <m>x(u , v) , y(u , v)</m>, engendrées par l'inversion de deux intégrales de différentielles totales, n'ont qu'un nombre fini de branches et dépendent algébriquement d'une des constantes d'intégration (convenablement choisies), quelle est la nature de ces fonctions?</em>
+                </p>
+            </statement>
+        </problem>
+        <p>
+            La réponse s'énonce ainsi: <em>Une transformation algébrique effectuée sur <m>x , y</m> et une substitution linéaire effectuée sur <m>u , v</m>, ramènent les deux différentielles totales à une des formes:</em><!-- Original: footnote 1, page 49 --><fn xml:id="painleve-1903-fn-cas-deja-traite">Je suppose bien entendu qu'on écarte le cas (déjà traité) où les deux constantes, convenablement choisies, figurent algébriquement dans <m>x , y</m>.</fn>
+            <!-- Original: (I) -->
+            <md>
+                <mrow xml:id="painleve-1903-eq-39-I">dv = dy, \tag{I}</mrow>
+            </md>
+            <em>ou</em>
+            <!-- Original: (II) -->
+            <md>
+                <mrow xml:id="painleve-1903-eq-39-II">dv = \frac{dy}{y}, \tag{II}</mrow>
+            </md>
+            <em>ou</em>
+            <!-- Original: (III) -->
+            <md>
+                <mrow xml:id="painleve-1903-eq-39-III">dv = \frac{dy}{\sqrt{4y^3 - g_2y - g_3}} \tag{III}</mrow>
+            </md>
+            <em>avec:</em>
+            <!-- Original: (IV), (V), with a brace and "(H algébrique)" at the right -->
+            <md>
+                <mrow xml:id="painleve-1903-eq-39-IV">du = \frac{dx}{x} + H(y)dy, \tag{IV}</mrow>
+            </md>
+            <em>ou</em>
+            <md>
+                <mrow xml:id="painleve-1903-eq-39-V">du = \frac{dx}{\sqrt{4x^3 - \gamma_2x - \gamma_3}} + H(y)dy \qquad (H\ \text{algébrique}). \tag{V}</mrow>
+            </md>
+            Les fonctions <m>x , y</m> de <m>(u , v)</m> correspondantes sont:
+            <md>
+                <mrow>y = v, \quad \text{ou} \quad y = e^v, \quad \text{ou} \quad y = \wp(v , g_2 , g_3)</mrow>
+            </md>
+            avec:
+            <!-- Original: (VI), (VII), with a brace and the definition of K(v) at the right -->
+            <md>
+                <mrow xml:id="painleve-1903-eq-39-VI">x = e^{u + K(v)} \tag{VI}</mrow>
+            </md>
+            ou
+            <md>
+                <mrow xml:id="painleve-1903-eq-39-VII">x = \wp_1(u + K(v)), \quad \wp_1(u) = \wp(u , \gamma_2 , \gamma_3), \qquad K(v) = -\int H[y(v)]\frac{dy}{dv}dv, \tag{VII}</mrow>
+            </md>
+        </p>
+        <!-- page 50 (PDF 62) -->
+        <p>
+            Il faut que <m>e^{K(v)}</m> (dans le cas VI), et <m>\wp_1[K(v)]</m> (dans le cas VII) soient des fonctions de <em><m>v</m> à un nombre fini de valeurs</em>. Ceci revient à dire que l'intégrale abélienne <m>\int H(y)dy</m>, [en dehors de la (ou des deux) périodes qui correspondent à la (ou aux deux) périodes de <m>v</m>] ne doit admettre que des périodes de la forme <m>\frac{2i\pi}{l}</m> (dans le cas VI) et <m>\frac{2m\omega'_1 + 2n\omega'_2}{l}</m> (dans le cas VII): <m>l , m , n</m> sont des entiers, et <m>2\omega'_1 , 2\omega'_2</m> les périodes de <m>\wp_1</m>.
+        </p>
+        <p>
+            Dans le cas <xref ref="painleve-1903-eq-39-VII" text="custom">(VII)</xref>, les fonctions <m>x , y</m> de <m>(u , v)</m> sont 4 fois périodiques et présentent des singularités essentielles à distance finie, du moment que <m>\int H(y)dy</m> n'est pas de première espèce.<!-- Original: footnote 1, page 50 --><fn xml:id="painleve-1903-fn-premiere-espece">Quand <m>\int H(y)dy</m> est de première espèce, on rentre dans le cas où les constantes figurent algébriquement dans <m>x , y</m>.</fn> Les quatre couples de périodes ne satisfont pas en général à la condition de Riemann.
+        </p>
+        <p>
+            Dans le cas <xref ref="painleve-1903-eq-39-VI" text="custom">(VI)</xref>, les fonctions <m>x(u , v) , y(u , v)</m> peuvent n'admettre comme singularités essentielles que <m>u = \infty</m> et <m>v = \infty</m>. Pour qu'il en soit ainsi, il faut d'abord que <m>v</m> vérifie une des équations I ou II (mais non l'équation III); il faut ensuite (et il suffit) que <m>\int H(y)dy</m> ne devienne infini que logarithmiquement en dehors du point <m>y = \infty</m> dans le cas I, et des points <m>y = 0</m>, <m>y = \infty</m> dans le cas II. Quand ces conditions ne sont pas remplies, <m>x(u , v)</m> présente des points singuliers essentiels à distance finie dans le champ des <m>v</m>.
+        </p>
+    </subsection>
+    </section>
+
+    <section xml:id="painleve-1903-applications">
+    <title>Quelques applications du théorème de Weierstrass</title>
+    <!-- Original: 40. -->
+    <subsection xml:id="painleve-1903-art-40">
+        <title/>
+        <p>
+            Je voudrais signaler rapidement quelques applications du théorème de Weierstrass.
+        </p>
+        <p>
+            Une première application est relative aux transformations birationnelles des surfaces algébriques.
+        </p>
+        <p>
+            Au sujet de ces transformations, M. Picard<!-- Original: footnote 2, page 50 --><fn xml:id="painleve-1903-fn-castelnuovo">Loc. cit. p. 65<ndash/>99; voir aussi mes <pubtitle>Leçons de Stockholm</pubtitle>, p. 255<ndash/>288, et les récentes recherches de MM. Castelnuovo et Enriques (<pubtitle>Math. Annalen</pubtitle>, 1899, et <pubtitle>Comptes-Rendus de l'Académie des Sc. de Paris</pubtitle>, 5 novembre 1900).</fn> a établi ce théorème qui a une importance considérable dans la théorie des surfaces algébriques:
+        </p>
+        <!-- page 51 (PDF 63) -->
+        <!-- Original: Picard's theorem, quoted between guillemets » ... « (its first part in roman, the rest in italics). The quotation marks cannot be markup round a display; see notes. -->
+        <theorem xml:id="painleve-1903-theorem-picard-transformations">
+            <statement>
+                <p>
+                    <em>Quand une surface algébrique <m>S</m> admet un faisceau continu de transformations birationnelles, ou bien elle renferme une famille de courbes de genre 0 ou 1,</em> ou bien elle possède deux intégrales de différentielles totales
+                    <md>
+                        <mrow>u = \int P dx + Q dy, \qquad v = \int P_1 dx + Q_1 dy,</mrow>
+                    </md>
+                    telles que les fonctions inverses <m>x(u , v) , y(u , v) , z(u , v)</m> soient uniformes et dépendent rationnellement des constantes initiales <m>(x_0 , y_0 , z_0)</m>.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Occupons-nous seulement de <em>ce dernier cas:</em> le théorème de Weierstrass énoncé au nº <xref ref="painleve-1903-art-33" text="custom">33</xref>, nous montre que la surface <m>S</m> est alors une surface <em>hyperelliptique, dégénérée ou non</em>.
+        </p>
+    </subsection>
+
+    <!-- Original: 41. -->
+    <subsection xml:id="painleve-1903-art-41">
+        <title/>
+        <p>
+            Une autre application du théorème de Weierstrass se rencontre dans l'étude analytique <em>des équations différentielles</em>. J'ai montré notamment<!-- Original: footnote 1, page 51 --><fn xml:id="painleve-1903-fn-lecons-351-394"><pubtitle>Leçons de Stockholm</pubtitle>, p. 351<ndash/>394.</fn> qu'il joue un rôle essentiel dans la théorie des <em>équations du second ordre dont l'intégrale générale renferme algébriquement les deux constantes</em>.
+        </p>
+        <p>
+            Limitons-nous, pour le faire comprendre, à un beau résultat établi par M. Picard.<!-- Original: second footnote of page 51, also numbered 1; the page prints no mark for it in the text. It is attached here, where Picard's result is first named. --><fn xml:id="painleve-1903-fn-loc-cit-129">Loc. cit. p. 129<ndash/>142.</fn>
+        </p>
+        <p>
+            Soit <m>S\left(x , \frac{dx}{du} , \frac{d^2x}{du^2}\right) = 0</m> une équation (algébrique) du second ordre, où la variable indépendante <m>u</m> ne figure pas explicitement. Quand l'intégrale génerale<!-- As printed (PDF 63). --> <m>x(u)</m> de cette équation dépend <em>rationnellement</em> des constantes initiales <m>x_0</m>, <m>x'_0 , x''_0</m> [liées par la relation <m>S(x_0 , x'_0 , x''_0) = 0</m>], M. Picard a montré que deux cas sont possibles:
+        </p>
+        <p>
+            1º ou bien <m>x(u)</m> est une fonction rationnelle soit de <m>u</m>, soit de <m>e^{gu}</m>, soit de <m>\wp(u , g_2 , g_3) , \wp'(u , g_2 , g_3)</m>, [<m>g , g_2 , g_3</m><!-- The last subscript is a broken 3 (PDF 63, 850 dpi). --> constantes numériques];
+        </p>
+        <p>
+            2º ou bien, si on pose: <m>y = x'</m>, <m>z = x''</m>, la surface <m>S(x , y , z) = 0</m> possède deux intégrales de différentielles totales telles qu'en égalant la première à <m>u + a</m>, la seconde à une constante <m>b</m>, la fonction <m>x(u + a , b)</m> ainsi définie soit précisément l'intégrale générale de l'équation donnée.
+        </p>
+        <p>
+            Le théorème du nº <xref ref="painleve-1903-art-33" text="custom">33</xref> exprime dès lors que, dans le cas 2º, <em>la fonction <m>x(u)</m> s'obtient en remplaçant, dans une certaine fonction hyperelliptique (dégénérée ou non), un des arguments par <m>u + a</m> et le second par une constante <m>b</m></em>; le cas 1º rentre, en particulier, dans ce mode de génération.
+        </p>
+        <!-- page 52 (PDF 64) -->
+        <p xml:id="painleve-1903-p-systeme-differentiel">
+            Plus généralement, considérons un système différentiel: <m>x'_u = H(x , y)</m>, <m>y'_u = K(x , y)</m>, où <m>H</m> et <m>K</m> sont <em>algébriques en <m>x , y</m> et indépendants de <m>u</m>: quand l'intégrale générale <m>x(u) , y(u)</m> de ce système dépend algébriquement des deux constantes, j'ai montré</em><!-- Original: footnote 1, page 52 --><fn xml:id="painleve-1903-fn-lecons-351-360"><pubtitle>Leçons de Stockholm</pubtitle>, p. 351<ndash/>360.</fn> <em>que <m>x</m> et <m>y</m> sont des combinaisons algébriques des deux fonctions obtenues en remplaçant dans deux fonctions hyperelliptiques dégénérées ou non (aux mêmes périodes) un des arguments par <m>(u + a)</m> et l'autre par <m>b</m>.</em>
+        </p>
+    </subsection>
+    <!-- Original: 42. -->
+    <subsection xml:id="painleve-1903-art-42">
+        <title>Complément au théorème de Weierstrass</title>
+        <p>
+            Ces applications suffisent à faire comprendre l'importance du théorème de Weierstrass en dehors même de la théorie des fonctions abéliennes. Je me servirai seulement du dernier résultat énoncé pour compléter, sur un point, le théorème même de Weierstrass. Dans l'énoncé de ce théorème (nº <xref ref="painleve-1903-art-2" text="custom">2</xref>), nous avons supposé que les deux fonctions <m>x(u , v) , y(u , v)</m> étaient <alert>distinctes</alert>. <em>Qu'advient-il quand il en est autrement?</em>
+        </p>
+        <p>
+            Soit donc <m>\varphi(u , v) , \psi(u , v)</m> deux fonctions de <m>u , v</m> <em>dont le jacobien est nul</em>, et qui admettent <em>un théorème d'addition</em>. Je vais montrer que <em><m>\varphi</m> et <m>\psi</m> sont des combinaisons algébriques des deux fonctions obtenues en remplaçant dans un couple de fonctions hyperelliptiques (aux mêmes périodes), un des arguments par <m>\alpha u + \beta v</m>, et l'autre par zéro:</em> les fonctions hyperelliptiques peuvent d'ailleurs être <em>dégénérées</em>.
+        </p>
+        <p>
+            Posons, comme au nº <xref ref="painleve-1903-art-5" text="custom">5</xref>, <m>x = \varphi(u + u_0 , v + v_0)</m>, <m>y = \psi(u + u_0 , v + v_0)</m>, et <m>x_0 = \varphi(u_0 , v_0)</m>, <m>y_0 = \psi(u_0 , v_0)</m>. Par hypothèse, on a: <m>y = F(x)</m>; et d'autre part, d'après le théorème d'addition, <m>x</m> et <m>y</m> s'expriment <em>algébriquement</em> à l'aide de <m>x_0 , y_0</m>, soit:
+            <!-- Original: (55) -->
+            <md>
+                <mrow xml:id="painleve-1903-eq-55">x = A(x_0 , y_0 , u , v) \equiv A(x_0 , F(x_0) , u , v), \quad [A\ \text{algébrique en}\ x_0 , y_0]. \tag{55}</mrow>
+            </md>
+            De cette équation, on tire aussitôt:<!-- Original: footnote 2, page 52 --><fn xml:id="painleve-1903-fn-pas-identiquement-nul">Il est loisible d'admettre qu'une des expressions <m>\frac{\partial A}{\partial x_0} + \frac{\partial A}{\partial y_0}F'(x_0)</m>, <m>\frac{\partial B}{\partial x_0} + \frac{\partial B}{\partial y_0}F'(x_0)</m>, n'est pas identiquement nul, (soit la première); sinon, <m>\frac{\partial x}{\partial u} , \frac{\partial x}{\partial v} , \frac{\partial y}{\partial u} , \frac{\partial y}{\partial v}</m> seraient nuls, et <m>x , y</m> seraient des constantes.</fn>
+            <!-- The first equals sign is worn (PDF 64). -->
+            <md>
+                <mrow>\frac{\;\frac{\partial x}{\partial u}\;}{\frac{\partial x}{\partial v}} = \frac{\;\frac{\partial x}{\partial u_0}\;}{\frac{\partial x}{\partial v_0}} = \frac{\left[\frac{\partial A}{\partial x_0} + \frac{\partial A}{\partial y_0}F'(x_0)\right]\frac{\partial x_0}{\partial u_0}}{\left[\frac{\partial A}{\partial x_0} + \frac{\partial A}{\partial y_0}F'(x_0)\right]\frac{\partial x_0}{\partial v_0}} = \frac{\;\frac{\partial x_0}{\partial u_0}\;}{\frac{\partial x_0}{\partial v_0}};</mrow>
+            </md>
+            <!-- page 53 (PDF 65) -->
+            le rapport <m>\dfrac{\frac{\partial x}{\partial u}}{\frac{\partial x}{\partial v}}</m> est donc indépendent<!-- As printed (PDF 65). --> de <m>u , v</m>; autrement dit, <m>\varphi(u , v)</m> vérifie l'équation: <m>\beta\frac{\partial\varphi}{\partial u} - \alpha\frac{\partial\varphi}{\partial v} = 0</m> (<m>\alpha , \beta</m> numériques); <em><m>\varphi(u , v)</m> est donc une simple fonction de <m>\alpha u + \beta v</m></em>; il en est de même par suite de <m>\psi(u , v) = F(\varphi)</m>. Il est loisible, en remplaçant <m>u</m> par <m>\alpha u + \beta v</m>, de supposer <m>\alpha = 1</m>, <m>\beta = 0</m>.
+        </p>
+        <p>
+            Ceci posé, reprenons les égalités:
+            <md>
+                <mrow>x = \varphi(u + u_0) = A(x_0 , y_0 , u), \qquad y = \psi(u + u_0) = B(x_0 , y_0 , u),</mrow>
+            </md>
+            et éliminons <m>x_0 , y_0</m> entre les équations: <m>x = A</m>, <m>y = B</m>, <m>x'_u = \frac{\partial A}{\partial u}</m>, <m>y'_u = \frac{\partial B}{\partial u}</m>; il vient:
+            <!-- Original: (56) -->
+            <md>
+                <mrow xml:id="painleve-1903-eq-56">\frac{dx}{du} = H(x , y , u), \quad \frac{dy}{du} = K(x , y , u) \quad (H , K\ \text{algébriques en}\ x , y), \tag{56}</mrow>
+            </md>
+            Les fonctions <m>x = \varphi(u + u_0)</m>, <m>y = \psi(u + u_0)</m> vérifient, en particulier, ce système; il existe donc au moins un couple de fonctions <m>\chi(x) , \tau(y)</m> tel que les solutions du système différentiel:
+            <md>
+                <mrow>du = \chi(x)dx = \tau(y)dy</mrow>
+            </md>
+            appartiennent au système <xref ref="painleve-1903-eq-56" text="custom">(56)</xref>. Si les fonctions <m>\chi(x) , \tau(y)</m> qui jouissent de cette propriété dépendent au moins d'une constante arbitraire, <m>u</m> ne figure pas dans <m>H , K</m>; si non, <m>\chi</m> et <m>\tau</m> se déduisent <em>algébriquement</em> du système <xref ref="painleve-1903-eq-56" text="custom">(56)</xref> et sont, par suite, algébriques respectivement en <m>x , y</m>. Dans le premier cas, le théorème qui termine le nº <xref ref="painleve-1903-p-systeme-differentiel" text="custom">41</xref> s'applique au système <xref ref="painleve-1903-eq-56" text="custom">(56)</xref>; dans le second cas, <m>x(u)</m> est une fonction algébrique de <m>\wp(u , g_2 , g_3)</m> ou de <m>e^{gu}</m> ou de <m>u</m>, et de même <m>y</m> est une fonction algébrique de <m>\wp_1(u , \gamma_2 , \gamma_3)</m>, ou de <m>e^{\gamma u}</m> ou de <m>u</m>. Dans l'un et l'autre cas, <em><m>x</m> et <m>y</m> sont des combinaisons algébriques de deux fonctions obtenues en remplaçant, dans un couple (dégénéré ou non) de fonctions hyperelliptiques, un des arguments par <m>u</m> et l'autre par 0.</em> C. Q. F. D.
+        </p>
+    </subsection>
+    </section>
+
+    <section xml:id="painleve-1903-extension">
+    <title>Extension aux fonctions de <m>n</m> variables</title>
+    <!-- Original: 43. -->
+    <subsection xml:id="painleve-1903-art-43">
+        <title/>
+        <p>
+            Le théorème de Weierstrass se démontre pour les fonctions de <m>n</m> variables par une méthode absolument identique à celle que nous
+            <!-- page 54 (PDF 66) -->
+            avons développée plus haut. Toute la difficulté revient à démontrer ce théorème:
+        </p>
+        <!-- Original: unnumbered italic statement, page 54 -->
+        <theorem xml:id="painleve-1903-theorem-n-variables">
+            <statement>
+                <p>
+                    Si <m>n</m> intégrales distinctes<!-- Original: footnote 1, page 54 --><fn xml:id="painleve-1903-fn-determinant">J'entends par là que les <m>n</m> fonctions <m>u_1 , \ldots , u_n</m> de <m>x_1 , \ldots , x_n</m> sont <em>distinctes</em>, autrement dit que le déterminant <m>\begin{vmatrix} P_1 \amp Q_1 \amp \ldots \amp T_1 \\ \ldots \amp \ldots \amp \ldots \amp \ldots \\ P_n \amp Q_n \amp \ldots \amp T_n \end{vmatrix}</m> n'est pas identiquement nul.<!-- The middle row of the determinant is a row of dots on the page (PDF 66). A display in the original. --></fn> de différentielles totales, soit
+                    <md>
+                        <mrow>u_j = \int P_j(x_1 , x_2 , \ldots , x_{n+1})dx_1 + Q_j(x_1 , x_2 , \ldots , x_{n+1})dx_2 + \ldots</mrow>
+                        <mrow>\qquad\qquad + T_j(x_1 , \ldots , x_{n+1})dx_n ,</mrow>
+                    </md>
+                    attachées à la surface algébrique [à <m>(n + 1)</m> dimensions] <m>S(x_1 , \ldots , x_{n+1}) = 0</m>, engendrent par leur inversion des fonctions uniformes <m>x_1(u_1 , \ldots , u_n) , \ldots</m>, <m>x_{n+1}(u_1 , \ldots , u_n)</m>, qui renferment rationnellement les constantes <m>x_1^0 , \ldots , x_{n+1}^0</m>, ces fonctions forment un système (dégénéré ou non) de fonctions abéliennes aux mêmes périodes.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Le théorème est démontré pour <m>n = 1</m> et <m>n = 2</m>. On admet qu'il est vrai pour <m>n - 1</m> et on l'établit pour <m>n</m>. A cet effet, on s'appuie sur un lemme entièrement analogue au lemme <xref ref="painleve-1903-lemma-a-bis" text="custom">A</xref> du nº <xref ref="painleve-1903-art-20" text="custom">20</xref>, et la discussion d'une multiplicité polaire (logarithmique ou non), soit <m>x_1 = 0</m>, des intégrales <m>u_j</m>, conduite comme aux nºs <xref ref="painleve-1903-art-22" text="custom">22</xref><ndash/><xref ref="painleve-1903-art-32" text="custom">32</xref>, montre que, moyennant une substitution linéaire convenable effectuée sur les <m>u</m>, les fonctions <m>x_1 , \ldots , x_{n+1}</m> sont toutes rationnelles soit en <m>u_1</m>, soit en <m>e^{u_1}</m>; dès lors, en raisonnant comme aux nºs <xref ref="painleve-1903-art-12" text="custom">12</xref><ndash/><xref ref="painleve-1903-art-19" text="custom">19</xref>, on est aussitôt ramené au cas de <m>(n - 1)</m> variables.
+        </p>
+        <p>
+            Paris, le 15 février 1902.
+        </p>
+    </subsection>
+    </section>
 </chapter>
