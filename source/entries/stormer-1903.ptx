@@ -522,7 +522,7 @@
             dont nous avons parlé dans l'introduction.
         </p>
         <p>
-            Cependant, nous omettons ici ces recherches, qui nous entraineraient trop loin.
+            Cependant, nous omettons ici ces recherches, qui nous entraîneraient trop loin.
         </p>
         <!-- page 199 (PDF 211) -->
         <p>
@@ -608,7 +608,8 @@
             </md>
             on a comme on le sait:
             <md>
-                <mrow>a_n \lt \alpha_n + \frac{Q_{n-1}}{Q_n} = \frac{1}{Q_n|Q_n\alpha - P_n|}.</mrow>
+                <!-- Misprint kept as printed: the page prints Latin italic a in |Q_n a - P_n|, where alpha is meant. -->
+                <mrow>a_n \lt \alpha_n + \frac{Q_{n-1}}{Q_n} = \frac{1}{Q_n|Q_na - P_n|}.</mrow>
             </md>
         </p>
         <p>
