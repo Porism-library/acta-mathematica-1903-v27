@@ -1,0 +1,15 @@
+entry: koch-1903
+decisions:
+  - pdf_page: 96
+    where: "n:o 3 and throughout the entry: every factorial (1/(α-1)!, 1/(ν-1)!, (-1)^ν/ν!, m!, etc.)"
+    reviewers: [claude]
+    severity: minor
+    verdict: question
+    note: "The full-size photograph of PDF 96 (zooms koch-angle-fact-alpha3, koch-angle-fact-nu2) shows the angle factorial clearly: a vertical bar on the left and a rule under the number, under 1 in 1/|α-1 and 1/|ν-1. No ! is printed. So the photograph settles what is printed, but not how to write it: that is a book-wide convention conventions.md does not settle, so this stays a question. The transcription writes n! everywhere, and so do other entries of this volume (fredholm-1903 reads n!). conventions.md has no rule on it. Someone must decide, for the whole book, whether n! is the accepted rendering of the angle factorial and add that rule to conventions.md. The text keeps n!; the mathematics is the same either way."
+  - pdf_page: 96
+    where: "n:o 3, 'Il reste à considérer l'intégrale', inline [F(z)]_{z^{-1}}"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    note: "At 300 dpi the inline z^{-1} is set at text size beside the bracket, while the displays just below set it as a subscript. This is the same notation, defined in that sentence, and the flat inline setting is only the compositor's. Writing [F(z)]z^{-1} would read as a product, so the subscript, which matches the displays it defines, stays."
+summary: "One finding was checked on the scan and rejected: the inline [F(z)]_{z^{-1}} stays a subscript, the same notation as the displays it defines. The other is left as a question: the page prints the old angle factorial and the text writes n!, as other entries do, but conventions.md needs a book-wide rule on it; the full-size photograph of PDF 96 confirms the angle sign but cannot supply that rule. No changes were made to the entry."
