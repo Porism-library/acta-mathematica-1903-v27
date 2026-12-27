@@ -1,0 +1,26 @@
+entry: baker-1903
+decisions:
+  - pdf_page: 147
+    pdf_pages: [147, 156, 159]
+    where: "the word 'hyperelliptic' (introduction; also PDF 156, 159)"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The page clearly prints 'hyperelliptic'. 'hyperelliptie' is the OCR reading a c as e, so the transcription is right."
+  - pdf_page: 149
+    pdf_pages: [149, 151, 152, 153, 154]
+    where: "Part I, the operators delta_i, delta_3, delta_4"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "At 300 dpi the operator glyph in the definition on PDF 149 is bigger than the ∂ of ∂/∂u_r on the same line, and its top curls differently, so the page sets two different letters. Baker names a new operator here, so δ_i is the sensible reading. Either way the reading does not change the mathematics, because the symbol is defined where it first appears. The transcription keeps \\delta, which needs no change."
+  - pdf_page: 151
+    where: "Part I, the identity after 'and in virtue of', last factor"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "At 300 dpi the last factor prints (e_1 — c_2): the second letter has no crossbar, unlike every other e in the line. The transcription had quietly set it right as e_2. It is now kept as printed, c_2, with a comment saying e_2 is meant and that the letter may be a worn e."
+summary: "Three findings checked on the page. One is fixed: the misprint (e_1 - c_2) on PDF 151 is now kept as printed, with a comment. Two are rejected: 'hyperelliptic' is printed correctly (the OCR misread it), and the δ_i operator glyph differs from the adjacent ∂, so it stays δ."
