@@ -64,8 +64,8 @@
             on vérifie aisément que sous les hypothèses <m>0 \leq x_1 \lt x_2 \leq 1</m> l'expression suivante
             <md>
                 <!-- Original: (3) -->
-                <!-- The closing parenthesis after x_2 at the end of the first line is not printed (the line runs to the edge of the type); supplied. -->
-                <mrow xml:id="lerch-1903-eq-3" number="yes">L\left( x \,\middle|\, \begin{matrix} x_1 x_2 \\ y_1 y_2 \end{matrix} \right) \amp = \frac{1}{2}(x_2 - x_1)(y_1 + y_2) + \sum_{\nu=1}^\infty \frac{y_1 \sin 2\nu\pi(x - x_1) - y_2 \sin 2\nu\pi(x - x_2)}{\nu\pi}</mrow>
+                <!-- As printed (PDF 353): the closing parenthesis after x_2 at the end of the first line is not printed (the line runs to the edge of the type); read sin 2νπ(x - x_2). -->
+                <mrow xml:id="lerch-1903-eq-3" number="yes">L\left( x \,\middle|\, \begin{matrix} x_1 x_2 \\ y_1 y_2 \end{matrix} \right) \amp = \frac{1}{2}(x_2 - x_1)(y_1 + y_2) + \sum_{\nu=1}^\infty \frac{y_1 \sin 2\nu\pi(x - x_1) - y_2 \sin 2\nu\pi(x - x_2}{\nu\pi}</mrow>
                 <mrow>\amp \quad - \frac{1}{2} \frac{y_2 - y_1}{x_2 - x_1} \sum_{\nu=1}^\infty \frac{\cos 2\nu\pi(x - x_1) - \cos 2\nu\pi(x - x_2)}{\nu^2\pi^2}</mrow>
             </md>
             représente la fonction linéaire
@@ -190,8 +190,8 @@
                 <mrow xml:id="lerch-1903-eq-6" number="yes">\int_0^1 z^{\mu-1}\chi(z)dz = 0 , \qquad {\scriptstyle(\mu = 1 , 2 , 3 , \ldots)}</mrow>
             </md>
             en posant pour abréger
-            <md>
-                <mrow>\chi(z) = e^{\frac{b-c}{\alpha}\log z}\psi\left( \frac{1}{\alpha}\log\frac{1}{z} \right) .</mrow>
+            <md>                <!-- Misprint kept as printed: both denominators are the italic a (as in a', a_0, a_1 on this page), not the α of μα; the substitution e^{-αx} = z requires α. -->
+                <mrow>\chi(z) = e^{\frac{b-c}{a}\log z}\psi\left( \frac{1}{a}\log\frac{1}{z} \right) .</mrow>
             </md>
             Cette fonction est évidemment finie et continue dans l'intervalle <m>(0 \ldots 1)</m> puisqu'elle est infiniment petite avec <m>z</m>, c'est à dire pour <m>x</m> infini, si l'on suppose, ce qui est permis, que <m>b > c</m>.
         </p>
