@@ -558,7 +558,8 @@
             La première des deux intégrales qui entrent dans cette formule s'exprime encore ainsi, <m>A_1' , A_1'' , \ldots</m> désignant les dérivées successives de <m>A_1</m>,
             <md>
                 <!-- The exponent of z' in the last denominator is printed faint; read as 3, as in (67). -->
-                <mrow>\frac{1}{2^5}\left|\frac{A_1'}{48z'^3} + \frac{A_1}{16z'^4} + \int\left(A_1 - \frac{A_1''}{48}\right)\frac{dz'}{z'^3}\right|.</mrow>
+                <!-- Square brackets, printed faint: the left one shows its top tick; the hooks of the right one are not visible. -->
+                <mrow>\frac{1}{2^5}\left[\frac{A_1'}{48z'^3} + \frac{A_1}{16z'^4} + \int\left(A_1 - \frac{A_1''}{48}\right)\frac{dz'}{z'^3}\right].</mrow>
             </md>
             Or
             <md>
@@ -638,9 +639,9 @@
                     <md>
                         <mrow>y_1,</mrow>
                     </md>
-                    ainsi définie,
+                    ainsi définie,<fn xml:id="liouville-1903-reading-1">In the display that follows, the exponent of <m>y</m> in the second term is printed with the shape of a 7. It is read here as 2, which the equation requires: <m>y'' - \alpha y^3 - \dots = 0</m> makes <m>y'</m> of the order of <m>\alpha^{\frac{1}{2}}y^2</m>.</fn>
                     <md>
-                        <!-- The exponent of the second y has the shape of a 7 (a 2 with its foot missing?), checked at 800 dpi; read as 2. Reviewer to check. -->
+                        <!-- The exponent of the second y has the shape of a 7 (a 2 with its foot missing?), checked at 800 dpi; read as 2. -->
                         <mrow>y' + \frac{\alpha^{\frac{1}{2}}}{\sqrt{2}}y^2 + \frac{\alpha'y}{6\alpha} = y_1^2\alpha^{\frac{1}{2}}.</mrow>
                     </md>
                 </p>
@@ -660,7 +661,7 @@
             <md>
                 <!-- Original: (74) -->
                 <!-- The sign = before 0 is printed faint. -->
-                <mrow xml:id="liouville-1903-eq-74">\frac{dy}{dx} - \frac{1}{a}\left|\frac{y^3}{x^3} + \frac{1 - ax}{3x}y + \frac{1}{x}\right| = 0. \tag{74}</mrow>
+                <mrow xml:id="liouville-1903-eq-74">\frac{dy}{dx} - \frac{1}{a}\left[\frac{y^3}{x^3} + \frac{1 - ax}{3x}y + \frac{1}{x}\right] = 0. \tag{74}</mrow>
             </md>
             En y substituant <m>\frac{y}{\mu}</m> et <m>\frac{x}{\mu}</m>, au lieu de <m>x</m> et <m>y</m>, on voit d'abord qu'elle peut s'écrire
             <md>
@@ -815,7 +816,7 @@
             Il est ainsi associé, à l'équation <xref ref="liouville-1903-eq-82" text="custom">(82)</xref>, un système linéaire <xref ref="liouville-1903-eq-77" text="custom">(77)</xref>, dont la détermination est complète. Il reste à vérifier les dernières conditions d'intégrabilité, dont le nombre est réduit à six par les hypothèses faites sur <m>p_0 , p_0' , p_0''</m>.
         </p>
         <p>
-            Cela fait, je dis que l'équation <xref ref="liouville-1903-eq-82" text="custom">(82)</xref> peut être intégrée sans peine. Elle implique en effet la relation <xref ref="liouville-1903-eq-81" text="custom">(81)</xref>, dans laquelle <m>z^{(1.0)}</m>, <m>z^{(0.1)}</m> et <m>z</m> sont maintenant connues et représentées par des formules analogues à <xref ref="liouville-1903-eq-90" text="custom">(90)</xref><!-- No stop is printed here. --> Celle-ci constitue donc, entre <m>x , y</m> et ses deux premières dérivées, une équation contenant, d'une façon linéaire et homogène, sept constantes arbitraires. Elle comprend toutes les solutions de l'équation différentielle proposée et l'on peut d'abord, à l'aide de cette dernière, en éliminer <m>\frac{d^2y}{dx^2}</m>; elle reste ainsi rationnelle à l'égard de <m>\frac{dy}{dx}</m>; mais l'équation dont l'agissait<!-- As printed: "l'agissait". --> est celle, du premier ordre, qui se déduit de <xref ref="liouville-1903-eq-82" text="custom">(82)</xref> par la substitution <m>\frac{dy}{dx} = v</m>. L'intégrale de celle-ci résulte des considérations précédentes. Il suffit en effet de différentier cinq fois l'équation <xref ref="liouville-1903-eq-81" text="custom">(81)</xref> et d'en faire disparaitre les dérivées de <m>y</m>, d'ordre supérieur à l'unité, à l'aide de l'équation différentielle elle-même, <xref ref="liouville-1903-eq-82" text="custom">(82)</xref>. On a ainsi construit un système de six équations linéaires et homogènes entre les sept quantités <m>c_ie^{m_iy}</m>; leurs coefficients sont des fonctions de <m>x</m> et de <m>v</m>, rationnelles pour cette dernière variable et, comme l'expression
+            Cela fait, je dis que l'équation <xref ref="liouville-1903-eq-82" text="custom">(82)</xref> peut être intégrée sans peine. Elle implique en effet la relation <xref ref="liouville-1903-eq-81" text="custom">(81)</xref>, dans laquelle <m>z^{(1.0)}</m>, <m>z^{(0.1)}</m> et <m>z</m> sont maintenant connues et représentées par des formules analogues à <xref ref="liouville-1903-eq-90" text="custom">(90)</xref>. Celle-ci constitue donc, entre <m>x , y</m> et ses deux premières dérivées, une équation contenant, d'une façon linéaire et homogène, sept constantes arbitraires. Elle comprend toutes les solutions de l'équation différentielle proposée et l'on peut d'abord, à l'aide de cette dernière, en éliminer <m>\frac{d^2y}{dx^2}</m>; elle reste ainsi rationnelle à l'égard de <m>\frac{dy}{dx}</m>; mais l'équation dont l'agissait<!-- As printed: "l'agissait". --> est celle, du premier ordre, qui se déduit de <xref ref="liouville-1903-eq-82" text="custom">(82)</xref> par la substitution <m>\frac{dy}{dx} = v</m>. L'intégrale de celle-ci résulte des considérations précédentes. Il suffit en effet de différentier cinq fois l'équation <xref ref="liouville-1903-eq-81" text="custom">(81)</xref> et d'en faire disparaitre les dérivées de <m>y</m>, d'ordre supérieur à l'unité, à l'aide de l'équation différentielle elle-même, <xref ref="liouville-1903-eq-82" text="custom">(82)</xref>. On a ainsi construit un système de six équations linéaires et homogènes entre les sept quantités <m>c_ie^{m_iy}</m>; leurs coefficients sont des fonctions de <m>x</m> et de <m>v</m>, rationnelles pour cette dernière variable et, comme l'expression
             <md>
                 <mrow>\left[c_ic_k^{-1}e^{(m_i-m_k)y}\right]^{m_{i'}-m_k}\left[c_{i'}c_k^{-1}e^{(m_{i'}-m_k)y}\right]^{m_k-m_i}</mrow>
             </md>
