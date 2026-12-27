@@ -1,0 +1,9 @@
+entry: stackel-1903
+decisions:
+  - pdf_page: 140
+    where: "Theorem, Zweitens, last display (x, y, z as fractions over 2)"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    note: "The page image shows the fraction bars of x and z only faintly (y's is clear); the fraction reading over 2 is right and matches the Erstens display. Added a comment recording the faint print, as elsewhere in the entry; the mathematics is unchanged."
+summary: "One low-confidence finding, settled on the page image: the faint fraction bars on PDF 140 are read correctly as fractions; a comment recording the faint print was added. No other change."

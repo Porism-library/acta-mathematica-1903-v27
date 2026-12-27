@@ -1,8 +1,151 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="stackel-1903" xmlns:xi="http://www.w3.org/2001/XInclude">
-    <title>Beweis eines Satzes von Abel über die Gleichung xⁿ + yⁿ + zⁿ = 0</title>
+    <!-- The title is printed in capitals: "BEWEIS EINES SATZES VON ABEL ÜBER DIE GLEICHUNG x^n + y^n + z^n = 0"; set in ordinary case. -->
+    <title>Beweis eines Satzes von Abel über die Gleichung <m>x^n + y^n + z^n = 0</m></title>
+    <shorttitle>Beweis eines Satzes von Abel über die Gleichung xⁿ + yⁿ + zⁿ = 0</shorttitle>
+    <!-- Byline as printed: "von P. Stäckel in Kiel." -->
     <author>P. Stäckel</author>
+
+    <!-- page 125 (PDF 137) -->
+    <!-- The names Abel and Holmboe are printed in small capitals; set in ordinary case. "Oeuvres" is letter-spaced. -->
     <p>
-        Not yet transcribed (printed pages 125-128).
+        Dass Abel sich mit der Gleichung <m>x^n + y^n + z^n = 0</m> beschäftigt hat, zeigt ein Brief von ihm an Holmboe aus dem August 1823 (<pubtitle>Oeuvres</pubtitle>, Nouv. éd. t. II. S. 254<ndash/>255). Ein darauf bezüglicher Satz, den er in dem Briefe mitteilt, ohne anzugeben, wie er ihn hergeleitet hatte, soll in dem Folgenden bewiesen werden.
     </p>
+    <p>
+        Wenn <m>n</m> eine positive ungerade Zahl bedeutet, so ist <m>u^n + v^n</m> durch <m>u + v</m> algebraisch teilbar, und da der Quotient in <m>u</m> und <m>v</m> symmetrisch ist, lässt er sich als ganze rationale Function von <m>u + v</m> und <m>uv</m> darstellen, es besteht also eine Identität der Form:
+        <md>
+            <mrow>\frac{u^n + v^n}{u + v} = A_0(u + v)^{n-1} + A_1 uv \,.\, (u + v)^{n-3} + A_2(uv)^2 \,.\, (u + v)^{n-5} + \ldots</mrow>
+            <mrow>\ldots + A_{\frac{n-3}{2}}(uv)^{\frac{n-3}{2}} \,.\, (u + v)^2 + A_{\frac{n-1}{2}}(uv)^{\frac{n-1}{2}}.</mrow>
+        </md>
+        Im Besonderen ist der letzte Coefficient
+        <!-- The print of this display is faint and broken: the minus of the subscript n-1 and of the exponent n-1 and the parentheses round -1 are partly lost; read as in the congruence below. -->
+        <md>
+            <mrow>A_{\frac{n-1}{2}} = (-1)^{\frac{n-1}{2}} \,.\, n,</mrow>
+        </md>
+        wie man sofort erkennt, indem man <m>u = t + x</m>, <m>v = -t</m> setzt und dann zur Grenze für <m>x = 0</m> übergeht. Mithin gilt die Congruenz:
+        <md>
+            <mrow>\frac{u^n + v^n}{u + v} \equiv (-1)^{\frac{n-1}{2}} \,.\, n(uv)^{\frac{n-1}{2}} \qquad (\text{mod.}\ (u + v)^2).</mrow>
+        </md>
+    </p>
+
+    <!-- page 126 (PDF 138) -->
+    <p>
+        Bezeichnen nunmehr <m>x , y , z</m> von Null verschiedene, positive oder negative ganze Zahlen, die paarweise relativ prim sind, und besteht zwischen ihnen die Gleichung:
+        <md>
+            <mrow>x^n + y^n + z^n = 0,</mrow>
+        </md>
+        in der <m>n</m> eine ungerade Primzahl bedeuten soll, so ergiebt sich mittels der soeben bewiesenen Formel die Congruenz:
+        <md>
+            <mrow>\frac{x^n}{y + z} \equiv (-1)^{\frac{n+1}{2}} \,.\, n(yz)^{\frac{n-1}{2}} \qquad (\text{mod.}\ (y + z)^2),</mrow>
+        </md>
+        bei der die linke Seite eine ganze Zahl ist.
+    </p>
+    <p>
+        Man zerlege <m>y + z</m> in Primfactoren. Es sei <m>p</m> eine Primzahl, die in <m>y + z</m> genau <m>k</m> mal enthalten ist. Da sich <m>x^n</m> durch <m>y + z</m> teilen lässt, so muss <m>p</m> auch Primfactor von <m>x</m> sein, und ist <m>p</m> in <m>x</m> genau <m>\alpha</m> mal enthalten, so muss
+        <!-- The sign is printed as less-than over a double bar (≦). -->
+        <md>
+            <mrow>k \leqq \alpha n</mrow>
+        </md>
+        sein.
+    </p>
+    <p>
+        Ist <m>k \lt \alpha n</m>, so enthält der Quotient <m>\frac{x^n}{y + z}</m> noch den Primfactor <m>p</m>, folglich ist auch <m>n(yz)^{\frac{n-1}{2}}</m> durch <m>p</m> teilbar. Wenn aber <m>y</m> und <m>z</m> relativ prim sind, so gilt dasselbe von <m>y + z</m> und <m>yz</m>, mithin muss <m>n</m> durch <m>p</m> teilbar und daher <m>p = n</m> sein. Demnach kann die Annahme <m>k \lt \alpha n</m> nur dann erfüllt sein, wenn <m>y + z</m> durch <m>n</m> teilbar ist. Dann ist es <m>yz</m> nicht, und daher, zufolge der Congruenz, der Quotient <m>\frac{x^n}{y + z}</m> nur durch <m>n</m> selbst, aber durch keine höhere Potenz von <m>n</m> teilbar, also
+        <md>
+            <mrow>k = \alpha n - 1.</mrow>
+        </md>
+        Hieraus ergiebt sich, dass für <m>p \gtrless n</m> notwendig
+        <md>
+            <mrow>k = \alpha n</mrow>
+        </md>
+        ist und dass nur folgende zwei Möglichkeiten vorhanden sind:
+    </p>
+    <p>
+        <em>Erstens:</em> Es ist <m>y + z</m> nicht durch <m>n</m> teilbar. Dann lässt es sich als <m>n^{\text{te}}</m> Potenz einer ganzen Zahl <m>u</m> darstellen:
+        <md>
+            <mrow>y + z = u^n,</mrow>
+        </md>
+        und es wird gleichzeitig
+        <!-- The print of this display is faint; read x = u . u', as in the second case (PDF 139) and on PDF 140. -->
+        <md>
+            <mrow>x = u \,.\, u',</mrow>
+        </md>
+        <!-- page 127 (PDF 139) -->
+        wo die ganzen Zahlen <m>u</m> und <m>u'</m> relativ prim sind. <em>Zweitens:</em> Es ist <m>y + z</m> durch <m>n</m> teilbar, dann lässt es sich in der Form darstellen:
+        <md>
+            <mrow>y + z = n^{n-1}u^n,</mrow>
+        </md>
+        und es wird gleichzeitig
+        <md>
+            <mrow>x = nu \,.\, u',</mrow>
+        </md>
+        wo <m>nu</m> und <m>u'</m> relativ prim sind.
+    </p>
+    <p>
+        Entsprechende Gleichungen gelten, wenn <m>y</m> oder <m>z</m> bevorzugt wird. Es ist also entweder gleichzeitig
+        <md>
+            <mrow>z + x = v^n \quad\text{und}\quad y = v \,.\, v',</mrow>
+        </md>
+        wo <m>v</m> und <m>v'</m> relativ prim sind, oder
+        <md>
+            <mrow>z + x = n^{n-1}v^n \quad\text{und}\quad y = nv \,.\, v',</mrow>
+        </md>
+        wo <m>nv</m> und <m>v'</m> relativ prim sind, und entweder gleichzeitig
+        <md>
+            <mrow>x + y = w^n \quad\text{und}\quad z = w \,.\, w',</mrow>
+        </md>
+        wo <m>w</m> und <m>w'</m> relativ prim sind, oder
+        <!-- The minus of the exponent n-1 is faint in the print. -->
+        <md>
+            <mrow>x + y = n^{n-1}w^n \quad\text{und}\quad z = nw \,.\, w',</mrow>
+        </md>
+        wo <m>nw</m> und <m>w'</m> relativ prim sind.
+    </p>
+    <p>
+        Da die Zahlen <m>x , y , z</m> paarweise relativ prim sein sollten, kann höchstens eine von ihnen durch <m>n</m> teilbar sein, und es ergeben sich daher durch Combination der Möglichkeiten nur <em>zwei</em> wesentlich verschiedene Fälle. Entweder ist keine der Zahlen <m>y + z</m>, <m>z + x</m>, <m>x + y</m> durch <m>n</m> teilbar und daher
+        <md>
+            <mrow>y + z = u^n, \qquad z + x = v^n, \qquad x + y = w^n,</mrow>
+        </md>
+        oder es ist eine von ihnen durch <m>n</m> teilbar, während es die anderen nicht sind. Da alle drei Zahlen <m>x , y , z</m> in der Gleichung
+        <md>
+            <mrow>x^n + y^n + z^n = 0</mrow>
+        </md>
+        dieselbe Rolle spielen, darf man unbeschadet der Allgemeinheit annehmen, dass <m>y + z</m> durch <m>n</m> teilbar sei, und erhält dann die Gleichungen:
+        <md>
+            <mrow>y + z = n^{n-1}u^n, \qquad z + x = v^n, \qquad x + y = w^n.</mrow>
+        </md>
+    </p>
+
+    <!-- page 128 (PDF 140) -->
+    <p>
+        Auf diese Weise ergiebt sich schliesslich ein Satz, der mit dem von Abel angegebenen im Wesentlichen identisch ist und folgendermassen ausgesprochen werden kann:
+    </p>
+    <!-- Original: unnumbered statement in upright type, an indented paragraph with no heading, page 128 -->
+    <theorem xml:id="stackel-1903-thm-abel">
+        <statement>
+            <p>
+                Sind <m>x , y , z</m> von Null verschiedene, positive oder negative ganze Zahlen, die paarweise relativ prim sind, und besteht für sie die Gleichung
+                <md>
+                    <mrow>x^n + y^n + z^n = 0,</mrow>
+                </md>
+                in der <m>n</m> eine ungerade Primzahl bedeutet, so sind nur zwei Fälle möglich. <em>Erstens:</em> <m>x , y , z</m> lassen sich in je zwei teilerfremde Factoren zerlegen:
+                <md>
+                    <mrow>x = u \,.\, u', \qquad y = v \,.\, v', \qquad z = w \,.\, w',</mrow>
+                </md>
+                wo <m>u , v , w</m> nicht durch <m>n</m> teilbar sind, in der Weise, dass gleichzeitig:
+                <md>
+                    <mrow>x = \frac{-u^n + v^n + w^n}{2}, \qquad y = \frac{u^n - v^n + w^n}{2}, \qquad z = \frac{u^n + v^n - w^n}{2}</mrow>
+                </md>
+                ist. <em>Zweitens:</em> <m>x , y , z</m> lassen sich in je zwei teilerfremde Factoren zerlegen:
+                <md>
+                    <mrow>x = nu \,.\, u', \qquad y = v \,.\, v', \qquad z = w \,.\, w',</mrow>
+                </md>
+                wo <m>v</m> und <m>w</m> nicht durch <m>n</m> teilbar sind, in der Weise, dass gleichzeitig:
+                <!-- The print of this display is faint: the fraction bars of x and z are barely visible, only that of y is clear; read as fractions over 2, as in the first case. -->
+                <md>
+                    <mrow>x = \frac{-n^{n-1}u^n + v^n + w^n}{2}, \qquad y = \frac{n^{n-1}u^n - v^n + w^n}{2}, \qquad z = \frac{n^{n-1}u^n + v^n - w^n}{2}</mrow>
+                </md>
+                ist, oder es gelten die durch Vertauschung von <m>x , y , z</m> mit einander hervorgehenden Relationen.
+            </p>
+        </statement>
+    </theorem>
 </chapter>
