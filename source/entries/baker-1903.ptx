@@ -1,8 +1,769 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="baker-1903" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>On a system of differential equations leading to periodic functions</title>
+    <!-- Byline as printed: "by H. F. Baker of Cambridge (Engl.)". -->
     <author>H. F. Baker</author>
-    <p>
-        Not yet transcribed (printed pages 135-156).
-    </p>
+
+    <introduction>
+        <!-- page 135 (PDF 147) -->
+        <p>
+            The present paper contains an elementary algebraic deduction of a system of differential equations satisfied by all the hyperelliptic sigma functions which, as is believed, were first stated, but without demonstration, in the <pubtitle>Proceedings of the Cambridge Philosophical Society</pubtitle>, Vol. IX, Part IX, 1898, p. 513. In that note will be found indications of a method of solution of the equations in connexion with the theory, considered by Picard, of integrals of total differentials, and of a method of obtaining from them the expansion of any sigma function, and of their use, in case <m>p = 2</m>, for expressing the geometry of Kummer's sixteen nodal quartic surface. The establishment of a theory of the sigma functions directly from these differential equations would appear likely to be of the greatest suggestiveness for the development of the theory of functions of several variables. It is from this general point of view that the equations appear to the present writer to be of peculiar interest; though their simplicity would also recommend them merely as a contribution to the theory of the hyperelliptic functions.
+        </p>
+    </introduction>
+
+    <!-- page 136 (PDF 148) -->
+    <!-- Original: I. (centred Roman numeral, no title); PreTeXt numbers it 1 -->
+    <section xml:id="baker-1903-part-1">
+        <title/>
+        <p>
+            Let <m>(x_1 y_1) \ldots (x_p y_p)</m> be pairs satisfying the equation
+            <md>
+                <mrow>y^2 = f(x) = 4P(x)Q(x),</mrow>
+            </md>
+            where
+            <md>
+                <mrow>P(x) = (x - a_1) \ldots (x - a_p), \qquad Q(x) = (x - c_1) \ldots (x - c_p)(x - c);</mrow>
+            </md>
+            let
+            <md>
+                <mrow>F(x) = (x - x_1) \ldots (x - x_p), \qquad F'(x) = \frac{d}{dx} F(x),</mrow>
+            </md>
+            and, <m>e_1 , e_2 , e_3 , \ldots</m> being undetermined quantities, let
+            <md>
+                <mrow>\Delta_i = \sum_{r=1}^{p} \frac{y_r}{(e_i - x_r)F'(x_r)}, \qquad \Delta_{ij} = - \frac{\Delta_i - \Delta_j}{e_i - e_j},</mrow>
+            </md>
+            so that
+            <md>
+                <mrow>(e_2 - e_3)\Delta_{23} + (e_3 - e_1)\Delta_{31} + (e_1 - e_2)\Delta_{12} = 0</mrow>
+                <mrow>(e_2 - e_3)(e_4 - e_1)\Delta_{23}\Delta_{41} + (e_3 - e_1)(e_4 - e_2)\Delta_{31}\Delta_{42}</mrow>
+                <mrow>\qquad + (e_1 - e_2)(e_4 - e_3)\Delta_{12}\Delta_{43} = 0;</mrow>
+            </md>
+            put further
+            <md>
+                <mrow>\frac{f(e_i)}{[F(e_i)]^2} = \varphi_i</mrow>
+            </md>
+            and
+            <md>
+                <mrow>\Omega_{ij} = (e_i - e_j)^2 \Delta_{ij}^2 - \varphi_i - \varphi_j;</mrow>
+            </md>
+            also let
+            <md>
+                <mrow>\chi_{p-i}(x) = x^{p-i} - h_1 x^{p-i-1} + h_2 x^{p-i-2} - \ldots + (-1)^{p-i} h_{p-i},</mrow>
+            </md>
+            so that
+            <!-- UNREADABLE: PDF page 148, the left side of this display is broken in the print (only "F", "x)" and "x" survive); supplied as F(x)/(x - x_i), which the right side forces. -->
+            <md>
+                <mrow>\frac{F(x)}{x - x_i} = x^{p-1} + x^{p-2}\chi_1(x_i) + x^{p-3}\chi_2(x_i) + \ldots + \chi_{p-1}(x_i),</mrow>
+            </md>
+            <m>h_r</m> being the sum of the homogeneous products of <m>x_1 \ldots x_p</m>, without repetitions, <m>r</m> together.
+        </p>
+        <!-- page 137 (PDF 149) -->
+        <p>
+            We assume in this paper that <m>u_1 \ldots u_p</m> are arbitrary variables, and that the pairs <m>(x_1 y_1) \ldots (x_p y_p)</m> are determined from them by the <m>p</m> equations
+            <!-- UNREADABLE: PDF page 149, this display is badly faded: the integrands, the upper limits and the right side are partly lost, and the marks at the right margin (probably "r = 1 ... p", as in the corresponding display on PDF 157) cannot be read. The display is supplied from what survives and from PDF 157. -->
+            <md>
+                <mrow>\int_{m_1}^{x_1} \frac{x^{r-1}\,dx}{y} + \ldots + \int_{m_p}^{x_p} \frac{x^{r-1}\,dx}{y} = u_r ,</mrow>
+            </md>
+            where the lower limits denote <m>p</m> pairs satisfying the equation <m>y^2 = f(x)</m>, to be chosen arbitrarily and kept the same throughout the following investigation. It is further assumed that any rational symmetric function of the pairs <m>(x_1 y_1) \ldots (x_p y_p)</m> is a single valued analytic function of <m>u_1 \ldots u_p</m>. Such a function has in fact no essential singularities for finite values of <m>u_1 \ldots u_p</m>.
+        </p>
+        <p>
+            It is proved at once that
+            <!-- UNREADABLE: PDF page 149, this display is faded; F'(x_i) and chi_{p-r}(x_i) are supplied from the display that follows it. -->
+            <md>
+                <mrow>dx_i = \sum_{r=1}^{p} \left[ \frac{y_i}{F'(x_i)} \chi_{p-r}(x_i) \right] du_r ,</mrow>
+            </md>
+            and therefore
+            <md>
+                <mrow>\frac{\partial x_i}{\partial u_r} = \frac{y_i}{F'(x_i)} \chi_{p-r}(x_i), \qquad \frac{\partial y_i}{\partial u_r} = \frac{1}{2} \frac{f'(x_i)}{F'(x_i)} \chi_{p-r}(x_i);</mrow>
+            </md>
+            we put further
+            <!-- The operator is printed with the glyph of the delta in (alpha beta gamma delta), which differs on this line from the round partial sign of d/du_r; written \delta (see notes). -->
+            <md>
+                <mrow>\sum_{r=1}^{p} e_i^{r-1} \frac{\partial}{\partial u_r} = \delta_i .</mrow>
+            </md>
+        </p>
+        <p>
+            Now consider the expression
+            <md>
+                <mrow>H = \frac{1}{4} F^2(e_1) F^2(e_2) \Delta_{12}^2 - \frac{F(e_1)P(e_2) - F(e_2)P(e_1)}{e_1 - e_2} \cdot \frac{F(e_1)Q(e_2) - F(e_2)Q(e_1)}{e_1 - e_2};</mrow>
+            </md>
+            it is easily seen to vanish when <m>e_1</m> is replaced by <m>x_1</m>; it is therefore an integral polynomial in <m>e_1</m> and <m>e_2</m> dividing identically by <m>F(e_1)F(e_2)</m>.
+        </p>
+        <p>
+            Take a symmetrical system of <m>\frac{1}{2}p(p + 1)</m> constants <m>c_{\lambda\mu}</m>, of arbitrary values, and put
+            <md>
+                <mrow>f(e_1 , e_2) = 4[P(e_1)Q(e_2) + P(e_2)Q(e_1)] - 4(e_1 - e_2)^2 \sum_{\lambda=1}^{p} \sum_{\mu=1}^{p} c_{\lambda\mu} e_1^{\lambda-1} e_2^{\mu-1},</mrow>
+            </md>
+            so that the expression
+            <md>
+                <mrow>f(e_1 , e_2) + 4(e_1 - e_2)^2 \sum_{\lambda=1}^{p} \sum_{\mu=1}^{p} c_{\lambda\mu} e_1^{\lambda-1} e_2^{\mu-1} - \frac{f(e_1)F(e_2)}{F(e_1)} - \frac{f(e_2)F(e_1)}{F(e_2)}</mrow>
+            </md>
+            <!-- page 138 (PDF 150) -->
+            is equal to
+            <md>
+                <mrow>\frac{4[F(e_1)P(e_2) - F(e_2)P(e_1)][F(e_1)Q(e_2) - F(e_2)Q(e_1)]}{F(e_1)F(e_2)};</mrow>
+            </md>
+            then the quantity
+            <md>
+                <mrow>\Phi = \frac{H}{F(e_1)F(e_2)} - \sum_{\lambda=1}^{p} \sum_{\mu=1}^{p} c_{\lambda\mu} e_1^{\lambda-1} e_2^{\mu-1}</mrow>
+            </md>
+            is equal to
+            <md>
+                <mrow>\frac{1}{4} F(e_1)F(e_2)\Delta_{12}^2 + \frac{1}{4(e_1 - e_2)^2} \left[ f(e_1 , e_2) - f(e_1)\frac{F(e_2)}{F(e_1)} - f(e_2)\frac{F(e_1)}{F(e_2)} \right],</mrow>
+            </md>
+            which is therefore a rational symmetric polynomial in <m>e_1</m> and <m>e_2</m>, of degree <m>(p - 1)</m> in each, of which the coefficients are rational symmetric functions of the <m>p</m> pairs <m>(x_1 y_1) \ldots (x_p y_p)</m>.
+        </p>
+        <p>
+            We may therefore define <m>\frac{1}{2}p(p + 1)</m> single-valued analytic functions of the variables <m>u_1 \ldots u_p</m>, without essential singularity for finite values of these variables, by putting
+            <!-- The = signs of the lower limits are faint on PDF 150 and read like hyphens; read as =. -->
+            <md>
+                <mrow>\Phi = \sum_{\lambda=1}^{p} \sum_{\mu=1}^{p} \wp_{\lambda\mu}(u) e_1^{\lambda-1} e_2^{\mu-1}.</mrow>
+            </md>
+            These functions depend on the <m>\frac{1}{2}p(p + 1)</m> arbitrary constants <m>c_{\lambda\mu}</m>, but only additively; and they depend on the <m>p</m> arbitrary fixed places denoted above by <m>m_1 \ldots m_p</m>, of which the alteration is equivalent only to the addition of constants to the arguments <m>u_1 \ldots u_p</m>; moreover they satisfy the equations
+            <md>
+                <mrow>\wp_{\lambda\mu}(u) = \wp_{\mu\lambda}(u).</mrow>
+            </md>
+        </p>
+        <p>
+            We shall put
+            <!-- PDF 150: the left side of the first equation is faded (supplied); in the second the fraction bar is faint and its left end stands next to the = sign, read as = with no minus sign. -->
+            <md>
+                <mrow>\wp_{\lambda\mu\nu}(u) = \frac{\partial \wp_{\lambda\mu}(u)}{\partial u_\nu}, \qquad \wp_{\lambda\mu\nu\rho}(u) = \frac{\partial \wp_{\lambda\mu\nu}(u)}{\partial u_\rho}.</mrow>
+            </md>
+            and it will be found to be an incidental consequence of the following work that in all the functions <m>\wp_{\lambda\mu\nu}(u)</m>, <m>\wp_{\lambda\mu\nu\rho}(u)</m>, the order of the suffixes is indifferent, or <m>\wp_{\lambda\mu\nu}(u) = \wp_{\lambda\nu\mu}(u)</m>; etc.
+        </p>
+        <p>
+            The definition of the functions <m>\wp_{\lambda\mu}(u)</m> is equivalent with
+            <md>
+                <mrow>4(e_1 - e_2)^2 \sum_{\lambda=1}^{p} \sum_{\mu=1}^{p} \wp_{\lambda\mu}(u) \cdot e_1^{\lambda-1} e_2^{\mu-1} - f(e_1 , e_2) = F(e_1)F(e_2)\Omega_{12},</mrow>
+            </md>
+            <!-- page 139 (PDF 151) -->
+            where, as before,
+            <md>
+                <mrow>\Omega_{12} = (e_1 - e_2)^2 \Delta_{12}^2 - \varphi_1 - \varphi_2 .</mrow>
+            </md>
+            To this equation we apply the operator
+            <!-- UNREADABLE: PDF page 151, this display is faded; supplied from the definition of delta_i on PDF 149. -->
+            <md>
+                <mrow>\delta_3 = \sum_{r=1}^{p} e_3^{r-1} \frac{\partial}{\partial u_r} .</mrow>
+            </md>
+        </p>
+        <p>
+            Recalling the values of <m>\partial x_i / \partial u_r</m> and <m>\partial y_i / \partial u_r</m> we find easily
+            <md>
+                <mrow>\frac{1}{F(e_3)} \delta_3 F(e_1) = - F(e_1)\Delta_{13}, \qquad \frac{1}{F(e_3)} \delta_3 \varphi_1 = 2\varphi_1 \Delta_{13};</mrow>
+            </md>
+            with some calculation, of which the details are given below, we find
+            <!-- As printed: the left side has Delta_{13} (the subscript 3 matches that of delta_3, read at 1200 dpi); the same expression on PDF 152 and 154 has Delta_{12}. -->
+            <md>
+                <mrow>\frac{1}{F(e_3)} \delta_3 \Delta_{13} = \frac{1}{2} \frac{(e_1 - e_3)\Delta_{13}^2 - (e_2 - e_3)\Delta_{23}^2}{e_1 - e_2}</mrow>
+                <mrow>\qquad + \frac{\varphi_1}{2(e_1 - e_2)(e_1 - e_3)} + \frac{\varphi_2}{2(e_2 - e_3)(e_2 - e_1)} + \frac{\varphi_3}{2(e_3 - e_1)(e_3 - e_2)},</mrow>
+            </md>
+            which gives
+            <md>
+                <mrow>\frac{1}{F(e_1)F(e_2)F(e_3)} \delta_3 [\Omega_{12} F(e_1) F(e_2)]</mrow>
+                <mrow>= (e_1 - e_2)\Delta_{12} \left[ (e_1 - e_3)\Delta_{13}^2 - (e_2 - e_3)\Delta_{23}^2 + (e_1 - e_2) \sum^{1,2,3} \frac{\varphi_1}{2(e_1 - e_2)(e_1 - e_3)} \right]</mrow>
+                <mrow>\qquad - 2\varphi_1 \Delta_{13} - 2\varphi_2 \Delta_{23} - (\Delta_{13} + \Delta_{23})[(e_1 - e_2)^2 \Delta_{12}^2 - \varphi_1 - \varphi_2],</mrow>
+            </md>
+            and in virtue of
+            <md>
+                <mrow>(e_2 - e_3)\Delta_{23} + (e_3 - e_1)\Delta_{31} + (e_1 - e_2)\Delta_{12} = 0</mrow>
+            </md>
+            this reduces to
+            <!-- PDF 151: the denominator of the first fraction is faded; read as (e_1 - e_2)^2 F(e_1) F(e_2) F(e_3) from the parts that survive. -->
+            <md>
+                <mrow>- \frac{\delta_3 [\Omega_{12} F(e_1) F(e_2)]}{(e_1 - e_2)^2 F(e_1) F(e_2) F(e_3)}</mrow>
+                <mrow>= \Delta_{23}\Delta_{31}\Delta_{12} + \frac{(e_2 - e_3)\varphi_1 \Delta_{23} + (e_3 - e_1)\varphi_2 \Delta_{31} + (e_1 - e_2)\varphi_3 \Delta_{12}}{\varpi_{123}}</mrow>
+            </md>
+            where
+            <md>
+                <mrow>\varpi_{123} = (e_2 - e_3)(e_3 - e_1)(e_1 - e_2).</mrow>
+            </md>
+        </p>
+        <p>
+            We thus deduce that the expression
+            <!-- As printed: the lower limit of the third sum is mu = 1 (its letter has the descender of mu), not nu = 1. -->
+            <md>
+                <mrow>- \frac{4}{F(e_1)F(e_2)F(e_3)} \sum_{\lambda=1}^{p} \sum_{\mu=1}^{p} \sum_{\mu=1}^{p} \wp_{\lambda\mu\nu}(u) e_1^{\lambda-1} e_2^{\mu-1} e_3^{\nu-1}</mrow>
+            </md>
+            <!-- page 140 (PDF 152) -->
+            is, for all values of <m>e_1 , e_2 , e_3</m>, equal to the expression on the right side of the last written equation. As this is symmetrical in <m>e_1 , e_2 , e_3</m> it follows that in <m>\wp_{\lambda\mu\nu}(u)</m> the order of the suffixes is indifferent. It is not possible to express the functions <m>\wp_{\lambda\mu\nu}(u)</m> rationally in terms of the functions <m>\wp_{\lambda\mu}(u)</m>; it is a consequence of what follows that the squares and products
+            <md>
+                <mrow>\wp_{\lambda\mu\nu}^2(u) , \wp_{\lambda\mu\nu}(u)\wp_{\rho\sigma\tau}(u)</mrow>
+            </md>
+            can be so expressed. We proceed therefore to further apply the operator
+            <!-- PDF 152: the fraction bar and the lower limit are faint. -->
+            <md>
+                <mrow>\delta_4 = \sum_{\rho=1}^{p} e_4^{\rho-1} \frac{\partial}{\partial u_\rho}</mrow>
+            </md>
+            to obtain the expressions for <m>\wp_{\lambda\mu\nu\rho}(u)</m>.
+        </p>
+        <p>
+            Before doing this we give the calculation referred to above to find the expression for
+            <!-- PDF 152: this display is faint: F(e_3) is partly lost, and the second digit of the subscript of Delta cannot be told between 2 and 3; read as 12, as the same expression is printed on PDF 154. -->
+            <md>
+                <mrow>\frac{1}{F(e_3)} \delta_3 \Delta_{12}</mrow>
+            </md>
+            we have
+            <md>
+                <mrow>\frac{\partial}{\partial u_r} \left[ \frac{y_k}{F'(x_k)} \right] = \frac{1}{2} \frac{f'(x_k)}{[F'(x_k)]^2} \chi_{p-r}(x_k) - \frac{y_k}{[F'(x_k)]^2} \frac{\partial}{\partial u_r} [F'(x_k)]</mrow>
+                <mrow>= \frac{1}{2} \frac{f'(x_k)}{[F'(x_k)]^2} \chi_{p-r}(x_k) - \frac{y_k}{F'(x_k)} \left\{ \frac{y_k}{F'(x_k)} \chi_{p-r}(x_k) \sideset{}{^{(k)}}\sum_{i=1}^{p} \frac{1}{x_k - x_i} \right.</mrow>
+                <mrow>\qquad \left. - \sideset{}{^{(k)}}\sum_{i=1}^{p} \frac{y_i}{F'(x_i)} \chi_{p-r}(x_i) \frac{1}{x_k - x_i} \right\},</mrow>
+            </md>
+            where <m>\sideset{}{^{(k)}}\sum_{i=1}^{p}</m> is a summation from which the term for <m>i = k</m> is omitted, so that
+            <md>
+                <mrow>\sideset{}{^{(k)}}\sum_{i=1}^{p} \frac{1}{x_k - x_i} = \frac{1}{2} \frac{F''(x_k)}{F'(x_k)};</mrow>
+            </md>
+            therefore
+            <md>
+                <mrow>\frac{\partial}{\partial u_r} \left[ \frac{y_k}{F'(x_k)} \right] = \frac{1}{2} \frac{f'(x_k)}{[F'(x_k)]^2} \chi_{p-r}(x_k) - \frac{1}{2} \frac{f(x_k)F''(x_k)}{[F'(x_k)]^3} \chi_{p-r}(x_k)</mrow>
+                <mrow>\qquad + \frac{y_k}{F'(x_k)} \sideset{}{^{(k)}}\sum_{i=1}^{p} \frac{y_i}{F'(x_i)} \frac{\chi_{p-r}(x_i)}{x_k - x_i};</mrow>
+            </md>
+            <!-- page 141 (PDF 153) -->
+            hence
+            <md>
+                <mrow>\frac{1}{F(e_3)} \delta_3 \left[ \frac{y_k}{F'(x_k)} \right] = \frac{1}{2} \frac{f'(x_k)F'(x_k) - f(x_k)F''(x_k)}{(e_3 - x_k)[F'(x_k)]^3} + \frac{y_k}{F'(x_k)} \sideset{}{^{(k)}}\sum_{i=1}^{p} \frac{y_i}{(e_3 - x_i)(x_k - x_i)F'(x_i)},</mrow>
+            </md>
+            while
+            <!-- PDF 153: the left side's brackets and the numerator of the first fraction on the right are faded; the numerator is read as f(x_k)F(e_3), which the surviving traces and the calculation support. -->
+            <md>
+                <mrow>\delta_3 \left[ \frac{y_k}{(e_1 - x_k)F'(x_k)} \right] = \frac{f(x_k)F(e_3)}{(e_1 - x_k)^2 (e_3 - x_k)[F'(x_k)]^2} + \frac{1}{e_1 - x_k} \delta_3 \left[ \frac{y_k}{F'(x_k)} \right],</mrow>
+            </md>
+            wherefore
+            <!-- PDF 153: the upper limit of the first sum in the second line and the numerators of its two fractions are faded; supplied as in the display above. As printed: (e - x_k)^2, with no subscript to the e, in the second fraction. -->
+            <md>
+                <mrow>\frac{1}{F(e_3)} \delta_3 \Delta_1 = \frac{1}{F(e_3)} \sum_{k=1}^{p} \delta_3 \left[ \frac{y_k}{(e_1 - x_k)F'(x_k)} \right]</mrow>
+                <mrow>= \sum_{k=1}^{p} \left\{ \frac{1}{2} \frac{f'(x_k)F'(x_k) - f(x_k)F''(x_k)}{(e_3 - x_k)(e_1 - x_k)[F'(x_k)]^3} + \frac{f(x_k)}{(e - x_k)^2 (e_3 - x_k)[F'(x_k)]^2} \right\}</mrow>
+                <mrow>\qquad + \sum_{k=1}^{p} \frac{y_k}{(e_1 - x_k)F'(x_k)} \sideset{}{^{(k)}}\sum_{i=1}^{p} \frac{y_i}{(e_3 - x_i)(x_k - x_i)F'(x_i)};</mrow>
+            </md>
+            herein the second term of the right side, arising in a form consisting of <m>p(p - 1)</m> terms, is in fact a sum of <m>\frac{1}{2}p(p - 1)</m> terms, namely equal to
+            <md>
+                <mrow>\mathop{\sum\sum}\limits_{k,\,i}^{1 \ldots p} \frac{y_k y_i}{(e_1 - x_k)(e_3 - x_k)F'(x_k)(e_1 - x_i)(e_3 - x_i)F'(x_i)} \cdot \frac{(e_3 - x_k)(e_1 - x_i) - (e_3 - x_i)(e_1 - x_k)}{x_k - x_i}</mrow>
+            </md>
+            wherein <m>k \neq i</m>, and therefore equal to
+            <!-- As printed: F''(x_i), with two primes, in the denominator. -->
+            <md>
+                <mrow>\mathop{\sum\sum}\limits_{k,\,i}^{1 \ldots p} \frac{(e_3 - e_1)y_k y_i}{(e_3 - x_k)(e_1 - x_k)F'(x_k)(e_3 - x_i)(e_1 - x_i)F''(x_i)}</mrow>
+            </md>
+            or
+            <!-- UNREADABLE: PDF page 153, the denominators of both fractions are faded; supplied as (e_3 - x_k)(e_1 - x_k)F'(x_k) and (e_3 - x_k)^2 (e_1 - x_k)^2 [F'(x_k)]^2 from the surviving traces and the sum this display rewrites. -->
+            <md>
+                <mrow>\frac{1}{2}(e_3 - e_1) \left\{ \left[ \sum_{k=1}^{p} \frac{y_k}{(e_3 - x_k)(e_1 - x_k)F'(x_k)} \right]^2 - \sum_{k=1}^{p} \frac{f(x_k)}{(e_3 - x_k)^2 (e_1 - x_k)^2 [F'(x_k)]^2} \right\}.</mrow>
+            </md>
+            Thus
+            <!-- UNREADABLE: PDF page 153, the denominators of the second line are faded; supplied as (e_3 - x_k)(e_1 - x_k)[F'(x_k)]^3 and (e_3 - x_k)^2 (e_1 - x_k)^2 [F'(x_k)]^2, which the two displays above force. -->
+            <md>
+                <mrow>\frac{1}{F(e_3)} \delta_3 \Delta_1 = \frac{1}{2}(e_3 - e_1)\Delta_{13}^2</mrow>
+                <mrow>\qquad + \frac{1}{2} \sum_{k=1}^{p} \left\{ \frac{f'(x_k)F'(x_k) - f(x_k)F''(x_k)}{(e_3 - x_k)(e_1 - x_k)[F'(x_k)]^3} + \frac{(e_3 + e_1 - 2x_k)f(x_k)}{(e_3 - x_k)^2 (e_1 - x_k)^2 [F'(x_k)]^2} \right\}</mrow>
+            </md>
+            <!-- page 142 (PDF 154) -->
+            which is the same as
+            <md>
+                <mrow>\frac{1}{2}(e_3 - e_1)\Delta_{13}^2 + \frac{1}{2} \sum_{k=1}^{p} \frac{1}{F'(x_k)} \frac{\partial}{\partial x_k} \left[ \frac{f(x_k)}{(e_3 - x_k)(e_1 - x_k)F'(x_k)} \right].</mrow>
+            </md>
+            This gives
+            <md>
+                <mrow>\frac{1}{F(e_3)} \delta_3 \Delta_{12} = \frac{1}{2} \frac{(e_1 - e_3)\Delta_{13}^2 - (e_2 - e_3)\Delta_{23}^2}{e_1 - e_2}</mrow>
+                <mrow>\qquad + \frac{1}{2} \sum_{k=1}^{p} \frac{1}{F'(x_k)} \frac{\partial}{\partial x_k} \left[ \frac{f(x_k)}{(e_1 - x_k)(e_2 - x_k)(e_3 - x_k)F'(x_k)} \right];</mrow>
+            </md>
+            now if <m>R(x)</m> be a rational function of <m>x</m> not becoming infinite or zero for <m>x = x_k</m>, it is easy to prove that the coefficient of <m>(x - x_k)^{-1}</m> in the expansion of <m>R(x)/[F(x)]^2</m> is equal to
+            <md>
+                <mrow>\frac{1}{F'(x_k)} \frac{\partial}{\partial x_k} \left[ \frac{R(x_k)}{F'(x_k)} \right];</mrow>
+            </md>
+            thus, applying the well known partial fraction theorem
+            <!-- PDF 154: the minus sign of the subscript t^{-1} is faint. -->
+            <md>
+                <mrow>\left[ \frac{f(x)}{(e_1 - x)(e_2 - x)(e_3 - x)[F(x)]^2} \frac{dx}{dt} \right]_{t^{-1}} = 0,</mrow>
+            </md>
+            we find, finally, as stated above, that
+            <md>
+                <mrow>\frac{1}{F(e_3)} \delta_3 \Delta_{12} = \frac{1}{2} \frac{(e_1 - e_3)\Delta_{13}^2 - (e_2 - e_3)\Delta_{23}^2}{e_1 - e_2} + \frac{1}{2} \sum^{1,2,3} \frac{\varphi_1}{(e_1 - e_2)(e_1 - e_3)}.</mrow>
+            </md>
+        </p>
+        <p>
+            Proceeding now to apply the operator
+            <!-- PDF 154: this display is faded; supplied from the same definition on PDF 152. -->
+            <md>
+                <mrow>\delta_4 = \sum_{\rho=1}^{p} e_4^{\rho-1} \frac{\partial}{\partial u_\rho}</mrow>
+            </md>
+            to the equation before proved
+            <md>
+                <mrow>- \frac{4}{F(e_1)F(e_2)F(e_3)} \sum_{\lambda=1}^{p} \sum_{\mu=1}^{p} \sum_{\nu=1}^{p} \wp_{\lambda\mu\nu}(u) \cdot e_1^{\lambda-1} e_2^{\mu-1} e_3^{\nu-1}</mrow>
+                <mrow>= \Delta_{23}\Delta_{31}\Delta_{12} + \frac{1}{\varpi_{123}} \sum^{1,2,3} \varphi_1 (e_2 - e_3)\Delta_{23},</mrow>
+            </md>
+            we have at once, by use of the equations
+            <!-- PDF 154: the subscripts 14, 24 and 124 in the second line are worn; read so by the parallel with the formula for delta_3 Delta_12 above. -->
+            <md>
+                <mrow>\delta_4 F(e_i) = - F(e_4)F(e_i)\Delta_{i4}, \qquad \delta_4 \varphi_i = 2F(e_4)\varphi_i \Delta_{i4}</mrow>
+                <mrow>\delta_4 \Delta_{12} = \frac{1}{2} F(e_4) \left\{ \frac{(e_1 - e_4)\Delta_{14}^2 - (e_2 - e_4)\Delta_{24}^2}{e_1 - e_2} - \frac{1}{\varpi_{124}} \sum^{1,2,4} \varphi_1 (e_2 - e_4) \right\}</mrow>
+            </md>
+            <!-- page 143 (PDF 155) -->
+            the result that
+            <md>
+                <mrow>- \frac{4}{F(e_1)F(e_2)F(e_3)F(e_4)} \sum_{\lambda=1}^{p} \sum_{\mu=1}^{p} \sum_{\nu=1}^{p} \sum_{\rho=1}^{p} \wp_{\lambda\mu\nu\rho}(u) e_1^{\lambda-1} e_2^{\mu-1} e_3^{\nu-1} e_4^{\rho-1}</mrow>
+            </md>
+            is equal to
+            <!-- As printed: Delta_{31} (not Delta_{34}) as the third term of the first factor, and phi_1(e_2 - e_2) in the second sum of the first line; both read at 900 dpi. -->
+            <md>
+                <mrow>- (\Delta_{14} + \Delta_{24} + \Delta_{31}) \left[ \Delta_{23}\Delta_{31}\Delta_{12} + \frac{1}{\varpi_{123}} \sum^{1,2,3} \varphi_1 (e_2 - e_3)\Delta_{23} \right] + \frac{2}{\varpi_{123}} \sum^{1,2,3} \varphi_1 (e_2 - e_2)\Delta_{23}\Delta_{14}</mrow>
+                <mrow>+ \frac{1}{2} \left[ \Delta_{12}\Delta_{13} + \frac{1}{\varpi_{123}} \varphi_1 (e_2 - e_3) \right] \left[ \frac{(e_2 - e_4)\Delta_{24}^2 - (e_3 - e_4)\Delta_{34}^2}{e_2 - e_3} - \frac{1}{\varpi_{234}} \sum^{2,3,4} (e_2 - e_3)\varphi_4 \right]</mrow>
+                <mrow>+ \frac{1}{2} \left[ \Delta_{23}\Delta_{21} + \frac{1}{\varpi_{123}} \varphi_2 (e_3 - e_1) \right] \left[ \frac{(e_3 - e_4)\Delta_{34}^2 - (e_1 - e_4)\Delta_{14}^2}{e_3 - e_1} - \frac{1}{\varpi_{314}} \sum^{3,1,4} (e_3 - e_1)\varphi_4 \right]</mrow>
+                <mrow>+ \frac{1}{2} \left[ \Delta_{31}\Delta_{32} + \frac{1}{\varpi_{123}} \varphi_3 (e_1 - e_2) \right] \left[ \frac{(e_1 - e_4)\Delta_{14}^2 - (e_2 - e_4)\Delta_{24}^2}{e_1 - e_2} - \frac{1}{\varpi_{124}} \sum^{1,2,4} (e_1 - e_2)\varphi_4 \right];</mrow>
+            </md>
+            by means of the identity
+            <md>
+                <mrow>(e_j - e_k)\Delta_{jk} + (e_k - e_i)\Delta_{ki} + (e_i - e_j)\Delta_{ij} = 0</mrow>
+            </md>
+            the right side, multiplied by <m>-2</m>, reduces to
+            <md>
+                <mrow>\Delta_{12}\Delta_{13}\Delta_{42}\Delta_{43} + \Delta_{23}\Delta_{21}\Delta_{43}\Delta_{41} + \Delta_{31}\Delta_{32}\Delta_{41}\Delta_{43}</mrow>
+                <mrow>- \sum^{1,2,3,4} \varphi_h \left[ \frac{\Delta_{ij}\Delta_{ik}}{(e_h - e_j)(e_h - e_k)} + \frac{\Delta_{jk}\Delta_{ji}}{(e_h - e_k)(e_h - e_i)} + \frac{\Delta_{ki}\Delta_{kj}}{(e_h - e_i)(e_h - e_j)} \right]</mrow>
+                <mrow>+ \sum^{1,2,3,4} \frac{\varphi_h \varphi_i + \varphi_j \varphi_k}{(e_i - e_j)(e_i - e_k)(e_h - e_j)(e_h - e_k)}.</mrow>
+            </md>
+        </p>
+        <p>
+            If now we put
+            <!-- PDF 155: the subscript of the last Delta, at the edge of the type, is faint. -->
+            <md>
+                <mrow>M = (e_2 - e_3)(e_3 - e_1)(e_1 - e_2)(e_4 - e_1)(e_4 - e_2)(e_4 - e_3), \qquad \lambda_{ij} = (e_i - e_j)^2 \Delta_{ij}^2</mrow>
+            </md>
+            and use the identities
+            <md>
+                <mrow>\sum^{1,2,3,4} (e_2 - e_3)(e_4 - e_1)\Delta_{23}\Delta_{41} = 0, \qquad \sum^{1,2,3} (e_2 - e_3)\Delta_{23} = 0.</mrow>
+            </md>
+            we find that the expression above, multiplied by <m>M</m>, can be written as the sum of three expressions of the form
+            <!-- PDF 155: the subscript of the first phi in the parenthesis is broken to a dot; read as 1 by the parallel with lambda_41(phi_2 + phi_3). -->
+            <md>
+                <mrow>(e_2 - e_3)(e_4 - e_1)[\lambda_{23}\lambda_{41} - \lambda_{23}(\varphi_1 + \varphi_4) - \lambda_{41}(\varphi_2 + \varphi_3) - (\varphi_2 \varphi_3 + \varphi_4 \varphi_1)]</mrow>
+            </md>
+            <!-- page 144 (PDF 156) -->
+            which is equal to
+            <!-- PDF 156: the second subscripts of the phis in the parentheses, the superscript of the sum and its parentheses are faded; supplied by the parallel with the display above. -->
+            <md>
+                <mrow>(e_2 - e_3)(e_4 - e_1) \left[ (\lambda_{23} - \varphi_2 - \varphi_3)(\lambda_{41} - \varphi_4 - \varphi_1) - \sum^{1,2,3} (\varphi_2 \varphi_3 + \varphi_4 \varphi_1) \right];</mrow>
+            </md>
+            thus, with
+            <md>
+                <mrow>\Omega_{ij} = \lambda_{ij} - \varphi_i - \varphi_j ,</mrow>
+            </md>
+            we finally have the formula
+            <!-- PDF 156: the factor (e_1 - e_2)(e_4 - e_3) of the fifth line is faded (supplied by the pattern of the other two products). As printed: e_1^{lambda-1} e_1^{mu-1} at the end of the fifth line, read at 900 dpi. -->
+            <md>
+                <mrow>8(e_2 - e_3)(e_3 - e_1)(e_1 - e_2)(e_4 - e_1)(e_4 - e_2)(e_4 - e_3) \sum_{\lambda=1}^{p} \sum_{\mu=1}^{p} \sum_{\nu=1}^{p} \sum_{\rho=1}^{p} \wp_{\lambda\mu\nu\rho}(u) \cdot e_1^{\lambda-1} e_2^{\mu-1} e_3^{\nu-1} e_4^{\rho-1}</mrow>
+                <mrow>= (e_2 - e_3)(e_4 - e_1) \left[ f(e_2 , e_3) - 4(e_2 - e_3)^2 \sum_{\lambda=1}^{p} \sum_{\mu=1}^{p} \wp_{\lambda\mu}(u) e_2^{\lambda-1} e_3^{\mu-1} \right]</mrow>
+                <mrow>\qquad \left[ f(e_4 , e_1) - 4(e_4 - e_1)^2 \sum_{\lambda=1}^{p} \sum_{\mu=1}^{p} \wp_{\lambda\mu}(u) e_4^{\lambda-1} e_1^{\mu-1} \right]</mrow>
+                <mrow>+ (e_3 - e_1)(e_4 - e_2) \left[ f(e_3 , e_1) - 4(e_3 - e_1)^2 \sum_{\lambda=1}^{p} \sum_{\mu=1}^{p} \wp_{\lambda\mu}(u) e_3^{\lambda-1} e_1^{\mu-1} \right]</mrow>
+                <mrow>\qquad \left[ f(e_4 , e_2) - 4(e_4 - e_2)^2 \sum_{\lambda=1}^{p} \sum_{\mu=1}^{p} \wp_{\lambda\mu}(u) e_4^{\lambda-1} e_2^{\mu-1} \right]</mrow>
+                <mrow>+ (e_1 - e_2)(e_4 - e_3) \left[ f(e_1 , e_2) - 4(e_1 - e_2)^2 \sum_{\lambda=1}^{p} \sum_{\mu=1}^{p} \wp_{\lambda\mu}(u) e_1^{\lambda-1} e_1^{\mu-1} \right]</mrow>
+                <mrow>\qquad \left[ f(e_4 , e_3) - 4(e_4 - e_3)^2 \sum_{\lambda=1}^{p} \sum_{\mu=1}^{p} \wp_{\lambda\mu}(u) e_4^{\lambda-1} e_3^{\mu-1} \right]</mrow>
+            </md>
+            which, to save repetitions, we shall refer to as the fundamental formula. It is clear from it that the functions <m>\wp_{\lambda\mu\nu\rho}(u)</m> have values independent of the order of the suffixes <m>\lambda , \mu , \nu , \rho</m>. It is also clear that the arbitrariness in the lower limits of the integrals by which <m>x_1 \ldots x_p</m> were initially determined from <m>u_1 \ldots u_p</m>, equivalent as it is only to arbitrary additive constants for the arguments <m>u_1 \ldots u_p</m>, is of no importance, and that, similarly, the arbitrariness of the coefficients <m>c_{\lambda\mu}</m> in the definition of the polynomial <m>f(x , z)</m>, cancelled as it is by corresponding arbitrary additive constants for the functions <m>\wp_{\lambda\mu}(u)</m>, is of no importance.
+        </p>
+        <p>
+            The above work has been carried out on the hypothesis that the hyperelliptic equation <m>y^2 = f(x)</m> has no term in <m>x^{2p+2}</m>. By putting
+            <md>
+                <mrow>x = \frac{A}{\xi - \alpha}, \qquad x_i = \frac{A}{\xi_i - \alpha}, \qquad e_i = \frac{A}{\varepsilon_i - \alpha}, \qquad \eta = \frac{(\xi - \alpha)^{p+1}}{H} y,</mrow>
+            </md>
+            <!-- page 145 (PDF 157) -->
+            where <m>A</m> and <m>\alpha</m> are arbitrary, and, with <m>\lambda_{2p+2}</m> arbitrary,
+            <md>
+                <mrow>H^2 = - 4a_1 \ldots a_p c_1 \ldots c_p c / \lambda_{2p+2},</mrow>
+            </md>
+            we easily find the corresponding results for an equation
+            <md>
+                <mrow>\eta^2 = \lambda_{2p+2}(\xi - \alpha)(\xi - \alpha_1) \ldots (\xi - \alpha_p)(\xi - \gamma)(\xi - \gamma_1) \ldots (\xi - \gamma_p);</mrow>
+            </md>
+            I have carried through the work, which, though long, is not difficult. It will be sufficient to state the result, which may therefore be reckoned equivalent with the former, or can be directly proved in the same way.
+        </p>
+        <p>
+            Let
+            <md>
+                <mrow>y^2 = \lambda_{2p+2} P(x)Q(x) = f(x)</mrow>
+            </md>
+            where
+            <md>
+                <mrow>P(x) = (x - a)(x - a_1) \ldots (x - a_p), \qquad Q(x) = (x - c)(x - c_1) \ldots (x - c_p);</mrow>
+            </md>
+            let <m>u_1 \ldots u_p</m> be arbitrary variables, and <m>x_1 \ldots x_p</m> be thence determined by means of
+            <!-- PDF 157: the upper limit of the integral is faint; read as x_k. -->
+            <md>
+                <mrow>\sum_{k=1}^{p} \int_{m_k}^{x_k} \frac{x^{r-1}\,dx}{y} = u_r , \qquad r = 1 \ldots p</mrow>
+            </md>
+            and put
+            <md>
+                <mrow>R(x) = (x - a)(x - x_1) \ldots (x - x_p), \qquad \Phi(x) = f(x) / [R(x)]^2,</mrow>
+                <mrow>\nabla_{12} = \sum_{k=1}^{p} \frac{y_k}{(e_1 - x_k)(e_2 - x_k)R'(x_k)};</mrow>
+            </md>
+            further, taking <m>\frac{1}{2}p(p + 1)</m> arbitrary constant coefficients <m>c_{\lambda\mu}</m>, define, for undetermined quantities <m>e_1 , e_2</m>, the function <m>f(e_1 , e_2)</m> by means of
+            <md>
+                <mrow>f(e_1 , e_2) = \lambda_{2p+2}[P(e_1)Q(e_2) + P(e_2)Q(e_1)] - 4(e_1 - e_2)^2 \sum_{\lambda=1}^{p} \sum_{\mu=1}^{p} c_{\lambda\mu} e_1^{\lambda-1} e_2^{\mu-1};</mrow>
+            </md>
+            then, if we define <m>\frac{1}{2}p(p + 1)</m> functions <m>\wp_{\lambda\mu}(u)</m> by means of the equation
+            <md>
+                <mrow>\frac{4(e_1 - e_2)^2 \sum_{\lambda=1}^{p} \sum_{\mu=1}^{p} \wp_{\lambda\mu}(u) e_1^{\lambda-1} e_2^{\mu-1} - f(e_1 , e_2)}{R(e_1)R(e_2)} = (e_1 - e_2)^2 \nabla_{12}^2 - \Phi(e_1) - \Phi(e_2),</mrow>
+            </md>
+            we shall arrive at an equation having precisely the same form as the previously deduced fundamental formula.
+        </p>
+        <!-- page 146 (PDF 158) -->
+        <p>
+            This second equation being regarded as deducible from the former by the transformation suggested, the functions <m>\wp_{\lambda\mu}(u)</m> occurring in it are not identical with but linear functions of the former.
+        </p>
+        <p>
+            It is easy to see, as is well known, that the polynomial <m>f(x , z)</m> satisfies the two conditions (1) of being a rational polynomial in <m>x</m> and <m>z</m>, of degree <m>p + 1</m> in each, and symmetrical in regard to them, (2) of reducing to <m>2f(x)</m> when <m>z = x</m>, (3) of being such that
+            <md>
+                <mrow>\left[ \frac{\partial f(x , z)}{\partial z} \right]_{z=x} = \frac{df(x)}{dx},</mrow>
+            </md>
+            the condition (3) being a consequence of (1) and (2); and that conversely any expression satisfying these is included in our form above by suitably choosing the constants <m>c_{\lambda\mu}</m>. This is so whether <m>f(x)</m> is of order <m>2p + 2</m> or <m>2p + 1</m>. If we write <m>f(x)</m> symbolically in the form <m>a_x^{2p+2}</m>, one possible form for <m>f(x , z)</m>, considered by Prof. Klein, is <m>2a_x^{p+1} a_z^{p+1}</m>. Another form (suggested by an identity due to Abel, see the present writer's <pubtitle>Abelian Functions</pubtitle>, p. 195) though not invariantive, appears to possess great simplicity for purposes of calculation, namely putting <m>f(x) = \sum_{0}^{2p+2} \lambda_r x^r</m> we may take <m>f(x , z) = \sum_{i=0}^{p+1} x^i z^i [2\lambda_{2i} + \lambda_{2i+1}(x + z)]</m>, with <m>\lambda_{2p+3} = 0</m>. It will save repetitions to refer to this as Abel's form for <m>f(x , z)</m>.
+        </p>
+        <p>
+            If we suppose <m>\lambda_{2p+2} = 0</m>, <m>\lambda_{2p+1} = 4</m>, and take this form for <m>f(x , z)</m>, the equations which express <m>(x_1 y_1) \ldots (x_p y_p)</m> in terms of <m>u_1 \ldots u_p</m> are given at once in a simple form by the formulae above. From the definition formula for the functions <m>\wp_{\lambda\mu}(u)</m>, dividing by <m>e_2^{p+1}</m>, putting <m>e_2 = \infty</m>, and then <m>e_1 = x_i</m>, we find that <m>x_1 \ldots x_p</m> are the roots of the equation
+            <md>
+                <mrow>x^p - x^{p-1}\wp_{pp}(u) - x^{p-2}\wp_{p,p-1}(u) - \ldots - \wp_{p,1}(u) = 0;</mrow>
+            </md>
+            while, taking the formula
+            <md>
+                <mrow>- 4 \sum_{\lambda=1}^{p} \sum_{\mu=1}^{p} \sum_{\nu=1}^{p} \wp_{\lambda\mu\nu}(u) e_1^{\lambda-1} e_2^{\mu-1} e_3^{\nu-1}</mrow>
+                <mrow>= F(e_1)F(e_2)F(e_3) \left[ \Delta_{23}\Delta_{31}\Delta_{12} + \frac{\sum^{1,2,3} \varphi_1 (e_2 - e_3)\Delta_{23}}{\varpi_{123}} \right],</mrow>
+            </md>
+            <!-- page 147 (PDF 159) -->
+            we obtain, for the right side, after dividing by <m>e_3^{p-1}</m> and putting <m>e_3 = \infty</m>, the value
+            <md>
+                <mrow>- 4F(e_1)F(e_2)\Delta_{12};</mrow>
+            </md>
+            if we now divide by <m>e_2^{p-1}</m> and put <m>e_2 = \infty</m>, and afterwards put <m>e_1 = x_i</m>, we find that
+            <md>
+                <mrow>y_i = x_i^{p-1}\wp_{ppp}(u) + x_i^{p-2}\wp_{p,p,p-1}(u) + \ldots + \wp_{pp1}(u).</mrow>
+            </md>
+        </p>
+        <p>
+            The fact we have proved, that <m>\wp_{\lambda\mu\nu}(u) = \wp_{\lambda\nu\mu}(u)</m>, shews that
+            <md>
+                <mrow>\wp_{\lambda 1}(u)du_1 + \ldots + \wp_{\lambda p}(u)du_p , = - d\zeta_\lambda(u), \text{ say,}</mrow>
+            </md>
+            is a perfect differential; in the present order of development the study of the character of the functions <m>\zeta_\lambda(u)</m> is subsequent to that of the differential equations. From
+            <md>
+                <mrow>\frac{\partial \zeta_\lambda(u)}{\partial u_\mu} = - \wp_{\lambda\mu}(u) = \frac{\partial \zeta_\mu(u)}{\partial u_\lambda}</mrow>
+            </md>
+            follows that
+            <md>
+                <mrow>\zeta_1(u)du_1 + \ldots + \zeta_p(u)du_p</mrow>
+            </md>
+            is also a perfect differential. If we write it equal to <m>d \log \sigma(u)</m> it will be found that the differential equations naturally suggest the consideration of <m>\sigma(u)</m> as a dependent variable, and that they are satisfied by the hypothesis that <m>\sigma(u)</m> is an integral function.
+        </p>
+        <!-- Original: "Note." in italic as a run-in head; the note is set in small type. -->
+        <note xml:id="baker-1903-note">
+            <p>
+                The formula for the functions <m>\wp_{\lambda\mu}(u)</m> which is made the basis of this paper was first given by Bolza, <pubtitle>Gött. Nachr.</pubtitle>, 1894, p. 270. A deduction from the theory of algebraic integrals was given by him, <pubtitle>Amer. J. of Math.</pubtitle>, XVII (1895), and, independently, by the present writer (<pubtitle>Abel. Functions</pubtitle>, Cambridge, 1897, p. 329); see also Baker, <articletitle>On the hyperelliptic sigma functions</articletitle>, <pubtitle>Amer. J. of Math.</pubtitle>, XX, 1898, p. 378, and <pubtitle>Math. Annal.</pubtitle>, L, 1898, p. 462. For the equations of this paper, without demonstration, but with indications of their application, see <pubtitle>Camb. Phil. Proc.</pubtitle>, Vol. IX, Pt. IX, p. 513, September 1898. The expression for the functions <m>\zeta_\lambda(u)</m> in terms of algebraic integrals are given in the writers <pubtitle>Abelian Functions</pubtitle> (pp. 321 and 195). The present development is complete in itself, and requires no previous study of the associated Riemann surface, if the simple case of Jacobi's theorem of inversion which is utilised be assumed. But, if we allow the formula which expresses a theta function of any characteristic, not necessarily half-integral, by the addition of certain constants (parts of the period system) to the arguments of a theta function with zero characteristic, we see that the equations are satisfied by sigma functions of quite arbitrary characteristic.
+            </p>
+        </note>
+    </section>
+
+    <!-- page 148 (PDF 160) -->
+    <!-- Original: II. (centred Roman numeral, no title); PreTeXt numbers it 2 -->
+    <section xml:id="baker-1903-part-2">
+        <title/>
+        <p>
+            We consider now, as next in logical order, the algebraic problem of forming the explicit differential equations from the fundamental formula above established, obtaining them by way of example for <m>p = 2</m> and <m>p = 3</m>. The method followed can be regarded only as provisional. Not only is the question how far some of these equations are deducible from the others left unconsidered; but the isobaric character of the equations, remarked below, which promises a general rule for writing down the equations for any value of <m>p</m>, remains not utilised. The present deduction has however great simplicity and some algebraic interest.
+        </p>
+        <p>
+            The following notation is employed:
+        </p>
+        <p>
+            The quantities before denoted by <m>e_1 , e_2 , e_3 , e_4</m> are denoted respectively by <m>x , y , z , t</m>, and so
+            <md>
+                <mrow>M = (y - z)(z - x)(x - y)(t - x)(t - y)(t - z);</mrow>
+            </md>
+            a summation extending to these four letters is denoted by <m>S</m>; so that for instance
+            <md>
+                <mrow>S(y - z)^2(t - x)^2 = (y - z)^2(t - x)^2 + (z - x)^2(t - y)^2 + (x - y)^2(t - z)^2;</mrow>
+            </md>
+            further we denote the symmetric function <m>S(x^\alpha y^\beta z^\gamma t^\delta)</m> by <m>(\alpha\beta\gamma\delta)</m>, and the sum of the homogeneous products of <m>x , y , z , t</m>, including repetitions, <m>\alpha</m> together, by <m>H_\alpha</m>, so that for instance <m>H_2 = Sx^2 + Syz</m> or <m>H_2 = (2000) + (1100)</m>; and we denote by <m>|\alpha\beta\gamma\delta|</m> the determinant
+            <!-- PDF 160: the suffixes of the last three rows are faded; supplied as alpha-1, alpha-2, alpha-3 (and the same for beta, gamma, delta) from the traces of 1, 2 and the definition of H_n with negative suffixes that follows. -->
+            <md>
+                <mrow>|\alpha\beta\gamma\delta| = \begin{vmatrix} H_\alpha \amp H_\beta \amp H_\gamma \amp H_\delta \\ H_{\alpha-1} \amp H_{\beta-1} \amp H_{\gamma-1} \amp H_{\delta-1} \\ H_{\alpha-2} \amp H_{\beta-2} \amp H_{\gamma-2} \amp H_{\delta-2} \\ H_{\alpha-3} \amp H_{\beta-3} \amp H_{\gamma-3} \amp H_{\delta-3} \end{vmatrix},</mrow>
+            </md>
+            where <m>H_0 = 1</m> and, when <m>n</m> is negative, <m>H_n = 0</m>; similarly in what follows quantities usually arising with positive suffixes are to be put zero when the general rules would give negative suffixes;
+            <!-- page 149 (PDF 161) -->
+            we shall need to consider the coefficients <m>(\alpha\beta)</m> arising in the product
+            <md>
+                <mrow>\Phi_1(x , y) = (x - y)\Phi(x , y) = (x - y) \sum_{\alpha=0}^{N} \sum_{\beta=0}^{N} a_{\alpha\beta} x^\alpha y^\beta = - \sum_{\alpha=0}^{N+1} \sum_{\beta=0}^{N+1} (\alpha\beta) x^\alpha y^\beta,</mrow>
+            </md>
+            wherein <m>\Phi(x , y)</m> is any rational polynomial symmetric in <m>x</m> and <m>y</m> so that <m>a_{\alpha\beta} = a_{\beta\alpha}</m>, and
+            <md>
+                <mrow>(\alpha\beta) = a_{\alpha,\beta-1} - a_{\alpha-1,\beta},</mrow>
+            </md>
+            <!-- As printed: "(alpha beta) = 0", read at 1000 dpi (presumably (alpha alpha) = 0 was meant). -->
+            for which <m>(\alpha\beta) = -(\beta\alpha)</m>, <m>(\alpha\beta) = 0</m>; and shall meet with the Pfaffian forms
+            <md>
+                <mrow>\{\alpha\beta\gamma\delta\} = (\alpha\beta)(\gamma\delta) - (\alpha\gamma)(\beta\delta) + (\alpha\delta)(\beta\gamma);</mrow>
+            </md>
+            it is easy to see that when the polynomial <m>\Phi(x , y)</m> is the Abelian form
+            <md>
+                <mrow>\sum_{i=0}^{p+1} x^i y^i [2\lambda_{2i} + \lambda_{2i+1}(x + y)]</mrow>
+            </md>
+            all the quantities <m>(\alpha\beta)</m> are zero in which the difference of <m>\alpha</m> and <m>\beta</m> is not 1 or 2, and that
+            <md>
+                <mrow>(\alpha , \alpha + 1) = 2\lambda_{2\alpha}, \qquad (\alpha , \alpha + 2) = \lambda_{2\alpha+1};</mrow>
+            </md>
+            similarly from two such rational symmetric polynomials
+            <md>
+                <mrow>\Phi(xy) = \sum_{\alpha=0}^{N} \sum_{\beta=0}^{N} a_{\alpha\beta} x^\alpha y^\beta, \qquad \Phi'(x , y) = \sum_{\alpha=0}^{N} \sum_{\beta=0}^{N} a'_{\alpha\beta} x^\alpha y^\beta</mrow>
+            </md>
+            we shall form the quantities
+            <md>
+                <mrow>\{\alpha\beta\gamma'\delta'\} = (\alpha\beta)(\gamma'\delta') - (\alpha\gamma)(\beta'\delta') + (\alpha\delta)(\beta'\gamma') + (\gamma\delta)(\alpha'\beta') - (\beta\delta)(\alpha'\gamma') + (\beta\gamma)(\alpha'\delta')</mrow>
+            </md>
+            reducing, when <m>a'_{\alpha\beta} = a_{\alpha\beta}</m>, to <m>2\{\alpha\beta\gamma\delta\}</m>; in particular when the first polynomial is the Abelian form above and the second is
+            <md>
+                <mrow>(x - y)^2 \sum_{\alpha=0}^{p-1} \sum_{\beta=0}^{p-1} \wp_{\alpha+1,\beta+1} x^\alpha y^\beta,</mrow>
+            </md>
+            that is
+            <md>
+                <mrow>\sum_{\alpha=0}^{p+1} \sum_{\beta=0}^{p+1} (\wp_{\alpha-1,\beta+1} - 2\wp_{\alpha,\beta} + \wp_{\alpha+1,\beta-1}) x^\alpha y^\beta,</mrow>
+            </md>
+            then <m>(\alpha\beta)</m> is as before and
+            <md>
+                <mrow>(\alpha'\beta') = - (\wp_{\alpha-2,\beta+1} - 3\wp_{\alpha-1,\beta} + 3\wp_{\alpha,\beta-1} - \wp_{\alpha+1,\beta-2}),</mrow>
+            </md>
+            functions <m>\wp_{\lambda\mu}</m> with negative suffixes being, as explained above, put zero.
+        </p>
+        <!-- page 150 (PDF 162) -->
+        <p>
+            The forms just explained arise naturally in the problem of expressing the quotient
+            <md>
+                <mrow>- \frac{1}{M} S(y - z)(t - x)\Phi(y , z)\Phi(t , x),</mrow>
+            </md>
+            which is an integral symmetric polynomial in <m>x , y , z , t</m>; it is equal to
+            <md>
+                <mrow>\frac{1}{M} [\Phi_1(x , y)\Phi_1(z , t) - \Phi_1(x , z)\Phi_1(y , t) + \Phi_1(x , t)\Phi_1(y , z)],</mrow>
+            </md>
+            and contains the term
+            <md>
+                <mrow>\frac{1}{M} x^\alpha y^\beta z^\gamma t^\delta \{\alpha\beta\gamma\delta\},</mrow>
+            </md>
+            and is therefore equal to the sum, for all combinations four together of the unequal numbers <m>\alpha , \beta , \gamma , \delta</m> chosen from the set <m>0 \ldots (N + 1)</m>, of the expressions
+            <md>
+                <mrow>\frac{1}{M} \begin{vmatrix} x^\alpha \amp x^\beta \amp x^\gamma \amp x^\delta \\ y^\alpha \amp y^\beta \amp y^\gamma \amp y^\delta \\ z^\alpha \amp z^\beta \amp z^\gamma \amp z^\delta \\ t^\alpha \amp t^\beta \amp t^\gamma \amp t^\delta \end{vmatrix} \{\alpha\beta\gamma\delta\},</mrow>
+            </md>
+            that is, as is well known, of the expressions
+            <md>
+                <mrow>|\alpha\beta\gamma\delta|\{\alpha\beta\gamma\delta\}.</mrow>
+            </md>
+            In precisely the same way the expression
+            <md>
+                <mrow>- \frac{1}{M} S(y - z)(t - x)[\Phi(y , z)\Phi'(t , x) + \Phi(t , x)\Phi'(y , z)]</mrow>
+            </md>
+            is equal to the sum of all possible expressions arising of the form
+            <md>
+                <mrow>|\alpha\beta\gamma\delta|\{\alpha\beta\gamma'\delta'\}.</mrow>
+            </md>
+        </p>
+        <p>
+            Returning now to our differential equations, and writing for brevity <m>f_{12} = f(x , y)</m>, etc., the suffixes 1, 2, 3, 4 being respectively associated with <m>x , y , z , t</m>, and <m>f(x , y)</m> denoting as before a rational polynomial symmetrical in <m>x , y</m>, of degree <m>p + 1</m> in each, for which <m>f(x , x) = 2f(x)</m>, and writing further
+            <md>
+                <mrow>P_{12} = \sum_{\alpha=0}^{p-1} \sum_{\beta=0}^{p-1} \wp_{\alpha+1,\beta+1} x^\alpha y^\beta,</mrow>
+            </md>
+            <!-- page 151 (PDF 163) -->
+            the differential equations can be put into the form
+            <!-- As printed: wp_{mu lambda} wp_{rho lambda} as the first product in the parenthesis, read at 1200 dpi. -->
+            <md>
+                <mrow>8 \sum_{\lambda,\mu,\nu,\rho}^{1 \ldots p} (\lambda - 1 , \mu - 1 , \nu - 1 , \rho - 1) [\wp_{\lambda\mu\nu\rho} - 2(\wp_{\mu\lambda}\wp_{\rho\lambda} + \wp_{\nu\lambda}\wp_{\rho\mu} + \wp_{\lambda\mu}\wp_{\rho\nu})]</mrow>
+                <mrow>= \frac{1}{M} S(y - z)(t - x)f_{23}f_{41} - \frac{4}{M} S(y - z)(t - x)[f_{23}(t - x)^2 P_{41} + f_{41}(y - z)^2 P_{23}]</mrow>
+                <mrow>\qquad + \frac{16}{M} HS(y - z)(t - x)P_{23}P_{41}</mrow>
+            </md>
+            wherein
+            <!-- PDF 163: the = sign after H is faint. -->
+            <md>
+                <mrow>H = \frac{1}{2} S(y - z)^2(t - x)^2 = (2200) - (2110) + 6(1111)</mrow>
+            </md>
+            and the summation on the left extends to every combination of four of the numbers <m>\lambda - 1 , \mu - 1 , \nu - 1 , \rho - 1</m> from the set <m>0 \ldots (p - 1)</m>. We are to express the right side in terms of the symmetric functions <m>(\alpha\beta\gamma\delta)</m> and equate coefficients of these on the two sides. The form of the fundamental formula here taken is recommended, not only by the simplicity of the right side, but also by the fact that if we put
+            <md>
+                <mrow>\wp_{\lambda\mu} = - \frac{\partial^2}{\partial u_\lambda \partial u_\mu} \log \sigma(u), \qquad \sigma_i = \frac{\partial \sigma(u)}{\partial u_i}, \qquad \sigma_{ij} = \frac{\partial^2 \sigma(u)}{\partial u_i \partial u_j}, \qquad \text{etc.,}</mrow>
+            </md>
+            the expression
+            <md>
+                <mrow>Q_{\lambda\mu\nu\rho} = \wp_{\lambda\mu\nu\rho} - 2(\wp_{\mu\nu}\wp_{\lambda\rho} + \wp_{\nu\lambda}\wp_{\rho\mu} + \wp_{\lambda\mu}\wp_{\rho\nu}) = - \frac{1}{\sigma^2} \{\sigma\sigma_{\lambda\mu\nu\rho} - \sum \sigma_\rho \sigma_{\lambda\mu\nu} + \sum \sigma_{\mu\nu}\sigma_{\rho\lambda}\}</mrow>
+            </md>
+            involves only <m>\sigma^2</m> in its denominator; when it is proved, as indeed follows from the differential equations, that <m>\sigma(u)</m> is an integral function, it will be permissable to say that <m>Q_{\lambda\mu\nu\rho}</m> is a function whose (unessential) singularities are such that <m>\sigma^2(u)Q_{\lambda\mu\nu\rho}(u)</m> is an integral function. We remark moreover that if
+            <md>
+                <mrow>\Delta_\lambda = \frac{\partial}{\partial u_\lambda} - \frac{\partial}{\partial u'_\lambda},</mrow>
+            </md>
+            then
+            <md>
+                <mrow>\wp_{\lambda\mu}(u) = - \frac{1}{2\sigma^2(u)} \Delta_\lambda \Delta_\mu \sigma(u)\sigma(u'),</mrow>
+                <mrow>Q_{\lambda\mu\nu\rho}(u) = - \frac{1}{2\sigma^2(u)} \Delta_\lambda \Delta_\mu \Delta_\nu \Delta_\rho \sigma(u)\sigma(u'),</mrow>
+            </md>
+            where, after differentiation, <m>u'_\lambda</m> is to be replaced by <m>u_\lambda</m>.
+        </p>
+        <!-- page 152 (PDF 164) -->
+        <p xml:id="baker-1903-p-weight">
+            On consideration of the forms arising in the fundamental formula it is immediately clear that if we reckon <m>\wp_{\lambda\mu}(u)</m> as of <em>weight</em> <m>\lambda + \mu</m>, <m>\wp_{\lambda\mu\nu\rho}(u)</m> as of weight <m>\lambda + \mu + \nu + \rho</m>, and, in
+            <md>
+                <mrow>f(x , y) = \sum_{0}^{p+1} \sum_{0}^{p+1} a_{\alpha\beta} x^\alpha y^\beta,</mrow>
+            </md>
+            reckon <m>a_{\alpha\beta}</m> as of weight <m>\alpha + \beta</m>, then the coefficient of the symmetric function <m>(\alpha\beta\gamma\delta)</m> on each side of the formula is isobarically of weight <m>\alpha + \beta + \gamma + \delta + 4</m>. Thus the expression to be obtained for <m>\wp_{\lambda\mu\nu\rho}(u)</m> is isobarically of weight <m>\lambda + \mu + \nu + \rho</m>; for instance the function <m>\wp_{1111}(u)</m> can only contain terms of weight 4, and therefore, however great <m>p</m> may be, cannot have more than a limited number of terms. While further, the form of <m>\wp_{\lambda\mu\nu\rho}(u)</m> being obtained for any value of <m>p</m>, its form for any lower value, <m>p_1</m>, of <m>p</m>, is obtainable by the mere omission of coefficients <m>a_{\alpha\beta}</m> which contain suffixes <m>\alpha</m> or <m>\beta</m> greater then <m>p_1 + 1</m> and of functions <m>\wp_{\lambda\mu}(u)</m> which contain suffixes <m>\lambda</m> or <m>\mu</m> greater then <m>p_1</m>. As before terms to which the general rules give negative suffixes are throughout to be omitted.
+        </p>
+        <p>
+            We content ourselves here with forming the equations for <m>p = 3</m>. In every form <m>|\alpha\beta\gamma\delta|</m>, or <m>\{\alpha\beta\gamma\delta\}</m>, we suppose <m>\alpha \lt \beta \lt \gamma \lt \delta</m>; the only forms <m>|\alpha\beta\gamma\delta|</m> arising for <m>p = 3</m>, with their values in terms of the symmetric functions <m>(\alpha\beta\gamma\delta)</m>, are
+            <!-- PDF 164: the second digit of |0245| is faded; supplied as 4, the only form with alpha < beta < gamma < delta from 0 ... 5 that this line can hold. -->
+            <md>
+                <mrow>|0123| = 1; \qquad |0124| = (1000), \quad |0134| = (1100),</mrow>
+                <mrow>|0234| = (1110), \quad |1234| = (1111);</mrow>
+                <mrow>|0125| = (2000) + (1100), \qquad |0135| = (2100) + 2(1110),</mrow>
+                <mrow>|0235| = (2110) + 3(1111), \quad |0145| = (2200) + (2110) + 2(1111)</mrow>
+                <mrow>|0245| = (2210) + 2(2111), \quad |0345| = (2220) + (2211),</mrow>
+                <mrow>|1235| = (2111), \quad |1245| = (2211), \quad |1345| = (2221), \quad |2345| = (2222).</mrow>
+            </md>
+            With the help of these equations we can arrange the expression
+            <md>
+                <mrow>- \frac{1}{M} S(y - z)(t - x)f(y , z)f(t , x) = \sum |\alpha\beta\gamma\delta|\{\alpha\beta\gamma\delta\}</mrow>
+            </md>
+            where
+            <md>
+                <mrow>f(x , y) = \sum_{0}^{4} \sum_{0}^{4} a_{\alpha\beta} x^\alpha y^\beta,</mrow>
+            </md>
+            <!-- page 153 (PDF 165) -->
+            in terms of the symmetric functions <m>(0000) \ldots (2222)</m>; for the expression
+            <md>
+                <mrow>- \frac{1}{M} S(y - z)(t - x)P_{23}P_{41} = \sum |\alpha\beta\gamma\delta|\{\alpha\beta\gamma\delta\}',</mrow>
+            </md>
+            where
+            <md>
+                <mrow>P_{12} = \sum_{0}^{2} \sum_{0}^{2} \wp_{\alpha+1,\beta+1} x^\alpha y^\beta,</mrow>
+            </md>
+            only one term arises, namely
+            <md>
+                <mrow>|0123|\{0123\}' = (01)'(23)' - (02)'(13)' + (03)'(12)',</mrow>
+            </md>
+            wherein
+            <md>
+                <mrow>(\alpha\beta)' = \wp_{\alpha+1,\beta} - \wp_{\alpha,\beta+1},</mrow>
+            </md>
+            so that the term is equal to
+            <md>
+                <mrow>- (\wp_{32}\wp_{12} - \wp_{31}\wp_{22} + \wp_{31}^2 - \wp_{33}\wp_{11})</mrow>
+            </md>
+            which we shall denote by <m>-\Delta</m>.
+        </p>
+        <p>
+            For instance by equating the coefficients of <m>(0112)</m> on the two sides of the fundamental formula we obtain the equation
+            <md>
+                <mrow>8\{\wp_{1223} - 4\wp_{12}\wp_{23} - 2\wp_{22}\wp_{13}\} = - \{0235\} - \{0145\}</mrow>
+                <mrow>\qquad + 4\{023'5'\} + 4\{014'5'\} + 16\{0123\}';</mrow>
+            </md>
+            it will be sufficient to denote the right side of the equation by
+            <md>
+                <mrow>- \{0235\} - \{0145\} + 4\{..''\} - 16\Delta,</mrow>
+            </md>
+            and so for the others, and the left side by <m>[1223]</m>. With these notations the set of equations is as follows, the left column giving the symmetrical function <m>(\alpha\beta\gamma\delta)</m> of which the other terms in the same horizontal line are the coefficients:<mdash/>
+            <!-- PDF 165: in the rows (2222), (2220) and (2211) the closing bracket and the = sign are faint, and in the row (2211) the sign between {0345} and {1245} is lost; supplied as -, which |0345| = (2220) + (2211) and |1245| = (2211) force. -->
+            <md>
+                <mrow>(2222); \quad [3333] \amp = - \{2345\} + 4\{..''\}</mrow>
+                <mrow>(2221); \quad [3332] \amp = - \{1345\} + 4\{..''\}</mrow>
+                <mrow>(2220); \quad [3331] \amp = - \{0345\} + 4\{..''\}</mrow>
+                <mrow>(2211); \quad [3322] \amp = - \{0345\} - \{1245\} + 4\{..''\}</mrow>
+                <mrow>(2210); \quad [3321] \amp = - \{0245\} + 4\{..''\}</mrow>
+                <!-- page 154 (PDF 166) -->
+                <mrow>(2200); \quad [3311] \amp = - \{0145\} + 4\{..''\} + 16\Delta</mrow>
+                <mrow>(2111); \quad [3222] \amp = - 2\{0245\} - \{1235\} + 4\{..''\}</mrow>
+                <mrow>(2110); \quad [3221] \amp = - \{0235\} - \{0145\} + 4\{..''\} - 16\Delta</mrow>
+                <mrow>(2100); \quad [3211] \amp = - \{0135\} + 4\{..''\}</mrow>
+                <mrow>(2000); \quad [3111] \amp = - \{0125\} + 4\{..''\}</mrow>
+                <mrow>(1111); \quad [2222] \amp = - \{1234\} - 3\{0235\} - 2\{0145\} + 4\{..''\} + 96\Delta</mrow>
+                <mrow>(1110); \quad [2221] \amp = - \{0234\} - 2\{0135\} + 4\{..''\}</mrow>
+                <mrow>(1100); \quad [2211] \amp = - \{0134\} - \{0125\} + 4\{..''\}</mrow>
+                <mrow>(1000); \quad [2111] \amp = - \{0124\} + 4\{..''\}</mrow>
+                <mrow>(0000); \quad [1111] \amp = - \{0123\} + 4\{..''\}.</mrow>
+            </md>
+        </p>
+        <p>
+            To calculate now explicit values for the quantities <m>\{\alpha\beta\gamma\delta\}</m> we limit ourselves to the hypothesis that <m>f(x , y)</m> is of the socalled Abelian form
+            <md>
+                <mrow>f(x , y) = \sum_{0}^{4} \sum_{0}^{4} x^i y^i [2\lambda_{2i} + \lambda_{2i+1}(x + y)],</mrow>
+            </md>
+            where <m>\lambda_9 = 0</m>, the corresponding results for other forms of <m>f(x , y)</m> being obtainable by adding a suitable constant to each of the functions <m>\wp_{\lambda\mu}(u)</m>. Then with the equations, remarked before, <m>(\alpha , \alpha + 1) = 2\lambda_{2\alpha}</m>, <m>(\alpha , \alpha + 2) = \lambda_{2\alpha+1}</m>, we obtain, for the forms <m>\{\alpha\beta\gamma\delta\}</m> which arise when <m>p = 3</m>,
+            <!-- PDF 166: the left side and the second subscript of {0245} are faded; supplied as {0245} = 2 lambda_1 lambda_8, which (alpha, alpha+1) = 2 lambda_{2 alpha} and (alpha, alpha+2) = lambda_{2 alpha+1} give. -->
+            <md>
+                <mrow>\{0123\} = 4\lambda_0\lambda_4 - \lambda_1\lambda_3; \quad \{0124\} = 2\lambda_0\lambda_5, \quad \{0134\} = 4\lambda_0\lambda_6, \quad \{0234\} = 2\lambda_1\lambda_6,</mrow>
+                <mrow>\{1234\} = 4\lambda_2\lambda_6 - \lambda_3\lambda_5;</mrow>
+                <mrow>\{0125\} = 0, \quad \{0135\} = 2\lambda_0\lambda_7, \quad \{0235\} = \lambda_1\lambda_7, \quad \{0145\} = 4\lambda_0\lambda_8,</mrow>
+                <mrow>\{0245\} = 2\lambda_1\lambda_8, \quad \{0345\} = 0, \quad \{1235\} = 2\lambda_2\lambda_7, \quad \{1245\} = 4\lambda_2\lambda_8,</mrow>
+                <mrow>\{1345\} = 2\lambda_3\lambda_8, \quad \{2345\} = 4\lambda_4\lambda_8 - \lambda_5\lambda_7.</mrow>
+            </md>
+        </p>
+        <p>
+            To calculate the quantities <m>\{\alpha'\beta'\gamma'\delta'\}</m> we require the values of the quantities
+            <md>
+                <mrow>(\alpha'\beta') = - (\wp_{\alpha-2,\beta+1} - 3\wp_{\alpha-1,\beta} + 3\wp_{\alpha,\beta-1} - \wp_{\alpha+1,\beta-2});</mrow>
+            </md>
+            <!-- page 155 (PDF 167) -->
+            those which enter are found to be given by
+            <!-- PDF 167: the last entry, (4'5') = 0, is faded; supplied from the formula above, which gives 0. -->
+            <md>
+                <mrow>(0'1') = 0 \quad (0'2') = 0 \qquad (0'3') = \wp_{11} \qquad (0'4') = \wp_{12} \qquad (0'5') = \wp_{13}</mrow>
+                <mrow>(1'2') = - 3\wp_{11} \quad (1'3') = - 2\wp_{12} \qquad (1'4') = \wp_{22} - 3\wp_{13} \quad (1'5') = \wp_{23}</mrow>
+                <mrow>(2'3') = 4\wp_{13} - 3\wp_{22} \quad (2'4') = - 2\wp_{23} \qquad (2'5') = \wp_{33}</mrow>
+                <mrow>(3'4') = - 3\wp_{33} \qquad (3'5') = 0</mrow>
+                <mrow>(4'5') = 0</mrow>
+            </md>
+            From these we easily calculate the fifteen quantities <m>\{012'3'\} \ldots \{234'5'\}</m>: for instance
+            <md>
+                <mrow>\{012'3'\} = (01)(2'3') - (02)(1'3') + (03)(1'2') + (23)(0'1') - (13)(0'2') + (12)(0'3')</mrow>
+                <mrow>= 2\lambda_0(4\wp_{13} - 3\wp_{22}) + 2\lambda_1\wp_{12} + 2\lambda_2\wp_{11}.</mrow>
+            </md>
+            When all these are substituted we find the following differential equations
+            <!-- PDF 168: in the line for wp_2222 and in that for wp_2221 the subscript of the lambda before wp_22 and wp_21 is the old-style 4 (read at 1200 dpi), as the weight of the terms requires. -->
+            <md>
+                <mrow>\wp_{3333} - 6\wp_{33}^2 \amp = - \frac{1}{2}\lambda_4\lambda_8 + \frac{1}{8}\lambda_5\lambda_7 + \lambda_6\wp_{33} + \lambda_7\wp_{32} + \lambda_8(4\wp_{31} - 3\wp_{22})</mrow>
+                <mrow>\wp_{3332} - 6\wp_{23}\wp_{33} \amp = - \frac{1}{4}\lambda_3\lambda_8 + \lambda_6\wp_{32} + \frac{1}{2}\lambda_7(3\wp_{31} - \wp_{22}) + 2\lambda_8\wp_{21}</mrow>
+                <mrow>\wp_{3331} - 6\wp_{31}\wp_{33} \amp = \lambda_6\wp_{31} - \frac{1}{2}\lambda_7\wp_{21} + \lambda_8\wp_{11}</mrow>
+                <mrow>\wp_{3322} - 4\wp_{32}^2 - 2\wp_{22}\wp_{33} \amp = - \frac{1}{2}\lambda_2\lambda_8 + \frac{1}{2}\lambda_5\wp_{32} + \lambda_6\wp_{31} - \frac{1}{2}\lambda_7\wp_{21} - 2\lambda_8\wp_{11}</mrow>
+                <mrow>\wp_{3321} - 2\wp_{12}\wp_{33} - 4\wp_{23}\wp_{13} \amp = - \frac{1}{4}\lambda_1\lambda_8 + \frac{1}{2}\lambda_5\wp_{31}</mrow>
+                <mrow>\wp_{3311} - 4\wp_{31}^2 - 2\wp_{11}\wp_{33} \amp = - \frac{1}{2}\lambda_0\lambda_8 + 2\Delta</mrow>
+                <mrow>\wp_{3222} - 6\wp_{22}\wp_{23} \amp = - \frac{1}{2}\lambda_1\lambda_8 - \frac{1}{4}\lambda_2\lambda_7 - \frac{1}{2}\lambda_3\wp_{33} + \lambda_4\wp_{32} + \lambda_5\wp_{31} - \frac{3}{2}\lambda_7\wp_{11}</mrow>
+                <mrow>\wp_{3221} - 4\wp_{12}\wp_{23} - 2\wp_{22}\wp_{13} \amp = - \frac{1}{8}\lambda_1\lambda_7 - \frac{1}{2}\lambda_0\lambda_8 + \lambda_4\wp_{31} - 2\Delta</mrow>
+                <mrow>\wp_{3211} - 4\wp_{12}\wp_{13} - 2\wp_{11}\wp_{23} \amp = - \frac{1}{4}\lambda_0\lambda_7 + \frac{1}{2}\lambda_3\wp_{31}</mrow>
+                <mrow>\wp_{3111} - 6\wp_{11}\wp_{31} \amp = \lambda_0\wp_{33} - \frac{1}{2}\lambda_1\wp_{32} + \lambda_2\wp_{31}</mrow>
+                <!-- page 156 (PDF 168) -->
+                <mrow>\wp_{2222} - 6\wp_{22}^2 \amp = - \frac{1}{2}\lambda_2\lambda_6 + \frac{1}{8}\lambda_3\lambda_5 - \frac{3}{8}\lambda_1\lambda_7 - \lambda_0\lambda_8 - 3\lambda_2\wp_{33} + \lambda_3\wp_{32}</mrow>
+                <mrow>\amp \qquad + \lambda_4\wp_{22} + \lambda_5\wp_{21} - 3\lambda_6\wp_{11} + 12\Delta</mrow>
+                <mrow>\wp_{2221} - 6\wp_{21}\wp_{22} \amp = - \frac{1}{4}\lambda_1\lambda_6 - \frac{1}{2}\lambda_0\lambda_7 - \frac{3}{2}\lambda_1\wp_{33} + \lambda_3\wp_{31} + \lambda_4\wp_{21} - \frac{1}{2}\lambda_5\wp_{11}</mrow>
+                <mrow>\wp_{2211} - 4\wp_{12}^2 - 2\wp_{22}\wp_{11} \amp = - \frac{1}{2}\lambda_0\lambda_6 - 2\lambda_0\wp_{33} - \frac{1}{2}\lambda_1\wp_{32} + \lambda_2\wp_{31} + \frac{1}{2}\lambda_3\wp_{21}</mrow>
+                <mrow>\wp_{2111} - 6\wp_{11}\wp_{12} \amp = - \frac{1}{4}\lambda_0\lambda_5 - 2\lambda_0\wp_{32} + \frac{1}{2}\lambda_1(3\wp_{31} - \wp_{22}) + \lambda_2\wp_{21}</mrow>
+                <mrow>\wp_{1111} - 6\wp_{11}^2 \amp = - \frac{1}{2}\lambda_0\lambda_4 + \frac{1}{8}\lambda_1\lambda_3 + \lambda_0(4\wp_{31} - 3\wp_{22}) + \lambda_1\wp_{21} + \lambda_2\wp_{11}</mrow>
+            </md>
+            wherein
+            <md>
+                <mrow>\Delta = \wp_{32}\wp_{21} - \wp_{31}\wp_{22} + \wp_{31}^2 - \wp_{33}\wp_{11}.</mrow>
+            </md>
+        </p>
+        <p>
+            Of these the last five equations give the proper equations for <m>p = 2</m>, by putting therein <m>\lambda_7 = \lambda_8 = 0</m> and <m>\wp_{33} = \wp_{32} = \wp_{31} = 0</m>; while the last equation gives the proper equation for <m>p = 1</m>.
+        </p>
+        <p>
+            These equations put a <em>problem:</em> To obtain a theory of differential equations which shall shew from them why, if we assume
+            <md>
+                <mrow>\wp_{\lambda\mu}(u) = - \partial^2 \log \sigma(u) / \partial u_\lambda \partial u_\mu ,</mrow>
+            </md>
+            the function <m>\sigma(u)</m> has the properties which <em>a priori</em> we know it to possess, and how far the forms of the equations are essential to these properties. It must suffice for the present to have stated the problem.
+        </p>
+        <p>
+            Cambridge (Engl.), 14 February, 1902.
+        </p>
+        <!-- Original: this postscript is set in small type, between square brackets. -->
+        <p>
+            [15 August. In illustration of the remarks as to weight (<xref ref="baker-1903-p-weight" text="custom">p. 152</xref>), it may be added that the equation given above for <m>\wp_{1111}</m> is true for any value of <m>p</m>, and that the equations for the preceding four functions <m>\wp_{2111} , \wp_{2211} , \wp_{2221} , \wp_{2222}</m> are true for any value of <m>p</m> if we add to the right sides the respective terms,
+            <md>
+                <mrow>\text{for } \wp_{2111} \text{ the term } 3\lambda_0\wp_{14}, \text{ for } \wp_{2211} \text{ the terms } \lambda_0(2\wp_{15} + \wp_{24}) + \frac{3}{2}\lambda_1\wp_{14},</mrow>
+            </md>
+            for <m>\wp_{2221}</m> the terms
+            <md>
+                <mrow>\lambda_0(\wp_{16} + 3\wp_{25} - 3\wp_{34}) + \lambda_1 \left( \wp_{15} + \frac{3}{2}\wp_{24} \right) + \lambda_2\wp_{14},</mrow>
+            </md>
+            and for <m>\wp_{2222}</m> the terms
+            <md>
+                <mrow>\lambda_0(4\wp_{26} - 3\wp_{44}) + \lambda_1(4\wp_{25} - 3\wp_{34}) + 4\lambda_2\wp_{24} + 12(\wp_{11}\wp_{24} - \wp_{12}\wp_{14}).]</mrow>
+            </md>
+        </p>
+    </section>
 </chapter>
