@@ -1,8 +1,339 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="wiman-1903" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- The title is printed in capitals: "ÜBER DIE METACYKLISCHEN GLEICHUNGEN VON PRIMZAHLGRAD"; set in ordinary case. -->
     <title>Über die metacyklischen Gleichungen von Primzahlgrad</title>
+    <!-- Byline as printed: "von A. Wiman in Upsala." -->
     <author>A. Wiman</author>
-    <p>
-        Not yet transcribed (printed pages 163-176).
-    </p>
+
+    <!-- page 163 (PDF 175) -->
+    <!-- Proper names (Abel, Weber, Crelle, Holmboe, Kronecker, Hilbert, Lagrange, Galois) are printed in small capitals throughout; set in ordinary case. "Oeuvres" is letter-spaced. -->
+    <!-- Original: § 1. -->
+    <section xml:id="wiman-1903-sec-1">
+        <title>Referat über die Arbeiten von Abel, Kronecker und Herrn Weber</title>
+        <p>
+            Wie lebhaft sich Abel für das Problem der algebraischen Auflösung der Gleichungen interessiert hat, ist aus wiederholten Äusserungen in seinen Briefen ersichtlich.<!-- Original: footnote 1, page 163 --><fn xml:id="wiman-1903-fn-1">In einem Briefe an Holmboe (<pubtitle>Oeuvres</pubtitle> II, p. 260) bezeichnet er diese Aufgabe als sein <q>Thème favori</q>.</fn> Zunächst war es ihm gelungen den ersten vollständigen Beweis zu erbringen, dass die allgemeinen Gleichungen von höherem als dem vierten Grade nicht durch Radikale auflösbar oder, wie wir mit Herrn Weber sagen wollen, nicht metacyklisch sind. Durch eine Vertiefung der hierbei angewandten Methode wollte er alsdann zeigen, wie man alle metacyklischen Gleichungen aufstellen kann.<!-- Original: footnote 2, page 163 --><fn xml:id="wiman-1903-fn-2">Hier lassen wir unerörtert die wichtigen Klassen von <em>speciellen</em> metacyklischen Gleichungen, welche Abel entdeckt hat, wie die nach ihm benannten Abel'schen, sowie die damit verwandten Gleichungen der komplexen Multiplikation.</fn> Seine diesbezüglichen Untersuchungen waren leider bei seinem frühzeitigen Tode unvollendet. So hat er die wichtigen Sätze, vermittelst deren die Aufgabe auf primitive metacyklische Gleichungen von Primzahlpotenzgrad reduziert wird, ohne Beweis hinterlassen (<pubtitle>Oeuvres</pubtitle> II, p. 222). Bezüglich der metacyklischen Gleichungen vom 5. Grade hat er in einem Briefe an Crelle (<pubtitle>Oeuvres</pubtitle> II, p. 266) die allgemeine Gestalt der Wurzeln angegeben. Eine entsprechende Darstellung für die Wurzeln einer metacyklischen Gleichung
+            <!-- page 164 (PDF 176) -->
+            von einem beliebigen Primzahlgrade <m>p</m> wurde von Kronecker bei seiner Wiederaufnahme des Problems gegeben.<!-- Original: footnote 1, page 164 --><fn xml:id="wiman-1903-fn-3"><pubtitle>Berl. Ber.</pubtitle> 1853, p. 365; 1856, p. 203. Doch ist es, nach den unvollständigen Notizen zu urteilen, welche aus dem Nachlasse Abel's hierüber publiziert worden sind (<pubtitle>Oeuvres</pubtitle> II, p. 233<ndash/>243), höchst wahrscheinlich, dass schon Abel die fragliche Darstellung gekannt hat.</fn> Hierbei treten als Endradikale die <m>p^{\text{ten}}</m> Wurzeln aus gewissen Grössen <m>r</m> auf, welche ihrerseits einer cyklischen Gleichung vom Grade <m>n</m> genügen, wobei <m>n</m> einen Teiler von <m>p - 1</m> bedeutet. In seiner späteren Note gab Kronecker für diese Grössen <m>r</m> explicite Ausdrücke durch Kreisteilungsgrössen, wobei er den freilich erst in neuerer Zeit von den Herren Weber und Hilbert bewiesenen Satz benutzte, dass alle im absoluten Rationalitätsbereiche Abel'schen Körper Kreisteilungskörper sind. Es war aber noch kein Beweis gegeben, dass die Wurzeln einer metacyklischen Gleichung von Primzahlgrad sich wirklich in der angegebenen Weise darstellen lassen. Ein solcher wurde erst von Herrn Weber erbracht.<!-- Original: footnote 2, page 164 --><fn xml:id="wiman-1903-fn-4"><pubtitle>Marb. Ber.</pubtitle> 1892, p. 3; <pubtitle>Algebra</pubtitle> I, Abschn. 18.</fn> Die Form der Wurzeln, um welche es sich bei diesem Beweise handelt, ist jedoch in gewissen Fällen nicht als die eigentlich naturgemässe zu betrachten. In der Tat hatte schon Kronecker, wie oben angedeutet wurde, eine Fallunterscheidung eingeführt. Die verschiedenen Fälle beziehen sich, wie wir hier zeigen wollen, in ziemlich komplizierter Weise einerseits auf die Gruppe der Gleichung, anderseits auf die verschiedenen Möglichkeiten betreffend den gemeinsamen Unterkörper des durch die Wurzeln der Gleichung gebildeten Körpers und des Körpers der <m>p^{\text{ten}}</m> Einheitswurzeln.
+        </p>
+    </section>
+
+    <!-- Original: § 2. -->
+    <section xml:id="wiman-1903-sec-2">
+        <title>Die Gruppe des Körpers <m>R(x, \varepsilon)</m></title>
+        <p>
+            Es sei mit <m>R</m> der zu Grunde gelegte Rationalitätsbereich bezeichnet. Die Wurzeln <m>x_0, x_1, \ldots x_{p-1}</m> der Gleichung bestimmen einen Körper <m>R(x)</m> über <m>R</m>. Werden hierzu noch die <m>p^{\text{ten}}</m> Einheitswurzeln adjungiert, so erhält man einen Körper <m>R(x, \varepsilon)</m>.
+        </p>
+        <p>
+            <!-- "das" (for "dass") as printed. -->
+            Die am Ende des vorigen Paragraphen besprochenen Verhältnisse beruhen nun darauf, das die einzelnen Radikale, welche in den Ausdrücken für die Wurzeln auftreten, nicht dem Körper <m>R(x)</m>, sondern erst dem Körper <m>R(x, \varepsilon)</m> angehören. Da es sich also um Grössen in diesem Körper
+            <!-- page 165 (PDF 177) -->
+            handelt, so ist zunächst die zugehörige Gruppe zu bestimmen. Da die Gleichung irreduktibel sein soll, so lassen sich die Wurzeln in solcher Weise ordnen, dass für
+            <md>
+                <mrow xml:id="wiman-1903-eq-S">x'_i = x_{i+1} \tag{S}</mrow>
+                <mrow xml:id="wiman-1903-eq-T">x'_i = x_{ig^e} \qquad (i = 0, 1, \ldots, p-1) \tag{T}</mrow>
+            </md>
+            die Gruppe <m>G</m> des Körpers <m>R(x)</m> durch die Substitutionen <m>S</m> und <m>T</m> erzeugt wird,<!-- Original: footnote 1, page 165 --><fn xml:id="wiman-1903-fn-5">Vergl. Galois, <pubtitle>oeuvr.</pubtitle>, p. 47.</fn> wobei die Indices nach dem Modul <m>p</m> genommen werden sollen, <m>g</m> eine Primitivzahl nach <m>p</m>, und <m>e</m> einen Teiler von <m>p - 1</m> bedeutet. Die Gruppe <m>G</m> hat dann die Gradzahl <m>\frac{p(p - 1)}{e}</m>.
+        </p>
+        <p>
+            Die Grösse <m>\varepsilon = e^{\frac{2\pi i}{p}}</m> bestimmt bekanntlich über den Körper der rationalen Zahlen einen Körper <m>k(\varepsilon)</m> vom Grade <m>p - 1</m>, dessen Gruppe durch die Substitution <m>U = (\varepsilon : \varepsilon^g)</m> erzeugt wird. Der Einfachheit halber machen wir, falls nicht ausdrücklich anderes vorausgesetzt wird, die Annahme, im Rationalitätsbereiche <m>R</m> sei kein höherer Unterkörper von <m>k(\varepsilon)</m> als der Körper der rationalen Zahlen enthalten. Der Körper <m>R(\varepsilon)</m> über <m>R</m> hat dann ebenfalls den Grad <m>p - 1</m>, und die Gruppe <m>\Gamma</m> dieses Körpers lässt sich durch <m>U</m> erzeugen.
+        </p>
+        <p>
+            Den gemeinsamen Unterkörper, welchen die über <m>R</m> aufgebauten Körper <m>R(x)</m> und <m>R(\varepsilon)</m> gemein haben, bezeichnen wir mit <m>R(\sigma)</m>, wo <m>\sigma</m> eine den Körper bestimmende Grösse bedeutet. Dieser Körper muss zu ausgezeichneten Untergruppen von sowohl <m>G</m> als <m>\Gamma</m> gehören, welche je von gleichem Index sein sollen. Die ausgezeichneten Untergruppen von <m>G</m> sind nun den Teilern von <m>\frac{p - 1}{e}</m> zugeordnet, so dass zu jedem solchen Teiler <m>e_1</m> eine durch <m>S</m> und <m>T^{e_1}</m> erzeugte Gruppe gehört. Den gleichen Index <m>e_1</m> besitzt die durch <m>U^{e_1}</m> erzeugte Untergruppe von <m>\Gamma</m>. Sowohl durch <m>T</m> als durch <m>U</m> wird offenbar die Reihe der zu <m>\sigma</m> conjugierten Grössen <m>\sigma, \sigma_1, \ldots, \sigma_{e_1 - 1}</m> cyklisch verschoben, und es giebt für <m>e_1 \gt 1</m> immer eine Operation <m>U^l</m>, wo <m>l</m> eine relative Primzahl gegen <m>e_1</m> sein muss, welche dieselbe Verschiebung wie <m>T</m> bewirkt.
+        </p>
+        <p>
+            Die Gruppe <m>\Delta</m> des Körpers <m>R(x, \varepsilon)</m> lässt sich durch die Substitutionen ausdrücken, denen bei ihr die den Körper bestimmenden Grössen <m>x</m> und <m>\varepsilon</m> unterworfen werden. Wie sofort ersichtlich, dürfen bei <m>\Delta</m> nur solche Substitutionen<!-- page 166 (PDF 178) begins inside this word --> in <m>R(x)</m> und <m>R(\varepsilon)</m> gleichzeitig ausgeführt werden, bei denen die Grösse <m>\sigma</m> in dieselbe conjugierte Grösse übergeführt wird. Umgekehrt muss auch <m>\Delta</m> alle Operationen von dieser Eigenschaft enthalten, denn anderenfalls wäre der Grad von <m>\Delta</m> nicht <m>\frac{p - 1}{e_1}</m> mal so gross als der Grad von <m>G</m>. Dies muss aber der Fall sein, weil der Körper <m>R(x, \varepsilon)</m> in Bezug auf <m>R(x)</m> den Relativgrad <m>\frac{p - 1}{e_1}</m> besitzt, welche Tatsache aus dem Umstande folgt, dass <m>R(x)</m> keinen höheren Unterkörper von <m>R(\varepsilon)</m> als <m>R(\sigma)</m> vom Grade <m>e_1</m> enthalten darf. Bezeichnen <m>\Sigma</m> bez. <m>\Sigma_1</m> die beiden oben besprochenen ausgezeichneten Untergruppen von <m>G</m> bez. <m>\Gamma</m>, so lassen sich die <m>\frac{p(p - 1)^2}{ee_1}</m> Operationen von <m>\Delta</m> in der folgenden Weise darstellen:
+            <md>
+                <mrow xml:id="wiman-1903-eq-1" number="yes">(\Sigma, \Sigma_1); (T\Sigma, U^l\Sigma_1); \ldots (T^{e_1 - 1}\Sigma, U^{l(e_1 - 1)}\Sigma_1),</mrow>
+            </md>
+            wo die Substitutionen von <m>\Sigma</m> und <m>\Sigma_1</m> auf alle möglichen Weisen kombiniert werden.<!-- Original: footnote 1, page 166 --><fn xml:id="wiman-1903-fn-6">In dem allgemeineren Falle, wo <m>R</m> einen Unterkörper von <m>k(\varepsilon)</m> vom Grade <m>\delta</m> enthält, hat man <m>\frac{p - 1}{\delta}</m> als Grad von <m>R(\varepsilon)</m>. Es muss dann <m>e_1</m> auch Teiler von <m>\frac{p - 1}{\delta}</m> sein, und die Gruppe <m>\Delta</m> besitzt den Grad <m>\frac{p(p - 1)^2}{ee_1\delta}</m>.<!-- The letter δ has a curled-back top, like ∂ (see the conventions); δ by context, a degree. --></fn>
+        </p>
+    </section>
+
+    <!-- Original: § 3. -->
+    <section xml:id="wiman-1903-sec-3">
+        <title>Die Resolventen</title>
+        <p>
+            Vermittelst der symmetrischen Funktion
+            <md>
+                <mrow>x_0 + x_1 + \ldots + x_{p-1} = A</mrow>
+            </md>
+            und der sogenannten Lagrange'schen Resolventen
+            <md>
+                <mrow>(\varepsilon^i, x) = x_0 + \varepsilon^i x_1 + \ldots + \varepsilon^{i(p-1)}x_{p-1}</mrow>
+            </md>
+            giebt man bekanntlich die Wurzeln der Gleichung in der Gestalt:
+            <md>
+                <mrow xml:id="wiman-1903-eq-2" number="yes">x_\kappa = \frac{1}{p}\left[A + \sum_{i=1}^{i=p-1} \varepsilon^{-\kappa i}(\varepsilon^i, x)\right].</mrow>
+            </md>
+            Man hat also in diesen Ausdrücken die <m>p^{\text{ten}}</m> Wurzeln aus den Grössen
+            <md>
+                <mrow>\rho_i = (\varepsilon^i, x)^p</mrow>
+            </md>
+            <!-- page 167 (PDF 179) -->
+            zu ziehen. Wir wollen nun zunächst <em>die Gruppe des durch diese Grössen <m>\rho</m> bestimmten Körpers <m>R(\rho)</m> ermitteln</em> und dann nachweisen, wie die Radikale <m>(\varepsilon^i, x)</m> durch ein einziges von ihnen und Grössen im Körper <m>R(\rho)</m> sich rational ausdrücken lassen.
+        </p>
+        <p>
+            Erstere Aufgabe erledigen wir, indem wir untersuchen, welchen Einfluss die Substitutionen von <m>\Delta</m> auf diese Grössen <m>\rho</m> ausüben. Bleiben nämlich alle Grössen <m>\rho</m> bei einer Untergruppe <m>\Delta_1</m>, welche innerhalb <m>\Delta</m> ausgezeichnet sein muss, invariant, so ist die fragliche Gruppe als Faktorgruppe <m>\frac{\Delta}{\Delta_1}</m> zu charakterisieren. Hierbei haben wir, da <m>S</m> offenbar keine Vertauschung unter den <m>\rho</m> bewirkt, nur Substitutionen von der Gestalt <m>T^\lambda U^\mu</m> in Betracht zu ziehen. Eine solche Operation führt
+            <md>
+                <mrow xml:id="wiman-1903-eq-3" number="yes">\rho_i = [x_0 + \sum \varepsilon^{ih}x_h]^p</mrow>
+            </md>
+            in
+            <md>
+                <mrow xml:id="wiman-1903-eq-3p">[x_0 + \sum \varepsilon^{ihg^\mu}x_{hg^{e\lambda}}]^p = [x_0 + \sum \varepsilon^{ihg^{\mu - e\lambda}}x_h]^p = \rho_{ig^{\mu - e\lambda}} \tag{3'}</mrow>
+            </md>
+            über. Nehmen wir noch auf den später zu beweisenden Satz Bezug, dass [für <m>\mu - e\lambda \not\equiv 0 \pmod{p - 1}</m>] wenigstens zwei Grössen <m>\rho_i</m> und <m>\rho_{ig^{\mu - e\lambda}}</m> von einander verschieden sind, so können wir jetzt den Satz aussprechen, dass <em>die Gruppe von <m>R(\rho)</m> cyklisch ist und den Grad <m>\frac{p - 1}{e_2}</m> besitzt, wo <m>e_2</m> den grössten Teiler von <m>p - 1</m> bedeutet, welcher bei jeder zulässigen Kombination von <m>\mu</m> und <m>\lambda</m> in <m>\mu - e\lambda</m> aufgeht.</em> Nach <xref ref="wiman-1903-eq-1"/> ist <m>\mu = kl + k_1e_1</m>, <m>\lambda = k + k_2e_1</m>, also <m>\mu - e\lambda = k(l - e) + k_1e_1 - k_2ee_1</m>, wo die ganzen Zahlen <m>k, k_1</m> und <m>k_2</m> nach den bezüglichen Moduln <m>e_1</m>, <m>\frac{p - 1}{e_1}</m> und <m>\frac{p - 1}{ee_1}</m> beliebig genommen werden können. Hieraus ersieht man, dass <m>e_2</m> <em>den grössten gemeinsamen Teiler von <m>e_1</m> und <m>e - l</m> darstellen muss.</em> Die Grössen <m>\rho</m> zerlegen sich in <m>e_2</m> Systeme von je <m>\frac{p - 1}{e_2}</m> conjugierten Grössen, so dass die Grössen <m>\rho_i, \rho_{ig^{e_2}}, \ldots \rho_{ig^{p-1-e_2}}</m> jedesmal zu demselben Systeme gehören, wobei natürlich die Indices <m>i, ig^{e_2}, \ldots</m> nach dem Modul <m>p</m> zu nehmen sind.
+        </p>
+        <p>
+            Bei der Auflösung einer metacyklischen Gleichung vom Grade <m>p</m> sind also von Bedeutung:
+            <ol marker="1)">
+                <li>
+                    <p>
+                        die Gradzahl <m>\frac{p(p - 1)}{e}</m> der Gruppe der Gleichung; hier giebt es so viele Möglichkeiten, wie <m>p - 1</m> Teiler besitzt;
+                    </p>
+                </li>
+                <!-- page 168 (PDF 180) -->
+                <li>
+                    <p>
+                        der Grad <m>e_1</m> des gemeinsamen Unterkörpers von <m>R(x)</m> und <m>R(\varepsilon)</m>; die Anzahl der Möglichkeiten ist hier gleich der Anzahl der verschiedenen Teiler von <m>\frac{p - 1}{e}</m>;
+                    </p>
+                </li>
+                <li>
+                    <p>
+                        für <m>e_1 \gt 1</m> der Exponent <m>l</m> in der Operation <m>TU^l</m>, welche in der Gruppe des Körpers <m>R(x, \varepsilon)</m> auftritt, da <m>l</m> nach dem Modul <m>e_1</m>, und zwar als relative Primzahl, zu nehmen ist, so giebt es hier <m>\varphi(e_1)</m> Möglichkeiten.
+                    </p>
+                </li>
+            </ol>
+        </p>
+        <p>
+            <!-- "das" (for "dass") as printed. -->
+            Ist eine Grösse <m>\rho = 0</m>, so verschwinden nach den Grundsätzen der Galois'schen Gleichungstheorie auch die übrigen Grössen <m>\rho</m>, welche demselben conjugierten Systeme angehören. Es muss aber mindestens ein System von Grössen <m>\rho</m> geben, dessen Glieder nicht identisch verschwinden; anderenfalls wären ja nach <xref ref="wiman-1903-eq-2"/> die Wurzeln <m>x</m> gleich gross und rational. Es lässt sich immer durch geeignete Wahl der Indices der Wurzeln erreichen, das <m>\rho_1 = (\varepsilon, x)^p</m> nicht verschwindet.
+        </p>
+        <p>
+            <!-- "Unter-" ends the line with a mark that looks like a period; read as the hyphen of "Unterkörper". -->
+            Wir wollen jetzt beweisen, dass <em>die nicht verschwindende Grösse <m>\rho_1</m></em> bei keiner Operation von <m>\Delta</m>, welche in <m>\Delta_1</m> nicht enthalten ist, ungeändert bleiben kann, also <em>eine primitive Grösse in dem zu <m>\Delta_1</m> gehörigen Unterkörper von <m>R(x, \varepsilon)</m> darstellt,</em> so dass alle Grössen des fraglichen Unterkörpers sich rational durch <m>\rho_1</m> ausdrücken lassen.
+        </p>
+        <p>
+            Nach <xref ref="wiman-1903-eq-3"/> und <xref ref="wiman-1903-eq-3p" text="custom">(3')</xref> genügt es für unseren Beweis, falls wir nachweisen können, <em>dass <m>\rho_1</m> von jeder anderen Grösse <m>\rho_i</m> verschieden sein muss.</em> Nun bleibt der Ausdruck
+            <!-- The numerator of (4) is faintly printed; read (ε^i, x). -->
+            <md>
+                <mrow xml:id="wiman-1903-eq-4" number="yes">\frac{(\varepsilon^i, x)}{(\varepsilon, x)^i}</mrow>
+            </md>
+            sowohl bei <m>S</m> als bei jeder Operation von der Gestalt <m>T^\lambda U^{e\lambda}</m>, also bei allen in <m>\Delta_1</m> enthaltenen Operationen, invariant. Es gelten mithin Relationen von der Gestalt
+            <md>
+                <mrow xml:id="wiman-1903-eq-5" number="yes">(\varepsilon^i, x) = r_i(\varepsilon, x)^i,</mrow>
+            </md>
+            wo die <m>r_i</m> solche Grössen des Körpers <m>R(x, \varepsilon)</m> bedeuten, welche die Operationen von <m>\Delta_1</m> zulassen. Wäre nun für ein besonderes <m>i</m>
+            <!-- UNREADABLE: PDF page 180, this display and the next two are printed so faintly that only parentheses, commas and some exponents show. Supplied as the argument forces (ρ_i = ρ_1; then (5)), and consistent with what is visible and with PDF 181. -->
+            <md>
+                <mrow>(\varepsilon^i, x)^p = (\varepsilon, x)^p,</mrow>
+            </md>
+            so hätten wir eine Relation
+            <md>
+                <mrow>(\varepsilon^i, x) = \varepsilon^a(\varepsilon, x),</mrow>
+            </md>
+            woraus nach <xref ref="wiman-1903-eq-5"/>
+            <md>
+                <mrow>(\varepsilon, x)^{i-1}r_i = \varepsilon^a.</mrow>
+            </md>
+            <!-- page 169 (PDF 181) -->
+            Da
+            <md>
+                <mrow>i \not\equiv 1 \pmod{p}</mrow>
+            </md>
+            so lassen sich die ganzen Zahlen <m>k</m> und <m>k_1</m> so bestimmen, dass
+            <md>
+                <mrow>k(i - 1) = 1 + k_1p.</mrow>
+            </md>
+            Aus der Relation
+            <!-- UNREADABLE: PDF page 181, this display is nearly lost in the print; visible are "(ε, x", an exponent ending in "1)", "r_i" and "= ε". Supplied as the argument forces (the k-th power of the last display on PDF 180). -->
+            <md>
+                <mrow>(\varepsilon, x)^{k(i-1)}r_i^k = \varepsilon^{ka}</mrow>
+            </md>
+            würde man dann erhalten
+            <md>
+                <mrow>(\varepsilon, x) = \rho_1^{-k_1}r_i^{-k}\varepsilon^{ka}.</mrow>
+            </md>
+            Man hätte also für <m>(\varepsilon, x)</m> einen Ausdruck, dessen sämmtliche Faktoren bei der Operation <m>S</m> ungeändert bleiben sollten. Dasselbe würde dann auf Grund der Relationen <xref ref="wiman-1903-eq-5"/> für sämmtliche Resolventen <m>(\varepsilon^i, x)</m> gelten, und mithin nach <xref ref="wiman-1903-eq-2"/> für die Wurzeln <m>x</m>. Wir sind also durch unsere Annahme <m>\rho_1 = \rho_i</m> auf die Ungereimtheit gestossen, dass die Wurzeln <m>x</m> die Operation <m>S</m> zulassen sollten.
+        </p>
+        <p>
+            Nach der jetzt bewiesenen Eigenschaft der Grösse <m>\rho_1</m>, dass sie eine primitive Grösse des zur Gruppe <m>\Delta_1</m> gehörigen Unterkörpers von <m>R(x, \varepsilon)</m> liefert, können wir den Relationen <xref ref="wiman-1903-eq-5"/> die folgende Form geben:
+            <md>
+                <mrow xml:id="wiman-1903-eq-6" number="yes">(\varepsilon^i, x) = f_i(\rho_1)(\varepsilon, x)^i,</mrow>
+            </md>
+            wo die <m>f_i</m> rationale Funktionen bedeuten. Führt man in einer Relation <xref ref="wiman-1903-eq-6"/> die Substitutionen von <m>\Delta</m> aus, so erhält man
+            <md>
+                <mrow xml:id="wiman-1903-eq-7" number="yes">(\varepsilon^{ig^{\nu e_2}}, x) = f_i(\rho_{g^{\nu e_2}})(\varepsilon^{g^{\nu e_2}}, x)^i \qquad \left(\nu = 0, 1, \ldots, \frac{p - 1}{e_2} - 1\right),</mrow>
+            </md>
+            und zwar hat man <m>p - 2</m> solche Systeme von Relationen <xref ref="wiman-1903-eq-7"/>, da man in <xref ref="wiman-1903-eq-6"/> für <m>i</m> irgend eine von den Zahlen <m>2, 3, \ldots, p - 2</m> setzen kann.
+        </p>
+    </section>
+
+    <!-- page 170 (PDF 182) -->
+    <!-- Original: § 4. -->
+    <section xml:id="wiman-1903-sec-4">
+        <title>Die Wurzelformen</title>
+        <p>
+            Die folgenden Relationen erhält man direkt aus <xref ref="wiman-1903-eq-6"/> und <xref ref="wiman-1903-eq-7"/>, indem man die Bezeichnungsweise etwas ändert:
+            <!-- The denominator e_2 of the last subscript is faintly printed. -->
+            <md xml:id="wiman-1903-eq-8" number="yes">
+                \begin{aligned}
+                (\varepsilon^{g^{e_2}}, x)(\varepsilon, x)^{-g^{e_2}} \amp = k_0;\\
+                (\varepsilon^{g^{2e_2}}, x)(\varepsilon^{g^{e_2}}, x)^{-g^{e_2}} \amp = k_1;\\
+                \amp \ldots\ldots\ldots\ldots\\
+                (\varepsilon, x)(\varepsilon^{g^{p-1-e_2}}, x)^{-g^{e_2}} \amp = k_{\frac{p-1}{e_2}-1}
+                \end{aligned}
+            </md>
+            Hierbei ist, wenn <m>k_0 = k(\rho_1)</m> gesetzt wird,
+            <md>
+                <mrow>k_i = k(\rho_{g^{ie_2}}),</mrow>
+            </md>
+            so dass die <m>k_i</m> ein System von conjugierten Grössen des Körpers <m>R(\rho)</m> bilden.
+        </p>
+        <p>
+            <!-- The last subscript is printed with the fraction (p-1)/e_2 in the subscript and "- 1" beside it at full size; read as the subscript (p-1)/e_2 - 1, as in (8) and (9). -->
+            Wenn wir diese Funktionen <m>k_0, k_1, \ldots, k_{\frac{p-1}{e_2} - 1}</m> der Reihe nach zu den Potenzen <m>g^{p-1-e_2}, g^{p-1-2e_2}, \ldots 1</m> erheben und dann multiplizieren, so heben sich im Produkt der linken Seite von <xref ref="wiman-1903-eq-8"/> alle Resolventen mit Ausnahme von <m>(\varepsilon, x)</m> heraus, und man bekommt
+            <md>
+                <mrow xml:id="wiman-1903-eq-9" number="yes">(\varepsilon, x)^{1-g^{p-1}} = k_0^{g^{p-1-e_2}}k_1^{g^{p-1-2e_2}} \ldots k_{\frac{p-1}{e_2}-1}</mrow>
+            </md>
+            Wir wählen <m>g</m>, was immer möglich ist, so, dass
+            <!-- The p of the exponent p-1 prints broken, like an r without descender; read p, as in the next displays. -->
+            <md>
+                <mrow>g^{p-1} - 1 \equiv -p \pmod{p^2}.</mrow>
+            </md>
+            Es sei nämlich für eine besondere Primitivzahl <m>g_1</m> nach <m>p</m>
+            <md>
+                <mrow>g_1^{p-1} - 1 \equiv lp \pmod{p^2}.</mrow>
+            </md>
+            Wir setzen dann
+            <md>
+                <mrow>g = g_1 + mp,</mrow>
+            </md>
+            so dass
+            <md>
+                <mrow>g^{p-1} - 1 \equiv g_1^{p-1} - 1 + m(p - 1)g_1^{p-2}p \equiv (l - mg_1^{p-2})p \pmod{p^2},</mrow>
+            </md>
+            und es lässt sich immer eine ganze Zahl <m>m</m> so bestimmen, dass die Kongruenz
+            <md>
+                <mrow>l - mg_1^{p-2} \equiv -1 \pmod{p}</mrow>
+            </md>
+            befriedigt wird.
+        </p>
+        <!-- page 171 (PDF 183) -->
+        <p>
+            Nachdem wir durch die Relationen:
+            <md>
+                <mrow>1 - g^{p-1} = p - hp^2;\ g^\nu = pq_\nu + r_\nu,\ 0 \lt r_\nu \lt p \qquad (\nu = 0, 1, \ldots, p-1)</mrow>
+            </md>
+            die ganzen Zahlen <m>h, q_\nu</m> und <m>r_\nu</m> ermittelt haben, setzen wir
+            <!-- The p of the first subscript p-1-e_2 prints broken, like an r; read p, as in the second factor and in (10). -->
+            <md>
+                <mrow>(\varepsilon, x)^{hp}k_0^{q_{p-1-e_2}}k_1^{q_{p-1-2e_2}} \ldots = K_0(\rho_1).</mrow>
+            </md>
+            Es geht dann <xref ref="wiman-1903-eq-9"/> in
+            <md>
+                <mrow xml:id="wiman-1903-eq-10" number="yes">(\varepsilon, x)^p = [K_0(\rho_1)]^p k_0^{r_{p-1-e_2}}k_1^{r_{p-1-2e_2}} \ldots k_{\frac{p-1}{e_2}-1}</mrow>
+            </md>
+            über.
+        </p>
+        <p>
+            Es lässt sich beweisen, dass <em>die Grössen <m>k_i</m> primitive Grössen des Körpers <m>R(\rho)</m> darstellen,</em> so dass keine zwei unter ihnen einander gleich sein können. Gehörten nämlich diese Grössen schon zu einem Unterkörper von <m>R(\rho)</m> vom etwaigen Index <m>\frac{p - 1}{e_2e_3}</m>, so würden sie die Substitution <m>(\rho_1 : \rho_{g^{e_2e_3}})</m> zulassen. Man hätte also
+            <md>
+                <mrow>k_i = k_{i+e_3} = k_{i+2e_3} = \ldots = k_{i+\frac{p-1}{e_2}-e_3},</mrow>
+            </md>
+            wo wir <m>i \lt e_3</m> annehmen wollen. In <xref ref="wiman-1903-eq-9"/> wäre mithin <m>k_i</m> zu der Potenz
+            <md>
+                <mrow>g^{p-1-ie_2} + g^{p-1-ie_2-e_3e_2} + \ldots + g^{e_3e_2-ie_2}</mrow>
+            </md>
+            erhoben. Diese Summe ist aber durch <m>p</m> teilbar. Es sind ja die betreffenden <m>\frac{p - 1}{e_2e_3}</m> Glieder Wurzeln der Kongruenz
+            <md>
+                <mrow>x^{\frac{p-1}{e_2e_3}} \equiv g^{\frac{(e_3-i)(p-1)}{e_3}} \pmod{p}.</mrow>
+            </md>
+            Offenbar ist dann auch die Summe der zugehörigen Reste
+            <md>
+                <mrow>r_{p-1-ie_2} + r_{p-1-ie_2-e_3e_2} + \ldots + r_{e_3e_2-ie_2}</mrow>
+            </md>
+            durch <m>p</m> teilbar. Man würde also, falls man in <xref ref="wiman-1903-eq-10"/> beiderseits die <m>p^{\text{ten}}</m> Wurzeln auszieht, für <m>(\varepsilon, x)</m> einen rationalen Ausdruck durch <m>\varepsilon</m> und Grössen des Körpers <m>R(\rho)</m> erhalten. Wir hatten aber schon im vorigen Paragraphen Gelegenheit, den Widerspruch bei einer solchen Folgerung hervorzuheben.
+        </p>
+        <!-- page 172 (PDF 184) -->
+        <p>
+            Werden in <xref ref="wiman-1903-eq-10"/> die Substitutionen von <m>\Delta</m> ausgeführt, so erhält man <m>\frac{p - 1}{e_2} - 1</m> neue Relationen:
+            <md>
+                <mrow xml:id="wiman-1903-eq-11" number="yes">(\varepsilon^{g^{\nu e_2}}, x)^p = [K_0(\rho_{g^{\nu e_2}})]^p k_\nu^{r_{p-1-e_2}}k_{\nu+1}^{r_{p-1-2e_2}} \ldots k_{\nu-1} \qquad \left(\nu = 1, 2, \ldots, \frac{p - 1}{e_2} - 1\right),</mrow>
+            </md>
+            wo die Indices <m>\nu + i</m> nach dem Modul <m>\frac{p - 1}{e_2}</m> genommen werden.
+        </p>
+        <p>
+            Schreiben wir zur Abkürzung
+            <md>
+                <mrow xml:id="wiman-1903-eq-12" number="yes">\tau_\nu = k_\nu^{\frac{1}{p}},</mrow>
+            </md>
+            so ergiebt sich aus <xref ref="wiman-1903-eq-10"/>, indem man rechts und links die <m>p^{\text{ten}}</m> Wurzeln auszieht,
+            <md>
+                <mrow xml:id="wiman-1903-eq-13" number="yes">(\varepsilon, x) = K_0(\rho_1)\tau_0^{r_{p-1-e_2}}\tau_1^{r_{p-1-2e_2}} \ldots \tau_{\frac{p-1}{e_2}-1}</mrow>
+            </md>
+            In entsprechender Weise erhalten wir aus <xref ref="wiman-1903-eq-11"/>
+            <md>
+                <mrow xml:id="wiman-1903-eq-14" number="yes">(\varepsilon^{g^{\nu e_2}}, x) = K_0(\rho_{g^{\nu e_2}})\tau_\nu^{r_{p-1-e_2}}\tau_{\nu+1}^{r_{p-1-2e_2}} \ldots \tau_{\nu-1} \qquad \left(\nu = 1, 2, \ldots, \frac{p - 1}{e_2} - 1\right),</mrow>
+            </md>
+            wo die Radikale <m>\tau_\nu</m> in derselben Weise genommen werden können wie in <xref ref="wiman-1903-eq-13"/>. Nach <xref ref="wiman-1903-eq-8"/> hat man ja
+            <!-- UNREADABLE: PDF page 184, the left part of this display is faintly printed (the exponent of the first ε and the minus signs of the subscripts ν - 1, ν - 2 barely show). Supplied as the product of the lines of (8) forces, consistent with what is visible. -->
+            <md>
+                <mrow>(\varepsilon^{g^{\nu e_2}}, x)(\varepsilon, x)^{-g^{\nu e_2}} = k_{\nu-1}k_{\nu-2}^{g^{e_2}} \ldots k_0^{g^{(\nu-1)e_2}}.</mrow>
+            </md>
+            Man ersieht aber aus den in diesem Paragraphen gegebenen Relationen leicht, dass diese Identität nicht bestehen würde, falls bei der obigen Wahl der <m>\tau_\nu</m> auf der rechten Seite von <xref ref="wiman-1903-eq-14"/> noch eine Potenz von <m>\varepsilon</m> als Faktor hinzukäme.
+        </p>
+        <p>
+            Einen ähnlichen Ausdruck erhält man für jede Resolvente <m>(\varepsilon^i, x)</m>. Zunächst lässt sich setzen
+            <md>
+                <mrow>i \equiv g^{\mu+\nu e_2} \pmod{p} \quad \left[0 \leqq \mu \lt e_2, \qquad 0 \leqq \nu \lt \frac{p - 1}{e_2}\right].</mrow>
+            </md>
+            Aus den Relationen <xref ref="wiman-1903-eq-6"/>, <xref ref="wiman-1903-eq-7"/>, <xref ref="wiman-1903-eq-13"/> und <xref ref="wiman-1903-eq-14"/> erschliesst man dann, dass Identitäten von der Gestalt
+            <md>
+                <mrow xml:id="wiman-1903-eq-15" number="yes">(\varepsilon^{g^{\mu+\nu e_2}}, x) = K_\mu(\rho_{g^{\nu e_2}})\tau_\nu^{r_{p-1-e_2+\mu}}\tau_{\nu+1}^{r_{p-1-2e_2+\mu}} \ldots \tau_{\nu-1}^{r_\mu}</mrow>
+            </md>
+            <!-- page 173 (PDF 185) -->
+            bestehen müssen, wo eine gegenseitige Abhängigkeit zwischen den <m>e_2</m> Funktionen <m>K_0, K_1, \ldots, K_{e_2-1}</m> nicht stattfindet. Der Wurzelausdruck <xref ref="wiman-1903-eq-2"/> nimmt jetzt die folgende Gestalt an:
+            <!-- The subscript of τ in (16) is faintly printed; read ν + i, as the text of PDF 184 names the indices. -->
+            <md>
+                <mrow xml:id="wiman-1903-eq-16" number="yes">\frac{1}{p}\left[A + \sum_{\mu=0}^{\mu=e_2-1}\ \sum_{\nu=0}^{\nu=\frac{p-1}{e_2}-1} K_\mu(\rho_{g^{\nu e_2}}) \prod_{i=0}^{i=\frac{p-1}{e_2}-1} \tau_{\nu+i}^{r_{p-1-(i+1)e_2+\mu}}\right].</mrow>
+            </md>
+        </p>
+        <p>
+            Es ist unmittelbar ersichtlich, dass <xref ref="wiman-1903-eq-16"/> in einen Ausdruck von derselben Schreibweise übergeht, falls man irgend eine Operation der Gruppe <m>\Delta</m> ausführt. Man findet auch, dass der Ausdruck nur <m>p</m> Werte annehmen kann, wie man auch die Radikale <m>k_\nu^{\frac{1}{p}} = \tau_\nu</m> bestimmen mag. In der Tat, multipliziert man das Radikal <m>\tau_\nu</m> mit dem Faktor <m>e^{\frac{2k\pi i}{p}}</m>, so hat dies dieselbe Wirkung, als ob man dem Radikale <m>\tau_0</m> den Faktor <m>e^{\frac{2k\pi i}{p}r_{p-1-\nu e_2}}</m> hinzufügt. <em>Man erhält mithin alle möglichen Werte von <xref ref="wiman-1903-eq-16"/>, indem man unter beliebiger Fixierung der übrigen Radikale dem Radikal <m>\tau_0</m> seine <m>p</m> verschiedenen Werte beilegt.</em>
+        </p>
+        <p>
+            Bei seiner Herleitung der Wurzelform betrachtet Herr Weber zunächst <m>x_0, x_1, \ldots, x_{p-1}</m> als unabhängige Variable. Erst nachdem die nötigen Sätze über die Lagrange'schen Resolventen entwickelt worden sind, macht er die Festsetzung, dass die Variablen <m>x</m> die Wurzeln einer irreduktibeln metacyklischen Gleichung vom Grade <m>p</m> sein sollen. In solcher Weise erhält er eine in allen Fällen gültige, von der Rolle, welche die <m>p^{\text{ten}}</m> Einheitswurzeln gegenüber dem Körper <m>R(x)</m> spielen, unabhängige Wurzelform, und zwar von der Gestalt <xref ref="wiman-1903-eq-16"/> für den speciellen Fall <m>e_2 = 1</m>. Diese Verschiedenheit in den Endresultaten darf natürlich nur scheinbar sein. Bei Herrn Weber sind die <m>p - 1</m> Grössen <m>k_0, k_1, \ldots, k_{p-1}</m> die Wurzeln einer cyklischen Gleichung. Diese Gleichung braucht aber nicht irreduktibel zu sein, sondern kann in <m>e_2</m> verschiedene Faktoren zerfallen, wo <m>e_2</m> einen beliebigen Teiler von <m>p - 1</m> bedeuten kann. Der Körper, welchem die Grössen <m>k_i</m> angehören, besitzt mithin den Grad <m>\frac{p - 1}{e_2}</m>. Wollte man nun die in der Wurzelform des Herrn Weber auftretenden Grössen <m>k_i</m> und <m>K_i</m> durch ein conjugiertes System von <m>\frac{p - 1}{e_2}</m> Grössen des fraglichen Körpers darstellen, so würde man eben auf unsere Fallunterscheidungen gelangen, so weit sie in <xref ref="wiman-1903-eq-16"/> ihren Ausdruck finden.
+        </p>
+        <!-- page 174 (PDF 186) -->
+        <p>
+            Es drängt sich noch die Frage auf, wie man, wenn die Grössen <m>k_i</m> oder <m>\rho_i</m> gegeben sind, also aus der Beschaffenheit einer Wurzelform <xref ref="wiman-1903-eq-16"/>, die Eigenschaften des zugehörigen Körpers <m>R(x)</m> ablesen kann. In erster Linie handelt es sich dabei um den Grad <m>\frac{p(p - 1)}{e}</m> der Gruppe <m>G</m>, sowie um den Grad <m>e_1</m> des gemeinsamen Unterkörpers <m>R(\sigma)</m> von <m>R(x)</m> und <m>R(\varepsilon)</m>.
+        </p>
+        <p>
+            Die Erledigung dieser Fragen beruht auf zweierlei Erwägungen. Zunächst lässt sich beweisen, dass der gemeinsame Unterkörper <m>R(\eta)</m> von <m>R(\rho)</m> und <m>R(\varepsilon)</m> den Grad <m>\frac{ee_1}{e_2}</m> besitzt. In der Tat muss jede Operation derjenigen Untergruppe <m>\Delta_2</m> von <m>\Delta</m>, zu welcher der Körper <m>R(\eta)</m> gehört, sich durch Kombination zweier Operationen erzeugen lassen, von denen eine auf die Grössen in <m>R(\rho)</m>, die andere auf die Grössen in <m>R(\varepsilon)</m> keinen Einfluss übt. Hieraus erschliesst man, dass <m>\Delta_2</m> sich durch Kombination von <m>\Delta_1</m> und <m>T^{e_1}</m> erzeugen lässt und folglich als Untergruppe von <m>\Delta</m> den Index <m>\frac{ee_1}{e_2}</m> besitzen muss. Diesen Umstand können wir benutzen, um das Produkt <m>ee_1</m> zu ermitteln.
+        </p>
+        <p>
+            <!-- The letter δ in "δ < e_1" and in g^δ has a curled-back top, like ∂ (see the conventions); δ by context, an integer exponent. -->
+            Als Unterkörper von <m>R(\rho)</m> gehört <m>R(\eta)</m> zu der durch die Substitution <m>(\rho_1 : \rho_{g^{ee_1}})</m> erzeugten Gruppe. Nun wissen wir aus <xref ref="wiman-1903-sec-3" text="custom">§ 3</xref>, dass eine Operation <m>T^\lambda U^\mu</m>, welche ja <m>\varepsilon</m> durch <m>\varepsilon^{g^\mu}</m> ersetzt, <m>\rho_1</m> in <m>\rho_{g^{\mu - e\lambda}}</m> überführt. In Bezug auf die Grössen des Körpers <m>R(\eta)</m> ist also die Operation nur dann mit <m>(\rho_1 : \rho_{g^\mu})</m> äquivalent, wenn <m>\lambda</m> durch <m>e_1</m> teilbar ist. Dann soll aber <m>e_1</m> ebenfalls Teiler von <m>\mu</m> sein, und wir haben, um <m>e_1</m> zu bestimmen, nur darauf Rücksicht zu nehmen, dass die Operationen <m>(\rho_1 : \rho_{g^{e_1}})</m> und <m>(\varepsilon : \varepsilon^{g^{e_1}})</m> dieselbe Umordnung unter den Grössen des Körpers <m>R(\eta)</m> bewirken, und dass es für <m>\delta \lt e_1</m> kein Paar in solcher Weise äquivalenter Operationen <m>(\rho_1 : \rho_{g^\delta})</m> und <m>(\varepsilon : \varepsilon^{g^\delta})</m> giebt.<!-- Original: footnote 1, page 174 --><fn xml:id="wiman-1903-fn-7">Vergl. Kronecker, <pubtitle>Berl. Ber.</pubtitle> (1856), p. 214.</fn>
+        </p>
+    </section>
+
+    <!-- Original: § 5. -->
+    <section xml:id="wiman-1903-sec-5">
+        <title>Rationale Transformation der Wurzeln</title>
+        <p>
+            Wir können die <m>K_\mu</m> und <m>k_\nu</m> als ganze Funktionen der jedesmal zugehörigen Grösse <m>\rho</m> annehmen; nach bekannten Methoden kann man ja die Nenner rational machen. Etwaige Faktoren, welche zur <m>p^{\text{ten}}</m> Potenz in den <m>k_\nu</m> auftreten, lassen sich aus dem Wurzelzeichen entfernen und den Funktionen <m>K_\mu</m> zufügen. Allerdings erreicht man hiermit nicht immer eine einzige<!-- page 175 (PDF 187) begins inside this word --> bestimmte Normalform für die Funktionen <m>k_\nu</m>, wie Verhältnisse bei Zahlkörpern lehren, welche ausser Hauptidealen noch Nebenideale besitzen. Da die Grössen <m>\rho</m> eine Gleichung von Grade <m>\frac{p - 1}{e_2}</m> befriedigen, so kann man die Funktionen <m>K_\mu</m> und <m>k_\nu</m> als höchstens vom Grade <m>\frac{p - 1}{e_2} - 1</m> betrachten. Die <m>e_2</m> Funktionen <m>K_\mu</m> enthalten also als Koefficienten der Potenzen der bezüglichen Grössen <m>\rho</m> insgesammt <m>p - 1</m> rationale Parameter.
+        </p>
+        <p>
+            Unterwirft man nun die Wurzeln <m>x</m> einer rationalen Transformation
+            <md>
+                <mrow xml:id="wiman-1903-eq-17" number="yes">y = a_0 + a_1x + \ldots + a_{p-1}x^{p-1},</mrow>
+            </md>
+            so ersieht man ohne Schwierigkeit, dass die <m>y</m> sich in eben derselben Gestalt <xref ref="wiman-1903-eq-16"/> wie die <m>x</m> ausdrücken lassen, doch so, dass bei ungeändert gebliebenen <m>k_\nu</m> die <m>K_\mu</m> in andere Funktionen übergeführt werden. Da die Transformation <xref ref="wiman-1903-eq-17"/> <m>p</m> rationale Parameter enthält, so kann man dem Ausdruck, in welchen <xref ref="wiman-1903-eq-16"/> übergeht, <m>p</m> Bedingungen auferlegen, z. B.:
+            <md>
+                <mrow xml:id="wiman-1903-eq-18" number="yes">A = 0;\ K_0 = 1;\ K_1 = K_2 = \ldots = K_{e_2-1} = 0.</mrow>
+            </md>
+            In der Tat hat man, um diese Bedingungen zu erfüllen, nur ein System von <m>p</m> linearen Gleichungen für <m>a_0, a_1, \ldots, a_{p-1}</m> aufzulösen, und die Determinante dieses Systems darf nicht verschwinden, weil dann eine Wurzel <m>x</m> einer Relation von niedrigerem als dem <m>p^{\text{ten}}</m> Grade genügen sollte. <em>Da also die metacyklischen Körper von Primzahlgrad nur von der Art abhängen, wie das conjugierte System von Funktionen <m>k_\nu</m> gewählt wird, welche ihrerseits zu cyklischen Körpern niedrigeren Grades gehören, so haben wir hier ein geeignetes Mittel, um alle metacyklischen Zahlkörper von Primzahlgrad aufzustellen und zu klassifizieren, sowie die Kompositionseigenschaften zweier Körper zu studieren, welche in Bezug auf einen gemeinsamen Unterkörper relativ-Abel'sch sind.</em> Bei Benutzung dieses Ausgangspunktes wird man ohne Zweifel die schönen Resultate verallgemeinern können, welche zuerst von Kronecker und dann von den Herren Weber und Hilbert über die Abel'schen Zahlkörper gegeben worden sind.
+        </p>
+        <!-- page 176 (PDF 188) is blank. -->
+    </section>
 </chapter>
