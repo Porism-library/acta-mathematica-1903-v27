@@ -1,8 +1,192 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="goursat-1903" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Sur un problème d'inversion résolu par Abel</title>
+    <!-- Byline as printed: "par E. Goursat à Paris." -->
     <author>E. Goursat</author>
-    <p>
-        Not yet transcribed (printed pages 129-134).
-    </p>
+
+    <!-- page 129 (PDF 141) -->
+    <introduction>
+        <p>
+            En cherchant à déterminer une courbe située dans un plan vertical, de telle façon que le temps mis par un mobile <m>\lambda</m>, soumis à l'action de la pesanteur et assujetti à se mouvoir sur cette courbe, pour parvenir d'un point de départ quelconque <m>D</m> à un point donné <m>A</m>, soit une fonction donnée <m>\varphi(a)</m> de la hauteur verticale <m>a</m> de la chute, Abel a été conduit à résoudre une équation qui peut s'écrire
+            <md>
+                <!-- Original: (1) -->
+                <mrow xml:id="goursat-1903-eq-1" number="yes">\varphi(a) = \int_0^a \frac{f(x)dx}{\sqrt{a - x}},</mrow>
+            </md>
+            où <m>f(x)</m> est la fonction à déterminer. En réfléchissant à la méthode employée pour résoudre cette équation et l'équation plus générale
+            <md>
+                <!-- Original: (2) -->
+                <mrow xml:id="goursat-1903-eq-2" number="yes">\varphi(a) = \int_0^a \frac{f(x)dx}{(a - x)^n},</mrow>
+            </md>
+            où <m>n</m> est un exposant positif quelconque inférieur à l'unité, il m'a semblé que la marche suivie par Abel devenait presque intuitive, en rattachant le problème à une certaine intégrale double.
+        </p>
+    </introduction>
+
+    <!-- Original: 1. -->
+    <section xml:id="goursat-1903-art-1">
+        <title/>
+        <p>
+            La fonction <m>\varphi(a)</m> étant donnée, pour déterminer la fonction <m>f(x)</m> au moyen de l'équation <xref ref="goursat-1903-eq-2"/>, admettons d'abord que cette fonction <m>f(x)</m>
+            <!-- page 130 (PDF 142) -->
+            peut être représentée par une expression analogue à celle de <m>\varphi(a)</m>, et posons
+            <md>
+                <!-- Original: (3) -->
+                <mrow xml:id="goursat-1903-eq-3" number="yes">f(x) = \int_0^x \frac{\psi(y)dy}{(x - y)^{n'}}</mrow>
+            </md>
+            <m>n'</m> étant un nouvel exposant positif inférieur à l'unité, et <m>\psi(y)</m> une nouvelle fonction inconnue. La formule <xref ref="goursat-1903-eq-2"/> peut s'écrire, en posant <m>x = ax'</m>,
+            <md>
+                <mrow>\varphi(a) = \int_0^1 a^{1-n} \frac{f(ax')dx'}{(1 - x')^n},</mrow>
+            </md>
+            et de la formule <xref ref="goursat-1903-eq-3"/> on tire
+            <md>
+                <!-- UNREADABLE: PDF page 142, this display is printed very faint: the parentheses of f(ax'), the sign =, the minus sign and the exponent n' of the denominator are barely visible; supplied as the formula (3) with x replaced by ax' requires. -->
+                <mrow>f(ax') = \int_0^{ax'} \frac{\psi(y)dy}{(ax' - y)^{n'}},</mrow>
+            </md>
+            ou encore, en posant <m>y = ay'</m>,
+            <md>
+                <!-- UNREADABLE: PDF page 142, the upper limit of the integral is not printed (a dot only); x' supplied, as the change of variable y = ay' in the preceding display requires. -->
+                <mrow>f(ax') = a^{1-n'} \int_0^{x'} \frac{\psi(ay')dy'}{(x' - y')^{n'}},</mrow>
+            </md>
+            et la valeur de <m>\varphi(a)</m> devient, en remplaçant <m>f(ax')</m> par cette expression,
+            <md>
+                <!-- Original: (4) -->
+                <mrow xml:id="goursat-1903-eq-4" number="yes">\varphi(a) = a^{2-n-n'} \int_0^1 \frac{dx'}{(1 - x')^n} \int_0^{x'} \frac{\psi(ay')dy'}{(x' - y')^{n'}}.</mrow>
+            </md>
+        </p>
+        <p>
+            Mais le second membre de cette égalité n'est autre chose que l'intégrale double de la fonction
+            <md>
+                <mrow>\frac{a^{2-n-n'}\psi(ay')}{(1 - x')^n(x' - y')^{n'}}</mrow>
+            </md>
+            étendue à l'aire du triangle formé par les droites <m>y' = 0</m>, <m>y' = x'</m>, <m>x' = 1</m>. En intervertissant l'ordre des intégrations, on a donc aussi
+            <md>
+                <mrow>\varphi(a) = a^{2-n-n'} \int_0^1 \psi(ay')dy' \int_{y'}^1 \frac{dx'}{(1 - x')^n(x' - y')^{n'}};</mrow>
+            </md>
+            <!-- page 131 (PDF 143) -->
+            or la première intégration nous donne, en posant <m>x' = y' + (1 - y')t</m>,
+            <md>
+                <!-- UNREADABLE: PDF page 143, the second line is printed faint: the sign =, the parentheses and the 1 of Gamma(1 - n') are barely visible; read as the line below the formula (5) prints the same factor. -->
+                <mrow>\int_{y'}^1 \frac{dx'}{(1 - x')^n(x' - y')^{n'}} \amp = (1 - y')^{1-n-n'} \int_0^1 t^{-n'}(1 - t)^{-n}dt</mrow>
+                <mrow>\amp = \frac{\Gamma(1 - n)\Gamma(1 - n')}{\Gamma(2 - n - n')}(1 - y')^{1-n-n'},</mrow>
+            </md>
+            et par suite
+            <md>
+                <mrow>\varphi(a) = \frac{\Gamma(1 - n)\Gamma(1 - n')}{\Gamma(2 - n - n')} \int_0^1 a^{2-n-n'}(1 - y')^{1-n-n'}\psi(ay')dy';</mrow>
+            </md>
+            en revenant à la variable <m>y = ay'</m>, on a encore
+            <md>
+                <!-- Original: (5) -->
+                <mrow xml:id="goursat-1903-eq-5" number="yes">\varphi(a) = \frac{\Gamma(1 - n)\Gamma(1 - n')}{\Gamma(2 - n - n')} \int_0^a (a - y)^{1-n-n'}\psi(y)dy.</mrow>
+            </md>
+        </p>
+        <p>
+            On satisfait facilement à cette condition en prenant pour l'exposant <m>n'</m>, qui est resté indéterminé jusqu'ici, la valeur <m>1 - n</m>, ce qui donne
+            <md>
+                <!-- Original: (6) -->
+                <mrow xml:id="goursat-1903-eq-6" number="yes">\varphi(a) = \Gamma(n)\Gamma(1 - n) \int_0^a \psi(y)dy = \frac{\pi}{\sin n\pi} \int_0^a \psi(y)dy;</mrow>
+            </md>
+            on ne peut trouver de fonction <m>\psi(y)</m> vérifiant la relation précédente que si la fonction <m>\varphi(a)</m> est nulle pour <m>a = 0</m>, et, s'il en est ainsi, on a immédiatement, en prenaut les dérivées par rapport à la variable <m>a</m>,
+            <md>
+                <!-- Original: (7) -->
+                <mrow xml:id="goursat-1903-eq-7" number="yes">\psi(a) = \frac{\sin n\pi}{\pi}\varphi'(a),</mrow>
+            </md>
+            et la fonction inconnue <m>f(x)</m> a pour expression
+            <md>
+                <!-- Original: (8) -->
+                <!-- UNREADABLE: PDF page 143, the lower limit 0 and the n of the exponent 1 - n are printed faint (only traces); supplied, as (3) with n' = 1 - n and (7) require. -->
+                <mrow xml:id="goursat-1903-eq-8" number="yes">f(x) = \frac{\sin n\pi}{\pi} \int_0^x \frac{\varphi'(y)dy}{(x - y)^{1-n}}.</mrow>
+            </md>
+        </p>
+    </section>
+
+    <!-- Original: 2. -->
+    <section xml:id="goursat-1903-art-2">
+        <title/>
+        <p>
+            Cette expression de <m>f(x)</m> n'est valable que si la fonction <m>\varphi(a)</m> est nulle pour <m>a = 0</m>. Lorsqu'il n'en est pas ainsi, la fonction <m>f(x)</m> ne peut être continue pour <m>x = 0</m>, comme le montre immédiatement la formule <xref ref="goursat-1903-eq-1"/>. Dans ce cas, nous prendrons pour <m>f(x)</m> une expression de la forme
+            <md>
+                <!-- Original: (9) -->
+                <!-- The lower limit 0 is printed faint (a trace only). -->
+                <mrow xml:id="goursat-1903-eq-9" number="yes">f(x) = \frac{1}{x} \int_0^x \frac{\psi(y)dy}{(x - y)^{1-n}};</mrow>
+            </md>
+            <!-- page 132 (PDF 144) -->
+            par une suite de transformations tout-à-fait pareilles aux précédentes, on trouve que <m>\varphi(a)</m> peut s'écrire
+            <md>
+                <!-- Original: (10) -->
+                <mrow xml:id="goursat-1903-eq-10" number="yes">\varphi(a) = \int_0^1 \psi(ay')dy' \int_{y'}^1 \frac{dx'}{x'(1 - x')^n(x' - y')^{1-n}}.</mrow>
+            </md>
+        </p>
+        <p>
+            La première intégrale peut être calculée, car si si l'on pose
+            <md>
+                <mrow>x' = \frac{y'}{1 + (y' - 1)t},</mrow>
+            </md>
+            elle devient
+            <md>
+                <mrow>\frac{1}{y'^{1-n}} \int_0^1 \frac{dt}{t^{1-n}(1 - t)^n} = \frac{\Gamma(n)\Gamma(1 - n)}{y'^{1-n}} = \frac{\pi}{\sin n\pi}y'^{n-1},</mrow>
+            </md>
+            et la formule qui donne <m>\varphi(a)</m> devient
+            <md>
+                <!-- Original: (11) -->
+                <mrow xml:id="goursat-1903-eq-11" number="yes">\varphi(a) = \frac{\pi}{\sin n\pi} \int_0^1 \frac{\psi(ay')dy'}{y'^{1-n}},</mrow>
+            </md>
+            ou, en revenant à la variable <m>y = ay'</m>,
+            <md>
+                <!-- Original: (12) -->
+                <mrow xml:id="goursat-1903-eq-12" number="yes">a^n\varphi(a) = \frac{\pi}{\sin n\pi} \int_0^a \frac{\psi(y)}{y^{1-n}}dy.</mrow>
+            </md>
+        </p>
+        <p>
+            Les deux membres de l'égalité <xref ref="goursat-1903-eq-12"/> s'annullent pour <m>a = 0</m>; il suffira donc que leurs dérivées soient égales, ce qui donne
+            <md>
+                <mrow>\psi(a) = [a\varphi'(a) + n\varphi(a)]\frac{\sin n\pi}{\pi}</mrow>
+            </md>
+            et l'expression cherchée de <m>f(x)</m> est
+            <md>
+                <!-- Original: (13) -->
+                <!-- UNREADABLE: PDF page 144, the upper limit of the integral is not printed and the lower limit is a trace; x and 0 supplied, as (9) requires. -->
+                <mrow xml:id="goursat-1903-eq-13" number="yes">f(x) = \frac{\sin n\pi}{\pi x} \int_0^x \frac{y\varphi'(y) + n\varphi(y)}{(x - y)^{1-n}}dy.</mrow>
+            </md>
+        </p>
+        <!-- page 133 (PDF 145) -->
+        <p>
+            Cette expression de <m>f(x)</m> coïncide avec la première lorsque <m>\varphi(0) = 0</m>, car on peut l'écrire
+            <md>
+                <!-- The page shows a second, isolated point after the final full stop of this display: taken for a speck. -->
+                <mrow>\frac{\sin n\pi}{\pi x} \int_0^x \frac{(y - x)\varphi'(y) + n\varphi(y)}{(x - y)^{1-n}}dy + \frac{\sin n\pi}{\pi} \int_0^x \frac{\varphi'(y)dy}{(x - y)^{1-n}}.</mrow>
+            </md>
+        </p>
+        <p>
+            La première partie est égale à
+            <md>
+                <mrow>-\frac{\sin n\pi}{\pi x}\left[(x - y)^n\varphi(y)\right]_0^x = \frac{\sin n\pi}{\pi x}x^n\varphi(0) = \frac{\sin n\pi}{\pi}\frac{\varphi(0)}{x^{1-n}},</mrow>
+            </md>
+            et la formule <xref ref="goursat-1903-eq-13"/> prend la forme plus simple
+            <md>
+                <!-- Original: (14) -->
+                <mrow xml:id="goursat-1903-eq-14" number="yes">f(x) = \frac{\sin n\pi}{\pi}\frac{\varphi(0)}{x^{1-n}} + \frac{\sin n\pi}{\pi} \int_0^x \frac{\varphi'(y)dy}{(x - y)^{1-n}}.</mrow>
+            </md>
+        </p>
+    </section>
+
+    <!-- Original: 3. -->
+    <section xml:id="goursat-1903-art-3">
+        <title/>
+        <p>
+            Pour vérifier l'identité de la solution précédente avec la solution d'Abel, remarquons qu'en posant <m>y = tx</m> l'expression <xref ref="goursat-1903-eq-13"/> de <m>f(x)</m> devient
+            <md>
+                <mrow>f(x) = \frac{\sin n\pi}{\pi} \int_0^1 \frac{x^nt\varphi'(xt) + nx^{n-1}\varphi(xt)}{(1 - t)^{1-n}}dt,</mrow>
+            </md>
+            et le second membre est la dérivée par rapport à <m>x</m> de l'intégrale
+            <md>
+                <mrow>\frac{\sin n\pi}{\pi} \int_0^1 \frac{x^n\varphi(xt)dt}{(1 - t)^{1-n}} = \frac{\sin n\pi}{\pi} \int_0^x \frac{\varphi(y)dy}{(x - y)^{1-n}}.</mrow>
+            </md>
+        </p>
+        <p>
+            Si donc on pose <m>ds = f(x)dx</m>, la formule <xref ref="goursat-1903-eq-13"/> conduit à la formule même d'Abel
+            <md>
+                <!-- The upper limit is printed broken, like an r; read as x, as in the preceding display. -->
+                <mrow>s = \frac{\sin n\pi}{\pi} \int_0^x \frac{\varphi(y)dy}{(x - y)^{1-n}}.</mrow>
+            </md>
+        </p>
+    </section>
 </chapter>
