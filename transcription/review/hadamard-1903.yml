@@ -1,0 +1,10 @@
+entry: hadamard-1903
+decisions:
+  - pdf_page: 190
+    where: "italic restatement of proposition III (hadamard-1903-prop-restatement), line 2: 'de la série (1) entraine'"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "The italic word has no circumflex on the page; the upright 'entraîne' a few lines above shows its circumflex clearly at the same 150 dpi. The transcription had silently put the accent in. Now kept as printed, 'entraine', with a comment, as the entry already does for 'divergentee', 'a' and 'méme'. This was checked on the 150 dpi page image only: ./scan zoom could not be run in this session, so a closer look would confirm it."
+summary: "The reviewer's one finding (an italic 'entraine' on PDF 190 printed without its circumflex) is confirmed at 150 dpi and the misprint is now kept as printed, with a comment. I could not run ./scan zoom in this session, so I made no higher-resolution check. I found no other errors."
