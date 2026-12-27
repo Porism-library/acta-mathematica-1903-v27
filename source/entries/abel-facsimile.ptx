@@ -1,7 +1,29 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <appendix xml:id="abel-facsimile" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- page 391 (PDF 403) -->
     <title>Fac-similé d'une lettre d'Abel</title>
+    <!-- No byline: an unsigned editorial note. -->
+    <!-- Proper names (Abel, Crelle, Holmboe, Sylow, Lie, Manzoni) are printed in small capitals; set in ordinary case. -->
     <p>
-        Not yet transcribed (printed pages 391).
+        Nous publions ici en fac-similé la dernière page d'un manuscrit d'Abel
+        composé de quatre pages et contenant le mémoire: <articletitle>Notes sur quelques formules elliptiques</articletitle>
+        (voir Crelle, t. 4, p. 85<ndash/>93, Holmboe, t. 1, p. 299<ndash/>308,
+        Sylow et Lie, t. 1, p. 466<ndash/>477).
     </p>
+    <p>
+        La lettre est absolument inédite. Les annotations d'une écriture qui
+        n'est pas celle d'Abel sont de la main de Crelle.
+    </p>
+    <p>
+        Le manuscrit de même que celui que nous avons publié au tome 26
+        de ce journal<!-- XREF: Acta mathematica, t. 26, not in this book --> fait partie de la collection Manzoni. Dans le catalogue de
+        vente, il porte le numéro 3 et il y est indiqué qu'il a appartenu à la
+        collection Libri. La date 25 septembre 1828 a été supprimée par Crelle.
+        La raison a dû en être que le § 1 du second mémoire <articletitle>Recherches sur les
+        fonctions elliptiques</articletitle>, publié sous le titre <articletitle>Théorèmes sur les fonctions elliptiques</articletitle>
+        et portant la date 27 août 1828, n'a paru que dans le cahier qui
+        suit celui où ont paru les <articletitle>Notes</articletitle>. La lettre semble d'un très grand intérêt
+        en raison de ses indications sur les derniers mois de la vie d'Abel.
+    </p>
+    <!-- The facsimile plate announced here is not in the scan: PDF 404-406 are blank leaves. -->
 </appendix>
