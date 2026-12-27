@@ -1,8 +1,697 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="volterra-1903" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Sur la stratification d'une masse fluide en équilibre</title>
+    <!-- Byline as printed: "par Vito Volterra à Rome." -->
     <author>Vito Volterra</author>
-    <p>
-        Not yet transcribed (printed pages 105-124).
-    </p>
+
+    <!-- page 105 (PDF 117) -->
+    <introduction>
+        <!-- Original: 1. (an article number before § I; PreTeXt allows no division or paragraphs in an introduction, so the number is kept as text) -->
+            <p xml:id="volterra-1903-intro-1">
+                1. Abel a été amené par un problème de mécanique à envisager pour la première fois la question de l'inversion des intégrales définies. En effet c'est le problème des <em>tautochrones</em> généralisé qui l'a conduit, par un vrai coup de génie, à sa célèbre formule d'inversion qui se trouve dans le mémoire qu'il a publié en 1823 sous le titre: <articletitle>Solution de quelques problèmes à l'aide d'intégrales définies</articletitle><!-- Original: footnote 1, page 105 --><fn xml:id="volterra-1903-fn-abel"><pubtitle>Magazin for Naturvidenskaberne</pubtitle>, Aargang I, Bind 2, Christiania 1823. <mdash/> <pubtitle>Oeuvres</pubtitle>, Christiania 1881, T. 1er page 11. Voir aussi le Mémoire: <articletitle>Resolution d'un problème de Mécanique</articletitle>. <pubtitle>Journ. f. d. reine und ang. Math.</pubtitle> her. v. Crelle, Bd. 1, Berlin 1826. <mdash/> <pubtitle>Oeuvres</pubtitle>, Christiania 1881. T. 1er page 97.<!-- The footnote prints two paragraphs ("Voir aussi ..." begins the second); fn holds no paragraphs, so they run on. "1er" is printed with a superscript "er". --></fn>. Cette formule qui correspond à un cas très-particulier d'inversion a reçu bien d'applications dans beaucoup de questions de physique mathématique, de mécanique et d'analyse. Liouville peu de temps après Abel, et sans connaître son résultat, a tâché de résoudre une classe intéressante de questions par l'invention d'un nouveau calcul qu'il appelait des différentielles à indices quelconques.
+            </p>
+            <p>
+                Mais les formules de Liouville ne sont que des transformations de celle d'Abel.
+            </p>
+            <p>
+                On a donné après un grand nombre de démonstrations du résultat trouvé par Abel, et on en a multiplié les applications; cependant rien de réellement nouveau n'a été fait, par rapport à la question de l'inversion, jusqu'à l'année 1884 M. Sonine a donné dans les <pubtitle>Acta Mathematica</pubtitle> une
+                <!-- page 106 (PDF 118) -->
+                nouvelle formule. M. Sonine envisage aussi un cas particulier d'inversion, mais sa formule n'est pas une transformation de celle qui avait été donnée par Abel, mais c'est une vraie généralisation de cette formule.
+            </p>
+            <p>
+                Dans quelques travaux que j'ai publiés en 1896 et 1897<!-- Original: footnote 1, page 106 --><fn xml:id="volterra-1903-fn-inversione"><articletitle>Sulla inversione degli integrali definiti</articletitle>. Nota I, II, III, IV, <pubtitle>Atti della R. Accademia delle Scienze di Torino</pubtitle> 1896. <articletitle>Sulla inversione degli integrali definiti</articletitle>. <pubtitle>Rend. della R. Accademia dei Lincei</pubtitle>, Roma 1896. <articletitle>Sulla inversione degli integrali multipli</articletitle>. Ibid. 1896. <articletitle>Sopra alcune questioni di inversioni di integrali definiti</articletitle>. <pubtitle>Annali di Matematica</pubtitle>, Milano 1897.<!-- The footnote prints each of the four works as a paragraph of its own; fn holds no paragraphs, so they run on. --></fn> j'ai donné la solution de la question générale de l'inversion des intégrales définies. Cette solution peut s'obtenir en supposant seulement certaines conditions peu restrictives sur la continuité et sur l'ordre d'infini des fonctions qui paraissent dans les calculs.
+            </p>
+            <p>
+                Cependant il y a des cas pratiques dans lesquels ces conditions ne sont pas vérifiées, et il faut alors recourir à des artifices particuliers, quelque fois très-pénibles pour arriver au but. Dans cette Note j'envisage précisément un de ces cas qui ressort d'une question de mécanique céleste. Le problème se réduit à la détermination d'une fonction inconnue qui paraît sous une intégrale définie, tout à fait comme dans le problème des courbes tautochrones étudié par Abel. Mais, si l'on veut résoudre ce cas dans toute sa généralité, il faut imaginer des méthodes nouvelles.
+            </p>
+
+        <!-- Original: 2. (kept as text, as article 1) -->
+            <p xml:id="volterra-1903-intro-2">
+                2. Je vais maintenant éclaircir en quelques mots la question de mécanique céleste à laquelle je me rapporte.
+            </p>
+            <p>
+                Le problème de l'équilibre d'une masse fluide hétérogène qui tourne autour d'un axe avec une vitesse uniforme, joue un rôle très-important dans l'astronomie théorique, parce que c'est le fondement du calcul de la figure des corps célestes.
+            </p>
+            <p>
+                Un examen approfondi des stratifications qui sont compatibles avec l'équilibre n'est pas très-avancé, et presque tous les résultats rigoureux qu'on a là-dessus sont des résultats négatifs. Cependant même des résultats négatifs ont un grand intérêt dans ce genre de recherches. Pour mettre cela en pleine lumière, il suffit de remarquer que, même dans le cas des fluides homogènes, on ne possède pas des méthodes directes par lesquelles on peut
+                <!-- page 107 (PDF 119) -->
+                déterminer des figures d'équilibre. Les calculs classiques de Mac-Laurin et de Jacobi, par exemple, ne sont que des vérifications que les ellipsoïdes peuvent être des figures d'équilibre. C'est pourquoi il y a un vrai intérêt à établir que certaines formes ou certaines stratifications sont impossibles. Mais dans la plupart des cas ces propositions négatives ne s'obtiennent qu'avec beaucoup d'effort.
+            </p>
+            <p>
+                Entre toutes ces propositions il y en a une qu'il est intéressant de mettre hors de doute d'une manière rigoureuse et complète. Rapportons nous aux méthodes de Mac Laurin et de Jacobi. Leurs succès ressort de la forme extrêmement simple du potentiel d'un ellipsoïde homogène. Or l'expression du potentiel reste aussi simple lorsque l'ellipsoïde étant hétérogène est stratifié par couches homothétiques et concentriques. Il s'agit donc de vérifier s'il y a des figures d'équilibre des fluides ainsi stratifiés.
+            </p>
+            <p>
+                Au premier abord cette question semble déja tranchée d'une manière négative par les remarquables résultats de M. Henry et de M. Poincaré, mais puisque ces auteurs se rapportent à une masse discontinue, on comprend, si on regarde plus de près, que la proposition n'est pas encore complète<!-- Original: footnote 1, page 107 --><fn xml:id="volterra-1903-fn-note-1">Voir la <xref ref="volterra-1903-note-1" text="custom">1ère Note</xref> à la fin du Mémoire.<!-- "1ère" is printed with a superscript "ère". --></fn>.
+            </p>
+            <p>
+                Le but de ce mémoire est d'établir d'une manière générale cette proposition négative. C'est la généralité qu'on laisse à la densité qui engendre la difficulté de la question<!-- Original: footnote 2, page 107 --><fn xml:id="volterra-1903-fn-notes-2-3">Voir la <xref ref="volterra-1903-note-2" text="custom">IIème</xref> et la <xref ref="volterra-1903-note-3" text="custom">IIIème Note</xref> à la fin du Mémoire.</fn>. En effet on ne peut pas employer les procédés de M. Henry et de M. Poincaré, et dès qu'on impose à la densité la seule condition d'être une fonction intégrable, on tombe sur un problème d'inversion qui n'est soluble que par des méthodes nouvelles.
+            </p>
+            <p>
+                Nous partagerons notre recherche en trois parties. Dans le <xref ref="volterra-1903-sec-I" text="custom">premier §</xref> nous établirons la relation <xref ref="volterra-1903-eq-A" text="custom">(A)</xref> fondamentale entre deux fonctions inconnues. En utilisant cette relation nous envisagerons dans le <xref ref="volterra-1903-sec-II" text="custom">second §</xref> le cas de l'ellipsoïde de révolution, et dans le <xref ref="volterra-1903-sec-III" text="custom">troisième §</xref> celui de l'ellipsoïde à trois axes inégaux.
+            </p>
+    </introduction>
+
+    <!-- page 108 (PDF 120) -->
+    <!-- Original: I. (renumbered 1) -->
+    <section xml:id="volterra-1903-sec-I">
+        <title/>
+
+        <!-- Original: 1. -->
+        <subsection xml:id="volterra-1903-sec-I-art-1">
+            <title/>
+            <p>
+                Soient <m>2a</m>, <m>2b</m>, <m>2c</m> les axes d'un ellipsoïde. Si on le rapporte à ses axes principaux, son équation sera
+                <md>
+                    <mrow xml:id="volterra-1903-eq-I-1">\frac{x^2}{a^2} + \frac{y^2}{b^2} + \frac{z^2}{c^2} = 1 . \tag{1}</mrow>
+                </md>
+                Chaque ellipsoïde interne homothétique et concentrique aura pour équation
+                <md>
+                    <mrow xml:id="volterra-1903-eq-I-2">\frac{x^2}{a^2} + \frac{y^2}{b^2} + \frac{z^2}{c^2} = 1 - h \qquad (0 \lt h \lt 1). \tag{2}</mrow>
+                </md>
+                Si la matière qui remplit l'ellipsoïde est stratifiée par couches homothétiques et concentriques, la densité <m>\rho</m> sera une fonction de <m>h</m>. Nous supposerons que <m>\rho(h)</m> soit une fonction positive finie et intégrable. Dans cette hypothèse, l'ensemble des valeurs de <m>h</m> pour lesquelles <m>\rho(h)</m> est continue, est condensé dans toute partie du domaine <m>(0, 1)</m>.
+            </p>
+            <p>
+                A cause de la définition de la densité, on a que la masse d'une portion quelconque de l'ellipsoïde, et sa fonction potentielle ne changeront pas en changeant les valeurs de <m>\rho(h)</m> dans les points où cette fonction n'est pas continue, pourvu qu'elle reste toujours intégrable.
+            </p>
+            <p>
+                C'est pourquoi nous pourrons changer d'une manière arbitraire les valeurs données de la densité <m>\rho(h)</m> dans les points où elle est discontinue en conservant pour cette fonction la propriété d'être intégrable, et on pourra remplacer la primitive expression de la densité par la nouvelle expression.
+            </p>
+            <p>
+                Cela posé, il est connu que la fonction potentielle dans tout point <m>x, y, z</m> qui fait partie de la masse de l'ellipsoïde est donnée par
+                <md>
+                    <mrow>V = \pi abc \int_0^\infty \varphi(\mu) \frac{d\lambda}{\sqrt{D}}</mrow>
+                </md>
+                où
+                <md>
+                    <mrow xml:id="volterra-1903-eq-I-3">\mu = 1 - \frac{x^2}{a^2 + \lambda} - \frac{y^2}{b^2 + \lambda} - \frac{z^2}{c^2 + \lambda}, \qquad D = (a^2 + \lambda)(b^2 + \lambda)(c^2 + \lambda) \tag{3}</mrow>
+                </md>
+                <md>
+                    <mrow>\varphi(\mu) = \int_0^\mu \rho(\mu) d\mu .</mrow>
+                </md>
+            </p>
+        </subsection>
+
+        <!-- page 109 (PDF 121) -->
+        <!-- Original: 2. -->
+        <subsection xml:id="volterra-1903-sec-I-art-2">
+            <title/>
+            <p>
+                Supposons maintenant que l'ellipsoïde tourne avec une vitesse angulaire constante <m>\omega</m> autour de l'axe <m>z</m>. Il faut distinguer deux cas: celui où l'on peut trouver deux nombres <m>h_0</m> et <m>h_1</m> tels que
+                <md>
+                    <mrow>0 \lt h_0 \lt h_1 \lt 1</mrow>
+                </md>
+                <m>\rho(h)</m> étant constant pour toutes les valeurs de <m>h</m> comprises entre <m>h_0</m> et <m>h_1</m>; et le cas où cette condition n'est pas verifiée.
+            </p>
+            <p>
+                Dans le premier cas on peut démontrer que l'équilibre de la masse fluide n'est pas possible, en réduisant ce cas à celui envisagé par M. Poincaré. En effet, si l'équilibre était possible, il subsisterait même en retranchant la portion de fluide comprise entre la surface libre et l'ellipsoïde qui correspond au paramètre <m>h_0</m>. Alors on trouverait un fluide dont la partie externe est homogène et en même temps est comprise entre deux ellipsoïdes qui ne sont pas homofocaux. Cette condition est incompatible avec l'équilibre<!-- Original: footnote 1, page 109 --><fn xml:id="volterra-1903-fn-poincare"><pubtitle>Journal de Mathématiques</pubtitle> fondé par J. Liouville. IV Série. T. VI, 1890, page 69.</fn>.
+            </p>
+        </subsection>
+
+        <!-- Original: 3. -->
+        <subsection xml:id="volterra-1903-sec-I-art-3">
+            <title/>
+            <p>
+                Nous allons donc envisager le second cas. La fonction potentielle de l'attraction newtonienne et de la force centrifuge est donnée par
+                <md>
+                    <mrow>W = V + \frac{\omega^2}{2} (x^2 + y^2).</mrow>
+                </md>
+                Pour l'équilibre il faut que <m>W</m> soit constante sur les surfaces où la densité est constante. Il faudra donc que l'on ait
+                <md>
+                    <mrow>W = \psi(h) ,</mrow>
+                </md>
+                c'est pourquoi on aura l'équation
+                <md>
+                    <!-- The upper limit of the integral is printed worn (a broken ∞). -->
+                    <mrow xml:id="volterra-1903-eq-A">\pi abc \int_0^\infty \varphi(\mu) \frac{d\lambda}{\sqrt{D}} = - \frac{\omega^2}{2}(x^2 + y^2) + \psi(h). \tag{A}</mrow>
+                </md>
+            </p>
+        </subsection>
+
+        <!-- Original: 4. -->
+        <subsection xml:id="volterra-1903-sec-I-art-4">
+            <title/>
+            <p>
+                Il est facile de démontrer que si <m>\omega \lessgtr 0</m> l'éllipsoïde ne peut pas se réduire à une sphère.
+            </p>
+            <p>
+                En effet pour <m>a = b = c</m>, on aurait
+                <md>
+                    <!-- As printed: the third term of both numerators is x^2 (the line below has z^2). -->
+                    <mrow>\mu = 1 - \frac{x^2 + y^2 + x^2}{a^2 + \lambda} \qquad h = 1 - \frac{x^2 + y^2 + x^2}{a^2}</mrow>
+                </md>
+                c'est pourquoi <m>V</m> et <m>\psi</m> seraient des fonctions de <m>x^2 + y^2 + z^2</m>.
+            </p>
+            <!-- page 110 (PDF 122) -->
+            <p>
+                Ecrivons maintenant l'équation <xref ref="volterra-1903-eq-A" text="custom">(A)</xref> sous la forme
+                <md>
+                    <mrow>V - \psi = - \frac{\omega^2}{2} (x^2 + y^2).</mrow>
+                </md>
+            </p>
+            <p>
+                Cette équation serait absurde si <m>V - \psi</m> était une fonction de <m>x^2 + y^2 + z^2</m>. Il faut donc envisager deux cas:
+                <md>
+                    <!-- The two relation signs are printed faint; both read as ≷ (> over <). -->
+                    <mrow>\text{1}^{\text{er}} \text{ cas} \qquad\qquad a = b \gtrless c</mrow>
+                    <mrow>\text{2}^{\text{ème}} \text{ cas} \qquad\qquad a \gtrless b .</mrow>
+                </md>
+            </p>
+        </subsection>
+    </section>
+
+    <!-- Original: II. (renumbered 2) -->
+    <section xml:id="volterra-1903-sec-II">
+        <title/>
+
+        <!-- Original: 1. -->
+        <subsection xml:id="volterra-1903-sec-II-art-1">
+            <title/>
+            <p>
+                Soit <m>a = b</m>. En posant <m>x^2 + y^2 = r^2</m> nous aurons
+                <md>
+                    <mrow xml:id="volterra-1903-eq-II-1">\left\{ \begin{aligned} \mu \amp = 1 - \frac{r^2}{a^2 + \lambda} - \frac{z^2}{c^2 + \lambda}, \\ h \amp = 1 - \frac{r^2}{a^2} - \frac{z^2}{c^2} , \end{aligned} \right. \tag{1}</mrow>
+                </md>
+                d'où
+                <md>
+                    <mrow>\mu = \frac{\lambda}{c^2 + \lambda} - \frac{(a^2 - c^2)\lambda}{a^2(a^2 + \lambda)(c^2 + \lambda)} r^2 + \frac{c^2}{c^2 + \lambda} h .</mrow>
+                </md>
+                L'équation <xref ref="volterra-1903-eq-A" text="custom">(A)</xref> s'écrira
+                <md>
+                    <!-- The upper limit of the integral is printed worn (a broken ∞, as in (A)). The constant is printed π²a²c. -->
+                    <mrow>\pi^2 a^2 c \int_0^\infty \varphi\left(\frac{\lambda}{c^2 + \lambda} - \frac{(a^2 - c^2)\lambda}{a^2(a^2 + \lambda)(c^2 + \lambda)} r^2 + \frac{c^2}{c^2 + \lambda} h\right) \frac{d\lambda}{\sqrt{D}} = - \frac{\omega^2}{2} r^2 + \psi(h),</mrow>
+                </md>
+                et si nous dérivons par rapport à <m>r^2</m>, on aura puisque <m>\rho</m> est intégrable,
+                <md>
+                    <!-- The upper limit of the integral is printed worn (a broken ∞). -->
+                    <mrow>- \pi^2 c \int_0^\infty \rho\left(\frac{\lambda}{c^2 + \lambda} - \frac{(a^2 - c^2)\lambda}{a^2(a^2 + \lambda)(c^2 + \lambda)} r^2 + \frac{c^2}{c^2 + \lambda} h\right) \frac{(a^2 - c^2)\lambda}{(a^2 + \lambda)(c^2 + \lambda)\sqrt{D}} d\lambda = - \frac{\omega^2}{2} .</mrow>
+                </md>
+                Posons
+                <md>
+                    <mrow xml:id="volterra-1903-eq-II-2">\pi^2 c \rho = \chi , \tag{2}</mrow>
+                </md>
+                <!-- page 111 (PDF 123) -->
+                l'équation précédente deviendra
+                <md>
+                    <mrow xml:id="volterra-1903-eq-II-3">\int_0^\infty \chi(\mu) \frac{\lambda d\lambda}{(a^2 + \lambda)^2 (c^2 + \lambda)^{\frac{3}{2}}} = \frac{\omega^2}{2(a^2 - c^2)} . \tag{3}</mrow>
+                </md>
+                <m>\chi</m> est une fonction positive. On en tire
+                <md>
+                    <mrow>a \gt c ,</mrow>
+                </md>
+                c'est à dire l'axe de rotation est le petit axe de l'éllipsoïde.
+            </p>
+        </subsection>
+
+        <!-- Original: 2. -->
+        <subsection xml:id="volterra-1903-sec-II-art-2">
+            <title/>
+            <p>
+                En posant
+                <md>
+                    <mrow xml:id="volterra-1903-eq-II-4">\frac{r^2}{a^2 + \lambda} + \frac{z^2}{c^2 + \lambda} = \xi , \qquad \frac{r^2}{(a^2 + \lambda)^2} + \frac{z^2}{(c^2 + \lambda)^2} = \theta \tag{4}</mrow>
+                </md>
+                on aura
+                <md>
+                    <mrow>\mu = 1 - \xi</mrow>
+                </md>
+                <md>
+                    <!-- The partial-derivative sign here and below: a ∂ by context (conventions: δ / ∂ not settled). -->
+                    <mrow xml:id="volterra-1903-eq-II-5">\frac{\partial \lambda}{\partial \xi} = - \frac{1}{\theta}, \qquad \frac{\partial \lambda}{\partial r^2} = \frac{1}{(a^2 + \lambda)\theta}, \qquad \frac{\partial \lambda}{\partial z^2} = \frac{1}{(c^2 + \lambda)\theta} . \tag{5}</mrow>
+                </md>
+            </p>
+            <p>
+                Prenons dans le premier membre de l'équation <xref ref="volterra-1903-eq-II-3" text="custom">(3)</xref> pour variable d'intégration <m>\xi</m> au lieu de <m>\lambda</m>; cette équation s'écrira
+                <md>
+                    <mrow>\int_0^{\frac{r^2}{a^2} + \frac{z^2}{c^2}} \chi(1 - \xi) \frac{\lambda}{(a^2 + \lambda)^2 (c^2 + \lambda)^{\frac{3}{2}} \theta} d\xi = \frac{\omega^2}{2(a^2 - c^2)} .</mrow>
+                </md>
+                Si nous dérivons par rapport à <m>r^2</m> et à <m>z^2</m> en remarquant que la quantité sous l'intégrale s'annule à la limite supérieure, nous aurons
+                <md>
+                    <mrow xml:id="volterra-1903-eq-II-6">\int_0^{\frac{r^2}{a^2} + \frac{z^2}{c^2}} \chi(1 - \xi) \frac{\partial}{\partial r^2} \left[ \frac{\lambda}{(a^2 + \lambda)^2 (c^2 + \lambda)^{\frac{3}{2}} \theta} \right] d\xi = 0 . \tag{6}</mrow>
+                </md>
+                <md>
+                    <mrow xml:id="volterra-1903-eq-II-6p">\int_0^{\frac{r^2}{a^2} + \frac{z^2}{c^2}} \chi(1 - \xi) \frac{\partial}{\partial z^2} \left[ \frac{\lambda}{(a^2 + \lambda)^2 (c^2 + \lambda)^{\frac{3}{2}} \theta} \right] d\xi = 0 . \tag{6'}</mrow>
+                </md>
+            </p>
+            <!-- page 112 (PDF 124) -->
+            <p>
+                Or, par des calculs qui ne présentent pas de difficultés, on trouve, ayant égard aux relations <xref ref="volterra-1903-eq-II-5" text="custom">(5)</xref>,
+                <md>
+                    <mrow>\frac{\partial}{\partial r^2} \left[ \frac{\lambda}{(a^2 + \lambda)^2 (c^2 + \lambda)^{\frac{3}{2}} \theta} \right] =</mrow>
+                    <mrow>= - \frac{\partial}{\partial \xi} \left[ \frac{\lambda}{(a^2 + \lambda)^{\frac{3}{2}} (c^2 + \lambda)^{\frac{3}{2}} \theta} \right] \frac{1}{(a^2 + \lambda)^{\frac{3}{2}}} - \frac{3}{2} \frac{\lambda}{(a^2 + \lambda)^{\frac{3}{2}} (c^2 + \lambda)^{\frac{3}{2}} \theta} \cdot \frac{1}{(a^2 + \lambda)^{\frac{5}{2}} \theta} ,</mrow>
+                </md>
+                <md>
+                    <mrow>\frac{\partial}{\partial z^2} \left[ \frac{\lambda}{(a^2 + \lambda)^2 (c^2 + \lambda)^{\frac{3}{2}} \theta} \right] =</mrow>
+                    <mrow>= - \frac{\partial}{\partial \xi} \left[ \frac{\lambda}{(a^2 + \lambda)^{\frac{1}{2}} (c^2 + \lambda)^{\frac{5}{2}} \theta} \right] \frac{1}{(a^2 + \lambda)^{\frac{3}{2}}} - \frac{3}{2} \frac{\lambda}{(a^2 + \lambda)^{\frac{1}{2}} (c^2 + \lambda)^{\frac{5}{2}} \theta} \cdot \frac{1}{(a^2 + \lambda)^{\frac{5}{2}} \theta} .</mrow>
+                </md>
+            </p>
+            <p>
+                En remplaçant dans les équations <xref ref="volterra-1903-eq-II-6" text="custom">(6)</xref> et <xref ref="volterra-1903-eq-II-6p" text="custom">(6')</xref> les premiers membres des équations précédentes par les seconds membres, et en faisant des intégrations par parties, on peut écrire les équations <xref ref="volterra-1903-eq-II-6" text="custom">(6)</xref> et <xref ref="volterra-1903-eq-II-6p" text="custom">(6')</xref> sous la forme
+                <md>
+                    <mrow xml:id="volterra-1903-eq-II-6a">\int_0^{\frac{r^2}{a^2} + \frac{z^2}{c^2}} f(\xi) \frac{\partial}{\partial \xi} \left[ \frac{\lambda}{(a^2 + \lambda)^{\frac{3}{2}} (c^2 + \lambda)^{\frac{3}{2}} \theta} \right] d\xi = 0 , \tag{$6_{\mathrm{a}}$}</mrow>
+                </md>
+                <md>
+                    <mrow xml:id="volterra-1903-eq-II-6pa">\int_0^{\frac{r^2}{a^2} + \frac{z^2}{c^2}} f(\xi) \frac{\partial}{\partial \xi} \left[ \frac{\lambda}{(a^2 + \lambda)^{\frac{1}{2}} (c^2 + \lambda)^{\frac{5}{2}} \theta} \right] d\xi = 0 , \tag{$6'_{\mathrm{a}}$}</mrow>
+                </md>
+                où l'on a posé
+                <md>
+                    <mrow xml:id="volterra-1903-eq-II-7a">f(\xi) = - \chi(1 - \xi) \frac{1}{(a^2 + \lambda)^{\frac{3}{2}}} + \frac{3}{2} \int_0^\xi \chi(1 - \xi) \frac{1}{(a^2 + \lambda)^{\frac{5}{2}} \theta} d\xi . \tag{$7_{\mathrm{a}}$}</mrow>
+                </md>
+            </p>
+        </subsection>
+
+        <!-- Original: 3. -->
+        <subsection xml:id="volterra-1903-sec-II-art-3">
+            <title/>
+            <p>
+                Supposons maintenant <m>z = 0</m>, et posons
+                <md>
+                    <mrow>\frac{r^2}{a^2} = y , \qquad \frac{a^2 - c^2}{a^2} = \varepsilon .</mrow>
+                </md>
+                <!-- page 113 (PDF 125) -->
+                En vertu des équations <xref ref="volterra-1903-eq-II-4" text="custom">(4)</xref> nous aurons
+                <md>
+                    <!-- The last two relation signs are printed worn (one bar visible); read as =. The last fraction is printed a^2 y over ξ^2 (the superscripts worn), as transcribed. -->
+                    <mrow>\lambda = a^2 \frac{y - \xi}{\xi} , \qquad a^2 + \lambda = a^2 \frac{y}{\xi} , \qquad c^2 + \lambda = a^2 \frac{y - \varepsilon \xi}{\xi} , \qquad \theta = \frac{a^2 y}{\xi^2}</mrow>
+                </md>
+                et par suite les relations <xref ref="volterra-1903-eq-II-6a" text="custom">(<m>6^{\mathrm{a}}</m>)</xref><!-- As printed: the letter of (6_a) is set as a superscript here. -->, <xref ref="volterra-1903-eq-II-6pa" text="custom">(<m>6'_{\mathrm{a}}</m>)</xref> et <xref ref="volterra-1903-eq-II-7a" text="custom">(<m>7_{\mathrm{a}}</m>)</xref> deviendront, pour <m>z = 0</m>
+                <md>
+                    <mrow xml:id="volterra-1903-eq-II-6b">\int_0^y f(\xi) \frac{\partial}{\partial \xi} \frac{y - \xi}{(y - \varepsilon \xi)^{\frac{3}{2}}} d\xi = 0 , \tag{$6_{\mathrm{b}}$}</mrow>
+                </md>
+                <md>
+                    <mrow xml:id="volterra-1903-eq-II-6pb">\int_0^y f(\xi) \frac{\partial}{\partial \xi} \frac{y - \xi}{(y - \varepsilon \xi)^{\frac{5}{2}}} d\xi = 0 , \tag{$6'_{\mathrm{b}}$}</mrow>
+                </md>
+                <md>
+                    <mrow xml:id="volterra-1903-eq-II-7b">f(\xi) = \left[ - \chi(1 - \xi) \xi^{\frac{3}{2}} + \frac{3}{2} \int_0^\xi \chi(1 - \xi) \xi^{\frac{1}{2}} d\xi \right] \frac{1}{a^3 y^{\frac{3}{2}}} , \tag{$7_{\mathrm{b}}$}</mrow>
+                </md>
+                ou même
+                <md>
+                    <mrow xml:id="volterra-1903-eq-II-6c">\int_0^y \psi(\xi) \frac{\partial}{\partial \xi} \frac{y - \xi}{(y - \varepsilon \xi)^{\frac{3}{2}}} d\xi = 0 , \tag{$6_{\mathrm{c}}$}</mrow>
+                </md>
+                <md>
+                    <mrow xml:id="volterra-1903-eq-II-6pc">\int_0^y \psi(\xi) \frac{\partial}{\partial \xi} \frac{y - \xi}{(y - \varepsilon \xi)^{\frac{5}{2}}} d\xi = 0 , \tag{$6'_{\mathrm{c}}$}</mrow>
+                </md>
+                <md>
+                    <mrow xml:id="volterra-1903-eq-II-7c">\psi(\xi) = - \chi(1 - \xi) \xi^{\frac{3}{2}} + \frac{3}{2} \int_0^\xi \chi(1 - \xi) \xi^{\frac{1}{2}} d\xi \tag{$7_{\mathrm{c}}$}</mrow>
+                </md>
+                Il est évident que <m>\psi(\xi)</m> et <m>\chi(1 - \xi)</m> sont des fonctions continues pour les mêmes valeurs de <m>\xi</m>.
+            </p>
+        </subsection>
+
+        <!-- Original: 4. -->
+        <subsection xml:id="volterra-1903-sec-II-art-4">
+            <title/>
+            <p>
+                Cela posé dérivons l'équation <xref ref="volterra-1903-eq-II-6c" text="custom">(<m>6_{\mathrm{c}}</m>)</xref> par rapport à <m>y</m>.
+            </p>
+            <p>
+                <m>\bar{y}</m> étant une valeur de <m>y</m> pour laquelle <m>f(y)</m> est continue, on aura
+                <md>
+                    <!-- Printed very faint. The upper limit of the integral shows only a dot (supplied as \bar{y}); the minus sign before 1/2 and the relation sign (one bar visible) are worn. -->
+                    <mrow>- \psi(\bar{y}) \frac{1}{\bar{y}^{\frac{3}{2}} (1 - \varepsilon)^{\frac{3}{2}}} + \int_0^{\bar{y}} \psi(\xi) \frac{\partial}{\partial \xi} \left[ \frac{- \frac{1}{2} \bar{y} + \frac{3}{2} \xi - \varepsilon \xi}{(\bar{y} - \varepsilon \xi)^{\frac{5}{2}}} \right] d\xi = 0 .</mrow>
+                </md>
+            </p>
+            <!-- page 114 (PDF 126) -->
+            <p>
+                Ajoutons cette équation à l'équation <xref ref="volterra-1903-eq-II-6pc" text="custom">(<m>6'_{\mathrm{c}}</m>)</xref> après l'avoir multipliée par <m>\frac{3}{2} - \varepsilon</m>. On trouvera
+                <md>
+                    <!-- The upper limit is printed as y; a bar over it may be worn away. -->
+                    <mrow>- \psi(\bar{y}) \frac{1}{\bar{y}^{\frac{3}{2}} (1 - \varepsilon)^{\frac{3}{2}}} + \int_0^y \psi(\xi) \frac{\partial}{\partial \xi} \frac{\bar{y}(1 - \varepsilon)}{(\bar{y} - \varepsilon \xi)^{\frac{5}{2}}} d\xi = 0 ,</mrow>
+                </md>
+                d'où
+                <md>
+                    <mrow xml:id="volterra-1903-eq-II-8">\frac{1}{\bar{y}^{\frac{5}{2}} (1 - \varepsilon)^{\frac{5}{2}}} \psi(\bar{y}) = \int_0^y \psi(\xi) \frac{\partial}{\partial \xi} \frac{1}{(\bar{y} - \varepsilon \xi)^{\frac{5}{2}}} d\xi . \tag{8}</mrow>
+                </md>
+            </p>
+            <p>
+                L'expression <m>\int_0^y \psi(\xi) \frac{\partial}{\partial \xi} \frac{1}{(y - \varepsilon \xi)^{\frac{5}{2}}} d\xi</m> est une fonction continue de la variable <m>y</m> pour toute valeur <m>y</m> comprise entre <m>0</m> et <m>1</m>. Donc en vertu de la relation <xref ref="volterra-1903-eq-II-8" text="custom">(8)</xref> on pourra rendre continue la fonction <m>\psi(y)</m> en changeant ses valeurs dans les points de discontinuité. On ne pourra avoir d'exception que pour la valeur <m>y = 0</m>.
+            </p>
+            <p>
+                De même, à cause des relations <xref ref="volterra-1903-eq-II-7c" text="custom">(<m>7_{\mathrm{c}}</m>)</xref> et <xref ref="volterra-1903-eq-II-2" text="custom">(2)</xref>, <m>\chi(1 - \xi)</m> et <m>\rho(1 - \xi)</m> deviendront des fonctions continues (excepté tout au plus pour <m>\xi = 0</m>) en changeant leurs valeurs dans les points de discontinuité. Par suite, en prenant garde à ce que nous avons remarqué au <xref ref="volterra-1903-sec-I" text="custom">1er §</xref><!-- "1er" is printed with a superscript "er". -->, nous pouvons supposer que <m>\rho(1 - \xi)</m>, <m>\chi(1 - \xi)</m> et <m>\psi(\xi)</m> soient des fonctions continues. Tout au plus elles pourraient n'avoir pas une valeur déterminée pour <m>\xi = 0</m>.
+            </p>
+        </subsection>
+
+        <!-- Original: 5. -->
+        <subsection xml:id="volterra-1903-sec-II-art-5">
+            <title/>
+            <p>
+                La fonction <m>- \frac{1}{(y - \varepsilon \xi)^{\frac{5}{2}}}</m> croît lorsqu'on fait croître <m>\xi</m> entre <m>0</m> et <m>y</m>; par conséquent <m>\frac{\partial}{\partial \xi} \frac{1}{(y - \varepsilon \xi)^{\frac{5}{2}}}</m> est positive. C'est pourquoi
+                <md>
+                    <!-- The two relation signs are printed worn (one bar visible); read as =. -->
+                    <mrow>\int_0^y \psi(\xi) \frac{\partial}{\partial \xi} \frac{1}{(y - \varepsilon \xi)^{\frac{5}{2}}} d\xi = \psi_1 \int_0^y \frac{\partial}{\partial \xi} \frac{1}{(y - \varepsilon \xi)^{\frac{5}{2}}} d\xi = \psi_1 \frac{1 - (1 - \varepsilon)^{\frac{5}{2}}}{y^{\frac{5}{2}} (1 - \varepsilon)^{\frac{5}{2}}}</mrow>
+                </md>
+                en désignant par <m>\psi_1</m> une valeur comprise entre la limite supérieure et la limite inférieure des valeurs de <m>\psi(\xi)</m>, <m>\xi</m> étant comprise entre <m>0</m> et <m>y</m>.
+            </p>
+            <!-- page 115 (PDF 127) -->
+            <p>
+                L'équation <xref ref="volterra-1903-eq-II-8" text="custom">(8)</xref> deviendra donc
+                <md>
+                    <mrow>\psi(y) = \psi_1 \left( 1 - (1 - \varepsilon)^{\frac{5}{2}} \right) .</mrow>
+                </md>
+            </p>
+            <p>
+                Il est facile de démontrer que cette équation ne peut être vérifiée que si les valeurs <m>\psi(y)</m> sont nulles.
+            </p>
+            <p>
+                En effet, si <m>\psi(y)</m> n'est pas nul, on tire de l'équation précédente
+                <md>
+                    <mrow>\frac{\psi(y)}{\psi_1} = 1 - (1 - \varepsilon)^{\frac{5}{2}} .</mrow>
+                </md>
+                Le second membre étant positif, on peut remplacer <m>\psi(y)</m> et <m>\psi_1</m> par leurs valeurs absolues, et l'on a
+                <md>
+                    <!-- Printed very worn: the parentheses, the fraction bar, the relation sign and the exponent are barely visible; supplied as in the display above. -->
+                    <mrow>\frac{|\psi(y)|}{|\psi_1|} = 1 - (1 - \varepsilon)^{\frac{5}{2}} .</mrow>
+                </md>
+            </p>
+            <p>
+                Soit <m>M</m> la limite supérieure des valeurs absolues de <m>\psi(y)</m>, <m>y</m> étant comprise entre <m>0</m> et <m>1</m>.
+            </p>
+            <p>
+                On aura
+                <md>
+                    <!-- The original sets ≦ (≤ with a double bar). -->
+                    <mrow>\frac{|\psi(y)|}{M} \leq 1 - (1 - \varepsilon)^{\frac{5}{2}} .</mrow>
+                </md>
+            </p>
+            <p>
+                Mais <m>\psi(y)</m> peut s'approcher de <m>M</m> autant que l'on veut, de sorte que le premier membre étant proche de l'unité autant que l'on veut, l'équation précédente est absurde.
+            </p>
+        </subsection>
+
+        <!-- Original: 6. -->
+        <subsection xml:id="volterra-1903-sec-II-art-6">
+            <title/>
+            <p>
+                <m>\psi(\xi)</m> étant nul, on tire de l'équation <xref ref="volterra-1903-eq-II-7c" text="custom">(<m>7_{\mathrm{c}}</m>)</xref>
+                <md>
+                    <!-- Printed worn: the exponents and the parentheses of the integrand are barely visible; supplied from (7_c). -->
+                    <mrow>\chi(1 - \xi) \xi^{\frac{3}{2}} = \frac{3}{2} \int_0^\xi \chi(1 - \xi) \xi^{\frac{1}{2}} d\xi .</mrow>
+                </md>
+                <m>\chi</m> est donc une fonction dérivable par rapport à <m>\xi</m> pour <m>0 \lt \xi \lt 1</m>. Par la dérivation on trouve
+                <md>
+                    <mrow>\chi'(1 - \xi) = 0</mrow>
+                </md>
+                d'où l'on déduit que <m>\chi</m> et <m>\rho</m> sont constantes. Cette condition est incompatible avec l'hétérogénéité de l'ellipsoïde, et cela démontre que lorsque l'ellipsoïde est un ellipsoïde hétérogène de révolution, par rapport à l'axe de rotation, l'équilibre n'est pas possible.
+            </p>
+        </subsection>
+    </section>
+
+    <!-- page 116 (PDF 128) -->
+    <!-- Original: III. (renumbered 3) -->
+    <section xml:id="volterra-1903-sec-III">
+        <title/>
+
+        <!-- Original: 1. -->
+        <subsection xml:id="volterra-1903-sec-III-art-1">
+            <title/>
+            <p>
+                Envisageons maintenant le cas où <m>a \lessgtr b</m>. En posant <m>r^2 = x^2 + y^2</m>, on aura, à cause de l'équation <xref ref="volterra-1903-eq-I-2" text="custom">(2)</xref> du <xref ref="volterra-1903-sec-I" text="custom">1er Article</xref><!-- "1er" is printed with a superscript "er". -->,
+                <md>
+                    <mrow>x^2 = \frac{a^2 b^2}{a^2 - b^2} \left( \frac{r^2}{b^2} - h + \frac{z^2}{c^2} \right) ,</mrow>
+                    <mrow>y^2 = \frac{a^2 b^2}{b^2 - a^2} \left( \frac{r^2}{a^2} - h + \frac{z^2}{c^2} \right) ,</mrow>
+                </md>
+                et par suite, en vertu de la formule <xref ref="volterra-1903-eq-I-3" text="custom">(3)</xref>,
+                <md>
+                    <mrow xml:id="volterra-1903-eq-III-1">\mu = 1 - \frac{\lambda}{(a^2 + \lambda)(b^2 + \lambda)} r^2 - \frac{a^2 b^2}{(a^2 + \lambda)(b^2 + \lambda)} h - \left( \frac{1}{1 + \frac{\lambda}{c^2}} - \frac{1}{\left(1 + \frac{\lambda}{a^2}\right)\left(1 + \frac{\lambda}{b^2}\right)} \right) \frac{z^2}{c^2} . \tag{1}</mrow>
+                </md>
+                Dérivons maintenant la relation <xref ref="volterra-1903-eq-A" text="custom">(A)</xref> par rapport à <m>z^2</m>. On trouvera, à cause de l'équation précédente,
+                <md>
+                    <!-- The label (2) and the upper limit (a broken ∞) are printed worn. -->
+                    <mrow xml:id="volterra-1903-eq-III-2">\int_0^\infty \varphi'(\mu) \frac{d\lambda}{\sqrt{D}} \left( \frac{1}{1 + \frac{\lambda}{c^2}} - \frac{1}{\left(1 + \frac{\lambda}{a^2}\right)\left(1 + \frac{\lambda}{b^2}\right)} \right) = 0 . \tag{2}</mrow>
+                </md>
+                Supposons que <m>c</m> ne soit pas la plus petite des trois quantités <m>a, b, c</m>. Puisque <m>\lambda</m> est une quantité positive, on aurait
+                <md>
+                    <mrow>\frac{1}{1 + \frac{\lambda}{c^2}} \gt \frac{1}{\left(1 + \frac{\lambda}{a^2}\right)\left(1 + \frac{\lambda}{b^2}\right)} ,</mrow>
+                </md>
+                c'est à dire
+                <md>
+                    <mrow>\frac{1}{1 + \frac{\lambda}{c^2}} - \frac{1}{\left(1 + \frac{\lambda}{a^2}\right)\left(1 + \frac{\lambda}{b^2}\right)} \gt 0 .</mrow>
+                </md>
+                Tous les facteurs qui paraissent sous la dernière intégrale seraient donc des quantités positives et par suite l'équation <xref ref="volterra-1903-eq-III-2" text="custom">(2)</xref> ne serait pas possible. Il faut donc que <m>c</m> soit plus petite que <m>a</m> et <m>b</m>. L'ellipsoïde sera à trois axes inégaux, et l'on pourra arranger les trois quantités <m>a, b, c</m> par ordre de grandeur en écrivant
+                <md>
+                    <mrow>a \gt b \gt c .</mrow>
+                </md>
+            </p>
+        </subsection>
+
+        <!-- page 117 (PDF 129) -->
+        <!-- Original: 2. -->
+        <subsection xml:id="volterra-1903-sec-III-art-2">
+            <title/>
+            <p>
+                Dérivons maintenant l'équation <xref ref="volterra-1903-eq-A" text="custom">(A)</xref> par rapport à <m>x^2</m>. En prenant garde à l'équation <xref ref="volterra-1903-eq-III-1" text="custom">(1)</xref> nous aurons
+                <md>
+                    <!-- Printed faint; the upper limit (a broken ∞) is barely visible. -->
+                    <mrow xml:id="volterra-1903-eq-III-3">\pi abc \int_0^\infty \varphi'(\mu) \frac{\lambda d\lambda}{(a^2 + \lambda)^{\frac{3}{2}} (b^2 + \lambda)^{\frac{3}{2}} (c^2 + \lambda)^{\frac{1}{2}}} = \frac{\omega^2}{2} . \tag{3}</mrow>
+                </md>
+                Posons
+                <md>
+                    <mrow>\frac{x^2}{a^2 + \lambda} + \frac{y^2}{b^2 + \lambda} + \frac{z^2}{c^2 + \lambda} = \xi .</mrow>
+                </md>
+                En regardant <m>\lambda</m> comme une fonction de <m>\xi, x^2, y^2, z^2</m>, définie par l'équation précédente, on trouvera
+                <md>
+                    <mrow>\frac{\partial \lambda}{\partial \xi} = - \frac{1}{\Omega} , \qquad \frac{\partial \lambda}{\partial x^2} = \frac{1}{(a^2 + \lambda)\Omega} , \qquad \frac{\partial \lambda}{\partial y^2} = \frac{1}{(b^2 + \lambda)\Omega} , \qquad \frac{\partial \lambda}{\partial z^2} = \frac{1}{(c^2 + \lambda)\Omega}</mrow>
+                </md>
+                où l'on suppose
+                <md>
+                    <!-- The exponent of the last numerator z is worn away; supplied as 2. -->
+                    <mrow>\Omega = \frac{x^2}{(a^2 + \lambda)^2} + \frac{y^2}{(b^2 + \lambda)^2} + \frac{z^2}{(c^2 + \lambda)^2} .</mrow>
+                </md>
+            </p>
+            <p>
+                Pour calculer l'intégrale qui paraît dans l'équation <xref ref="volterra-1903-eq-III-3" text="custom">(3)</xref>, prenons <m>\xi</m> comme variable d'intégration au lieu de <m>\lambda</m>, nous aurons
+                <md>
+                    <mrow xml:id="volterra-1903-eq-III-3p">\int_0^{\frac{x^2}{a^2} + \frac{y^2}{b^2} + \frac{z^2}{c^2}} \chi(1 - \xi) \frac{\lambda}{(a^2 + \lambda)^{\frac{3}{2}} (b^2 + \lambda)^{\frac{3}{2}} (c^2 + \lambda)^{\frac{1}{2}} \Omega} d\xi = \frac{\omega^2}{2} \tag{3'}</mrow>
+                </md>
+                étant
+                <md>
+                    <mrow>\chi(1 - \xi) = \pi abc \varphi'(\mu) .</mrow>
+                </md>
+                Dérivons l'équation <xref ref="volterra-1903-eq-III-3p" text="custom">(3')</xref> par rapport à <m>x^2, y^2, z^2</m>. Puisque à la limite supérieure de l'intégrale on a <m>\lambda = 0</m>, nous trouverons
+                <md>
+                    <!-- Printed faint; the upper limit of the second integral and the whole third integral are barely visible, and are supplied from the first. -->
+                    <mrow xml:id="volterra-1903-eq-III-4">\int_0^{\frac{x^2}{a^2} + \frac{y^2}{b^2} + \frac{z^2}{c^2}} \chi(1 - \xi) \frac{\partial H}{\partial x^2} d\xi = 0 , \qquad \int_0^{\frac{x^2}{a^2} + \frac{y^2}{b^2} + \frac{z^2}{c^2}} \chi(1 - \xi) \frac{\partial H}{\partial y^2} d\xi = 0 , \tag{4}</mrow>
+                    <mrow>\int_0^{\frac{x^2}{a^2} + \frac{y^2}{b^2} + \frac{z^2}{c^2}} \chi(1 - \xi) \frac{\partial H}{\partial z^2} d\xi = 0 .</mrow>
+                </md>
+                <!-- page 118 (PDF 130) -->
+                ayant posé
+                <md>
+                    <!-- The exponent of (b^2 + λ) is worn ("?/2"); supplied as 3/2, as in (3'). -->
+                    <mrow>H = \frac{\lambda}{(a^2 + \lambda)^{\frac{3}{2}} (b^2 + \lambda)^{\frac{3}{2}} (c^2 + \lambda)^{\frac{1}{2}} \Omega} .</mrow>
+                </md>
+            </p>
+            <p>
+                Or, on trouve par des calculs très-simples,
+                <md>
+                    <!-- Printed very worn. First line: no minus sign is visible after the relation sign, where the other two lines print one; the opening parenthesis of (a^2 + λ) in the bracket and of the last denominator are worn away. Second line: the opening parentheses of (b^2 + λ) are worn away. -->
+                    <mrow>\frac{\partial H}{\partial x^2} = \frac{\partial}{\partial \xi} \left[ \frac{\lambda}{(a^2 + \lambda)(b^2 + \lambda)^{\frac{3}{2}} (c^2 + \lambda)^{\frac{1}{2}} \Omega} \right] \frac{1}{(a^2 + \lambda)^{\frac{3}{2}}} - \frac{3}{2} \frac{\lambda}{(a^2 + \lambda)(b^2 + \lambda)^{\frac{3}{2}} (c^2 + \lambda)^{\frac{1}{2}} \Omega} \cdot \frac{1}{(a^2 + \lambda)^{\frac{5}{2}} \Omega} ,</mrow>
+                    <mrow>\frac{\partial H}{\partial y^2} = - \frac{\partial}{\partial \xi} \left[ \frac{\lambda}{(b^2 + \lambda)^{\frac{5}{2}} (c^2 + \lambda)^{\frac{1}{2}} \Omega} \right] \frac{1}{(a^2 + \lambda)^{\frac{3}{2}}} - \frac{3}{2} \frac{\lambda}{(b^2 + \lambda)^{\frac{5}{2}} (c^2 + \lambda)^{\frac{1}{2}} \Omega} \cdot \frac{1}{(a^2 + \lambda)^{\frac{5}{2}} \Omega} ,</mrow>
+                    <mrow>\frac{\partial H}{\partial z^2} = - \frac{\partial}{\partial \xi} \left[ \frac{\lambda}{(b^2 + \lambda)^{\frac{3}{2}} (c^2 + \lambda)^{\frac{3}{2}} \Omega} \right] \frac{1}{(a^2 + \lambda)^{\frac{3}{2}}} - \frac{3}{2} \frac{\lambda}{(b^2 + \lambda)^{\frac{3}{2}} (c^2 + \lambda)^{\frac{3}{2}} \Omega} \cdot \frac{1}{(a^2 + \lambda)^{\frac{5}{2}} \Omega} .</mrow>
+                </md>
+                C'est pourquoi les équations <xref ref="volterra-1903-eq-III-4" text="custom">(4)</xref> s'écriront, par des intégrations par parties,
+                <md>
+                    <!-- The upper limit of the second integral is worn; supplied from the other two. -->
+                    <mrow xml:id="volterra-1903-eq-III-4-1">\left\{ \begin{aligned} \amp \int_0^{\frac{x^2}{a^2} + \frac{y^2}{b^2} + \frac{z^2}{c^2}} f(\xi) \frac{\partial}{\partial \xi} \left( \frac{\lambda}{(a^2 + \lambda)(b^2 + \lambda)^{\frac{3}{2}} (c^2 + \lambda)^{\frac{1}{2}} \Omega} \right) d\xi = 0 , \\ \amp \int_0^{\frac{x^2}{a^2} + \frac{y^2}{b^2} + \frac{z^2}{c^2}} f(\xi) \frac{\partial}{\partial \xi} \left( \frac{\lambda}{(b^2 + \lambda)^{\frac{5}{2}} (c^2 + \lambda)^{\frac{1}{2}} \Omega} \right) d\xi \qquad = 0 , \\ \amp \int_0^{\frac{x^2}{a^2} + \frac{y^2}{b^2} + \frac{z^2}{c^2}} f(\xi) \frac{\partial}{\partial \xi} \left( \frac{\lambda}{(b^2 + \lambda)^{\frac{3}{2}} (c^2 + \lambda)^{\frac{3}{2}} \Omega} \right) d\xi \qquad = 0 , \end{aligned} \right. \tag{$4_1$}</mrow>
+                </md>
+                où l'on a posé
+                <md>
+                    <!-- Printed very worn: "f(ξ)" is faint and the relation sign and minus sign after it are worn away; supplied as in (7_a) of § II. -->
+                    <mrow>f(\xi) = - \chi(1 - \xi) \frac{1}{(a^2 + \lambda)^{\frac{3}{2}}} + \frac{3}{2} \int_0^\xi \chi(1 - \xi) \frac{1}{(a^2 + \lambda)^{\frac{5}{2}} \Omega} d\xi .</mrow>
+                </md>
+            </p>
+        </subsection>
+
+        <!-- Original: 3. -->
+        <subsection xml:id="volterra-1903-sec-III-art-3">
+            <title/>
+            <p>
+                Supposons maintenant <m>y = z = 0</m>, et posons
+                <md>
+                    <!-- Printed very worn: the denominator of the first fraction, the relation signs and the numerator of the last fraction are barely visible; supplied as r^2/a^2 = u and (a^2 - c^2)/a^2, as the next page requires. -->
+                    <mrow>\frac{r^2}{a^2} = u , \quad \varepsilon_1 = \frac{a^2 - b^2}{a^2} , \quad \varepsilon_2 = \frac{a^2 - c^2}{a^2} .</mrow>
+                </md>
+                <!-- page 119 (PDF 131) -->
+                Il viendra
+                <md>
+                    <mrow>\lambda = a^2 \frac{u - \xi}{\xi} , \qquad a^2 + \lambda = a^2 \frac{u}{\xi} , \qquad b^2 + \lambda = a^2 \frac{u - \varepsilon_1 \xi}{\xi} , \qquad c^2 + \lambda = a^2 \frac{u - \varepsilon_2 \xi}{\xi} ,</mrow>
+                </md>
+                <md>
+                    <!-- The relation sign is worn away; supplied as =. -->
+                    <mrow>\Omega = \frac{\xi^2}{a^2 u} ,</mrow>
+                </md>
+                et les équations <xref ref="volterra-1903-eq-III-4-1" text="custom">(<m>4_1</m>)</xref> s'écriront
+                <md>
+                    <mrow xml:id="volterra-1903-eq-III-4p">\int_0^u \psi(\xi) \frac{\partial}{\partial \xi} \left[ \frac{u - \xi}{(u - \varepsilon_1 \xi)^{\frac{3}{2}} (u - \varepsilon_2 \xi)^{\frac{1}{2}}} \right] d\xi = 0 , \tag{4'}</mrow>
+                </md>
+                <md>
+                    <mrow xml:id="volterra-1903-eq-III-4pp">\int_0^u \psi(\xi) \frac{\partial}{\partial \xi} \left[ \frac{u - \xi}{(u - \varepsilon_1 \xi)^{\frac{5}{2}} (u - \varepsilon_2 \xi)^{\frac{1}{2}}} \right] d\xi = 0 , \tag{4''}</mrow>
+                </md>
+                <md>
+                    <mrow xml:id="volterra-1903-eq-III-4ppp">\int_0^u \psi(\xi) \frac{\partial}{\partial \xi} \left[ \frac{u - \xi}{(u - \varepsilon_1 \xi)^{\frac{3}{2}} (u - \varepsilon_2 \xi)^{\frac{3}{2}}} \right] d\xi = 0 , \tag{4'''}</mrow>
+                </md>
+                où
+                <md>
+                    <mrow xml:id="volterra-1903-eq-III-5">\psi(\xi) = - \chi(1 - \xi) \xi^{\frac{3}{2}} + \frac{3}{2} \int_0^\xi \chi(1 - \xi) \xi^{\frac{1}{2}} d\xi . \tag{5}</mrow>
+                </md>
+            </p>
+            <p>
+                Dérivons <xref ref="volterra-1903-eq-III-4p" text="custom">(4')</xref> par rapport à <m>u</m>.
+            </p>
+            <p>
+                <m>\bar{u}</m> étant un point de continuité de <m>\psi</m>, on aura
+                <md>
+                    <!-- As printed: the integrand of the second line has χ(ξ) where the equations (4') to (4''') have ψ(ξ). -->
+                    <mrow>0 = - \psi(\bar{u}) \frac{1}{\bar{u}^2 (1 - \varepsilon_1)^{\frac{3}{2}} (1 - \varepsilon_2)^{\frac{1}{2}}}</mrow>
+                    <mrow>+ \int_0^{\bar{u}} \chi(\xi) \frac{\partial}{\partial \xi} \left[ \frac{1}{(\bar{u} - \varepsilon_1 \xi)^{\frac{3}{2}} (\bar{u} - \varepsilon_2 \xi)^{\frac{1}{2}}} - \frac{3}{2} \frac{\bar{u} - \xi}{(\bar{u} - \varepsilon_1 \xi)^{\frac{5}{2}} (\bar{u} - \varepsilon_2 \xi)^{\frac{1}{2}}} - \frac{1}{2} \frac{\bar{u} - \xi}{(\bar{u} - \varepsilon_1 \xi)^{\frac{3}{2}} (\bar{u} - \varepsilon_2 \xi)^{\frac{3}{2}}} \right] d\xi .</mrow>
+                </md>
+            </p>
+            <p>
+                Ajoutons <xref ref="volterra-1903-eq-III-4pp" text="custom">(4'')</xref> et <xref ref="volterra-1903-eq-III-4ppp" text="custom">(4''')</xref> après avoir multiplié par <m>\frac{3}{2}</m> et <m>\frac{1}{2}</m> respectivement. On obtiendra
+                <md>
+                    <!-- The upper limit is printed worn; it looks like \bar{y} rather than \bar{u}, and is transcribed so. -->
+                    <mrow xml:id="volterra-1903-eq-III-6">\psi(\bar{u}) \frac{1}{\bar{u}^2 (1 - \varepsilon_1)^{\frac{3}{2}} (1 - \varepsilon_2)^{\frac{1}{2}}} = \int_0^{\bar{y}} \psi(\xi) \frac{\partial}{\partial \xi} \left[ \frac{1}{(\bar{u} - \varepsilon_1 \xi)^{\frac{3}{2}} (\bar{u} - \varepsilon_2 \xi)^{\frac{1}{2}}} \right] d\xi . \tag{6}</mrow>
+                </md>
+            </p>
+            <!-- page 120 (PDF 132) -->
+            <p>
+                En répétant la discussion que nous avons faite dans l'<xref ref="volterra-1903-sec-II" text="custom">Art. précédant</xref>, on trouve qu'on peut toujours supposer que les fontions <m>\chi(1 - \xi)</m>, <m>\rho(1 - \xi)</m>, <m>\psi(\xi)</m> soient continues pour <m>0 \lt \xi \lt 1</m>.
+            </p>
+            <p>
+                Or <m>\frac{1}{(u - \varepsilon_1 \xi)^{\frac{3}{2}} (u - \varepsilon_2 \xi)^{\frac{1}{2}}}</m> est une fonction croissante par rapport à <m>\xi</m>, étant <m>0 \lt \xi \lt u</m>; par suite l'équation <xref ref="volterra-1903-eq-III-6" text="custom">(6)</xref> s'écrira
+                <md>
+                    <!-- The upper limit is worn (a faint mark); supplied as u. -->
+                    <mrow>\psi(u) \frac{1}{u^2 (1 - \varepsilon_1)^{\frac{3}{2}} (1 - \varepsilon_2)^{\frac{1}{2}}} = \psi_1 \int_0^u \frac{\partial}{\partial \xi} \left[ \frac{1}{(u - \varepsilon_1 \xi)^{\frac{3}{2}} (u - \varepsilon_2 \xi)^{\frac{1}{2}}} \right] d\xi ,</mrow>
+                </md>
+                où <m>\psi_1</m> est une valeur comprise entre la limite supérieure et la limite inférieure des valeurs de <m>\psi(\xi)</m>, étant <m>0 \lt \xi \lt u</m>.
+            </p>
+            <p>
+                On tire de là
+                <md>
+                    <mrow>\psi(u) = \psi_1 \left( 1 - (1 - \varepsilon_1)^{\frac{3}{2}} (1 - \varepsilon_2)^{\frac{1}{2}} \right) .</mrow>
+                </md>
+            </p>
+            <p>
+                Il n'y a maintenant qu'à répéter les considérations faites à la fin de l'<xref ref="volterra-1903-sec-II" text="custom">Art. II</xref> pour voir que <m>\psi(u) = 0</m>, et par suite <m>\rho</m> est une quantité constante.
+            </p>
+            <p>
+                Donc, même si l'ellipsoïde est à trois axes inégaux l'équilibre n'est pas possible lorsqu'il est hétérogène.
+            </p>
+        </subsection>
+    </section>
+
+    <!-- Original: Note Ière (renumbered 4) -->
+    <section xml:id="volterra-1903-note-1">
+        <title>Note Ière</title>
+        <!-- "ère" is printed as a superscript. -->
+        <p>
+            On peut montrer d'une manière très-simple que les raisonnements qu'on fait dans le cas de l'ellipsoïde discontinu, c'est à dire formé par un nombre fini de couches homogènes de densités différentes superposées les unes aux autres, ne peuvent pas s'appliquer, en général, au cas de l'ellipsoïde continu. Pour cela nous allons donner une démonstration directe, fort-simple, de la proposition qu'un ellipsoïde discontinu formé par <m>n</m> couches homogènes limitées par des ellipsoïdes homothétiques et concentriques, ne peut pas être en équilibre lorsqu'il tourne avec une vitesse constante autour d'une axe. On verra tout de suite que cette démonstration élémentaire ne peut pas s'étendre au cas où le nombre des couches augmente indéfiniment jusqu'à former un ellipsoïde continu.
+        </p>
+        <!-- page 121 (PDF 133) -->
+        <p>
+            On peut réduire le cas général où l'on a <m>n</m> couches au cas où l'ellipsoïde n'est formé que de deux couches. En effet supposons qu'il y ait équilibre pour l'ellipsoïde à <m>n</m> couches. Il y aura toujours équilibre en retranchant un nombre quelconque de couches extérieures, car ces couches n'exercent aucune attraction à l'intérieur.
+        </p>
+        <p>
+            Il y aura donc équilibre si l'ellipsoïde est réduit aux deux couches les plus internes ou même au noyau central. Mais le noyau étant en équilibre, l'équilibre subsisterait même si les deux couches avaient la même densité du noyau. Il faudrait donc que la fonction potentielle d'une masse remplissant la couche extérieure avec une densité égale à la différence des densités des deux couches fût constante sur la surface externe. Or cela est contraire aux propriétés de la fonction potentielle des couches ellipsoïdiques.
+        </p>
+    </section>
+
+    <!-- Original: Note IIème (renumbered 5) -->
+    <section xml:id="volterra-1903-note-2">
+        <title>Note IIème</title>
+        <!-- "ème" is printed as a superscript. -->
+        <p>
+            Lorsqu'on suppose que la densité, à partir d'une certaine profondeur jusqu'au centre de l'ellipsoïde, va toujours en croissant ou en décroissant, alors les développements analytiques que nous avons donnés auparavant ne sont plus nécessaires pour la démonstration. Par des calculs très-simples on peut arriver au but. On peut même l'atteindre sans recourir à des calculs, mais par une discussion élémentaire.
+        </p>
+        <p>
+            En effet il suffit de remarquer que la masse fluide se maintient en équilibre en retranchant toute la partie extérieure et en gardant seulement celle renfermée à l'intérieur d'un ellipsoïde <m>E</m> concentrique et homothétique à l'ellipsoïde primitif, où la densité croît ou décroît toujours du centre jusqu'à la périphérie.
+        </p>
+        <p>
+            Cela posé décomposons cette masse <m>M</m>, par un ellipsoïde homothétique et concentrique <m>E'</m> en deux parties. Celle interne <m>M'</m> se maintient d'elle-même en équilibre par la rotation <m>\omega</m>. Or on voit tout de suite qu'en prenant une masse <m>M''</m> homothétique à <m>M'</m> de sorte que <m>M'</m> et <m>M''</m> aient la même densité aux points qui se correspondent par homothétie, cette masse sera en équilibre en tournant avec la même vitesse angulaire <m>\omega</m> autour de l'axe qui correspond par homothétie à l'axe de rotation <m>M'</m>. Si nous prenons maintenant <m>M''</m> de manière qu'elle occupe l'espace renfermé
+            <!-- page 122 (PDF 134) -->
+            dans un ellipsoïde <m>E''</m> égal à <m>E</m>, nous aurons les deux masses <m>M</m> et <m>M''</m> qui sont renfermées à l'intérieur de deux ellipsoïdes égaux et sont en équilibre en tournant avec la même vitesse angulaire autour de deux axes correspondants.
+        </p>
+        <p>
+            Si nous prenons une troisième ellipsoïde <m>E'''</m> égale à <m>E</m> et à <m>E'</m> et y renfermons une masse <m>M'''</m> dont la densité en chaque point soit la différence des densités correspondantes de <m>M</m> et de <m>M'</m>, cette masse sera en équilibre d'elle-même étant en repos. Or la masse <m>M'''</m> a en tout point une densité positive, c'est pourquoi on voit aisément que l'équilibre n'est pas possible.
+        </p>
+    </section>
+
+    <!-- Original: Note IIIème (renumbered 6) -->
+    <section xml:id="volterra-1903-note-3">
+        <title>Note IIIème</title>
+        <!-- "ème" is printed as a superscript. -->
+        <p>
+            Je vais exposer une nouvelle démonstration de l'incompatibilité de l'équilibre d'une masse tournant uniformément, avec sa stratification par ellipsoïdes homothétiques et concentriques. Je dirai après pourquoi je ne l'ai pas préférée à celle que j'ai donnée dans le cours du travail précédent.
+        </p>
+        <p>
+            Partons de l'équation <xref ref="volterra-1903-eq-A" text="custom">(A)</xref> (<xref ref="volterra-1903-sec-I" text="custom">Art. 1er</xref><!-- "1er" is printed with a superscript "er". -->) qu'on peut écrire
+            <md>
+                <mrow>V = - \frac{\omega^2}{2}(x^2 + y^2) + \psi(h) ,</mrow>
+            </md>
+            d'où l'on tire
+            <md>
+                <mrow xml:id="volterra-1903-eq-B">\Delta^2 V = - 2\omega^2 + \frac{\partial^2 \psi}{\partial h^2} \Delta h + \frac{\partial \psi}{\partial h} \Delta^2 h , \tag{B}</mrow>
+            </md>
+            étant
+            <md>
+                <mrow>\Delta^2 = \frac{\partial^2}{\partial x^2} + \frac{\partial^2}{\partial y^2} + \frac{\partial^2}{\partial z^2} , \qquad \Delta = \left(\frac{\partial}{\partial x}\right)^2 + \left(\frac{\partial}{\partial y}\right)^2 + \left(\frac{\partial}{\partial z}\right)^2 .</mrow>
+            </md>
+            Or par le théorème de Poisson
+            <md>
+                <mrow>\Delta^2 V = - 4\pi\rho(h) ,</mrow>
+            </md>
+            et à cause de l'équation <xref ref="volterra-1903-eq-I-2" text="custom">(2)</xref> du <xref ref="volterra-1903-sec-I" text="custom">1er Article</xref><!-- "1er" is printed with a superscript "er". -->
+            <md>
+                <mrow>\Delta h = 4 \left( \frac{x^2}{a^4} + \frac{y^2}{b^4} + \frac{z^2}{c^4} \right) ,</mrow>
+                <mrow>\Delta^2 h = - 2 \left( \frac{1}{a^2} + \frac{1}{b^2} + \frac{1}{c^2} \right) .</mrow>
+            </md>
+        </p>
+        <!-- page 123 (PDF 135) -->
+        <p>
+            Donc, afin que l'équation <xref ref="volterra-1903-eq-B" text="custom">(B)</xref> soit satisfaite, il faut que
+            <md>
+                <mrow>\frac{\partial^2 \psi}{\partial h^2} = 0</mrow>
+            </md>
+            d'où l'on tire, en vertu de l'équation <xref ref="volterra-1903-eq-B" text="custom">(B)</xref>, que la densité doit être constante.
+        </p>
+        <p>
+            Cette démonstration est très-simple; mais elle suppose que le théorème de Poisson soit vérifié et pour cela il ne suffit pas que la densité soit une fonction intégrable. C'est pourquoi nous avons préféré la démonstration que nous avons donnée précédemment, quoique plus compliquée, à celle que nous venons d'exposer.
+        </p>
+        <p>
+            Cependant il faut remarquer qu'en suivant cette voie, on peut arriver à une conclusion plus générale.
+        </p>
+        <p>
+            En effet, par cette méthode, on peut démontrer le théorème suivant:
+        </p>
+        <!-- Original: unnumbered italic statement, page 123 -->
+        <theorem xml:id="volterra-1903-thm-quadriques">
+            <statement>
+                <p>
+                    Soit une masse fluide d'une forme et d'une constitution quelconque, pourvu que la densité soit telle que le théorème de Poisson soit applicable. Si dans le domaine d'un point où le fluide est hétérogène et continu, les surfaces où la densité a des valeurs constantes sont des parties de quadriques homothétiques et concentriques, ou des parties de quadriques homofocales, la masse fluide ne sera pas en équilibre si elle tourne uniformément autour d'un axe quelconque.
+                </p>
+            </statement>
+        </theorem>
+    </section>
+
+    <!-- Original: Note IVème (renumbered 7) -->
+    <section xml:id="volterra-1903-note-4">
+        <title>Note IVème</title>
+        <!-- "ème" is printed as a superscript. -->
+        <p>
+            Nous avons supposé dans le <xref ref="volterra-1903-sec-I" text="custom">1er §</xref><!-- "1er" is printed with a superscript "er". --> que la rotation de l'ellipsoïde eût lieu autour de l'un des axes. Il est aisé de prouver que cette hypothèse n'est pas une restriction, car si l'axe de rotation aurait pour équation
+            <md>
+                <mrow>\frac{x - x_0}{\alpha} = \frac{y - y_0}{\beta} = \frac{z - z_0}{\gamma}</mrow>
+            </md>
+            <!-- page 124 (PDF 136) -->
+            <m>\alpha, \beta, \gamma</m> étant les cosinus de direction de l'axe, il faudrait remplacer dans l'équation <xref ref="volterra-1903-eq-A" text="custom">(A)</xref>, le terme <m>- \frac{\omega^2}{2}(x^2 + y^2)</m> par
+            <md>
+                <mrow>- \frac{\omega^2}{2} \{ (x - x_0)^2 (\beta^2 + \gamma^2) + (y - y_0)^2 (\gamma^2 + \alpha^2) + (z - z_0)^2 (\alpha^2 + \beta^2)</mrow>
+                <mrow>- 2(y - y_0)(z - z_0)\beta\gamma - 2(z - z_0)(x - x_0)\gamma\alpha - 2(x - x_0)(y - y_0)\alpha\beta \} .</mrow>
+            </md>
+            Or puisque le premier membre de l'équation <xref ref="volterra-1903-eq-A" text="custom">(A)</xref> et <m>\psi(h)</m> ne changent pas, en changeant le signe des quantités <m>x, y, z</m>, il faut que l'on ait
+            <md>
+                <!-- As printed: the third numerator is x_0. -->
+                <mrow>\frac{x_0}{\alpha} = \frac{y_0}{\beta} = \frac{x_0}{\gamma}</mrow>
+            </md>
+            et que deux des cosinus <m>\alpha, \beta, \gamma</m> soient nuls.
+        </p>
+    </section>
 </chapter>
