@@ -1,8 +1,226 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="hadamard-1903" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- Title printed in capitals: "DEUX THÉORÈMES D'ABEL SUR LA CONVERGENCE DES SÉRIES". -->
     <title>Deux théorèmes d'Abel sur la convergence des séries</title>
+    <!-- Byline as printed: "par M. Hadamard à Paris." (M. = Monsieur; the author is Jacques Hadamard). -->
     <author>M. Hadamard</author>
+
+    <!-- page 177 (PDF 189) -->
     <p>
-        Not yet transcribed (printed pages 177-184).
+        On sait comment Abel a fait entrer l'étude de la convergence des séries dans une voie nouvelle en montrant<!-- Original: footnote 1, page 177 --><fn xml:id="hadamard-1903-fn-note-crelle"><pubtitle>Note sur le mémoire nº 4 du second tome du journal de M. Crelle, ayant pour titre <q>Remarques sur les séries infinies et leur convergence</q></pubtitle>. <mdash/> <pubtitle>Oeuvres</pubtitle>, tome I, pp. 111<ndash/>113 de la première édition.<!-- The page shows a speck before "pp." (read ",pp." by the OCR): not a mark of the text. The numeral after "tome" is read I, as in the footnotes on pages 179 and 181. --></fn> l'impossibilité d'obtenir, par une règle unique, une condition nécessaire et suffisante de convergence.
     </p>
+    <p>
+        Le résultat qu'il a établi peut s'énoncer ainsi:
+    </p>
+    <!-- Original: I. (statement set in upright type, without a heading word) -->
+    <theorem xml:id="hadamard-1903-thm-I">
+        <title>I</title>
+        <statement>
+            <p>
+                Etant donnée la série
+                <!-- Original: (1) -->
+                <md>
+                    <mrow xml:id="hadamard-1903-eq-1" number="yes">u_0 + u_1 + \dots + u_n + \dots</mrow>
+                </md>
+                <!-- As printed: "divergentee" (zoomed). -->
+                à termes positifs et divergentee, on peut toujours trouver une suite de nombres positifs
+                <!-- Original: (2) -->
+                <md>
+                    <mrow xml:id="hadamard-1903-eq-2" number="yes">\xi_0 , \xi_1 , \dots , \xi_n , \dots</mrow>
+                </md>
+                tendant vers zéro, par lesquels on peut multiplier respectivement les termes de cette série, sans que la nouvelle série ainsi obtenue
+                <!-- Original: (1') -->
+                <md>
+                    <mrow xml:id="hadamard-1903-eq-1p">\xi_0 u_0 + \xi_1 u_1 + \dots + \xi_n u_n + \dots \tag{1'}</mrow>
+                </md>
+                soit convergente.
+            </p>
+        </statement>
+    </theorem>
+    <p>
+        Inversement, d'ailleurs,
+    </p>
+    <!-- Original: II. (statement set in upright type, without a heading word) -->
+    <theorem xml:id="hadamard-1903-thm-II">
+        <title>II</title>
+        <statement>
+            <p>
+                Etant donnée une série convergente à termes positifs, on peut toujours trouver une suite de nombres positifs indéfiniment croissants par lesquels on peut multiplier respectivement les termes de cette série sans la rendre divergente.
+            </p>
+        </statement>
+    </theorem>
+    <!-- page 178 (PDF 190) -->
+    <p>
+        Et ces deux propositions admettent à leur tour la réciproque commune
+    </p>
+    <!-- Original: III. (statement set in upright type, without a heading word) -->
+    <theorem xml:id="hadamard-1903-thm-III">
+        <title>III</title>
+        <statement>
+            <p>
+                A toute suite
+                <!-- Original: (2), printed again with this label -->
+                <!-- The separators after xi_0 and xi_1 are worn; read as commas. -->
+                <md>
+                    <mrow xml:id="hadamard-1903-eq-2-III">\xi_0 , \xi_1 , \xi_2 , \dots , \xi_n , \dots \tag{2}</mrow>
+                </md>
+                de nombres positifs qui croissent indéfiniment, on peut faire correspondre une suite de nombres positifs <m>u_0 , u_1 , \dots , u_n , \dots</m>, tels que la série <m>u_0 + u_1 + \dots + u_n + \dots</m> soit convergente et la série <m>\xi_0 u_0 + \xi_1 u_1 + \dots + \xi_n u_n + \dots</m> divergente.
+            </p>
+        </statement>
+    </theorem>
+    <p>
+        Il est d'ailleurs clair que ceci resterait vrai lors même qu'une partie seulement de <m>\xi</m> irait en croissant indéfiniment, les autres restant finis.
+    </p>
+    <p>
+        Je me suis occupé précédemment<!-- Original: footnote 1, page 178 --><fn xml:id="hadamard-1903-fn-acta-18"><pubtitle>Acta Mathematica</pubtitle>, tome 18; 1894.<!-- XREF: Acta Mathematica 18, not in this book --></fn> de généraliser ces résultats à l'aide de ceux qu'a obtenus du Bois-Reymond; et l'on sait que, depuis, M. Borel a repris avec succès cet ordre de recherches.<!-- Original: footnote 2, page 178 --><fn xml:id="hadamard-1903-fn-borel">Indépendamment des résultats que M. Borel avait obtenus dans ses travaux précédents, ses récentes <pubtitle>Leçons sur les séries à termes positifs</pubtitle> contiennent un ensemble de vues nouvelles et importantes sur ces questions.</fn> Je ne sais s'il a été remarqué que la question peut recevoir une extension de nature différente. Si, en effet, on remarque que la convergence absolue de la série
+        <!-- Original: (1), printed again with this label -->
+        <md>
+            <mrow xml:id="hadamard-1903-eq-1-repeat">u_0 + u_1 + \dots + u_n + \dots \tag{1}</mrow>
+        </md>
+        entraîne celle de la série <xref ref="hadamard-1903-eq-1p" text="custom">(1')</xref> lorsque les <m>\xi</m> sont finis, on voit que la proposition <xref ref="hadamard-1903-thm-III" text="custom">III</xref> peut s'énoncer ainsi:
+    </p>
+    <!-- Original: unnumbered italic statement, page 178 -->
+    <proposition xml:id="hadamard-1903-prop-restatement">
+        <statement>
+            <p>
+                <!-- The subscript of the first xi is faint; read 0. -->
+                La condition nécessaire et suffisante que doivent remplir les nombres <m>\xi_0 , \xi_1 , \dots , \xi_n , \dots</m> pour que la convergence absolue de la série <xref ref="hadamard-1903-eq-1"/> entraine<!-- As printed: "entraine", without the circumflex (the upright "entraîne" above has it). --> nécessairement celle de la série <xref ref="hadamard-1903-eq-1p" text="custom">(1')</xref>, est que tous ces nombres <m>\xi_n</m> soient inférieurs en valeur absolue à une limite fixe.
+            </p>
+        </statement>
+    </proposition>
+    <p>
+        Cette proposition conduit dès lors à poser la question suivante:
+    </p>
+    <!-- Original: unnumbered italic question, page 178; "(absolument ou non)" is upright in the print. -->
+    <problem xml:id="hadamard-1903-problem">
+        <statement>
+            <p>
+                <em>Comment doit être choisie la suite</em>
+                <!-- Original: (2), printed again with this label -->
+                <md>
+                    <mrow xml:id="hadamard-1903-eq-2-question">\xi_0 , \xi_1 , \dots , \xi_n , \dots \tag{2}</mrow>
+                </md>
+                <em>pour que toute série <xref ref="hadamard-1903-eq-1"/> convergente</em> (absolument ou non) <em>donne, lorsqu'on multiplie ses termes respectivement par <m>\xi_0 , \xi_1 , \dots , \xi_n , \dots</m> une série <xref ref="hadamard-1903-eq-1p" text="custom">(1')</xref> également convergente?</em>
+            </p>
+        </statement>
+    </problem>
+    <!-- page 179 (PDF 191) -->
+    <p>
+        Or un autre théorème bien connu d'Abel, le théorème III<!-- XREF: Abel, Recherches sur la série 1 + m/1 x + ..., Théorème III, not in this book --> de ses <pubtitle>Recherches sur la série <m>1 + \frac{m}{1} x + \frac{m(m - 1)}{1 \cdot 2} x^2 + \frac{m(m - 1 \cdot m - 2)}{1 \cdot 2 \cdot 3} x^3 + \dots</m></pubtitle>,<!-- UNREADABLE: PDF page 191, title of Abel's Recherches, third term: the fraction bar is not printed (only a stub before x^3), and between "1" and the second "m" the page shows a small mark at mid-height (800 dpi), not the full-height ")(" of "(m - 1)(m - 2)". Transcribed as the page shows it, m(m - 1 . m - 2), with the bar supplied. --><!-- Original: footnote 1, page 179 --><fn xml:id="hadamard-1903-fn-recherches"><pubtitle>Oeuvres</pubtitle>, tome I, page 69 de la première édition; page 222 de l'édition Sylow et Lie.</fn> montre immédiatement la catégorie des suites <xref ref="hadamard-1903-eq-2"/> qui jouissent de la propriété en question comme bien plus étendue qu'on n'aurait pu le supposer au premier abord. Il fait voir, en effet, que la convergence est toujours conservée si les multiplicateurs <xref ref="hadamard-1903-eq-2"/> sont des nombres positifs décroissants; et la même transformation qui conduit Abel a<!-- As printed: "a", without the grave accent (zoomed at 780 dpi). --> ce résultat montre<!-- Original: footnote 2, page 179 --><fn xml:id="hadamard-1903-fn-dirichlet">Dirichlet-Dedekind, <pubtitle>Vorlesungen über Zahlentheorie</pubtitle>, 3e<!-- The page prints the "e" of "3e" as a superscript. --> édition, suppl. IX, § 143. <mdash/> Voir Pringsheim, <pubtitle>Encyclopädie der Mathem. Wissenschaften</pubtitle>, I A 3, p. 94.</fn> que cette propriété subsiste dès que la série
+        <!-- Original: (3) -->
+        <md>
+            <mrow xml:id="hadamard-1903-eq-3" number="yes">\xi_0 + (\xi_1 - \xi_0) + (\xi_2 - \xi_1) + \dots + (\xi_{n+1} - \xi_n) + \dots</mrow>
+        </md>
+        est absolument convergente.
+    </p>
+    <p>
+        Au reste, il faut remarquer que ce résultat n'est pas essentiellement distinct de celui d'Abel; car si la série <xref ref="hadamard-1903-eq-3"/> est absolument convergente, la quantité <m>\xi_n</m> (supposée réelle) peut se mettre sous la forme
+        <!-- Original: (4) -->
+        <md>
+            <mrow xml:id="hadamard-1903-eq-4" number="yes">\xi_n = A + \xi'_n - \xi''_n</mrow>
+        </md>
+        où <m>\xi'_n</m> d'une part, <m>\xi''_n</m> de l'autre, désignent des nombres positifs décroissants pendant que <m>A</m> est une constante.
+    </p>
+    <p>
+        <!-- As printed: "méme", with an acute accent (zoomed at 800 dpi). -->
+        Je dis que <em>la condition ainsi trouvée comme suffisante est en méme temps nécessaire</em>.
+    </p>
+    <p>
+        Supposons, en effet, qu'elle ne soit pas remplie et que la série <xref ref="hadamard-1903-eq-3"/> ne soit pas absolument convergente. Nous pouvons, néanmoins, admettre que <m>\xi_n</m> reste fini (sans quoi nous savons que la suite <xref ref="hadamard-1903-eq-2"/> ne possèderait pas la propriété qui nous intéresse, même pour les séries à termes positifs). Alors, si nous désignons par <m>i</m>, d'une manière générale, les valeurs de <m>n</m> pour lesquelles <m>\xi_{n+1} - \xi_n</m> est positif, et par <m>k</m> celles pour lesquelles cette même quantité est négative, la série à termes positifs
+        <md>
+            <mrow>\sum (\xi_{i+1} - \xi_i)</mrow>
+        </md>
+        et la série à termes négatifs
+        <md>
+            <mrow>\sum (\xi_{k+1} - \xi_k)</mrow>
+        </md>
+        <!-- page 180 (PDF 192) -->
+        seront divergentes. D'après le théorème <xref ref="hadamard-1903-thm-I" text="custom">I</xref>, nous pourrons, sans les rendre convergentes, multiplier les termes de la première par des quantités positives <m>t_i</m> qui tendent vers zéro, et les termes de la seconde par des quantités négatives <m>t_k</m> qui tendent également vers zéro. Dans ces conditions, la somme
+        <!-- As printed: the second term reads (xi_1 - xi_2) t_1 (zoomed at 650 dpi). -->
+        <md>
+            <mrow>(\xi_1 - \xi_0) t_0 + (\xi_1 - \xi_2) t_1 + \dots + (\xi_{n+1} - \xi_n) t_n</mrow>
+        </md>
+        augmentera indéfiniment avec <m>n</m>.
+    </p>
+    <p>
+        Or par la transformation d'Abel, cette somme s'écrit
+        <md>
+            <mrow>- \xi_0 t_0 + \xi_1 (t_0 - t_1) + \xi_2 (t_1 - t_2) + \dots + \xi_n (t_{n-1} - t_n) + \xi_{n+1} t_n</mrow>
+        </md>
+        et l'on peut y faire abstraction du premier terme ainsi que du dernier, puisque <m>\xi_n</m> est fini et <m>t_n</m> infiniment petit. Il apparaît alors que la suite <xref ref="hadamard-1903-eq-2"/> ne répond pas à la question, puisque la série <m>\sum (t_{n-1} - t_n)</m> est convergente et la série <m>\sum \xi_n (t_{n-1} - t_n)</m> divergente.
+    </p>
+    <p>
+        Donc <em>la condition nécessaire et suffisante cherchée est que la série <xref ref="hadamard-1903-eq-3"/> soit absolument convergente</em>.
+    </p>
+    <p>
+        Rien n'est d'ailleurs changé à cette conclusion si l'on suppose <m>\xi_n</m> imaginaire, soit
+        <md>
+            <mrow>\xi_n = \eta_n + i \zeta_n .</mrow>
+        </md>
+        D'une part, en effet, la convergence absolue de la série <m>\sum (\xi_{n+1} - \xi_n)</m> entraîne celle des séries <m>\sum (\eta_{n+1} - \eta_n)</m>, <m>\sum (\zeta_{n+1} - \zeta_n)</m>. D'autre part, lorsqu'on suppose les <m>u</m> réels, la convergence de la série <m>\sum \xi_n u_n</m> exige celle des séries <m>\sum \eta_n u_n</m>, <m>\sum \zeta_n u_n</m>, de sorte que la suite des <m>\eta_n</m> et celle des <m>\zeta_n</m> doivent satisfaire séparément à la condition qui vient d'être trouvée.
+    </p>
+    <p>
+        En demandant que la convergence de la série <xref ref="hadamard-1903-eq-1"/> entraîne celle de la série <xref ref="hadamard-1903-eq-1p" text="custom">(1')</xref> on peut aussi demander, en outre, que, réciproquement, la convergence de celle-ci entraîne celle de la série <xref ref="hadamard-1903-eq-1"/>. Alors, à la condition que la série <xref ref="hadamard-1903-eq-3"/> soit absolument convergente, il faudra évidemment ajouter celle que sa somme soit différente de zéro. La double condition ainsi obtenue est d'ailleurs suffisante, car, si <m>\lim \xi_n \neq 0</m>,<!-- The page prints the not-equal sign as an equals sign crossed by a vertical stroke. --> la convergence absolue de la série <xref ref="hadamard-1903-eq-3"/> entraîne la convergence absolue de la série
+        <!-- UNREADABLE: PDF page 192, last display: the minus sign inside the parenthesis, the equals sign between the two sums and the three fraction bars are not printed (light inking, zoomed at 600 dpi); supplied as the two sides force them. -->
+        <md>
+            <mrow>\sum \left(\frac{1}{\xi_{n+1}} - \frac{1}{\xi_n}\right) = \sum \frac{\xi_n - \xi_{n+1}}{\xi_n \xi_{n+1}} .</mrow>
+        </md>
+    </p>
+    <!-- page 181 (PDF 193) -->
+    <p>
+        (D'une manière générale, si la fonction <m>\varphi(\xi , \eta , \zeta)</m> admet des dérivées finies, la convergence absolue des séries <m>\sum (\xi_{n+1} - \xi_n)</m>, <m>\sum (\eta_{n+1} - \eta_n)</m>, <m>\sum (\zeta_{n+1} - \zeta_n)</m> entraîne, en vertu de la formule des accroissements finis, celle de la série <m>\sum [\varphi(\xi_{n+1} , \eta_{n+1} , \zeta_{n+1}) - \varphi(\xi_n , \eta_n , \zeta_n)]</m>).
+    </p>
+    <p>
+        Considérons, par exemple, la série qu'a formée Abel dans son Mémoire <pubtitle>sur les fonctions génératrices et leurs déterminantes</pubtitle><!-- Original: footnote 1, page 181 --><fn xml:id="hadamard-1903-fn-generatrices"><pubtitle>Oeuvres</pubtitle>, tome II, p. 82 de la 1e édition; p. 73 de la 2e.<!-- The page prints the "e" of "1e" and "2e" as superscripts. --></fn> et qui a été étudiée par Halphen dans le tome 18 du <pubtitle>Bulletin de la Société Mathématique de France</pubtitle>.<!-- Original: footnote 2, page 181 --><fn xml:id="hadamard-1903-fn-halphen">p. 67 et suiv.; 1882.</fn>
+    </p>
+    <p>
+        Halphen constate (au nº 3 de son Mémoire)<!-- XREF: Halphen, Bulletin de la Société Mathématique de France 18, nº 3, not in this book --> que le terme général de cette série est de la forme <m>\left(A + \frac{B}{n} + \frac{b_n}{n^2}\right) u_n</m>, où <m>A</m> est indépendant de <m>n</m> et où <m>b_n</m> reste fini, les nombres <m>A</m> et <m>B</m> étant d'ailleurs fonctions de la variable <m>x</m>; et il en déduit que la série <m>\sum u_n</m> est nécessairement convergente si la série d'Abel converge pour deux valeurs de <m>x</m> qui donnent au rapport <m>\frac{B}{A}</m> des valeurs différentes.
+    </p>
+    <p>
+        Nous voyons qu'une telle restriction est inutile. La série
+        <!-- UNREADABLE: PDF page 193, display: the four fraction bars are not printed, and of the subscript of the second b only the "1" shows (zoomed at 490 dpi); the bars and the subscript n + 1 are supplied, matching the first bracket. -->
+        <md>
+            <mrow>\sum \left| \left(A + \frac{B}{n} + \frac{b_n}{n^2}\right) - \left(A + \frac{B}{n + 1} + \frac{b_{n+1}}{(n + 1)^2}\right) \right|</mrow>
+        </md>
+        étant absolument convergente, la convergence de la série donnée ne pourra avoir lieu pour aucune valeur de <m>x</m> n'annulant pas <m>A</m> (c'est à dire, ici, pour aucune valeur de <m>x</m> différente de zéro), si la série <m>\sum u_n</m> n'est pas convergente. Comme la particularité <m>A = 0</m> qui se présente pour <m>x = 0</m> est due à ce que tous les termes de la série d'Abel (à l'exception du premier) contiennent <m>x</m> en facteur, si nous supprimons ce facteur, nous voyons que la série converge alors pour toutes les valeurs données à <m>x</m> ou ne converge pour aucune.
+    </p>
+    <p>
+        Nous sommes d'ailleurs à même d'indiquer tous les cas où la série de polynômes
+        <!-- UNREADABLE: PDF page 193, display: the upper limit of the sum is a faint stroke and the equals sign of the lower limit is not printed (zoomed at 800 dpi); infinity and "=" supplied, the sum being a series. -->
+        <md>
+            <mrow>\sum_{n = 1}^{\infty} a_n P_n(x)</mrow>
+        </md>
+        (dans laquelle les <m>P_n</m> sont des polynômes déterminés et les <m>a_n</m> des constantes arbitraires) possède cette propriété de la série d'Abel: je veux dire
+        <!-- page 182 (PDF 194) -->
+        où, pour tout choix des <m>a_n</m>, il y a nécessairement, soit convergence pour toute valeur de <m>x</m>, soit divergence pour toute valeur de <m>x</m>. C'est ce qui aura lieu lorsque la série dont le terme général est
+        <!-- Original: (4), a second display with this label -->
+        <md>
+            <mrow xml:id="hadamard-1903-eq-4-poly">\frac{P_{n+1}(x')}{P_{n+1}(x)} - \frac{P_n(x')}{P_n(x)} \tag{4}</mrow>
+        </md>
+        sera absolument convergente, quels que soient <m>x</m> et <m>x'</m>. Il est évidemment nécessaire, pour cela, que <m>P_n(x)</m> puisse se mettre sous la forme
+        <md>
+            <mrow>P_n(x) = \mu_n \sum_{k = 1}^{n} p_k(x) ,</mrow>
+        </md>
+        les <m>\mu_n</m> étant des constantes quelconques et
+        <md>
+            <mrow>p_1(x) + p_2(x) + \dots + p_n(x) + \dots</mrow>
+        </md>
+        une série de polynômes absolument convergente dans tout le plan et dont la somme ne s'annulle jamais. Cette condition est, d'ailleurs, suffisante. Car, d'après une remarque faite plus haut, la convergence absolue des séries <m>\sum [P_{n+1}(x) - P_n(x)]</m>, <m>\sum [P_{n+1}(x') - P_n(x')]</m> (les sommes de ces séries étant différentes de zéro) entraîne la convergence absolue de la série <xref ref="hadamard-1903-eq-4-poly" text="custom">(4)</xref>.
+    </p>
+    <p>
+        <!-- The page shows a stray mark between "comme" and "on" (read "comme-on" by the OCR): not a hyphen of the text. -->
+        Quoiqu'il soit, comme on le voit, bien aisé d'obtenir la forme générale des polynômes <m>P_n</m>, ceux-ci présenteraient peut-être quelques propriétés intéressantes: le fait que <m>\frac{P_n(x')}{P_n(x)}</m> a une limite semble, par exemple, montrer que leurs zéros vont, en général, en augmentant tous indéfiniment, ainsi qu'il arrive pour la série d'Abel.
+    </p>
+    <p>
+        On peut remarquer que, si les quantités <em>réelles</em> <m>\xi_n</m> tendent vers une limite <m>\xi</m>, on peut toujours les ranger dans un ordre tel que la série <m>\sum (\xi_{n+1} - \xi_n)</m> soit absolument convergente. Cela est évident si les <m>\xi_n</m> tendent vers <m>\xi</m> par valeurs toutes inférieures ou toutes supérieures; dans le cas contraire, il suffira (<m>\xi</m> étant supposé égal à zéro pour simplifier le langage) de ranger par ordre de grandeur décroissante les termes positifs, par ordre de grandeur croissante les termes négatifs et de ne passer de l'un des groupes à l'autre qu'à des intervalles assez éloignés pour que la série formée par les termes de passage soit absolument convergente.
+    </p>
+    <p>
+        Il en est tout autrement dans le domaine complexe. Soient, par exemple, <m>E_1 , E_2 , \dots , E_p , \dots</m> les termes (constamment décroissants) d'une
+        <!-- page 183 (PDF 195) -->
+        série divergente à termes positifs. Décrivons, d'un même point comme centre, des cercles <m>C_1 , C_2 , \dots , C_p , \dots</m> de rayons respectifs <m>E_1 , E_2 , \dots , E_p , \dots</m>, et, dans le cercle <m>C_p</m>, inscrivons un polygone régulier d'un nombre de côtés assez grand pour que chaque côté soit inférieur à la plus petite des différences <m>E_{p-1} - E_p</m>, <m>E_p - E_{p+1}</m>. Alors, si nous désignons par <m>\xi_0 , \xi_1 , \dots , \xi_N , \dots</m><!-- The first dot of the first "..." is a speck that makes it look like ":"; the subscript of the last xi has the shape of an italic capital N (800 dpi). --> les sommets de ces différents polygones, rangés dans un ordre quelconque, toute ligne brisée assujettie à la condition de passer par tous ces points devra avoir une longueur supérieure à la somme des périmètres des polygones, laquelle croît indéfiniment.
+    </p>
+    <p>
+        Par contre, il peut se faire que, pour n'importe quel ordre assigné aux <m>\xi</m>, la série <xref ref="hadamard-1903-eq-3"/> soit absolument convergente. C'est ce qui aura lieu évidemment si la série <m>\sum (\xi - \xi_n)</m> converge absolument, et dans ce cas seulement.
+    </p>
+    <!-- Page 184 (PDF 196) is blank. -->
 </chapter>
