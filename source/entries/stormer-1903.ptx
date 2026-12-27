@@ -1,8 +1,964 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="stormer-1903" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- Title printed in capitals: "QUELQUES PROPRIÉTÉS ARITHMÉTIQUES DES INTÉGRALES ELLIPTIQUES ET LEURS APPLICATIONS A LA THÉORIE DES FONCTIONS ENTIÈRES TRANSCENDANTES". -->
     <title>Quelques propriétés arithmétiques des intégrales elliptiques et leurs applications à la théorie des fonctions entières transcendantes</title>
+    <!-- Byline as printed: "par Carl Störmer à Christiania." -->
     <author>Carl Störmer</author>
-    <p>
-        Not yet transcribed (printed pages 185-208).
-    </p>
+
+    <introduction>
+        <!-- page 185 (PDF 197) -->
+        <p>
+            Dans plusieurs recherches des mathématiques modernes concernant la théorie des fonctions, la théorie des équations différentielles, même la géométrie et la mécanique on est souvent arrêté par des difficultés considérables provenant de questions d'une nature purement arithmétique qui paraissent au premier abord tout-à-fait étrangères au sujet.
+        </p>
+        <p>
+            Il est aisé d'en donner des exemples. Le plus célèbre est ce problème géométrique de la quadrature du cercle dont la solution définitive fut donnée en 1882 par la démonstration de la transcendance du nombre <m>\pi</m>, question d'une nature exclusivement arithmétique.
+        </p>
+        <p>
+            Pour en rappeler d'autres, citons le problème de la réduction des intégrales abéliennes, problème abordé par Abel<!-- Original: footnote 1, page 185 --><fn><pubtitle>Journal de Crelle</pubtitle>, T. I., 1826.</fn> et traité depuis par plusieurs des mathématiciens les plus célèbres, et dont l'importance est bien mise en évidence p. ex. dans les recherches modernes sur les équations différentielles. Ainsi on y revient<!-- Original: footnote 2, page 185 --><fn>Voir Painlevé: <pubtitle>Cours professé à Stockholm</pubtitle>, p. 138<ndash/>141.<!-- The dash between 138 and 141 is faint on the page. --></fn> quand on cherche la condition pour que l'intégrale d'une équation différentielle algébrique du premier ordre
+            <md>
+                <mrow>F(y', y) = 0</mrow>
+            </md>
+            <!-- page 186 (PDF 198) -->
+            où la variable <m>x</m> ne figure pas explicitement, soit une fonction de <m>x</m> à un nombre fini, <em>non donné</em> de déterminations. D'après M. Painlevé<!-- Original: footnote 1, page 186 --><fn>Voir l. c. p. 11 et 141.</fn>, ce problème est bien loin d'être résolu; on est arrêté ici par des obstacles insurmontables, dus à des questions d'une nature arithmétique et c'est seulement dans les cas très particuliers traités par Tchébycheff<!-- Original: footnote 2, page 186 --><fn><pubtitle>Journal de Liouville</pubtitle> 1884.</fn> et Zolotareff<!-- Original: footnote 3, page 186 --><fn><pubtitle>Bulletin des Sciences mathématiques</pubtitle> 1879, p. 475<ndash/>478.</fn>, qu'on a réussi à en triompher.
+        </p>
+        <p>
+            De même la question de décider si une équation différentielle admet des solutions périodiques, question qui se pose p. ex. dans les recherches de la mécanique céleste (Problèmes des trois corps etc.) revient à des considérations analogues. Pour voir comment s'introduisent ici des recherches arithmétiques il suffit de renvoyer au mémoire de M. Ivar Bendixson: <articletitle>Sur les équations différentielles à solutions périodiques</articletitle><!-- Original: footnote 4, page 186 --><fn><pubtitle>Öfversigt af Kongl. Vetenskaps-Akad. Förhandlingar</pubtitle> 1896. Stockholm.</fn>.
+        </p>
+        <p>
+            On doit à M. Borel plusieurs exemples qui mettent en évidence le rôle que peuvent jouer les constantes d'une nature arithmétique particulière. Ainsi, l'équation aux dérivées partielles
+            <md>
+                <mrow>\frac{d^2u}{dx^2} - a^4\frac{d^2u}{dy^2} = f(x, y)</mrow>
+            </md>
+            où <m>f(x, y)</m> est une certaine fonction <em>analytique</em> de <m>x</m> et de <m>y</m> et où <m>a</m> est un nombre transcendant convenablement choisi, peut avoir cette propriété remarquable, qu'elle n'admet qu'une seule solution périodique <m>u</m> et cette solution est une fonction <em>non analytique</em><!-- Original: footnote 5, page 186 --><fn>Voir diverses notes de M. Borel dans les <pubtitle>Comptes Rendus</pubtitle> 1895 et 1899, et aussi E. Picard: <pubtitle>Sur le développement depuis un siècle de quelques théories fondamentales dans l'analyse mathématique</pubtitle> Paris 1900, p. 22.</fn> de <m>x</m> et de <m>y</m>.
+        </p>
+        <p>
+            La théorie de la convergence des séries, p. ex. la théorie du développement des fonctions méromorphes en série de fonctions rationnelles, donne naissance à des considérations analogues<!-- Original: footnote 6, page 186 --><fn>Voir Hadamard: <pubtitle>L'intermédiaire des mathématiciens</pubtitle> 1900, p. 32, et Borel: <articletitle>Contribution à l'étude des fonctions méromorphes</articletitle>, <pubtitle>Annales de l'École Normale</pubtitle> 1901, p. 234 etc.</fn>.
+        </p>
+        <p>
+            En tout cas, l'étude des nombres incommensurables surtout au point de vue de leur transcendance forme une des branches les plus difficiles mais
+            <!-- page 187 (PDF 199) -->
+            aussi des plus attrayantes de l'arithmétique moderne. Dans ce qui suit nous allons donner une petite contribution à cette théorie en développant quelques propriétés arithmétiques des fonctions et des intégrales elliptiques.
+        </p>
+    </introduction>
+
+    <!-- Original: section 1 -->
+    <section xml:id="stormer-1903-sec-1">
+        <title>Limite supérieure de l'expression <m>|\psi_n|</m> dans la théorie de la fonction elliptique <m>\wp(u)</m> de Weierstrass</title>
+        <p>
+            Considérons la fonction <m>\wp(u) = y</m> de <em>Weierstrass</em>, définie par l'équation différentielle
+            <md>
+                <mrow xml:id="stormer-1903-eq-1" number="yes">\left(\frac{dy}{du}\right)^2 = 4y^3 - g_2y - g_3</mrow>
+            </md>
+            avec la condition initiale <m>y = \infty</m> pour <m>u = 0</m>.
+        </p>
+        <p>
+            Comme on le sait, la formule de multiplication de l'argument donne, pour <m>n</m> entier, <m>\wp(nu)</m> comme fonction rationnelle aux coefficients commensurables de <m>\wp(u)</m>, <m>g_2</m> et <m>g_3</m>. En effet, on a<!-- Original: footnote 1, page 187 --><fn>Voir p. ex. Halphen: <pubtitle>Traité des fonctions elliptiques</pubtitle> I, chapitre IV.</fn>
+            <md>
+                <mrow xml:id="stormer-1903-eq-2" number="yes">\wp(nu) - \wp(u) = -\frac{\psi_{n+1}\cdot\psi_{n-1}}{\psi_n^2}</mrow>
+            </md>
+            où les expressions <m>\psi</m> sont définies par les relations récurrentes
+            <md>
+                <mrow number="no">\psi_{2n} = -\frac{\psi_n}{p'}\left[\psi_{n+2}\psi_{n-1}^2 - \psi_{n-2}\psi_{n+1}^2\right]</mrow>
+                <mrow xml:id="stormer-1903-eq-3" number="yes">\psi_{2n+1} = \psi_{n+2}\psi_n^3 - \psi_{n-1}\psi_{n+1}^3</mrow>
+            </md>
+            jointes aux relations initiales
+            <md>
+                <mrow>\psi_1 = 1 , \psi_2 = -p'</mrow>
+                <mrow>\psi_3 = 3p^4 - 6g'_2p^2 - 3g_3p - {g'_2}^2</mrow>
+                <!-- As printed: the bracket opened after -p' is not closed (zoomed). The term 2g_2g_3p is printed with g_2, not g'_2. -->
+                <mrow>\psi_4 = -p'[2p^6 - 10g'_2p^4 - 10g_3p^3 - 10{g'_2}^2p^2 - 2g_2g_3p - g_3^2 - 2{g'_2}^3</mrow>
+            </md>
+            où nous avons mis pour abréger:
+            <md>
+                <mrow>\wp(u) = p, \qquad \frac{d\wp(u)}{du} = p', \qquad \frac{g_2}{4} = g'_2.</mrow>
+            </md>
+        </p>
+        <p>
+            On voit par ces formules que <m>\frac{\psi_{2n}}{p'}</m> et <m>\psi_{2n+1}</m> sont des polynômes à coefficients <em>entiers</em> de <m>p</m>, <m>g'_2</m> et <m>g_3</m>.
+        </p>
+        <!-- page 188 (PDF 200) -->
+        <p>
+            Supposons que <m>\wp</m>, <m>g_2</m> et <m>g_3</m> aient des valeurs finies données et cherchons une limite <em>supérieure</em> pour le module <m>|\psi_n|</m> de <m>\psi_n</m>.
+        </p>
+        <p>
+            Appelons <m>\tau_n</m> le plus grand des nombres
+            <md>
+                <mrow>|\psi_1| , |\psi_2| , \dots , |\psi_n|</mrow>
+            </md>
+            et soit d'abord <m>p'</m> différent de zéro. Alors les formules <xref ref="stormer-1903-eq-3"/> donnent immédiatement
+            <md>
+                <mrow>|\psi_{2n+1}| \lt 2\cdot\tau_{n+2}^4 \lt \lambda\tau_{n+2}^4</mrow>
+                <mrow>|\psi_{2n}| \lt \frac{2}{|p'|}\cdot\tau_{n+2}^4 \lt \lambda\tau_{n+2}^4</mrow>
+                <!-- The minus sign in 2n-1 is faint on the page. -->
+                <mrow>|\psi_{2n-1}| \lt 2\tau_{n+1}^4 \lt \lambda\tau_{n+2}^4</mrow>
+                <mrow>\dots\dots\dots\dots\dots\dots</mrow>
+            </md>
+            où <m>\lambda</m> est une constante indépendante de <m>n</m>. On en tire que <m>\tau_{2n+1} \lt \lambda\tau_{n+2}^4</m>, d'où en remplaçant <m>n</m> par <m>n + 1</m> et en prenant les logarithmes népériens
+            <md>
+                <!-- UNREADABLE: PDF page 200, the subscript of the last tau is broken in the print (only "n +" shows); n+3 is supplied, as the substitution of n+1 for n in the preceding inequality requires. -->
+                <mrow xml:id="stormer-1903-eq-4" number="yes">\log\tau_{2n+3} \lt \log\lambda + 4\log\tau_{n+3}.</mrow>
+            </md>
+            Dans le cas où <m>p' = 0</m>, tous les <m>\psi_{2n}</m> seront nuls et l'inégalité <m>|\psi_{2n+1}| \lt 2\tau_{n+2}^4</m> conduit au même résultat.
+        </p>
+        <p>
+            Cela posé, soit
+            <md>
+                <!-- The page prints the second relation as < with a double bar above it. -->
+                <mrow>2^{m-1} + 3 \lt n \leq 2^m + 3,</mrow>
+            </md>
+            <m>m</m> étant entier positif. L'inégalité <xref ref="stormer-1903-eq-4"/> donne successivement
+            <md>
+                <mrow>\log\tau_{2^m+3} \lt \log\lambda + 4\log\tau_{2^{m-1}+3}</mrow>
+                <mrow>\log\tau_{2^{m-1}+3} \lt \log\lambda + 4\log\tau_{2^{m-2}+3}</mrow>
+                <mrow>\dots\dots\dots\dots\dots\dots</mrow>
+                <mrow>\log\tau_5 \lt \log\lambda + 4\log\tau_4.</mrow>
+            </md>
+            En multipliant ces inégalités respectivement par <m>1 , 4 , 4^2, \dots , 4^{m-1}</m> et en ajoutant on obtient
+            <md>
+                <mrow>\log\tau_{2^m+3} \lt \frac{4^m - 1}{3}\log\lambda + 4^m\log\tau_4 \lt K\cdot 2^{2m},</mrow>
+            </md>
+            <m>K</m> étant indépendant de <m>n</m>.
+        </p>
+        <!-- page 189 (PDF 201) -->
+        <p>
+            Mais
+            <md>
+                <!-- UNREADABLE: PDF page 201, this line is badly worn. The relation shows as < (a bar above it, as in (5), may be lost) and the subscript of the second tau is not legible; 2^m+3 is supplied from n \leq 2^m+3 above. -->
+                <mrow>\tau_n \lt \tau_{2^m+3}</mrow>
+            </md>
+            et
+            <md>
+                <mrow>2^{2m} \lt 4n^2</mrow>
+            </md>
+            ce qui donne l'inégalité cherchée
+            <md>
+                <!-- The page prints the first relation as < with a bar above it. -->
+                <mrow xml:id="stormer-1903-eq-5" number="yes">|\psi_n| \leq \tau_n \lt e^{an^2},</mrow>
+            </md>
+            <m>a</m> étant une constante qui ne dépend que des valeurs données à <m>p</m>, <m>g_2</m> et <m>g_3</m> et non de <m>n</m>.
+        </p>
+    </section>
+
+    <!-- Original: section 2 -->
+    <section xml:id="stormer-1903-sec-2">
+        <!-- As printed: the heading has an italic p, not the sign of the Weierstrass function, in |p(nu)| and p(u) (zoomed). -->
+        <title>Limites supérieures et inférieures de <m>|p(nu)|</m>, quand <m>g_2</m>, <m>g_3</m> et <m>p(u)</m> sont des nombres algébriques donnés</title>
+        <p>
+            Supposons que <m>g_2</m>, <m>g_3</m> et <m>\wp(u)</m> soient des nombres algébriques donnés, racines d'équations algébriques à coefficients entiers. Comme on le sait<!-- Original: footnote 1, page 189 --><fn>Voir p. ex.: Picard: <pubtitle>Traité d'Analyse</pubtitle> III, p. 436.</fn>, il est toujours possible d'assigner un nombre algébrique auxiliaire <m>V</m> tel que <m>g_2</m>, <m>g_3</m> et <m>\wp(u)</m> soient des fonctions rationnelles à coefficients entiers de <m>V</m>. Comme d'ailleurs tout nombre algébrique devient un nombre entier algébrique en le multipliant par un nombre entier convenable<!-- Original: footnote 2, page 189 --><fn>Voir p. ex.: Lejeune-Dirichlet: <pubtitle>Zahlentheorie</pubtitle> (1894), p. 525.</fn>, on voit facilement qu'on peut supposer:
+            <md>
+                <mrow xml:id="stormer-1903-eq-6" number="yes">\left\{\begin{aligned} g'_2 = \frac{g_2}{4} \amp= \frac{1}{M}(M_0 + M_1\rho + M_2\rho^2 + \dots + M_{r-1}\rho^{r-1})\\ g_3 \amp= \frac{1}{M}(M'_0 + M'_1\rho + M'_2\rho^2 + \dots + M'_{r-1}\rho^{r-1})\\ \wp(u) \amp= \frac{1}{M}(N_0 + N_1\rho + N_2\rho^2 + \dots + N_{r-1}\rho^{r-1})\end{aligned}\right.</mrow>
+            </md>
+            où les <m>M_0, M_1 \dots N_{r-1}</m> sont des nombres entiers ou nuls, où <m>M</m> est un nombre entier positif et où <m>\rho</m> est un nombre entier algébrique racine d'une équation irréductible à coefficients entiers
+            <md>
+                <mrow xml:id="stormer-1903-eq-7" number="yes">x^r + a_1x^{r-1} + a_2x^{r-2} + \dots + a_{r-1}x + a_r = 0.</mrow>
+            </md>
+        </p>
+        <!-- page 190 (PDF 202) -->
+        <p>
+            Reprenons la formule <xref ref="stormer-1903-eq-2"/>:
+            <md>
+                <mrow>\wp(nu) = \frac{p\psi_n^2 - \psi_{n+1}\psi_{n-1}}{\psi_n^2}.</mrow>
+            </md>
+        </p>
+        <p>
+            D'après les propriétés connues des <m>\psi_n</m>, les fonctions <m>p\psi_n^2 - \psi_{n+1}\psi_{n-1}</m> et <m>\psi_n^2</m> sont des polynômes à coefficients <em>entiers</em> de <m>p</m>, <m>g'_2</m> et <m>g_3</m>, homogènes et de degré <m>n^2</m> et <m>n^2 - 1</m> respectivement en <m>p</m>, <m>{g'_2}^{\frac{1}{2}}</m> et <m>g_3^{\frac{1}{3}}</m>. Par conséquent, si l'on introduit pour <m>g'_2</m>, <m>g_3</m> et <m>p</m> les expressions <xref ref="stormer-1903-eq-6"/>, les nombres
+            <md>
+                <mrow>M^{n^2}[p\psi_n^2 - \psi_{n+1}\psi_{n-1}] = U_n</mrow>
+            </md>
+            et
+            <md>
+                <mrow>M^{n^2}\cdot\psi_n^2 = V_n</mrow>
+            </md>
+            seront des <em>nombres entiers algébriques</em> appartenant au corps algébrique construit sur la racine <m>\rho</m> de l'équation <xref ref="stormer-1903-eq-7"/>.
+        </p>
+        <p>
+            Cherchons des limites <em>supérieures</em> de <m>|U_n|</m> et <m>|V_n|</m>. En appliquant l'inégalité <xref ref="stormer-1903-eq-5"/> on voit tout de suite qu'on peut assigner un nombre positif <m>\lambda</m> indépendant de <m>n</m> et tel que
+            <md>
+                <mrow xml:id="stormer-1903-eq-8" number="yes">\left\{\begin{aligned} \amp|U_n| \lt e^{\lambda n^2}\\ \amp|V_n| \lt e^{\lambda n^2}\end{aligned}\right.</mrow>
+            </md>
+            et cela quelqu'une des <m>r</m> racines <m>\rho</m> qu'on choisisse dans les expressions <xref ref="stormer-1903-eq-6"/>.
+        </p>
+        <p>
+            Il est facile d'en tirer des limites <em>inférieures</em> de <m>|U_n|</m> et de <m>|V_n|</m> dans les cas où ils ne sont pas nuls. En effet, supposons que <m>U_n</m> ne soit pas nul et désignons par <m>U_n^{(1)}, U_n^{(2)}, \dots U_n^{(r-1)}</m> ses <m>r</m> expressions conjuguées obtenues en substituant dans les expressions <xref ref="stormer-1903-eq-6"/> pour <m>\rho</m> les <m>r - 1</m> autres racines de l'équation <xref ref="stormer-1903-eq-7"/>. On aura
+            <md>
+                <!-- UNREADABLE: PDF page 202, this display is badly worn: the fraction bars, the superscripts (2) and (r-1) of the numerator and the superscript of the second factor of the denominator are barely or not visible. Read from the traces and from the text that follows ("le dénominateur est la norme de U_n"). -->
+                <mrow>\frac{1}{U_n} = \frac{U_n^{(1)}\cdot U_n^{(2)}\dots U_n^{(r-1)}}{U_n\cdot U_n^{(1)}\dots U_n^{(r-1)}}.</mrow>
+            </md>
+            Mais le dénominateur est la norme de <m>U_n</m> et comme <m>U_n</m> est un nombre entier algébrique différent de zéro, le module de ce norme sera <m>\geq 1</m><!-- The page prints > with a bar above it. --><!-- Original: footnote 1, page 190 --><fn>Voir p. ex. Dirichlet, <pubtitle>Zahlentheorie</pubtitle> (1894), p. 535</fn>. En appliquant les inégalités <xref ref="stormer-1903-eq-8"/> on aura donc
+            <md>
+                <mrow>\left|\frac{1}{U_n}\right| \lt e^{(r-1)\lambda n^2}</mrow>
+            </md>
+            <!-- page 191 (PDF 203) -->
+            c'est à dire
+            <md>
+                <!-- The exponent of the third line is worn (the lambda prints like an x); read lambda', as the next line names it. -->
+                <mrow xml:id="stormer-1903-eq-9" number="yes">\left\{\begin{aligned} \amp\qquad\qquad|U_n| \gt e^{-\lambda' n^2}\\ \amp\text{et de même, si } V_n \text{ n'est pas nul}\\ \amp\qquad\qquad|V_n| \gt e^{-\lambda' n^2}\end{aligned}\right.</mrow>
+            </md>
+            <m>\lambda'</m> étant un nombre positif indépendant de <m>n</m>.
+        </p>
+        <p>
+            Comme
+            <md>
+                <mrow xml:id="stormer-1903-eq-10" number="yes">\wp(nu) = \frac{U_n}{V_n}</mrow>
+            </md>
+            on en tire immédiatement le résultat suivant:
+        </p>
+        <!-- Original: unheaded statement in italics, page 191 -->
+        <theorem xml:id="stormer-1903-thm-sec2">
+            <statement>
+                <p>
+                    Supposons que <m>\wp(u)</m>, <m>g_2</m> et <m>g_3</m> sont des nombres algébriques donnés. Alors, si <m>\wp(nu)</m> n'est pas infini on aura
+                    <md>
+                        <mrow>|\wp(nu)| \lt e^{\lambda n^2}</mrow>
+                    </md>
+                    et si <m>\wp(nu)</m> n'est pas nul, on aura
+                    <md>
+                        <!-- As printed: an italic p, not the sign of the Weierstrass function (zoomed). -->
+                        <mrow>|p(nu)| \gt e^{-\lambda' n^2}</mrow>
+                    </md>
+                    où <m>\lambda</m> et <m>\lambda'</m> sont des constantes positives indépendantes de <m>n</m>.
+                </p>
+            </statement>
+        </theorem>
+    </section>
+
+    <!-- Original: section 3 -->
+    <section xml:id="stormer-1903-sec-3">
+        <title>Limites supérieures et inférieures du module d'une fonction algébrique de <m>\wp(n_1u_1 + n_2u_2 + \dots + n_\nu u_\nu)</m></title>
+        <p>
+            Le résultat trouvé dans la section précédente est susceptible d'une généralisation très étendue, que nous allons développer rapidement.
+        </p>
+        <p>
+            Soit <m>A(u)</m> une fonction algébrique de <m>\wp(u)</m>, définie par une relation algébrique
+            <md>
+                <mrow xml:id="stormer-1903-eq-11" number="yes">F_1(A(u) , \wp(u)) = 0</mrow>
+            </md>
+            <!-- As printed: "de p(u)" with an italic p, and "algébriques données" (zoomed). -->
+            où <m>F_1</m> est un polynôme de <m>A(u)</m> et de <m>p(u)</m>, dont les coefficients sont des nombres algébriques données. En éliminant ces coefficients entre l'équation <xref ref="stormer-1903-eq-11"/> et les équations qui les définissent comme des nombres algébriques on en déduit une relation algébrique
+            <md>
+                <mrow xml:id="stormer-1903-eq-12" number="yes">F_2(A(u) , \wp(u)) = 0</mrow>
+            </md>
+            <!-- page 192 (PDF 204) -->
+            où <m>F_2</m> est un polynôme de <m>A(u)</m> et de <m>\wp(u)</m>, dont les coefficients sont <em>des nombres entiers</em>.
+        </p>
+        <p>
+            Posons
+            <md>
+                <mrow>u = n_1u_1 + n_2u_2 + \dots + n_\nu u_\nu</mrow>
+            </md>
+            où <m>u_1 , u_2 , \dots , u_\nu</m> sont des variables indépendantes, et où <m>n_1 , n_2 , \dots , n_\nu</m> sont entiers ou nuls (non nuls tous à la fois).
+        </p>
+        <p>
+            D'après le théorème d'addition de <m>\wp(u)</m>, il existe une relation algébrique à coefficients entiers entre <m>\wp(u) , \wp(n_1u_1) , \dots , \wp(n_\nu u_\nu) , g_2</m> et <m>g_3</m>. Supposons que <m>g_2</m> et <m>g_3</m> soient des nombres algébriques donnés. En éliminant <m>g_2</m> et <m>g_3</m> entre la relation ci-dessus et les équations qui les définissent comme nombres algébriques on obtient une relation algébrique
+            <md>
+                <mrow xml:id="stormer-1903-eq-13" number="yes">F_3(\wp(u) , \wp(n_1u_1) , \dots , \wp(n_\nu u_\nu)) = 0</mrow>
+            </md>
+            où <m>F_3</m> est un polynôme à coefficients entiers de <m>\wp(u) , \wp(n_1u_1) , \dots , \wp(n_\nu u_\nu)</m>.
+        </p>
+        <p>
+            Enfin, l'élimination de <m>\wp(u)</m> entre les équations <xref ref="stormer-1903-eq-12"/> et <xref ref="stormer-1903-eq-13"/> donne
+            <md>
+                <mrow xml:id="stormer-1903-eq-14" number="yes">F(A(u) , \wp(n_1u_1) , \dots , \wp(n_\nu u_\nu)) = 0</mrow>
+            </md>
+            où <m>F</m> est un polynôme <em>à coefficients entiers</em> de <m>A(u) , \wp(n_1u_1) , \dots , \wp(n_\nu u_\nu)</m>, et où
+            <md>
+                <mrow>u = n_1u_1 + n_2u_2 + \dots + n_\nu u_\nu.</mrow>
+            </md>
+        </p>
+        <p>
+            Les coefficients de <m>F</m> et son degré en chacune des variables <m>A(u)</m>, <m>\wp(n_1u_1) , \dots , \wp(n_\nu u_\nu)</m> sont naturellement indépendants de <m>n_1 , n_2 , \dots n_\nu</m>.
+        </p>
+        <p>
+            Cela posé, appliquons la formule de multiplication <xref ref="stormer-1903-eq-2"/> et posons:
+            <md>
+                <mrow>\wp(n_iu_i) = \frac{P_{n_i}(u_i)}{Q_{n_i}(u_i)}</mrow>
+            </md>
+            où
+            <md>
+                <mrow>\left.\begin{aligned} P_{n_i}(u_i) \amp= p\psi_{n_i}^2 - \psi_{n_i+1}\cdot\psi_{n_i-1}\\ Q_{n_i}(u_i) \amp= \psi_{n_i}^2\end{aligned}\right\} \text{ pour } u = u_i .</mrow>
+            </md>
+        </p>
+        <p>
+            En substituant ces valeurs et en chassant les dénominateurs <m>Q_{n_i}(u_i)</m> l'équation <xref ref="stormer-1903-eq-14"/> peut s'écrire:
+            <md>
+                <mrow xml:id="stormer-1903-eq-15" number="yes">R_0A(u)^q + R_1A(u)^{q-1} + \dots + R_q = 0</mrow>
+            </md>
+            <!-- The subscript of the first P is worn; read n_1, as in the Q beside it. -->
+            où les <m>R</m> sont des polynômes à coefficients entiers des quantités <m>P_{n_1}(u_1) , Q_{n_1}(u_1) , \dots , P_{n_\nu}(u_\nu) , Q_{n_\nu}(u_\nu)</m>.
+        </p>
+        <!-- page 193 (PDF 205) -->
+        <p>
+            Supposons maintenant qu'on donne aux variables <m>u_1 , u_2 , \dots , u_\nu</m> de telles valeurs que <m>\wp(u_1) , \dots , \wp(u_\nu)</m> soient égaux à des nombres algébriques donnés. Comme il en est de même de <m>g_2</m> et <m>g_3</m> d'après l'hypothèse faite plus haut, on comprend qu'on peut supposer comme auparavant:
+            <md>
+                <!-- As printed: the first term of the third line is N^{(i)}, with no subscript 0; the last line ends with an italic v (its shape is that of Latin v, not of the nu of u_nu) (zoomed). -->
+                <mrow xml:id="stormer-1903-eq-16" number="yes">\left\{\begin{aligned} g'_2 = \frac{g_2}{4} \amp= \frac{1}{M}(M_0 + M_1\rho + \dots + M_{r-1}\rho^{r-1})\\ g_3 \amp= \frac{1}{M}(M'_0 + M'_1\rho + \dots + M'_{r-1}\rho^{r-1})\\ \text{et}\qquad \wp(u_i) \amp= \frac{1}{M}(N^{(i)} + N^{(i)}_1\rho + \dots + N^{(i)}_{r-1}\rho^{r-1})\\ \amp\qquad (i = 1 , 2 , 3 , \dots , v)\end{aligned}\right.</mrow>
+            </md>
+            <!-- As printed: the superscript of the last N reads (r) (zoomed). -->
+            où les <m>M_0 , M_1 , \dots , N^{(r)}_{r-1}</m> sont des nombres entiers ou nuls, où <m>M</m> est entier positif et où <m>\rho</m> est un nombre entier algébrique racine d'une équation irréductible à coefficients entiers
+            <md>
+                <!-- This display is worn: the subscripts r-1 and r and the sign = are faint. -->
+                <mrow>x^r + a_1x^{r-1} + \dots + a_{r-1}x + a_r = 0.</mrow>
+            </md>
+        </p>
+        <p>
+            Considérons une des branches de la fonction algébrique <m>A(u)</m> et supposons qu'elle prend une valeur <em>finie</em> <m>A</m>, pour les valeurs de <m>g_2 , g_3 , \wp(u_1) , \dots , \wp(u_\nu)</m> données plus haut. Cette valeur <m>A</m> sera racine de l'équation <xref ref="stormer-1903-eq-15"/>, quand on substitue pour <m>g_2 , g_3 , \wp(u_1)</m> etc. les valeurs en question. Cherchons d'abord des limites supérieures et inférieures du module d'un coefficient quelconque <m>R_s</m> de cette équation.
+        </p>
+        <p>
+            En se rappelant la définition des <m>R_s</m> et en appliquant les résultats de la section précédente, on voit que
+            <md>
+                <mrow>M^{\lambda_1n_1^2 + \lambda_2n_2^2 + \dots + \lambda_\nu n_\nu^2}\cdot R_s</mrow>
+            </md>
+            sera un nombre <em>entier</em> algébrique appartenant au corps algébrique construit sur la racine <m>\rho</m>, pourvu qu'on choisisse les nombres entiers <m>\lambda</m>, qui sont indépendants de <m>n_1 , \dots , n_\nu</m>, assez grands. En désignant par <m>n^2</m> le plus grand des nombres <m>n_1^2 , n_2^2 , \dots , n_\nu^2</m> on voit que
+            <md>
+                <mrow>R'_s = M^{\lambda' n^2}\cdot R_s \qquad (s = 0, 1, 2, \dots, q)</mrow>
+            </md>
+            sera entier algébrique, <m>\lambda'</m> étant un nombre entier indépendant de <m>n</m> et de <m>s</m>.
+        </p>
+        <!-- page 194 (PDF 206) -->
+        <p>
+            Cela posé, en appliquant les inégalités <xref ref="stormer-1903-eq-8"/>, on aura d'abord
+            <md>
+                <mrow xml:id="stormer-1903-eq-17" number="yes">|R_s| \lt e^{\lambda n^2},</mrow>
+            </md>
+            <m>\lambda</m> étant indépendant de <m>n</m> et de <m>s</m>, et si <m>R_s</m> n'est pas nul, on trouve comme auparavant pour le nombre entier algébrique <m>R'_s</m> que
+            <md>
+                <!-- UNREADABLE: PDF page 206, the exponent of e is worn away; only two or three specks remain. Left blank. -->
+                <mrow>|R'_s| \gt e^{\qquad}</mrow>
+            </md>
+            c'est à dire
+            <md>
+                <mrow xml:id="stormer-1903-eq-18" number="yes">|R_s| \gt e^{-\mu n^2},</mrow>
+            </md>
+            <m>\mu</m> étant indépendant de <m>n</m> et de <m>s</m>.
+        </p>
+        <p>
+            <!-- As printed: "zero" without an accent (zoomed). The subscript of R in "soit R_mu" and in the display below is small and worn; read mu (a u with a descender at the left). -->
+            Cela fait, il est facile de trouver une limite supérieure de <m>|A|</m>. En effet, comme <m>A</m>, qui est supposé fini, est racine de l'équation <xref ref="stormer-1903-eq-15"/>, il faut que l'un des coefficients <m>R_0 , R_1 , \dots , R_{q-1}</m> soit différent de zero; soit <m>R_\mu</m> le premier de ces coefficients qui n'est pas nul.
+        </p>
+        <p>
+            Alors une formule connue<!-- Original: footnote 1, page 194 --><fn>Voir p. ex. Serret: <pubtitle>Cours d'Algèbre supérieure</pubtitle> I, chapitre III.</fn> donne
+            <md>
+                <mrow>|A| \lt 1 + \frac{R}{|R_\mu|}</mrow>
+            </md>
+            où <m>R</m> est le plus grand des nombres <m>|R_0| , \dots , |R_q|</m>. En appliquant les inégalités <xref ref="stormer-1903-eq-17"/> et <xref ref="stormer-1903-eq-18"/> on en déduit
+            <md>
+                <mrow>|A| \lt e^{Kn^2},</mrow>
+            </md>
+            <m>K</m> étant indépendant de <m>n</m>.
+        </p>
+        <p>
+            Dans le cas où <m>A</m> n'est pas nul, on trouve de la même manière pour <m>|A|</m> une limite inférieure de la forme <m>e^{-K'n^2}</m>, <m>K'</m> étant indépendant de <m>n</m>.
+        </p>
+        <p>
+            Nous avons ainsi le théorème:
+        </p>
+        <!-- Original: Théorème 1. -->
+        <theorem xml:id="stormer-1903-thm-1">
+            <statement>
+                <p>
+                    Soit <m>\wp(u)</m> la fonction elliptique de Weierstrass construite avec des invariants <m>g_2</m> et <m>g_3</m> qui sont des nombres algébriques donnés, et soit <m>A(u)</m> une fonction algébrique de <m>\wp(u)</m>, liée à celle-là par une équation algébrique
+                    <md>
+                        <mrow>F(A(u) , \wp(u)) = 0,</mrow>
+                    </md>
+                    dont les coefficients sont des nombres algébriques.
+                </p>
+                <!-- page 195 (PDF 207) -->
+                <p>
+                    Enfin soient <m>u_1 , u_2 , \dots , u_\nu</m> des valeurs de <m>u</m> telles que <m>\wp(u_1) , \wp(u_2) , \dots , \wp(u_\nu)</m> ont des valeurs algébriques (finies) données, et soient <m>n_1 , n_2 , \dots , n_\nu</m> des nombres entiers, qui ne sont pas tous nuls; désignons enfin par <m>n^2</m> le plus grand des nombres <m>n_1^2 , n_2^2 , \dots , n_\nu^2</m>.
+                </p>
+                <p>
+                    <!-- A speck follows "on aura" on the page: not a mark of the text. -->
+                    Cela posé, si <m>A(n_1u_1 + \dots + n_\nu u_\nu)</m> n'est pas infini on aura
+                    <md>
+                        <mrow xml:id="stormer-1903-eq-19" number="yes">|A(n_1u_1 + n_2u_2 + \dots + n_\nu u_\nu)| \lt e^{\lambda n^2}</mrow>
+                    </md>
+                    et si cette quantité n'est pas nulle, on aura
+                    <md>
+                        <mrow xml:id="stormer-1903-eq-20" number="yes">|A(n_1u_1 + n_2u_2 + \dots + n_\nu u_\nu)| \gt e^{-\lambda' n^2}</mrow>
+                    </md>
+                    où <m>\lambda</m> et <m>\lambda'</m> sont des constantes positives indépendantes de <m>n</m><!-- Original: footnote 1, page 195 --><fn>On pourrait sans doute appliquer ce théorème aux recherches arithmétiques des courbes algébriques, commencées par M. Poincaré. (<pubtitle>Journal des Mathématiques pures et appliquées</pubtitle>, 1901).</fn>.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Comme on le sait, <em>toute fonction analytique qui possède un théorème d'addition algébrique, est une fonction algébrique de la fonction <m>\wp(u)</m>, correspondant à des invariants <m>g_2 , g_3</m> convenablement choisis.</em> On conçoit alors comment le théorème <xref ref="stormer-1903-thm-1" text="custom">I</xref> peut être appliqué à de telles fonctions.
+        </p>
+        <p>
+            Dans le cas beaucoup plus simple où <m>A(u)</m> est une fonction algébrique de <m>\sin u</m>, cas qui peut être regardé comme cas particulier du cas général, la même méthode donne aisément le résultat plus simple:
+        </p>
+        <!-- Original: unheaded statement in italics, pages 195-196 -->
+        <theorem xml:id="stormer-1903-thm-sin">
+            <statement>
+                <p>
+                    Soit <m>A(u)</m> une fonction algébrique de <m>\sin u</m>, liée à cette fonction par une équation algébrique dont les coefficients sont des nombres algébriques donnés. Soient de plus <m>u_1 , \dots , u_\nu</m> des valeurs de <m>u</m>, telles que <m>\sin u_1 , \sin u_2 , \dots , \sin u_\nu</m> sont égaux à des nombres algébriques donnés. Enfin, soient <m>n_1 , \dots , n_\nu</m> des nombres entiers non tous nuls et désignons par <m>n</m> le plus grand des nombres <m>|n_1| , |n_2| , \dots , |n_\nu|</m>.
+                </p>
+                <p>
+                    Alors, si <m>A(n_1u_1 + n_2u_2 + \dots + n_\nu u_\nu)</m> n'est pas infini, on aura
+                    <md>
+                        <!-- As printed: no + before n_nu u_nu (zoomed). -->
+                        <mrow xml:id="stormer-1903-eq-21" number="yes">|A(n_1u_1 + n_2u_2 + \dots n_\nu u_\nu)| \lt e^{\lambda n}</mrow>
+                    </md>
+                    <!-- page 196 (PDF 208) -->
+                    et si cette quantité n'est pas nulle, on aura
+                    <md>
+                        <mrow xml:id="stormer-1903-eq-22" number="yes">|A(n_1u_1 + n_2u_2 + \dots + n_\nu u_\nu)| \gt e^{-\lambda' n}</mrow>
+                    </md>
+                    où <m>\lambda</m> et <m>\lambda'</m> sont des constantes indépendantes de <m>n</m>.
+                </p>
+            </statement>
+        </theorem>
+    </section>
+
+    <!-- Original: section 4 -->
+    <section xml:id="stormer-1903-sec-4">
+        <title>Application aux intégrales elliptiques et abéliennes</title>
+        <p>
+            Considérons l'intégrale elliptique correspondant à <m>z = \wp(u)</m>:
+            <md>
+                <!-- UNREADABLE: PDF page 208, the limits of the integral are worn: the upper one shows as a small x-like mark, the lower one as a speck. z and infinity are supplied from the next sentence ("allant du point z à l'infini"). -->
+                <mrow>u = \int_z^\infty\frac{dy}{\sqrt{4y^3 - g_2y - g_3}},</mrow>
+            </md>
+            <!-- As printed: "du point z a l'infini", without the accent on a (zoomed). -->
+            l'intégrale étant prise le long d'un chemin d'intégration allant du point <m>z</m> a l'infini et évitant les points critiques, racines de l'équation <m>4y^3 - g_2y - g_3 = 0</m>. Supposons de plus que le chemin d'intégration n'entoure ces points critiques qu'un nombre fini de fois.
+        </p>
+        <p>
+            Alors, comme on le sait, l'intégrale sera <em>finie</em> pour toutes les valeurs de <m>z</m>.
+        </p>
+        <p>
+            D'un autre côté, <m>u = 0</m> est un pôle de second ordre pour la fonction <m>\wp(u)</m>, et dans le voisinage de <m>u = 0</m>, on aura
+            <md>
+                <mrow>z = \frac{1}{u^2} + E_u ,</mrow>
+            </md>
+            <m>E_u</m> tendant vers zéro avec <m>u</m>. On en tire
+            <md>
+                <mrow xml:id="stormer-1903-eq-23" number="yes">u = \frac{1}{\sqrt{z}}(1 + E'_u) = \frac{1}{\sqrt{\wp(u)}}(1 + E'_u)</mrow>
+            </md>
+            où <m>E'_u</m> tend vers zéro avec <m>u</m>, et où la racine carrée est choisie avec une détermination convenable.
+        </p>
+        <p>
+            Cela posé, supposons que <m>g_2</m> et <m>g_3</m> soient des nombres algébriques donnés ainsi que <m>z_1 , z'_1 , z_2 , z'_2 , \dots , z_\nu , z'_\nu</m>, et considérons la somme
+            <md>
+                <!-- UNREADABLE: PDF page 208, the limits of the integrals are worn to specks; z_i and z'_i are supplied from (24) on page 198, which prints the same sum with legible limits. -->
+                <mrow>U = n_1\cdot\int_{z_1}^{z'_1}\frac{dz}{\sqrt{R}} + n_2\int_{z_2}^{z'_2}\frac{dz}{\sqrt{R}} + \dots + n_\nu\int_{z_\nu}^{z'_\nu}\frac{dz}{\sqrt{R}}</mrow>
+            </md>
+            <!-- UNREADABLE: PDF page 208, this line is worn; only "où R", "z", "g" and the minus signs show. The formula is supplied from Théorème 2 on page 197, which prints R = 4z^3 - g_2z - g_3. -->
+            où <m>R = 4z^3 - g_2z - g_3</m>.
+        </p>
+        <!-- page 197 (PDF 209) -->
+        <p>
+            En posant
+            <md>
+                <!-- UNREADABLE: PDF page 209, the limits of both integrals are worn to specks; z_i, z'_i and infinity are supplied (the upper limit is that of the integral u on page 196, and U = n_1u_1 - n_1u'_1 + ... requires the same upper limit in both). -->
+                <mrow>u_i = \int_{z_i}^{\infty}\frac{dz}{\sqrt{R}} , \qquad u'_i = \int_{z'_i}^{\infty}\frac{dz}{\sqrt{R}}</mrow>
+            </md>
+            on aura
+            <md>
+                <mrow>U = n_1u_1 - n_1u'_1 + \dots + n_\nu u_\nu - n_\nu u'_\nu .</mrow>
+            </md>
+        </p>
+        <p>
+            Supposons que <m>n_1 , n_2 , \dots , n_\nu</m> soient des nombres entiers, non tous nuls, et soit <m>n^2</m> la plus grande des quantités <m>n_1^2 , n_2^2 , \dots , n_\nu^2</m>. Cherchons une limite inférieure de <m>|U|</m> dans le cas où <m>U</m> n'est pas nul. Alors pour <m>U</m> assez petit, on aura d'après l'équation <xref ref="stormer-1903-eq-23"/>:
+            <md>
+                <mrow>|U| \gt \frac{K}{|\wp(U)|^{\frac{1}{2}}} ,</mrow>
+            </md>
+            <m>K</m> étant une constante finie <m>\gt 0</m>.
+        </p>
+        <p>
+            Mais en choisissant dans le théorème <xref ref="stormer-1903-thm-1" text="custom">1</xref>, <m>A(u) = \wp(u)</m> on a
+            <md>
+                <mrow>|\wp(n_1u_1 - n_1u'_1 + \dots + n_\nu u_\nu - n_\nu u'_\nu)| \lt e^{\lambda n^2}</mrow>
+            </md>
+            ce qui donne
+            <md>
+                <mrow>|U| \gt Ke^{-\frac{\lambda}{2}n^2}</mrow>
+            </md>
+            et nous avons ainsi démontré le théorème:
+        </p>
+        <!-- Original: Théorème 2. -->
+        <theorem xml:id="stormer-1903-thm-2">
+            <statement>
+                <p>
+                    Soient <m>g_2 , g_3 , z_1 , z'_1 , z_2 , z'_2 , \dots , z_\nu , z'_\nu</m> des nombres algébriques donnés, parmi lesquels un ou plusieurs des nombres <m>z'_1 , z'_2 , \dots , z'_\nu</m> peuvent être infinis, et soit
+                    <md>
+                        <mrow>R = 4z^3 - g_2z - g_3 .</mrow>
+                    </md>
+                </p>
+                <p>
+                    Considérons la somme
+                    <md>
+                        <!-- UNREADABLE: PDF page 209, the limits of the integrals are worn to specks; supplied from (24) on the next page. -->
+                        <mrow>n_1\int_{z_1}^{z'_1}\frac{dz}{\sqrt{R}} + n_2\int_{z_2}^{z'_2}\frac{dz}{\sqrt{R}} + \dots + n_\nu\int_{z_\nu}^{z'_\nu}\frac{dz}{\sqrt{R}}</mrow>
+                    </md>
+                    <!-- page 198 (PDF 210) -->
+                    où <m>n_1 , n_2 , \dots , n_\nu</m> sont des nombres entiers. Si cette somme n'est pas nulle, on aura
+                    <md>
+                        <mrow xml:id="stormer-1903-eq-24" number="yes">\left|n_1\int_{z_1}^{z'_1}\frac{dz}{\sqrt{R}} + n_2\int_{z_2}^{z'_2}\frac{dz}{\sqrt{R}} + \dots + n_\nu\int_{z_\nu}^{z'_\nu}\frac{dz}{\sqrt{R}}\right| \gt e^{-\lambda n^2}</mrow>
+                    </md>
+                    où <m>n^2</m> désigne le plus grand des nombres <m>n_1^2 , n_2^2 , \dots , n_\nu^2</m> et où <m>\lambda</m> est indépendant de <m>n</m>.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            En appliquant le théorème correspondant sur la fonction <m>\sin u</m>, on obtient de même le
+        </p>
+        <!-- Original: Théorème 3. -->
+        <theorem xml:id="stormer-1903-thm-3">
+            <statement>
+                <p>
+                    Soient <m>z_1 , z'_1 , z_2 , z'_2 , \dots , z_\nu , z'_\nu</m> des nombres algébriques, et soient <m>n_1 , n_2 , \dots , n_\nu</m> des nombres entiers. Alors
+                    <md>
+                        <!-- UNREADABLE: PDF page 210, this display is worn: the integral limits, parts of the radicands and the exponent of e are barely visible. The limits are supplied as in (24); the radicands 1 - z^2 from the traces "1" and "z^2" and the last integral, which is legible; the exponent -lambda n from the traces and from the text ("lambda est indépendant de n"), as in (22). -->
+                        <mrow xml:id="stormer-1903-eq-25" number="yes">\left|n_1\int_{z_1}^{z'_1}\frac{dz}{\sqrt{1 - z^2}} + n_2\int_{z_2}^{z'_2}\frac{dz}{\sqrt{1 - z^2}} + \dots + n_\nu\int_{z_\nu}^{z'_\nu}\frac{dz}{\sqrt{1 - z^2}}\right| \gt e^{-\lambda n}</mrow>
+                    </md>
+                    s'il n'est pas nul; <m>n</m> désigne le plus grand des nombres <m>|n_1| , |n_2| , \dots , |n_\nu|</m> et <m>\lambda</m> est indépendant de <m>n</m>.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            En appliquant le théorème général <xref ref="stormer-1903-thm-1" text="custom">I</xref> on pourrait étendre ces théorèmes aux <em>intégrales abéliennes dont la fonction inverse admet un théorème d'addition algébrique.</em> Comme une fonction analytique admettant un théorème d'addition algébrique n'aura qu'un nombre fini de déterminations dans tout le plan et comme elle est liée avec sa dérivée par une équation algébrique à coefficients constants, on voit quelle liaison intéressante il y a entre ces questions et le problème sur l'équation différentielle algébrique
+            <md>
+                <mrow>F(y', y) = 0</mrow>
+            </md>
+            dont nous avons parlé dans l'introduction.
+        </p>
+        <p>
+            Cependant, nous omettons ici ces recherches, qui nous entraineraient trop loin.
+        </p>
+        <!-- page 199 (PDF 211) -->
+        <p>
+            Des théorèmes <xref ref="stormer-1903-thm-2" text="custom">2</xref> et <xref ref="stormer-1903-thm-3" text="custom">3</xref> on peut tirer des conséquences intéressantes pour de grandes classes de nombres incommensurables.
+        </p>
+        <p>
+            On en tire en effet:
+        </p>
+        <!-- Original: Corollaire 1: -->
+        <corollary xml:id="stormer-1903-cor-1">
+            <statement>
+                <p>
+                    Soit <m>\alpha</m> un nombre réel et incommensurable défini comme rapport de deux intégrales elliptiques:
+                    <md>
+                        <mrow>\alpha = \frac{\displaystyle\int_{z_1}^{z'_1}\frac{dz}{\sqrt{4z^3 - g_2z - g_3}}}{\displaystyle\int_{z_2}^{z'_2}\frac{dz}{\sqrt{4z^3 - g_2z - g_3}}}</mrow>
+                    </md>
+                    où <m>g_2 , g_3 , z_1 , z'_1 , z_2 , z'_2</m> sont des nombres algébriques donnés, <m>z'_1 = \infty</m> et <m>z'_2 = \infty</m> y compris. Soient de plus <m>n_1</m> et <m>n_2</m> deux nombres entiers qui ne sont pas nuls tous les deux et désignons par <m>n^2</m> le plus grand de leurs carrés <m>n_1^2</m> et <m>n_2^2</m>.
+                </p>
+                <p>
+                    Alors on aura
+                    <md>
+                        <mrow xml:id="stormer-1903-eq-26" number="yes">|n_1\alpha - n_2| \gt e^{-\lambda n^2}</mrow>
+                    </md>
+                    <m>\lambda</m> étant une constante indépendante de <m>n</m>.
+                </p>
+            </statement>
+        </corollary>
+        <p>
+            La même inégalité subsiste si
+            <md>
+                <mrow>\alpha = \frac{\displaystyle\int_{z_1}^{z'_1}\frac{dz}{\sqrt{(1 - z^2)(1 - k^2z^2)}}}{\displaystyle\int_{z_2}^{z'_2}\frac{dz}{\sqrt{(1 - z^2)(1 - k^2z^2)}}}</mrow>
+            </md>
+            <m>z_1 , z'_1 , z_2 , z'_2</m> et <m>k</m> étant des nombres algébriques.
+        </p>
+        <p>
+            Du théorème <xref ref="stormer-1903-thm-3" text="custom">3</xref> on tire de la même manière:
+        </p>
+        <!-- Original: Corollaire 2: -->
+        <corollary xml:id="stormer-1903-cor-2">
+            <statement>
+                <p>
+                    Si <m>\alpha</m> est un nombre réel et incommensurable défini comme le rapport entre deux arcs dont les sinus sont des nombres algébriques donnés, on a,
+                    <!-- page 200 (PDF 212) -->
+                    <m>n_1</m> et <m>n_2</m> étant des nombres entiers non nuls tous les deux et <m>n</m> désignant le plus grand des modules <m>|n_1|</m> et <m>|n_2|</m>, que
+                    <md>
+                        <mrow xml:id="stormer-1903-eq-27" number="yes">|n_1\alpha - n_2| \gt e^{-\lambda n},</mrow>
+                    </md>
+                    <m>\lambda</m> étant une constante indépendante de <m>n</m>.
+                </p>
+            </statement>
+        </corollary>
+        <p>
+            On en tire aisément que la même inégalité subsiste quand <m>\alpha</m> est le rapport entre deux logarithmes de nombres algébriques, en particulier si <m>\alpha</m> est le logarithme vulgaire d'un nombre algébrique<!-- Original: footnote 1, page 200 --><fn>Voir mon mémoire: <articletitle>Sur une propriété arithmétique des logarithmes des nombres algébriques</articletitle>. <pubtitle>Bulletin de la Société Mathématique de France</pubtitle> 1900.</fn>.
+        </p>
+        <p>
+            En général, on pourrait étendre les résultats des deux corollaires à toutes les intégrales <em>abéliennes</em> définies plus haut.
+        </p>
+        <p>
+            Dans cet ordre d'idées, rappelons le résultat dû à Liouville<!-- Original: footnote 2, page 200 --><fn>Voir p. ex. Borel: <pubtitle>Leçons sur la Théorie des Fonctions</pubtitle>, p. 27.</fn>, que si <m>\alpha</m> est un nombre réel racine d'une équation irréductible de degré <m>r</m> <m>(r \gt 1)</m> à coefficients entiers, on a l'inégalité
+            <md>
+                <mrow xml:id="stormer-1903-eq-28" number="yes">|n_1\alpha - n_2| \gt \frac{\lambda}{n^{r-1}},</mrow>
+            </md>
+            <m>n (\gt 0)</m> désignant le plus grand des modules des nombres entiers <m>n_1</m> et <m>n_2</m> et <m>\lambda</m> étant indépendant de <m>n</m>.
+        </p>
+        <p>
+            D'après les indications de M. Borel<!-- Original: footnote 3, page 200 --><fn>Voir les <pubtitle>Comptes Rendus</pubtitle>, 6 mars 1899 et le mémoire précédemment cité, dans les <pubtitle>Annales de l'École Normale</pubtitle> 1901, p. 236.</fn>, il sera possible d'établir des inégalités analogues quand <m>\alpha</m> est racine d'une équation algébrique dont les coefficients sont des polynômes à coefficients entiers en <m>e</m> ou bien en <m>e^\rho</m>, <m>\rho</m> étant algébrique. De même, si <m>\alpha</m> est le logarithme népérien d'un nombre algébrique p. ex. si <m>\alpha = \pi</m> etc.<!-- Original: footnote 4, page 200 --><fn>Voir aussi diverses notes de M. E. Maillet dans les <pubtitle>Comptes Rendus</pubtitle>, 1900<ndash/>1901.</fn>
+        </p>
+        <p>
+            Les inégalités <xref ref="stormer-1903-eq-26"/> et <xref ref="stormer-1903-eq-27"/> donnent tout de suite des théorèmes analogues sur le développement de <m>\alpha</m> en fraction continue
+            <md>
+                <!-- This display is faint on the page: the sign = and the subscripts are barely visible; read a_0, a_1, a_2, a_n. -->
+                <mrow>\alpha = a_0 + \cfrac{1}{a_1 + \cfrac{1}{a_2 + \dots + \cfrac{1}{a_n + \dots}}}</mrow>
+            </md>
+            <!-- page 201 (PDF 213) -->
+            En effet, en posant
+            <md>
+                <mrow>\alpha_n = a_n + \frac{1}{a_{n+1}} + \dots</mrow>
+            </md>
+            et
+            <md>
+                <mrow>P_1 = a_0 , \qquad P_2 = a_1a_0 + 1 , \quad \dots , \quad P_n = a_{n-1}P_{n-1} + P_{n-2} , \quad \dots</mrow>
+                <mrow>Q_1 = 1 , \qquad Q_2 = a_1 \phantom{a_0 + 1} , \quad \dots , \quad Q_n = a_{n-1}Q_{n-1} + Q_{n-2} , \quad \dots</mrow>
+            </md>
+            on a comme on le sait:
+            <md>
+                <mrow>a_n \lt \alpha_n + \frac{Q_{n-1}}{Q_n} = \frac{1}{Q_n|Q_n\alpha - P_n|}.</mrow>
+            </md>
+        </p>
+        <p>
+            On en déduit que si le nombre incommensurable <m>\alpha</m> est 1<degree/> <em>racine d'une équation irréductible de degré <m>r</m> à coefficients entiers</em>, ou 2<degree/> <em>défini par le corollaire</em> <xref ref="stormer-1903-cor-2" text="custom">2</xref> ou bien 3<degree/> <em>défini par le corollaire</em> <xref ref="stormer-1903-cor-1" text="custom">1</xref>, on a respectivement les inégalités suivantes, dont la première est due à Liouville<!-- Original: footnote 1, page 201 --><fn><pubtitle>Journal de Liouville</pubtitle> t. XVI.</fn>:
+            <md>
+                <mrow>a_n \lt \lambda Q_n^{r-2}, \qquad a_n \lt e^{\lambda' Q_n} \quad\text{et}\quad a_n \lt e^{\lambda'' Q_n^2}</mrow>
+            </md>
+            <m>\lambda</m>, <m>\lambda'</m> et <m>\lambda''</m> étant des constantes indépendantes de <m>n</m>. On en tire pour les nombres transcendants des conséquences analogues à celles dans mon mémoire précédemment cité<!-- Original: footnote 2, page 201 --><fn>Voir l. c. p. 156.</fn>.
+        </p>
+    </section>
+
+    <!-- Original: section 5 -->
+    <section xml:id="stormer-1903-sec-5">
+        <title>Application à la théorie des fonctions entières transcendantes à distribution ordinaire des zéros</title>
+        <p>
+            Dans un mémoire récent<!-- Original: footnote 3, page 201 --><fn><articletitle>Contribution à l'étude des fonctions méromorphes</articletitle>. <pubtitle>Annales de l'École Normale</pubtitle> 1901, p. 221 etc.</fn>, M. Borel a introduit pour les fonctions entières transcendantes une notation importante. Soit <m>F(z)</m> une telle fonction, de genre fini, et soient <m>a_1 , a_2 , \dots , a_n , \dots</m> ses zéros, pour plus de simplicité supposés simples et rangés dans l'ordre des modules croissants.
+        </p>
+        <p>
+            Soit <m>\rho</m> <em>l'ordre réel</em> de la fonction <m>F(z)</m>, c'est à dire un nombre positif tel que la série
+            <md>
+                <mrow>\sum\frac{1}{|a_n|^{\rho+\varepsilon}}</mrow>
+            </md>
+            <!-- page 202 (PDF 214) -->
+            est convergente, tandis que la série
+            <md>
+                <mrow>\sum\frac{1}{|a_n|^{\rho-\varepsilon}}</mrow>
+            </md>
+            est divergente quelque petit que soit <m>\varepsilon</m>.
+        </p>
+        <p>
+            Posons pour abréger <m>|a_n| = r_n</m>. Alors M. Borel dit, par définition, que la distribution des zéros est <em>ordinaire,</em> si l'on a
+            <md>
+                <mrow xml:id="stormer-1903-eq-29" number="yes">|F'(a_n)| \gt e^{-r_n^{\rho+\varepsilon}}</mrow>
+            </md>
+            quelque petit que soit le nombre positif <m>\varepsilon</m>, à partir du moins d'une certaine valeur de <m>n</m><!-- Original: footnote 1, page 202 --><fn>Dans le cas, où <m>a_n</m> est un zéro de multiplicité <m>m</m>, on aura seulement à remplacer dans l'inégalité <m>F'(a_n)</m> par <m>F^{(m)}(a_n)</m>. (Borel).</fn>. Dans le cas où une telle inégalité n'aura pas lieu, la distribution est dite <em>extraordinaire.</em>
+        </p>
+        <p>
+            D'après M. Borel la distribution des zéros est ordinaire pour toutes les fonctions entières usuelles. Cependant la fonction très simple <m>\sin\pi z\,.\,\sin\alpha\pi z</m> aura une distribution ordinaire ou extraordinaire selon <em>la nature arithmétique de la constante</em> <m>\alpha</m>, comme il le fait voir par des exemples.
+        </p>
+        <p>
+            Nous nous permettons de citer les passages suivants qui terminent le mémoire de M. Borel et qui mettent en évidence l'utilité des recherches arithmétiques pour ce genre de questions:
+        </p>
+        <p>
+            <!-- The original prints this quotation between guillemets. -->
+            <q>Parmi les sujets de recherches suggérés naturellement par ce qui précède il en est un sur lequel je n'insisterai pas, à cause de sa difficulté: la distribution des zéros est-elle ordinaire pour le produit de fonctions usuelles, par exemple pour le produit de deux fonctions <m>\sigma</m> correspondant toutes les deux à des invariantes <m>g_2</m> et <m>g_3</m> qui soient des nombres rationnels ou algébriques?</q>
+        </p>
+        <p>
+            Nous allons appliquer les résultats précédents pour aborder du moins des cas assez généraux de ce dernier problème.
+        </p>
+        <p>
+            Considérons en effet la fonction
+            <md>
+                <mrow>F(z) = \sigma_{(1)}(z)\cdot\sigma_{(2)}(z)</mrow>
+            </md>
+            où nous avons posé:
+            <md>
+                <mrow>\sigma_{(1)}(z) = \sigma(z \mid \omega_1 , \omega'_1)</mrow>
+                <mrow>\sigma_{(2)}(z) = \sigma(z \mid \omega_2 , \omega'_2)</mrow>
+            </md>
+            <!-- page 203 (PDF 215) -->
+            la fonction entière transcendante <m>\sigma</m> de M. Weierstrass étant définie comme d'ordinaire<!-- Original: footnote 1, page 203 --><fn>Voir p. ex. Halphen: <pubtitle>Traité des fonctions elliptiques</pubtitle> I, p. 378.</fn>.
+        </p>
+        <p>
+            Pour plus de simplicité supposons que
+            <md>
+                <mrow>\frac{\omega_2}{\omega_1} = \alpha \text{ et } \frac{\omega'_2}{\omega'_1} = \beta</mrow>
+            </md>
+            soient réels.
+        </p>
+        <p>
+            Nous allons trouver des conditions suffisantes pour que la distribution des zéros de la fonction <m>F(z)</m> soit <em>ordinaire.</em> Comme nous allons le voir, ces conditions s'expriment exclusivement par <em>des propriétés arithmétiques des nombres <m>\alpha</m> et <m>\beta</m>.</em>
+        </p>
+        <p>
+            Comme tous les zéros de la fonction <m>\sigma</m> sont simples, les zéros de <m>F(z)</m> seront simples s'ils ne sont pas communs à <m>\sigma_{(1)}(z)</m> et <m>\sigma_{(2)}(z)</m> et doubles dans le cas contraire. Par conséquent, on aura pour un zéro simple <m>z = a</m>:
+            <md>
+                <mrow xml:id="stormer-1903-eq-30-1">F'(a) = \sigma'_{(1)}(a)\cdot\sigma_{(2)}(a) \text{ ou bien } = \sigma_{(1)}(a)\sigma'_{(2)}(a) \tag{30,1}</mrow>
+            </md>
+            et pour un zéro double
+            <md>
+                <mrow xml:id="stormer-1903-eq-30-2">F''(a) = 2\sigma'_{(1)}(a)\cdot\sigma'_{(2)}(a). \tag{30,2}</mrow>
+            </md>
+        </p>
+        <p>
+            Considérons d'abord la fonction <m>\sigma_{(1)}(z)</m>. On a comme on le sait:
+            <md>
+                <mrow xml:id="stormer-1903-eq-31">\sigma_{(1)}(z + 2\tilde{\omega}_1) = \pm e^{2\tilde{\eta}_1\tilde{\omega}_1 + 2\tilde{\eta}_1z}\cdot\sigma_{(1)}(z) \tag{31}</mrow>
+            </md>
+            en posant
+            <md>
+                <mrow xml:id="stormer-1903-eq-32">\left\{\begin{aligned} \tilde{\omega}_1 \amp= m_1\omega_1 + n_1\omega'_1\\ \tilde{\eta}_1 \amp= m_1\eta_1 + n_1\eta'_1\end{aligned}\right. \tag{32}</mrow>
+            </md>
+            où <m>\eta_1</m> et <m>\eta'_1</m> sont les valeurs de la dérivée logarithmique de <m>\sigma_{(1)}(z)</m> pour <m>z = \omega_1</m> et <m>z = \omega'_1</m> respectivement, et où <m>m_1</m> et <m>n_1</m> sont entiers ou nuls. Comme on le sait tous les zéros de <m>\sigma_{(1)}(z)</m> s'obtiennent en donnant à <m>m_1</m> et <m>n_1</m> toutes les valeurs entières ou nulles. On en tire, puisque <m>\sigma'_{(1)}(0) = 1</m>, que
+            <md>
+                <mrow>\sigma'_{(1)}(2\tilde{\omega}_1) = \pm e^{2\tilde{\eta}_1\tilde{\omega}_1}.</mrow>
+            </md>
+        </p>
+        <p>
+            <!-- In this paragraph and on the next pages the accent over omega in 2 omega_1, 2 omega_2 is sometimes printed as a straight bar rather than a tilde; it is the same quantity, written \tilde throughout. -->
+            Posons <m>2\tilde{\omega}_1 = \mu + i\nu</m>, <m>\mu</m> et <m>\nu</m> étant réels, d'où <m>|2\tilde{\omega}_1|^2 = \mu^2 + \nu^2</m>. En substituant pour <m>2\tilde{\omega}_1</m>, sa valeur tirée de <xref ref="stormer-1903-eq-32" text="custom">(32)</xref> et en remarquant que <m>\frac{\omega'_1}{\omega_1}</m> a
+            <!-- page 204 (PDF 216) -->
+            sa partie purement imaginaire différente de zéro, on voit qu'on peut trouver pour <m>m_1</m> et <m>n_1</m> des expressions
+            <md>
+                <mrow xml:id="stormer-1903-eq-33">\left\{\begin{aligned} m_1 \amp= p\mu + q\nu,\\ n_1 \amp= p'\mu + q'\nu\end{aligned}\right. \tag{33}</mrow>
+            </md>
+            <m>p , q , p'</m> et <m>q'</m> étant finis.
+        </p>
+        <p>
+            Considérons maintenant <m>2\tilde{\eta}_1\tilde{\omega}_1</m>. En y substituant les valeurs de <m>\tilde{\eta}_1</m> et <m>\tilde{\omega}_1</m> tirées des équations <xref ref="stormer-1903-eq-32" text="custom">(32)</xref> et en appliquant les relations <xref ref="stormer-1903-eq-33" text="custom">(33)</xref> on voit que la partie réelle de <m>2\tilde{\eta}_1\tilde{\omega}_1</m> aura la forme <m>A\mu^2 + B\mu\nu + C\nu^2</m>, <m>A , B</m> et <m>C</m> étant indépendants de <m>\mu</m> et de <m>\nu</m> et finis. Comme d'autre part le quotient:
+            <md>
+                <!-- The sign between the two members prints as a single bar, like a dash (zoomed); read =, as the sentence ("le quotient") requires. -->
+                <mrow>\frac{|A\mu^2 + B\mu\nu + C\nu^2|}{|2\tilde{\omega}_1|^2} = \left|\frac{A\mu^2 + B\mu\nu + C\nu^2}{\mu^2 + \nu^2}\right|</mrow>
+            </md>
+            pour toutes les valeurs réelles de <m>\mu</m> et <m>\nu</m> ne surpasse pas une quantité fixe, on aura
+            <md>
+                <mrow xml:id="stormer-1903-eq-34">|\sigma'_{(1)}(2\tilde{\omega}_1)| = e^{A\mu^2 + B\mu\nu + C\nu^2} \gt e^{-K_1\cdot|2\tilde{\omega}_1|^2}, \tag{34}</mrow>
+            </md>
+            <m>K_1</m> désignant un nombre fixe indépendant du zéro <m>2\tilde{\omega}_1</m> choisi<!-- Original: footnote 1, page 204 --><fn>On tire de l'inégalité <xref ref="stormer-1903-eq-34" text="custom">(34)</xref> le résultat indiqué par M. Borel, que la distribution des zéros de la fonction <m>\sigma</m> est ordinaire.</fn>.
+        </p>
+        <p>
+            De la même manière on trouve, si <m>2\tilde{\omega}_2</m> désigne un zéro de <m>\sigma_{(2)}(z)</m>:
+            <md>
+                <!-- The exponent of |2 omega_2| is small and broken; read 2, as in (34). -->
+                <mrow xml:id="stormer-1903-eq-35">|\sigma'_{(2)}(2\tilde{\omega}_2)| \gt e^{-K_2\cdot|2\tilde{\omega}_2|^2}, \tag{35}</mrow>
+            </md>
+            <m>K_2</m> étant indépendant du zéro <m>2\tilde{\omega}_2</m> choisi.
+        </p>
+        <p>
+            <!-- As printed: "a_n| = r_n" without the opening bar, at the start of a line (zoomed). -->
+            On en tire immédiatement que <em>la distribution des zéros doubles de <m>F(z)</m> est ordinaire.</em> En effet soit <m>a_n = 2\tilde{\omega}_1 = 2\tilde{\omega}_2</m> un zéro double et posons <m>a_n| = r_n</m> alors la formule <xref ref="stormer-1903-eq-30-2" text="custom">(30,2)</xref> donne
+            <md>
+                <!-- The F carries two primes followed by a speck that may be a third; read F'', as in (30,2). -->
+                <mrow>|F''(a_n)| \gt e^{-Kr_n^2} \gt e^{-r_n^{2+\varepsilon}}</mrow>
+            </md>
+            quelque petit que soit <m>\varepsilon</m>, du moins à partir d'une certaine valeur de <m>n</m>. Comme d'autre part l'ordre réel de <m>F(z)</m> est égal à l'ordre réel de <m>\sigma</m>, c'est à dire à 2, l'énoncé se trouve démontré.
+        </p>
+        <p>
+            Considérons maintenant les zéros simples et cherchons une limite inférieure des modules <m>|\sigma_{(1)}(2\tilde{\omega}_2)|</m> et <m>|\sigma_{(2)}(2\tilde{\omega}_1)|</m>. Prenons la fonction <m>\sigma_{(1)}(z)</m> et posons
+            <md>
+                <mrow>2\tilde{\omega}_2 = 2m_2\omega_2 + 2n_2\omega'_2 = 2m_1\omega_1 + 2n_1\omega'_1 + \varepsilon</mrow>
+            </md>
+            <!-- page 205 (PDF 217) -->
+            où <m>m_1 , m_2 , n_1</m> et <m>n_2</m> sont entiers ou nuls et où <m>\varepsilon</m> est différent de zéro parceque <m>2\tilde{\omega}_2</m> est supposé zéro simple de <m>F(z)</m>. Introduisons les notations
+            <md>
+                <mrow xml:id="stormer-1903-eq-36">\left\{\begin{aligned} m_2\frac{\omega_2}{\omega_1} - m_1 \amp= m_2\alpha - m_1 = \varepsilon_m\\ n_2\frac{\omega'_2}{\omega'_1} - n_1 \amp= n_2\beta - n_1 = \varepsilon_n ,\end{aligned}\right. \tag{36}</mrow>
+            </md>
+            ce qui donne:
+            <md>
+                <mrow>\varepsilon = 2\omega_1\varepsilon_m + 2\omega'_1\varepsilon_n .</mrow>
+            </md>
+        </p>
+        <p>
+            La formule <xref ref="stormer-1903-eq-31" text="custom">(31)</xref> nous donne
+            <md>
+                <mrow>\sigma_{(1)}(2\tilde{\omega}_2) = \pm e^{2\tilde{\eta}_1\tilde{\omega}_1 + 2\tilde{\eta}_1\varepsilon}\cdot\sigma_{(1)}(\varepsilon) .</mrow>
+            </md>
+        </p>
+        <p>
+            Or, <m>\alpha</m> et <m>\beta</m> étant supposés réels, les nombres entiers <m>m_1</m> et <m>n_1</m> peuvent être choisis tels que <m>|\varepsilon_m|</m> et <m>|\varepsilon_n|</m> ne surpassent pas <m>\frac{1}{2}</m>. Par conséquent le point <m>\varepsilon</m> ne sortira pas du parallélogramme dont les sommets sont les points <m>\pm\omega_1 \pm \omega'_1</m> et par suite on peut écrire:
+            <md>
+                <mrow>\sigma_{(1)}(\varepsilon) \gt M\cdot|\varepsilon|,</mrow>
+            </md>
+            <m>M</m> étant une constante indépendante de <m>\varepsilon</m>.
+        </p>
+        <p>
+            <!-- The fraction is small and worn: a prime shows on the numerator, the subscript of the denominator is faint; read omega'_1 over omega_1, as on page 203. -->
+            D'un autre côté, <m>\frac{\omega'_1}{\omega_1}</m> ayant sa partie purement imaginaire différente de zéro, on voit aisément que
+            <md>
+                <mrow>|\varepsilon| \gt M'\cdot\varepsilon',</mrow>
+            </md>
+            où <m>M'</m> est indépendant de <m>\varepsilon</m> et où <m>\varepsilon'</m> désigne <em>la plus grande</em> des quantités <m>|\varepsilon_m|</m> et <m>|\varepsilon_n|</m>.
+        </p>
+        <p>
+            Enfin en tenant compte des relations <xref ref="stormer-1903-eq-33" text="custom">(33)</xref> et <xref ref="stormer-1903-eq-36" text="custom">(36)</xref> on trouve comme auparavant
+            <md>
+                <!-- UNREADABLE: PDF page 217, this display is badly worn; only |e^{2...}| > e^{...K...|2...|^2} shows. The exponent on the left is supplied from the formula above, the one on the right from the traces and the text ("K' étant indépendant du zéro"), on the pattern of (34). -->
+                <mrow>|e^{2\tilde{\eta}_1\tilde{\omega}_1 + 2\tilde{\eta}_1\varepsilon}| \gt e^{-K'\cdot|2\tilde{\omega}_2|^2},</mrow>
+            </md>
+            <m>K'</m> étant indépendant du zéro <m>2\tilde{\omega}_2</m> choisi.
+        </p>
+        <p>
+            En résumant ces résultats, il vient
+            <md>
+                <mrow xml:id="stormer-1903-eq-37">|\sigma_{(1)}(2\tilde{\omega}_2)| \gt e^{-H_1\cdot|2\tilde{\omega}_2|^2}\cdot\varepsilon', \tag{37}</mrow>
+            </md>
+            <m>H_1</m> étant une constante indépendante du zéro <m>2\tilde{\omega}_2</m> choisi.
+        </p>
+        <!-- page 206 (PDF 218) -->
+        <p>
+            Nous aurons à discuter trois cas différents:
+        </p>
+        <p>
+            1<degree/>. <em><m>\alpha</m> et <m>\beta</m> sont commensurables tous les deux.</em>
+        </p>
+        <p>
+            Alors <m>|\varepsilon_m|</m> et <m>|\varepsilon_n|</m> sont nuls ou plus grands qu'un nombre fixe. Comme <m>2\tilde{\omega}_2</m> est supposé zéro simple de <m>F(z)</m>, ils ne sont pas nuls tous les deux et par conséquent <m>\varepsilon'</m> sera plus grand qu'un nombre fixe <m>\mu_1</m> et
+            <md>
+                <mrow>|\sigma_{(1)}(2\tilde{\omega}_2)| \gt \mu_1\cdot e^{-H_1\cdot|2\tilde{\omega}_2|^2}</mrow>
+            </md>
+            et de même on trouve
+            <md>
+                <mrow>|\sigma_{(2)}(2\tilde{\omega}_1)| \gt \mu_2\cdot e^{-H_2\cdot|2\tilde{\omega}_1|^2}</mrow>
+            </md>
+            si <m>2\tilde{\omega}_1</m> est un zéro simple de <m>F(z)</m> appartenant à <m>\sigma_{(1)}(z)</m>. En combinant ces inégalités avec les inégalités <xref ref="stormer-1903-eq-34" text="custom">(34)</xref> et <xref ref="stormer-1903-eq-35" text="custom">(35)</xref> on aura, si <m>a_n</m> est un zéro simple de <m>F(z)</m> que
+            <md>
+                <mrow>|F'(a_n)| \gt e^{-r_n^{2+\varepsilon}}</mrow>
+            </md>
+            quelque petit que soit le nombre positif <m>\varepsilon</m>, du moins à partir d'une certaine valeur de <m>n</m>.
+        </p>
+        <p>
+            <em>Dans ce cas, la distribution des zéros de <m>F(z)</m> sera par conséquent ordinaire.</em>
+        </p>
+        <p>
+            2<degree/>. <em>L'un des nombres <m>\alpha , \beta</m>, p. ex. <m>\beta</m> est commensurable, l'autre incommensurable.</em>
+        </p>
+        <p>
+            Supposons que le nombre incommensurable <m>\alpha</m> satisfasse à la condition
+            <md>
+                <mrow>|m_2\alpha - m_1| \gt e^{-\theta(m)}</mrow>
+            </md>
+            où <m>m</m> est le plus grand des nombres <m>|m_1|</m> et <m>|m_2|</m> et où <m>\theta(m)</m> est une fonction positive non décroissante de <m>m (m \gt 0)</m>. Comme <m>\varepsilon_n</m> peut être nul on aura en tout cas
+            <md>
+                <!-- UNREADABLE: PDF page 218, the exponent of e is worn (two specks); -theta(m) is supplied from the condition just above. -->
+                <mrow>\varepsilon' \gt e^{-\theta(m)}.</mrow>
+            </md>
+        </p>
+        <p>
+            D'un autre côté, les formules <xref ref="stormer-1903-eq-32" text="custom">(32)</xref>, <xref ref="stormer-1903-eq-33" text="custom">(33)</xref> et <xref ref="stormer-1903-eq-36" text="custom">(36)</xref> font voir que le rapport <m>\frac{m}{|2\tilde{\omega}_2|}</m> ne surpasse pas une limite fixe <m>\lambda</m> de manière que
+            <md>
+                <mrow>\theta(m) \lt \theta(\lambda r)</mrow>
+            </md>
+            en désignant <m>|2\tilde{\omega}_2|</m> par <m>r</m>. Cela donne
+            <md>
+                <!-- UNREADABLE: PDF page 218, the exponent of e is worn away (traces of an H and of a parenthesis only). Left blank. -->
+                <mrow>|\sigma_{(1)}(2\tilde{\omega}_2)| \gt e^{\qquad}</mrow>
+            </md>
+            <!-- page 207 (PDF 219) -->
+            et pour <m>\sigma_{(2)}(2\tilde{\omega}_1)</m> une inégalité pareille. Par conséquent si <m>\theta(m) \lt Am^2</m> où <m>A</m> est une constante positive, on voit en combinant ces inégalités avec les inégalités <xref ref="stormer-1903-eq-34" text="custom">(34)</xref> et <xref ref="stormer-1903-eq-35" text="custom">(35)</xref>. que la fonction <m>F(z)</m> aura une distribution ordinaire de ses zéros.
+        </p>
+        <p>
+            3<degree/>. <em>Enfin soient <m>\alpha</m> et <m>\beta</m> incommensurables tous les deux</em>, et soit <m>\theta_1(m)</m> et <m>\theta_2(m)</m> les fonctions correspondantes, de manière que
+            <md>
+                <mrow>|m_2\alpha - m_1| \gt e^{-\theta_1(m)}</mrow>
+                <mrow>|m_2\beta - m_1| \gt e^{-\theta_2(m)}.</mrow>
+            </md>
+        </p>
+        <p>
+            Alors on trouve sans difficulté que <m>F(z)</m> aura une distribution ordinaire des zéros, si l'une des fonctions <m>\theta(m) \lt Am^2</m>, <m>A</m> étant une constante positive.
+        </p>
+        <p>
+            <!-- A speck precedes "Par" on the page: not a mark of the text. -->
+            Par ces calculs, qui sont très simples en principe mais qui ont exigé des développements peut-être fatigants, nous sommes arrivés au théorème suivant:
+        </p>
+        <!-- Original: Théorème 4. -->
+        <theorem xml:id="stormer-1903-thm-4">
+            <statement>
+                <p>
+                    Considérons le produit de deux fonctions <m>\sigma</m> de Weierstrass
+                    <md>
+                        <mrow>F(z) = \sigma(z \mid \omega_1 , \omega'_1)\cdot\sigma(z \mid \omega_2 , \omega'_2)</mrow>
+                    </md>
+                    où les rapports
+                    <md>
+                        <mrow>\frac{\omega_2}{\omega_1} = \alpha \quad\text{et}\quad \frac{\omega'_2}{\omega'_1} = \beta</mrow>
+                    </md>
+                    sont supposés réels et finis.
+                </p>
+                <p>
+                    La distribution des zéros de <m>F(z)</m> sera ordinaire:
+                    <ol marker="A.">
+                        <li>
+                            <p>
+                                Si <m>\alpha</m> et <m>\beta</m> sont commensurables.
+                            </p>
+                        </li>
+                        <li>
+                            <p>
+                                Si l'un des nombres <m>\alpha , \beta</m>, p. ex. <m>\beta</m> est commensurable et l'autre <m>\alpha</m> incommensurable de manière que
+                                <md>
+                                    <mrow xml:id="stormer-1903-eq-38">|n_1\alpha - n_2| \gt e^{-\lambda n^2} \tag{38}</mrow>
+                                </md>
+                                pour toutes les valeurs entières <m>n_1 , n_2</m> qui ne sont pas nuls à la fois, <m>n</m> désignant le plus grand des nombres <m>|n_1|</m> et <m>|n_2|</m> et <m>\lambda</m> désignant un nombre indépendant de <m>n</m>.
+                            </p>
+                        </li>
+                        <li>
+                            <p>
+                                Si <m>\alpha</m> et <m>\beta</m> sont incommensurables tous les deux et l'un d'eux, p. ex. <m>\alpha</m>, satisfait à l'inégalité <xref ref="stormer-1903-eq-38" text="custom">(38)</xref>.
+                            </p>
+                        </li>
+                    </ol>
+                </p>
+            </statement>
+        </theorem>
+        <!-- page 208 (PDF 220) -->
+        <p>
+            En appliquant les résultats des sections précédentes on aura ainsi le
+        </p>
+        <!-- Original: Corollaire 3: -->
+        <corollary xml:id="stormer-1903-cor-3">
+            <statement>
+                <p>
+                    La distribution des zéros de la fonction <m>F(z)</m> sera ordinaire, si l'un des nombres <m>\alpha , \beta</m>, p. ex. <m>\alpha</m> est incommensurable et
+                    <ol marker="1°">
+                        <li>
+                            <p>
+                                égal à un nombre algébrique,
+                            </p>
+                        </li>
+                        <li>
+                            <p>
+                                égal au rapport de deux logarithmes de nombres algébriques, en particulier égal au logarithme vulgaire d'un nombre algébrique,
+                            </p>
+                        </li>
+                        <li>
+                            <p>
+                                égal au rapport de deux arcs dont les sinus ou les tangentes sont algébriques,
+                            </p>
+                        </li>
+                        <li>
+                            <p>
+                                égal au rapport de deux intégrales elliptiques
+                                <md>
+                                    <mrow>\int_{z_1}^{z'_1}\frac{dz}{\sqrt{4z^3 - g_2z - g_3}} , \qquad \int_{z_2}^{z'_2}\frac{dz}{\sqrt{4z^3 - g_2z - g_3}}</mrow>
+                                </md>
+                            </p>
+                        </li>
+                    </ol>
+                </p>
+                <p>
+                    <m>z_1 , z'_1 , z_2 , z'_2 , g_2</m> et <m>g_3</m> étant des nombres algébriques, parmi lesquels <m>z'_1</m> et <m>z'_2</m> peuvent aussi être infinis.
+                </p>
+            </statement>
+        </corollary>
+        <p>
+            Les cas 2<degree/> et 3<degree/> peuvent être regardés comme cas particuliers du cas 4<degree/>. En appliquant un résultat dû à Hermite sur la fonction exponentielle<!-- Original: footnote 1, page 208 --><fn><pubtitle>Cours lithographié</pubtitle>, IVe édition, p. 73.<!-- Printed "IV" with a superscript e. --></fn>, j'ai pu suppléer les cas précédents par les suivants
+            <ul marker="">
+                <li>
+                    <p>
+                        5<degree/> <em>égal au logarithme népérien d'un nombre commensurable,</em>
+                    </p>
+                </li>
+                <li>
+                    <p>
+                        6<degree/> <em>égal à <m>e^\rho</m>, <m>\rho</m> étant commensurable;</em>
+                    </p>
+                </li>
+            </ul>
+            cependant, cela m'entraînerait trop loin d'en donner les démonstrations. En appliquant les recherches bien connues sur la fonction exponentielle de Hermite, de Lindemann et d'autres et en suivant un procédé indiqué par M. Borel<!-- Original: footnote 2, page 208 --><fn><pubtitle>Comptes Rendus</pubtitle>, 6 mars 1899.</fn> on arriverait sans doute à compléter les cas 5<degree/> et 6<degree/> par d'autres cas très généraux.
+        </p>
+        <p>
+            On voit nettement ici quel rôle joue la nature arithmétique des constantes <m>\alpha</m> et <m>\beta</m>.
+        </p>
+    </section>
 </chapter>
