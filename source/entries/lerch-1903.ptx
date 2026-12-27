@@ -34,7 +34,7 @@
             revenant à la suivante
             <md>
                 <!-- Original: (2°) -->
-                <mrow xml:id="lerch-1903-eq-2-0">\int_0^\infty e^{-ax}\varphi(x)dx = 0 \tag{2^\circ}</mrow>
+                <mrow xml:id="lerch-1903-eq-2-0">\int_0^\infty e^{-ax}\varphi(x)dx = 0 \tag{$2^\circ$}</mrow>
             </md>
             où <m>\varphi(x) = \varphi_1(x) - \varphi_2(x)</m>, nous sommes amenés à la question quand l'intégrale <m>J(a)</m> s'annule. Nous verrons que si l'équation <m>J(a) = 0</m> est satisfaite par une infinité de valeurs positives de <m>a</m> qui forment une suite arithmétique <m>a = b + km</m> <m>(m = 0 , 1 , 2 , \ldots)</m>, on aura en général <m>\varphi(x) = 0</m>, une exception ne pouvant se présenter que pour des valeurs de <m>x</m> qui constituent un certain ensemble intégrable. C'est de ce théorème général que résulte l'impossibilité de mettre sous la forme <xref ref="lerch-1903-eq-1"/> les fonctions
             <md>
@@ -170,7 +170,7 @@
             d'où pour <m>w</m> infini
             <md>
                 <!-- Original: (5°) -->
-                <mrow xml:id="lerch-1903-eq-5-0">J(a) = (a - c)\int_0^\infty e^{-(a-c)x}\psi(x)dx , \tag{5^\circ}</mrow>
+                <mrow xml:id="lerch-1903-eq-5-0">J(a) = (a - c)\int_0^\infty e^{-(a-c)x}\psi(x)dx , \tag{$5^\circ$}</mrow>
             </md>
             ce qui démontre l'existence de <m>J(a)</m>.
         </p>
