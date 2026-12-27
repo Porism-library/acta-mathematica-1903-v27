@@ -1,8 +1,431 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="mansion-1903" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Sur la méthode d'Abel pour l'inversion de la première intégrale elliptique, dans le cas où le module a une valeur imaginaire complexe</title>
+    <!-- Byline as printed: "par P. Mansion à Gand". -->
     <author>P. Mansion</author>
-    <p>
-        Not yet transcribed (printed pages 353-364).
-    </p>
+
+    <!-- page 353 (PDF 365) -->
+    <!-- The names Abel, Legendre, Cauchy and Jacobi are set in small capitals throughout: typography. -->
+    <!-- Radicals are mostly printed short (the bar over the first symbol only, or broken); each is written to the extent the mathematics requires, as in the places where the bar is printed whole. -->
+    <!-- Original: 1. -->
+    <section xml:id="mansion-1903-art-1">
+        <title>Objet de cette Note</title>
+        <p>
+            La méthode d'Abel pour opérer l'inversion de la première intégrale elliptique de Legendre et établir les propriétés fondamentales de la fonction inverse est, croyons-nous, l'une des plus simples et des plus naturelles qui aient été proposées dans ce but.
+        </p>
+        <p>
+            En général, Abel n'a considéré dans ses Mémoires que des intégrales ou des fonctions elliptiques de module réel. Mais il a fait remarquer que les résultats auxquels il arrive s'appliquent le plus souvent au cas où le module est imaginaire. <q>Ce théorème, dit-il, en parlant de la double périodicité, a lieu généralement quelles que soient les quantités <m>e</m> et <m>c</m>, réelles ou imaginaires. Je l'ai démontré pour le cas où <m>e^2</m> est négatif et <m>c^2</m> positif dans le mémoire précédent. Les quantités <m>\omega , \omega'</m> sont toujours dans un rapport imaginaire</q> (<pubtitle>Oeuvres</pubtitle>, tome I, première édition, p. 254; 2e édition, p. 404<ndash/>405). Ailleurs <q>Les formules présentées dans ce qui précède ont lieu, avec quelques restrictions, le module <m>c</m> étant quelconque, réel ou imaginaire</q> (<em>Ibid.</em>, première édition, p. 335; 2e édition, p. 528).<!-- Original: footnote 1, page 353 --><fn xml:id="mansion-1903-fn-1">Les derniers éditeurs d'Abel disent à ce propos: <q>Nous avons cherché en vain, dans les manuscrits d'Abel une indication de la méthode dont il comptait se servir pour étendre ses résultats aux modules imaginaires</q> (<pubtitle>Oeuvres</pubtitle>, t. II, p. 310).</fn>
+        </p>
+        <p>
+            <!-- page 354 (PDF 366) -->
+            Nous nous proposons de montrer, dans cette Note<!-- Original: footnote 1, page 354 --><fn xml:id="mansion-1903-fn-2">Nous avons donné une esquisse du présent travail (nº <xref ref="mansion-1903-art-2" text="custom">2</xref> et <xref ref="mansion-1903-art-3" text="custom">3</xref>, premiers alinéas et les remarques du nº <xref ref="mansion-1903-remarques" text="custom">4</xref>) dans les <pubtitle>Annales de la société scientifique de Bruxelles</pubtitle>, 1898, t. XXI, 1ère partie, pp. 90<ndash/>91, mais sans prouver que sn, cn, dn sont des fonctions bien déterminées. <mdash/> Dans le même recueil, 1900, t. XXIII, 1ère partie, pp. 55<ndash/>57, nous avons traité le cas où <m>k^2</m> est réel, mais non compris entre <m>0</m> et <m>1</m>. <mdash/> Nous avons annoncé les résultats établis ici dans les thèses 16, 17 et 18 annexées à notre dissertation inaugurale: <pubtitle>Théorie de la multiplication et de la transformation des fonctions elliptiques</pubtitle> (Paris, Gauthier-Villars, 1870).</fn>, que l'on peut étendre, d'une manière naturelle, la méthode d'exposition des principes de la théorie des fonctions elliptiques d'Abel au cas où le module est une quantité imaginaire complexe. Pour abréger, nous supposerons le module <m>k^2</m> de la forme <m>\rho e^{\alpha i}</m>, <m>\rho</m> étant positif et <m>\alpha</m> compris entre <m>0</m> et <m>\pi</m>. Si <m>\alpha</m> était compris entre <m>\pi</m> et <m>2\pi</m>, le module complémentaire <m>k'^2 = 1 - k^2</m> serait de la forme <m>\rho' e^{\alpha' i}</m>, <m>\rho'</m> étant positif et <m>\alpha'</m> compris entre <m>0</m> et <m>\pi</m>. On peut donc faire, par rapport à <m>k'^2</m>, tous les raisonnements que nous allons faire par rapport à <m>k^2</m>, dans les intégrales dont il est question dans les nºs <xref ref="mansion-1903-art-2" text="custom">2</xref> et <xref ref="mansion-1903-art-3" text="custom">3</xref>. On trouve, en effet, en posant <m>t_2 = [s^2 : (1 + s^2)]</m><!-- As printed: t with a subscript 2 (for t², as the substitution requires). -->,
+            <md>
+                <mrow>\int_0^t \frac{dt}{\sqrt{1 - t^2}\sqrt{1 - k^2 t^2}} = \int_0^s \frac{ds}{\sqrt{1 + s^2}\sqrt{1 + k'^2 s^2}} ,</mrow>
+            </md>
+            et, de même, en faisant <m>s^2 = \dfrac{t^2}{1 - t^2}</m>,
+            <!-- UNREADABLE: PDF page 366, the upper limit of the first integral (a dot only; s by the substitution) and, in the second radical of the right-hand side, the minus sign and the exponent of k' (the page shows only "√1   k' t²"); read 1 - k'^2 t^2, as the substitution requires. -->
+            <md>
+                <mrow>\int_0^s \frac{ds}{\sqrt{1 + s^2}\sqrt{1 + k^2 s^2}} = \int_0^t \frac{dt}{\sqrt{1 - t^2}\sqrt{1 - k'^2 t^2}} .</mrow>
+            </md>
+        </p>
+        <p>
+            Nous n'employons, dans les démonstrations qui suivent, que des principes tous connus d'Abel et démontrés dans le <pubtitle>Cours d'analyse</pubtitle> de Cauchy (1821) ou, pour le théorème du nº <xref ref="mansion-1903-art-6-v" text="custom">6, V</xref>, dans le <pubtitle>Mémoire sur les intégrales définies prises entre des limites imaginaires</pubtitle> (Paris, De Bure, 1825), du même géomètre.
+        </p>
+    </section>
+
+    <!-- Original: 2. -->
+    <section xml:id="mansion-1903-art-2">
+        <title/>
+        <!-- Original: Théorème I. -->
+        <theorem xml:id="mansion-1903-thm-1">
+            <title>I</title>
+            <statement>
+                <p>
+                    La courbe représentée, en coordonnées rectangulaires, par l'équation
+                    <md>
+                        <mrow>x + yi = \int_0^t \frac{dt}{\sqrt{1 - t^2}\sqrt{1 - k^2 t^2}} ,</mrow>
+                    </md>
+                    <!-- page 355 (PDF 367) -->
+                    où <m>k^2 = \rho e^{\alpha i}</m>, <m>\rho</m> étant positif, <m>\alpha</m> compris entre <m>0</m> et <m>\pi</m>, <m>t</m> variant de <m>0</m> à l'unité en restant réel et les radicaux ayant l'unité pour valeur initiale, est comprise dans l'angle <m>\frac{1}{2}(\pi - \alpha)</m> compté à partir de l'axe des <m>x</m> et n'a aucun point double.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            L'argument de <m>k^2</m> et, par suite, celui de <m>k^2 t^2</m> étant <m>\alpha</m>, celui de <m>-k^2 t^2</m> sera <m>-\pi + \alpha</m>; celui de <m>1 - k^2 t^2</m> sera compris entre <m>0</m> et <m>-\pi + \alpha</m><!-- UNREADABLE: PDF page 367, the minus sign before π is not inked (a blank space stands in its place); supplied, as the preceding -π + α and the following -½π + ½α require. -->. L'argument de <m>\sqrt{1 - k^2 t^2}</m> sera compris entre <m>0</m> et <m>-\frac{1}{2}\pi + \frac{1}{2}\alpha</m>, ou entre ces mêmes quantitées augmentées de <m>\pi</m>; mais on devra choisir la première valeur, car pour <m>t</m> tendant vers zéro, l'argument de <m>\sqrt{1 - k^2 t^2}</m> doit tendre vers l'argument de <m>1</m>; or, dans la seconde hypothèse, l'argument de <m>\sqrt{1 - k^2 t^2}</m> tendrait vers <m>\pi</m>, c'est-à-dire vers l'argument de <m>-1</m>. L'argument de <m>\sqrt{1 - k^2 t^2}</m> étant compris entre <m>0</m> et <m>-\frac{1}{2}\pi + \frac{1}{2}\alpha</m>, celui de <m>(1 : \sqrt{1 - k^2 t^2})</m> est compris entre <m>0</m> et <m>\frac{1}{2}\pi - \frac{1}{2}\alpha</m>.
+        </p>
+        <p>
+            L'intégrale <m>x + yi</m> est la limite de la somme d'expressions <m>(1 : \sqrt{1 - k^2 t^2})</m>, multipliées par des quantités positives <m>(dt : \sqrt{1 - t^2})</m>; l'argument de cette somme et, par suite, de l'intégrale est donc aussi compris entre <m>0</m> et <m>\frac{1}{2}\pi - \frac{1}{2}\alpha</m>. La courbe est donc comprise toute entière dans l'angle <m>\frac{1}{2}(\pi - \alpha)</m> compté à partir de l'axe des <m>x</m>.
+        </p>
+        <p>
+            Posons <m>x + yi = re^{\beta i}</m>, <m>r</m> étant positif. Je dis que <m>\beta</m> et <m>r</m> croissent en même temps que <m>t</m>. En effet, la valeur absolue de l'argument de <m>1 - k^2 t^2</m> croît de <m>0</m> à <m>\pi - \alpha</m> quand <m>t</m> varie de <m>0</m> à <m>\infty</m>, comme on le voit en construisant le parallélogramme ayant pour côtés <m>1</m> et <m>-k^2 t^2</m>; la valeur absolue de l'argument de <m>\sqrt{1 - k^2 t^2}</m> ou la valeur de l'argument de <m>(1 : \sqrt{1 - k^2 t^2})</m> croît de <m>0</m> à <m>\frac{1}{2}\pi - \frac{1}{2}\alpha</m>, quand <m>t</m> varie de <m>0</m> à <m>\infty</m>. L'argument de la somme des éléments de l'intégrale et, par suite, celui de l'intégrale elle-même croît donc avec <m>t</m>.
+        </p>
+        <p>
+            La valeur de <m>r</m> va aussi en croissant avec <m>t</m>, parce que le module de la somme de deux ou plusieurs quantités complexes dont les arguments diffèrent de moins de <m>\frac{1}{2}\pi</m> est supérieure au module de chacune d'elles. A mesure que l'on considère un plus grand nombre d'éléments de l'intégrale, le module de leur somme et, par suite, celui de l'intégrale augmente.
+        </p>
+        <p>
+            <!-- page 356 (PDF 368) -->
+            Soit
+            <md>
+                <mrow>\sqrt{1 - k^2 t^2} = m + ni \quad \text{ou} \quad 1 - \rho t^2 \cos\alpha - i\rho t^2 \sin\alpha = m^2 - n^2 + 2mni ,</mrow>
+            </md>
+            d'où il résulte que
+            <md>
+                <mrow>2mn = -\rho t^2 \sin\alpha , \qquad -\frac{m}{n} = \frac{\rho t^2 \sin\alpha}{2n^2} .</mrow>
+            </md>
+            On aura
+            <!-- The radical in the two denominators covers 1 - t² only (dt divided by √(1 - t²)(m + ni)); its bar runs into the fraction bar. -->
+            <md>
+                <mrow>x + yi = \int_0^t \frac{m - ni}{\sqrt{1 - t^2}(m^2 + n^2)}\, dt , \qquad \frac{dx}{dt} + i\frac{dy}{dt} = \frac{m - ni}{\sqrt{1 - t^2}(m^2 + n^2)} ,</mrow>
+                <mrow>\frac{dx}{dy} = -\frac{m}{n} = \frac{\rho t^2 \sin\alpha}{2n^2} \gt 0 .</mrow>
+            </md>
+            Donc <m>x</m> croît en même que <m>y = r\sin\beta</m>, quand <m>t</m> croît de <m>0</m> à <m>1</m>.
+        </p>
+        <p>
+            La courbe <m>x + yi = re^{\beta i}</m> est donc telle que <m>x , y , r , \beta</m> croissent avec <m>t</m> et cette courbe n'a aucun point double quand <m>t</m> varie de zéro à l'unité.
+        </p>
+    </section>
+
+    <!-- Original: 3. -->
+    <section xml:id="mansion-1903-art-3">
+        <title/>
+        <!-- Original: Théorème II. -->
+        <theorem xml:id="mansion-1903-thm-2">
+            <title>II</title>
+            <statement>
+                <p>
+                    La courbe représentée en coordonnées rectangulaires par l'équation
+                    <md>
+                        <mrow>x' + y'i = i\int_0^s \frac{ds}{\sqrt{1 + s^2}\sqrt{1 + k^2 s^2}} ,</mrow>
+                    </md>
+                    où <m>k^2 = \rho e^{\alpha i}</m>, <m>\rho</m> étant positif, <m>\alpha</m> compris entre <m>0</m> et <m>\pi</m>, <m>s</m> variant de <m>0</m> à <m>+\infty</m> en restant réel et les radicaux ayant l'unité pour valeur initiale, est comprise dans l'angle <m>\frac{1}{2}\alpha</m> compté à partir de l'axe des <m>y</m>, dans l'angle des <m>x</m> et des <m>y</m> positifs, et n'a aucun point double.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            L'argument de <m>k^2</m> et, par suite, celui de <m>k^2 s^2</m> étant <m>\alpha</m>, celui de <m>1 + k^2 s^2</m> est compris entre <m>0</m> et <m>\alpha</m>; celui de <m>\sqrt{1 + k^2 s^2}</m> est compris entre <m>0</m> et <m>\frac{1}{2}\alpha</m>, ou entre ces quantités augmentées de <m>\pi</m>; mais on doit choisir la première valeur, parce que, pour <m>s</m> tendant vers zéro, l'argument de <m>\sqrt{1 + k^2 s^2}</m> doit tendre vers l'argument de <m>1</m>; or, dans la seconde hypothèse, l'argument de ce radical tendrait vers <m>\pi</m>, c'est-à-dire vers l'argument de <m>-1</m>. L'argument de <m>\sqrt{1 + k^2 s^2}</m> étant compris entre <m>0</m> et <m>\frac{1}{2}\alpha</m>, celui de <m>(1 : \sqrt{1 + k^2 s^2})</m> est compris entre <m>0</m> et <m>-\frac{1}{2}\alpha</m> et celui de <m>(i : \sqrt{1 + k^2 s^2})</m> entre <m>\frac{1}{2}\pi</m> et <m>\frac{1}{2}\pi - \frac{1}{2}\alpha</m>.
+        </p>
+        <p>
+            <!-- page 357 (PDF 369) -->
+            L'intégrale <m>x' + y'i</m> est la limite de la somme d'expressions <m>(i : \sqrt{1 + k^2 s^2})</m> multipliées par des quantités positives <m>(ds : \sqrt{1 + s^2})</m>; l'argument de la somme et, par suite, celui de l'intégrale sera donc aussi compris entre <m>\frac{1}{2}\pi</m> et <m>\frac{1}{2}\pi - \frac{1}{2}\alpha</m>. La courbe est donc comprise toute entière dans l'angle <m>\frac{1}{2}\alpha</m> compté à partir de l'axe des <m>y</m>.
+        </p>
+        <p>
+            Posons <m>x' + y'i = r'e^{\beta' i}</m>, <m>r'</m> étant positif. Je dis que <m>\beta'</m> décroît et que <m>r'</m> croît quand <m>s</m> croît. En effet, l'argument de <m>1 + k^2 s^2</m> croît de <m>0</m> à <m>\alpha</m>, celui de <m>\sqrt{1 + k^2 s^2}</m> de <m>0</m> à <m>\frac{1}{2}\alpha</m> quand <m>s</m> varie de <m>0</m> à <m>\infty</m>, comme on le voit en construisant le parallélogramme ayant pour côtés <m>1</m> et <m>k^2 s^2</m>; la valeur de l'argument de <m>(i : \sqrt{1 + k^2 s^2})</m> décroît donc de <m>\frac{1}{2}\pi</m> à <m>\frac{1}{2}\pi - \frac{1}{2}\alpha</m> dans les mêmes circonstances. Il en résulte immédiatement que l'argument de la somme des éléments de l'intégrale et, par suite, celui de l'intégrale elle-même décroît quand <m>s</m> croît.
+        </p>
+        <p>
+            La valeur de <m>r'</m> va en croissant avec <m>s</m>, parce que le module de la somme de deux ou plusieurs quantités complexes dont les arguments diffèrent de moins de <m>\frac{1}{2}\pi</m> est supérieur au module de chacune d'elles. A mesure que l'on considère un plus grand nombre d'éléments de l'intégrale, le module de leur somme et, par suite, celui de l'intégrale augmente.
+        </p>
+        <p>
+            Soit
+            <md>
+                <mrow>\sqrt{1 + k^2 s^2} = m' + n'i \quad \text{ou} \quad 1 + \rho s^2 \cos\alpha + i\rho s^2 \sin\alpha = m'^2 - n'^2 + 2m'n'i ,</mrow>
+            </md>
+            d'où il résulte que
+            <md>
+                <mrow>2m'n' = \rho s^2 \sin\alpha , \qquad \frac{m'}{n'} = \frac{\rho s^2 \sin\alpha}{2n'^2} .</mrow>
+            </md>
+            On aura
+            <!-- As on page 356, the radical in the two denominators covers 1 + s² only. -->
+            <md>
+                <mrow>x' + y'i = i\int_0^s \frac{m' - n'i}{\sqrt{1 + s^2}(m'^2 + n'^2)}\, ds , \qquad \frac{dx'}{ds} + i\frac{dy'}{ds} = \frac{m'i + n'}{\sqrt{1 + s^2}(m'^2 + n'^2)} ,</mrow>
+                <mrow>\frac{dy'}{dx'} = \frac{m'}{n'} = \frac{\rho s^2 \sin\alpha}{2n'^2} \gt 0 .</mrow>
+            </md>
+            Donc <m>y'</m> croît en même temps que <m>x' = r'\cos\beta'</m> quand <m>s</m> croît de <m>0</m> à <m>\infty</m>.
+        </p>
+        <p>
+            La courbe <m>x' + y'i = r'e^{\beta' i}</m> est donc telle que <m>x' , y' , r' , -\beta'</m> croissent avec <m>s</m> et cette courbe n'a aucun point double quand <m>s</m> varie de <m>0</m> à l'infini.
+        </p>
+    </section>
+
+    <!-- page 358 (PDF 370) -->
+    <!-- Original: 4. -->
+    <section xml:id="mansion-1903-art-4">
+        <title/>
+        <!-- Original: Théorème III. -->
+        <theorem xml:id="mansion-1903-thm-3">
+            <title>III</title>
+            <statement>
+                <p>
+                    Si l'on fait glisser parallèlement à elle-même la première courbe <m>(x , y)</m> de manière que son point initial <m>(0 , 0)</m> décrive la seconde <m>(x' , y')</m>, ou, inversement, la seconde <m>(x' , y')</m> de manière que son point initial <m>(0 , 0)</m> décrive la première <m>(x , y)</m>, chacune des deux courbes, dans son mouvement, balayera la surface d'un parallélogramme curviligne, en ne passant qu'une seule fois par chacun de ses points.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Posons
+            <md>
+                <mrow>K = \int_0^1 \frac{dt}{\sqrt{1 - t^2}\sqrt{1 - k^2 t^2}} , \qquad K'i = i\int_0^\infty \frac{ds}{\sqrt{1 + s^2}\sqrt{1 + k^2 s^2}} .</mrow>
+            </md>
+        </p>
+        <!-- The figure stands in the middle of the next sentence, between "de manière que x + yi" and "varie de 0 à K". -->
+        <p>
+            D'après la définition du parallélogramme curviligne, ses points s'obtiennent en faisant varier <m>t</m> de <m>0</m> à <m>1</m>, <m>s</m> de <m>0</m> à <m>\infty</m>, de manière que <m>x + yi</m> varie de <m>0</m> à <m>K</m>, <m>x' + y'i</m> de <m>0</m> à <m>K'i</m>, <m>x , y , x' , y'</m> allant d'ailleurs sans cesse en croissant, comme on l'a vu dans les théorèmes <xref ref="mansion-1903-thm-1" text="custom">I</xref> et <xref ref="mansion-1903-thm-2" text="custom">II</xref>. Un point quelconque de ce parallélogramme sera donc représenté par <m>x + yi + x' + y'i</m>.
+        </p>
+        <figure xml:id="mansion-1903-fig-1">
+            <!-- The original prints no number and no caption for this figure. -->
+            <caption/>
+            <image source="mansion-1903-figure-1" width="40%">
+                <description><p>The curvilinear parallelogram. Four corners: O at the lower left, K at the lower right, K'i at the upper left, K + K'i at the upper right. The lower and upper sides are slightly curved, nearly horizontal; the left and right sides are curves rising to the right, so that the figure leans to the right.</p></description>
+            </image>
+        </figure>
+        <p>
+            Je dis qu'il est impossible que le même point soit représenté par une expression de même forme <m>X + Yi + X' + Y'i</m>, <m>X + Yi</m> étant un point de la première courbe correspondant à une valeur <m>T</m> de la limite supérieure de la première intégrale, <m>X' + Y'i</m> étant un point de la seconde courbe correspondant à une valeur <m>S</m> de la limite supérieure de la seconde intégrale.
+        </p>
+        <p>
+            En effet, l'égalité
+            <md>
+                <mrow>x + yi + x' + y'i = X + Yi + X' + Y'i ,</mrow>
+            </md>
+            ou
+            <!-- The minus signs under the radicals of the first and third integrals are faint. -->
+            <md>
+                <mrow>\int_0^t \frac{dt}{\sqrt{1 - t^2}\sqrt{1 - k^2 t^2}} + i\int_0^s \frac{ds}{\sqrt{1 + s^2}\sqrt{1 + k^2 s^2}} = \int_0^T \frac{dt}{\sqrt{1 - t^2}\sqrt{1 - k^2 t^2}} + i\int_0^S \frac{ds}{\sqrt{1 + s^2}\sqrt{1 + k^2 s^2}} ,</mrow>
+            </md>
+            <!-- page 359 (PDF 371) -->
+            peut s'écrire
+            <!-- Limits read at 600 dpi: the first integral from t (below) to T (above), the second from S (below) to s (above, faint). -->
+            <md>
+                <mrow>\int_t^T \frac{dt}{\sqrt{1 - t^2}\sqrt{1 - k^2 t^2}} = i\int_S^s \frac{ds}{\sqrt{1 + s^2}\sqrt{1 + k^2 s^2}} .</mrow>
+            </md>
+            Or cette dernière égalité est impossible; car, on a vu, dans l'étude des deux courbes, que, à <m>\pi</m> près, l'argument de la première intégrale est compris entre <m>0</m> et <m>\frac{1}{2}\pi - \frac{1}{2}\alpha</m>, celui de la seconde multipliée par <m>i</m>, entre <m>\frac{1}{2}\pi - \frac{1}{2}\alpha</m> et <m>\frac{1}{2}\pi</m>.
+        </p>
+        <paragraphs xml:id="mansion-1903-remarques">
+            <title>Remarques</title>
+            <p>
+                I. Il n'est pas sans intérêt d'observer que si l'on pose
+                <md>
+                    <mrow>K = Re^{Bi} , \qquad K'i = R'e^{B'i} ,</mrow>
+                </md>
+                on a
+                <md>
+                    <mrow>\frac{1}{2}\pi \gt B' \gt \frac{1}{2}\pi - \frac{1}{2}\alpha \gt B \gt 0</mrow>
+                </md>
+                et, par suite,
+                <md>
+                    <mrow>\frac{1}{2}\pi \gt B' - B \gt 0 .</mrow>
+                </md>
+                Il en résulte que
+                <md>
+                    <mrow>\frac{K'i}{K} = \frac{R'}{R} e^{(B' - B)i} = \frac{R'}{R}\cos(B' - B) + i\frac{R'}{R}\sin(B' - B) .</mrow>
+                </md>
+                Le coefficient de <m>i</m>, dans la valeur de <m>(K'i : K)</m>, est donc positif.
+            </p>
+            <p>
+                II. Dans le cas où <m>\alpha</m> est compris entre <m>\pi</m> et <m>2\pi</m>, et, par suite, <m>\alpha'</m> entre <m>0</m> et <m>\pi</m>, on trouve aisément que l'on a
+                <md>
+                    <mrow>0 \gt B \gt -\frac{1}{2}\alpha' , \qquad \frac{1}{2}\pi \lt B' \lt \pi - \frac{1}{2}\alpha' , \qquad \frac{1}{2}\pi \lt B' - B \lt \pi</mrow>
+                </md>
+                et le coefficient de <m>i</m> est encore positif.
+            </p>
+        </paragraphs>
+    </section>
+
+    <!-- Original: 5. -->
+    <section xml:id="mansion-1903-art-5">
+        <title>Inversion</title>
+        <!-- Original: I. -->
+        <paragraphs xml:id="mansion-1903-art-5-i">
+            <title>I</title>
+            <p>
+                Posons, dans l'intégrale du nº <xref ref="mansion-1903-art-2" text="custom">2</xref>, <m>t = \sin\varphi</m>, <m>z = x + yi</m>. Nous aurons
+                <!-- The display is faint: the upper limit, the radical and its minus sign are barely visible; read as the same integral elsewhere (PDF 372). -->
+                <md>
+                    <mrow>z = \int_0^\varphi \frac{d\varphi}{\sqrt{1 - k^2 \sin^2\varphi}} .</mrow>
+                </md>
+            </p>
+            <p>
+                <!-- page 360 (PDF 372) -->
+                Si nous écrivons, comme dans le cas où <m>k^2</m> est positif et inférieur à <m>1</m>,
+                <md>
+                    <mrow>\varphi = \am z , \quad t = \sin\varphi = \sin\am z = \sn z , \quad \sqrt{1 - t^2} = \cos\varphi = \cos\am z = \cn z ,</mrow>
+                    <mrow>\sqrt{1 - k^2 t^2} = \sqrt{1 - k^2 \sin^2\varphi} = \Delta\varphi = \Delta\am z = \dn z ,</mrow>
+                </md>
+                les fonctions <m>\sn z , \cn z , \dn z</m> seront des fonctions bien déterminées de <m>z</m>, puisque la courbe <m>(x , y)</m> n'a pas de point double, et cela, pour toutes les valeurs de <m>\varphi</m>, de <m>0</m> à <m>\frac{1}{2}\pi</m>.
+            </p>
+            <p>
+                Mais rien n'empêche de faire croître <m>\varphi</m> indéfiniment ou de lui donner des valeurs négatives, le radical <m>\sqrt{1 - t^2}</m> de l'intégrale primitive ayant toujours le signe de <m>\cos\varphi</m>. La variable <m>z</m> prendra des valeurs bien déterminées de <m>0</m> à <m>K</m> d'abord, puis de <m>K</m> à <m>2K</m>, de <m>2K</m> à <m>3K</m>, etc. et de même de <m>0</m> à <m>-nK</m>, <m>n</m> étant aussi grand qu'on le veut; la courbe <m>(x , y)</m> correspondante s'étendra jusqu'à l'infini dans les deux sens, sans avoir de point double.
+            </p>
+            <p>
+                Nous tirons immédiatement de là, comme dans le cas où <m>k^2</m> est positif et inférieur à l'unité, les propriétés fondamentales de sn, cn, dn, <em>quand</em> sn <em>est réel</em>, mais non le théorème de l'addition:
+                <!-- Original: (1) -->
+                <md>
+                    <mrow xml:id="mansion-1903-eq-1" number="yes">\sn^2 z + \cn^2 z = 1 , \qquad k^2 \sn^2 z + \dn^2 z = 1 ;</mrow>
+                </md>
+                <!-- Original: (2) -->
+                <md>
+                    <mrow xml:id="mansion-1903-eq-2" number="yes">D\sn z = \cn z \dn z , \quad D\cn z = -\sn z \dn z , \quad D\dn z = -k^2 \sn z \cn z ;</mrow>
+                </md>
+                <!-- Original: (3) -->
+                <md>
+                    <mrow xml:id="mansion-1903-eq-3" number="yes">\sn(-z) = -\sn z , \qquad \cn(-z) = \cn z , \qquad \dn(-z) = \dn z ;</mrow>
+                </md>
+                <!-- Original: (4) -->
+                <md>
+                    <mrow xml:id="mansion-1903-eq-4" number="yes">\sn 0 = 0 , \qquad \cn 0 = 1 , \qquad \dn 0 = 1 ;</mrow>
+                </md>
+                <!-- Original: (5) -->
+                <md>
+                    <mrow xml:id="mansion-1903-eq-5" number="yes">\sn K = 1 , \qquad \cn K = 0 , \qquad \dn K = k' ;</mrow>
+                </md>
+                <!-- Original: (7). As printed: no equation (6) in the article; the label after (5) is (7) (read at 600 dpi). -->
+                <md>
+                    <mrow xml:id="mansion-1903-eq-7">\sn(z + 2K) = -\sn z , \quad \cn(z + 2K) = -\cn z , \quad \dn(z + 2K) = \dn z . \tag{7}</mrow>
+                </md>
+            </p>
+        </paragraphs>
+        <!-- Original: II. -->
+        <paragraphs xml:id="mansion-1903-art-5-ii">
+            <title>II</title>
+            <p>
+                Si l'on fait <m>t = si</m>, dans la première intégrale, elle se transforme dans la seconde, considérée au nº <xref ref="mansion-1903-art-3" text="custom">3</xref>, savoir:
+                <!-- The lower limit of the first integral and the minus sign under its first radical are faint. -->
+                <md>
+                    <mrow>\int_0^t \frac{dt}{\sqrt{1 - t^2}\sqrt{1 - k^2 t^2}} = i\int_0^s \frac{ds}{\sqrt{1 + s^2}\sqrt{1 + k^2 s^2}} .</mrow>
+                </md>
+                Dans celle-ci on peut faire varier sans inconvénient <m>s</m> de <m>0</m> à <m>\infty</m>.
+            </p>
+            <p>
+                <!-- page 361 (PDF 373) -->
+                Posons
+                <md>
+                    <mrow>z'i = x' + y'i , \qquad s^2 = \frac{u^2}{1 - u^2} , \qquad u = \sin\psi ,</mrow>
+                </md>
+                il viendra
+                <!-- As printed: no factor i before the first integral (read at 600 dpi). -->
+                <md>
+                    <mrow>z'i = \int_0^s \frac{ds}{\sqrt{1 + s^2}\sqrt{1 + k^2 s^2}} = i\int_0^u \frac{du}{\sqrt{1 - u^2}\sqrt{1 - k'^2 u^2}} = i\int_0^\psi \frac{d\psi}{\sqrt{1 - k'^2 \sin^2\psi}} .</mrow>
+                </md>
+                On a immédiatement, d'après <xref ref="mansion-1903-art-5-i" text="custom">5, I</xref>, en mettant le module <m>k'</m> en évidence,
+                <!-- As printed: dn(z', k), with k unprimed (read at 600 dpi). -->
+                <md>
+                    <mrow>\sin\psi = \sn(z' , k') , \qquad \cos\psi = \cn(z' , k') , \qquad \sqrt{1 - k'^2 \sin^2\psi} = \dn(z' , k) .</mrow>
+                </md>
+                On a aussi
+                <!-- Original: (8) -->
+                <md>
+                    <mrow xml:id="mansion-1903-eq-8">t = si = i\operatorname{tang}\psi , \qquad \sqrt{1 - t^2} = \sqrt{1 + s^2} = \frac{1}{\cos\psi} , \tag{8}</mrow>
+                    <mrow>\sqrt{1 - k^2 t^2} = \sqrt{1 + k^2 s^2} = \frac{\sqrt{1 - k'^2 \sin^2\psi}}{\cos\psi}</mrow>
+                </md>
+                les signes des expressions en <m>\psi</m> étant déterminées par la valeur initiale des radicaux. Si l'on pose
+                <md>
+                    <mrow>t = \sn(z'i , k) , \qquad \sqrt{1 - t^2} = \cn(z'i , k) , \qquad \sqrt{1 - k^2 t^2} = \dn(z'i , k) ,</mrow>
+                </md>
+                les fonctions <m>\sn(z'i , k) , \cn(z'i , k) , \dn(z'i , k)</m> seront des fonctions bien déterminées de <m>z'i</m>, puisque la courbe <m>(x' , y')</m> n'a pas de point double, pour toutes les valeurs de <m>s</m> de <m>0</m> à <m>\infty</m>, ou de <m>\varphi</m><!-- As printed: φ (curly phi, read at 600 dpi), where the variable of this paragraph is ψ. --> de <m>0</m> à <m>\frac{1}{2}\pi</m>.
+            </p>
+            <p>
+                Les relations <xref ref="mansion-1903-eq-8" text="custom">(8)</xref> donneront d'ailleurs, comme dans le cas où <m>k^2</m> est positif et inférieur à l'unité, les formules de la transformation imaginaire d'Abel et de Jacobi:
+                <!-- Original: (9) -->
+                <md>
+                    <mrow xml:id="mansion-1903-eq-9">\sn(z'i , k) = i\frac{\sn(z' , k')}{\cn(z' , k')} , \qquad \cn(z'i , k) = \frac{1}{\cn(z' , k')} , \tag{9}</mrow>
+                    <mrow>\dn(z'i , k) = \frac{\dn(z' , k')}{\cn(z' , k')} .</mrow>
+                </md>
+            </p>
+            <p>
+                Rien n'empêche de faire croitre <m>\psi</m> indéfiniment ou de lui donner des valeurs négatives, les radicaux <m>\sqrt{1 - t^2} , \sqrt{1 - k^2 t^2}</m> ayant toujours le signe de <m>\cos\psi</m>. La variable <m>z'i</m> prendra des valeurs bien déterminées de <m>0</m> à <m>K'i</m> d'abord, de <m>K'i</m> à <m>2K'i</m>, de <m>2K'i</m> à <m>3K'i</m>, etc., et, de même, de zéro à <m>-nK'i</m>,
+                <!-- page 362 (PDF 374) -->
+                <m>n</m> étant aussi grand qu'on le veut; la courbe correspondante <m>(x' , y')</m> s'étendra de <m>0</m> à <m>\infty</m>, dans les deux sens, sans avoir de point double.
+            </p>
+            <p>
+                Nous tirons sans peine de ce qui précède, <em>pour la variable <m>z'i</m></em>, les propriétés fondamentales exprimées par les équations <xref ref="mansion-1903-eq-1"/>, <xref ref="mansion-1903-eq-2"/>, <xref ref="mansion-1903-eq-3"/> et, de plus, les suivantes:
+                <!-- Original: (10) -->
+                <md>
+                    <mrow xml:id="mansion-1903-eq-10">\sn K'i = i\,.\,\infty , \qquad \cn K'i = \infty , \qquad \dn K'i = k\,.\,\infty ; \tag{10}</mrow>
+                </md>
+                <!-- Original: (11) -->
+                <md>
+                    <mrow xml:id="mansion-1903-eq-11">\sn(z'i + 2K'i) = \sn z'i , \qquad \cn(z'i + 2K'i) = -\cn z'i , \tag{11}</mrow>
+                    <mrow>\dn(z'i + 2K'i) = -\dn z'i .</mrow>
+                </md>
+                Dans ces formules, <m>\sn z'i</m> <em>est purement imaginaire</em>.
+            </p>
+        </paragraphs>
+        <!-- Original: III. -->
+        <paragraphs xml:id="mansion-1903-art-5-iii">
+            <title>III</title>
+            <p>
+                Soit <m>\xi = z + z'i</m>, <m>z</m> étant une valeur quelconque considérée au nº <xref ref="mansion-1903-art-5-i" text="custom">5, I</xref>, <m>z'i</m> une valeur quelconque considérée au nº <xref ref="mansion-1903-art-5-ii" text="custom">5, II</xref>. Par définition, nous poserons (comme Abel l'a fait dans le cas où <m>k^2</m> est positif et inférieur à l'unité),
+                <!-- Original: (12) -->
+                <md>
+                    <mrow xml:id="mansion-1903-eq-12">\sn\xi = \frac{\sn z \cn z'i \dn z'i + \sn z'i \cn z \dn z}{1 - k^2 \sn^2 z \sn^2 z'i} , \tag{12}</mrow>
+                    <mrow>\cn\xi = \frac{\cn z \cn z'i - \sn z \sn z'i \dn z \dn z'i}{1 - k^2 \sn^2 z \sn^2 z'i} ,</mrow>
+                    <mrow>\dn\xi = \frac{\dn z \dn z'i - k^2 \sn z \sn z'i \cn z \cn z'i}{1 - k^2 \sn^2 z \sn^2 z'i} .</mrow>
+                </md>
+            </p>
+            <p>
+                On déduit de là, comme dans le cas où <m>k^2</m> est positif et inférieur à <m>1</m>, <em>pour la variable générale <m>\xi</m></em>, les propriétés <xref ref="mansion-1903-eq-1"/>, <xref ref="mansion-1903-eq-2"/>, <xref ref="mansion-1903-eq-3"/>, <xref ref="mansion-1903-eq-7" text="custom">(7)</xref>, <xref ref="mansion-1903-eq-11" text="custom">(11)</xref>, <xref ref="mansion-1903-eq-9" text="custom">(9)</xref>; de plus, les suivantes:
+                <!-- Original: (13) -->
+                <md>
+                    <mrow xml:id="mansion-1903-eq-13">\sn(K + K'i) = \frac{1}{k} , \quad \cn(K + K'i) = -i\frac{k'}{k} , \quad \dn(K + K'i) = 0 . \tag{13}</mrow>
+                </md>
+                <!-- Original: (14) -->
+                <md>
+                    <mrow xml:id="mansion-1903-eq-14">\sn(\xi + 2K + 2K'i) = -\sn\xi , \qquad \cn(\xi + 2K + 2K'i) = \cn\xi , \tag{14}</mrow>
+                    <mrow>\dn(\xi + 2K + 2K'i) = -\dn\xi ,</mrow>
+                </md>
+                et beaucoup d'autres, en particulier, celles-ci:
+                <!-- Original: (15) -->
+                <md>
+                    <mrow xml:id="mansion-1903-eq-15">\sn(K'i - u) = -\frac{1}{k\sn u} , \qquad \cn(K + K'i - u) = -i\frac{k'}{k}\frac{1}{\cn u} , \tag{15}</mrow>
+                    <mrow>\dn(K - u) = \frac{k'}{\dn u} .</mrow>
+                </md>
+            </p>
+            <p>
+                <!-- page 363 (PDF 375) -->
+                La variable <m>\xi</m> considérée ici est quelconque. D'après sa définition même, on peut la mettre sous la forme <m>2pK + 2p'K'i \pm \xi_1</m>, <m>p</m> et <m>p'</m> étant des nombres entiers positifs ou négatifs; <m>\xi_1 = z_1 + z'_1 i</m> correspond à un point du parallélogramme curviligne du nº <xref ref="mansion-1903-art-4" text="custom">4</xref>, dont les coordonnées sont <m>x_1 + x'_1</m>, <m>y_1 + y'_1</m>, si <m>z_1 = x_1 + y_1 i</m> représente un point de la première courbe, <m>z'_1 = x'_1 + y'_1 i</m> un point de la seconde. Puisque <m>\xi_1</m> ne peut être égal à une somme de la forme <m>z_1 + z'_1 i</m> que d'une manière (nº <xref ref="mansion-1903-art-4" text="custom">4</xref>), les fonctions <m>\sn\xi , \cn\xi , \dn\xi</m> sont bien déterminées.
+            </p>
+        </paragraphs>
+    </section>
+
+    <!-- Original: 6. -->
+    <section xml:id="mansion-1903-art-6">
+        <title>Infinis, zéros, périodes de sn, cn, dn; théorème de l'addition; sn peut prendre toute valeur</title>
+        <!-- Original: I. -->
+        <paragraphs xml:id="mansion-1903-art-6-i">
+            <title>I</title>
+            <p>
+                Des formules <xref ref="mansion-1903-eq-1"/> et <xref ref="mansion-1903-eq-12" text="custom">(12)</xref>, il résulte (comme Abel l'a montré, quand <m>k^2</m> est positif et inférieur à l'unité), que <m>\sn\xi , \cn\xi , \dn\xi</m> ne sont infinis que si <m>\sn z = 0 , \sn z'i = \infty</m>, ce qui donne <m>2pK + (2p' + 1)K'i</m> pour les infinis de ces fonctions, <m>p</m> et <m>p'</m> étant des nombres entiers positifs ou négatifs.
+            </p>
+        </paragraphs>
+        <!-- Original: II. -->
+        <paragraphs xml:id="mansion-1903-art-6-ii">
+            <title>II</title>
+            <p>
+                D'après les formules <xref ref="mansion-1903-eq-15" text="custom">(15)</xref>, pour que <m>\sn(K'i - u) , \cn(K + K'i - u)</m>, <m>\dn(K - u)</m> s'annulent, il faut et il suffit que <m>u = 2pK + (2p' + 1)K'i</m>. Cette remarque donne immédiatement les zéros des fonctions <m>\sn\xi , \cn\xi , \dn\xi</m>.
+            </p>
+        </paragraphs>
+        <!-- Original: III. -->
+        <paragraphs xml:id="mansion-1903-art-6-iii">
+            <title>III</title>
+            <p>
+                Ces fonctions, par suite, ne peuvent avoir pour périodes que <m>2K , 2K'i</m> ou leurs multiples; car si elles en avaient d'autres, elles auraient d'autres zéros et d'autres infinis que ceux que nous venons de déterminer.
+            </p>
+        </paragraphs>
+        <!-- Original: IV. -->
+        <paragraphs xml:id="mansion-1903-art-6-iv">
+            <title>IV</title>
+            <p>
+                Le théorème de l'addition peut s'établir, dans le cas actuel, comme l'a fait Abel, quand <m>k^2</m> est positif et inférieur à l'unité. Mais il peut aussi être démontré algébriquement comme il suit: Quand <m>k^2</m> est positif et inférieur à l'unité, on a identiquement, si <m>S = \alpha + \beta + \gamma + \delta</m>,
+                <!-- δ here and below is set in the curled-back form that conventions.md flags (δ / ∂); δ by context (S = α + β + γ + δ). The α of the fractions is set small and looks open, like an a; α by context. -->
+                <md>
+                    <mrow>\sn S \amp = \frac{\sn(\alpha + \beta)\cn(\gamma + \delta)\dn(\gamma + \delta) + \sn(\gamma + \delta)\cn(\alpha + \beta)\dn(\alpha + \beta)}{1 - k^2 \sn^2(\alpha + \beta)\sn^2(\gamma + \delta)}</mrow>
+                    <mrow>\amp = \frac{\sn(\alpha + \gamma)\cn(\beta + \delta)\dn(\beta + \delta) + \sn(\beta + \delta)\cn(\alpha + \gamma)\dn(\alpha + \gamma)}{1 - k^2 \sn^2(\alpha + \gamma)\sn^2(\beta + \delta)}</mrow>
+                </md>
+                et de même pour <m>\cn S , \dn S</m>, pourvu que l'on exprime les deux fractions au moyen des fonctions sn, cn, dn de <m>\alpha , \beta , \gamma</m> et <m>\delta</m>. Les mêmes identités algébriques subsistent si <m>k^2</m> est imaginaire complexe, quand <m>\alpha</m> et <m>\beta</m> sont des expressions de la forme <m>z</m> considérées au nº <xref ref="mansion-1903-art-5-i" text="custom">5, I</xref>, <m>\gamma</m> et <m>\delta</m> des expressions de la forme <m>z'i</m> considérée au nº <xref ref="mansion-1903-art-5-ii" text="custom">5, II</xref>. Ces identités expriment évidemment alors le théorème de l'addition pour <m>\sn(\xi_1 + \xi_2) , \cn(\xi_1 + \xi_2) , \dn(\xi_1 + \xi_2)</m>, si <m>\xi_1 = \alpha + \gamma , \xi_2 = \beta + \delta</m>.
+            </p>
+        </paragraphs>
+        <!-- page 364 (PDF 376) -->
+        <!-- Original: V. -->
+        <paragraphs xml:id="mansion-1903-art-6-v">
+            <title>V</title>
+            <p>
+                Enfin, la fonction <m>\sn\xi</m> peut prendre une valeur quelconque <m>\lambda + \mu i</m>. En effet, posons
+                <md>
+                    <mrow>I = \int_0^{\lambda + \mu i} \frac{dt}{\sqrt{1 - t^2}\sqrt{1 - k^2 t^2}}</mrow>
+                </md>
+                l'intégrale étant prise le long d'une courbe continue qui ne passe par aucun des points <m>+1 , -1 , \frac{1}{k} , -\frac{1}{k}</m>. On pourra représenter chacune des valeurs de l'intégrale par une expression <m>\xi</m> de la forme <m>z + z'i</m>, <m>z</m> variant de <m>0</m> à <m>Z = 2pK \pm Z_1</m>, <m>z'i</m> de <m>0</m> à <m>2p'K'i \pm Z'_1 i</m>, <m>p</m> et <m>p'</m> étant des entiers positifs ou négatifs, <m>Z_1</m> correspondant à un point de la courbe du nº <xref ref="mansion-1903-art-2" text="custom">2</xref>, <m>Z'_1 i</m> à un point de la courbe du nº <xref ref="mansion-1903-art-3" text="custom">3</xref>. <mdash/> On a identiquement, en posant <m>\sn\xi = t</m>,
+                <md>
+                    <mrow>I = \int_0^I d\xi = \int_0^I \frac{d\sn\xi}{\cn\xi \dn\xi} = \int_0^{\sn I} \frac{dt}{\sqrt{1 - t^2}\sqrt{1 - k^2 t^2}} .</mrow>
+                </md>
+                Les deux intégrales en <m>t</m>, l'une de <m>0</m> à <m>\lambda + \mu i</m>, l'autre de <m>0</m> à <m>\sn I</m>, sont égales quelque rapproché que l'on suppose <m>\lambda + \mu i</m> de <m>0</m>; autrement dit, l'intégrale de l'expression en <m>t</m>, le long d'un chemin convenable, de <m>\lambda + \mu i</m> à <m>\sn I</m> est nulle quelque rapproché que <m>\lambda + \mu i</m> soit de <m>0</m>. Cela suppose que l'on ait <m>\lambda + \mu i = \sn\xi</m>, dans le voisinage de zéro, puis partout, de proche en proche, comme il est aisé de le voir.
+            </p>
+        </paragraphs>
+    </section>
 </chapter>
