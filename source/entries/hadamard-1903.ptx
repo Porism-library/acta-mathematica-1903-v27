@@ -84,7 +84,7 @@
         <statement>
             <p>
                 <!-- The subscript of the first xi is faint; read 0. -->
-                La condition nécessaire et suffisante que doivent remplir les nombres <m>\xi_0 , \xi_1 , \dots , \xi_n , \dots</m> pour que la convergence absolue de la série <xref ref="hadamard-1903-eq-1"/> entraîne nécessairement celle de la série <xref ref="hadamard-1903-eq-1p" text="custom">(1')</xref>, est que tous ces nombres <m>\xi_n</m> soient inférieurs en valeur absolue à une limite fixe.
+                La condition nécessaire et suffisante que doivent remplir les nombres <m>\xi_0 , \xi_1 , \dots , \xi_n , \dots</m> pour que la convergence absolue de la série <xref ref="hadamard-1903-eq-1"/> entraine<!-- As printed: "entraine", without the circumflex (the upright "entraîne" above has it). --> nécessairement celle de la série <xref ref="hadamard-1903-eq-1p" text="custom">(1')</xref>, est que tous ces nombres <m>\xi_n</m> soient inférieurs en valeur absolue à une limite fixe.
             </p>
         </statement>
     </proposition>
