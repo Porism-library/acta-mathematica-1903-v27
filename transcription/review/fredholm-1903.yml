@@ -1,0 +1,66 @@
+entry: fredholm-1903
+decisions:
+  - pdf_page: 378
+    where: "Introduction, first paragraph of page 366: \"elle me paraît mériter\""
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: ocr
+    note: "OCR 'parait' set right as 'paraît'. The reviewer saw the circumflex at zoom. I could only check the 150 dpi page (zoom was not available in this session), where the accent is too small to see. The same printer sets 'paraît' on pages 365 and 388."
+  - pdf_page: 379
+    where: "§ 1, title: \"l'équaton fonctionnelle fondamentale\""
+    reviewers: []
+    severity: minor
+    verdict: fixed
+    cause: convention
+    note: "The page prints the misprint 'équaton'. The transcription already kept it, but without the comment the rules require. I added an XML comment saying it is as printed."
+  - pdf_page: 391
+    pdf_pages: [391, 392, 393, 394]
+    where: "§§ 3–4, every sign of variation (art. 11, (18), (18 bis), art. 12, (19), (20) and the displays around them)"
+    reviewers: [claude]
+    severity: minor
+    verdict: question
+    note: "The sign of variation has the curled-back ∂-like shape that conventions.md describes under δ / ∂, which is marked 'Not settled: a reviewer decides'. The 400 dpi photograph of PDF 391 (zooms p391-var-left-close, p391-var-right3) shows both signs in the art. 11 display clearly: a round bowl, with the top stroke curling back to the left over it. This is the ∂ form, with no hooked-forward top like a Greek δ. No other δ or ∂ is printed in this entry or on PDFs 370–420 to compare it with, so the photograph cannot tell whether this is the fount's δ or a ∂ sort used for variation. PDFs 392–394 have no photograph. The transcription keeps \\delta everywhere on the strength of the mathematics alone (these are first variations: δD_f, δ log D_f), not on evidence of the printed glyph, and an entry comment says so. A person must settle the δ / ∂ rule in conventions.md."
+  - pdf_page: 397
+    where: "art. 15, display \"n > 1/(1 − a)\""
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "The denominator prints the italic a (open, with an upright stem), unlike the α in 'α étant un nombre inférieur à l'unité' on the same page. This is a misprint for α, and it had been silently set right. It is now kept as printed (1 - a) with a comment."
+  - pdf_page: 398
+    where: "art. 15, displays \"ν < 1/(1 − a).\" and \"1/(1 − a) − 1 < n − 1 < 1/(1 − a)\""
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "All three denominators print italic a, not the α of 'να − ν + 1 < 0' just above. This is a misprint for α (the condition follows from να − ν + 1 < 0), silently set right. It is now kept as printed with a comment."
+  - pdf_page: 398
+    where: "art. 15, last display: exponent (n−1)α−n+2 of |x − t|"
+    reviewers: []
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "The 400 dpi photograph (zooms p398-exp-mid, p398-exp-letter-max2) shows the italic a in the exponent (n−1)a−n+2. Its top stroke hooks over the bowl and it has an upright stem, the same as the a of the three 1/(1 − a) denominators (p398-ref-1-a, p398-ref-a-max2). It is not the α of 'να − ν + 1 < 0' (p398-ref-nualpha), nor the superscript α of |t − y|^α in the same display or α+β−1 in (25) (p398-ref-sup-end, p398-ref-psi-alpha-mid), which are round with no hook. This misprint for α had been silently set right. It is now kept as printed, (n-1)a-n+2, with a comment."
+  - pdf_page: 399
+    where: "art. 16, last two displays: exponent λα/n − λ + 1 and \"λ > 1/(1 − α/n)\""
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "The 400 dpi photograph shows the italic a in both places: λa/n in the exponent (p399-exp-lambda2, p399-exp-lambda-close) and 1/(1 − a/n) (p399-lambda-gt). Each has the hooked top and upright stem of the a in '|i| ≤ a/…' just above (p399-ref-a-and-alpha-n). Neither matches the round, tailed α of 'α étant' (p399-ref-alpha-text3). These misprints for α had been silently set right. They are now kept as printed, with comments."
+  - pdf_page: 400
+    where: "art. 18, first sentence: \"il y a un qui me paraît mériter l'attention\""
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: ocr
+    note: "The circumflex is visible on the page. OCR 'parait' changed to 'paraît'."
+  - pdf_page: 401
+    where: "art. 18, display after \"d'où on conclut\""
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "The page prints 'S_iφ_0(x  =' with no closing bracket. The transcription had supplied the bracket. It is now kept as printed, with the comment changed to say so."
+summary: "Fixed: two OCR 'parait' changed to 'paraît'. Printed misprints restored as printed, with comments: the missing bracket on PDF 401; italic a for α on PDFs 397–398 (1/(1 − a), and the exponent (n−1)a−n+2) and on PDF 399 (λa/n, 1/(1 − a/n)), the last two confirmed on the 400 dpi photographs. A misprint comment was added for 'équaton' (PDF 379). One question remains open: the unsettled δ/∂ rule in §§ 3–4. The photograph of PDF 391 shows the ∂ form clearly, but there is no δ or ∂ nearby to compare it with."
