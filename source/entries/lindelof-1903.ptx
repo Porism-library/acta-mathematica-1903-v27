@@ -1,8 +1,430 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="lindelof-1903" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Sur une formule sommatoire générale</title>
+    <!-- The byline prints: PAR ERNST LINDELÖF à HELSINGFORS. -->
     <author>Ernst Lindelöf</author>
-    <p>
-        Not yet transcribed (printed pages 305-312).
-    </p>
+
+    <!-- page 305 (PDF 317) -->
+    <!-- Original: article 1. -->
+    <section xml:id="lindelof-1903-art-1">
+        <title/>
+        <p>
+            Dans son Mémoire: <pubtitle>Solution de quelques problèmes à l'aide d'intégrales définies</pubtitle>, daté de 1823, Abel a établi la formule suivante<!-- Original: footnote 1, page 305 --><fn>
+                    <pubtitle>Oeuvres complètes d'Abel</pubtitle> (édition Sylow-Lie), t. I, p. 23.
+                </fn>:
+            <!-- Original: (1).  The upper limit of the integral is a faint small mark, read as the infinity sign. -->
+            <md xml:id="lindelof-1903-eq-1" number="yes">
+                \sum\varphi(x) = \int\varphi(x)\,dx - \frac{1}{2}\varphi(x) + 2\int_0^\infty \frac{\varphi(x+it) - \varphi(x-it)}{2i}\,\frac{dt}{e^{2\pi t} - 1}
+            </md>
+            où <m>\sum\varphi(x)</m> désigne <q>l'intégrale finie</q> de la fonction <m>\varphi(x)</m>, c'est à dire la solution de l'équation fonctionnelle: <m>f(x+1) - f(x) = \varphi(x)</m>. Après y être arrivé, Abel continue en ces termes: <q>Cette expression de l'intégrale finie d'une fonction quelconque me paraît très remarquable, et je ne crois pas qu'elle ait été trouvée auparavant.</q> <mdash/> En fait, l'expression en question avait déjà été trouvée par Plana en 1820<!-- Original: footnote 2, page 305 --><fn>
+                    <em>Voir ibid.</em>, t. II, p. 290.
+                </fn>.
+        </p>
+        <p>
+            En 1825 Abel est revenu sur la formule <xref ref="lindelof-1903-eq-1"/> et en a donné une nouvelle démonstration, dans un Mémoire intitulé: <pubtitle>L'intégrale finie <m>\sum^n\varphi(x)</m> exprimée par une intégrale définie simple</pubtitle><!-- Original: footnote 3, page 305 --><fn>
+                    <em>Ibid.</em>, t. I, p. 35.
+                </fn>. Mais cette démonstration n'indique pas, non plus que la première, les conditions dans lesquelles est applicable la formule dont il s'agit.
+        </p>
+        <p>
+            Il est assez curieux que le remarquable résultat découvert par Plana et Abel ait dû attendre une démonstration rigoureuse jusqu'en 1889, date
+            <!-- page 306 (PDF 318) -->
+            à laquelle a paru le Mémoire de Kronecker: <pubtitle>Bemerkungen über die Darstellung von Reihen durch Integrale</pubtitle><!-- Original: footnote 1, page 306 --><fn>
+                    <pubtitle>Journal de Crelle</pubtitle>, t. 105, pp. 315<ndash/>354.
+                </fn>, où la formule <xref ref="lindelof-1903-eq-1"/> se trouve enfin rattachée à la théorie des résidus de Cauchy qui en constitue l'origine naturelle. Plus tard M. J. Petersen<!-- Original: footnote 2, page 306 --><fn>
+                    <pubtitle>Vorlesungen über Funktionentheorie</pubtitle> (Copenhague 1898).
+                </fn> a fait connaître quelques applications intéressantes de cette même formule.
+        </p>
+        <p>
+            Dans un Mémoire, intitulé: <pubtitle>Quelques applications d'une formule sommatoire générale</pubtitle>, qui sera inséré dans le tome XXXI des <pubtitle>Acta societatis scientiarum Fennicæ</pubtitle>, nous avons développé quelques applications nouvelles de la formule <xref ref="lindelof-1903-eq-1"/>, à laquelle nous avions d'ailleurs été conduit indépendamment des travaux mentionnés ci-dessus. Sur l'invitation de M. Mittag-Leffler, nous indiquerons brièvement ici quelques-uns des résultats auxquels nous sommes arrivés, renvoyant pour les démonstrations et pour les développements ultérieurs au Mémoire cité.
+        </p>
+    </section>
+
+    <!-- Original: article 2. -->
+    <section xml:id="lindelof-1903-art-2">
+        <title/>
+        <p>
+            Parmi les applications que comporte la formule <xref ref="lindelof-1903-eq-1"/>, il y en a une qui nous paraît particulièrement intéressante et qui concerne le prolongement analytique des séries de Taylor
+            <!-- The upper limit of the sum is a faint small mark, read as the infinity sign. -->
+            <md>
+                F(x) = \sum_0^\infty \varphi(n)x^n,
+            </md>
+            où <m>\varphi</m> est une fonction analytique de son argument.
+        </p>
+        <p>
+            Posons <m>x = re^{i\theta}</m>, <m>z = \tau + it = \rho e^{i\psi}</m>, <m>\varphi(\tau \pm it) = p(\tau, t) \pm iq(\tau, t)</m>, et admettons relativement à la fonction <m>\varphi(z)</m> les hypothèses suivantes:
+        </p>
+        <!-- Original: unnumbered hypotheses 1°, 2°, set in italics, page 306 -->
+        <hypothesis xml:id="lindelof-1903-hyp-taylor">
+            <statement>
+                <p>
+                    <ol marker="1°">
+                        <li>
+                            <p>
+                                <m>\varphi(z)</m> est holomorphe pour toute valeur <m>z</m> telle que <m>\tau > 0</m>.
+                            </p>
+                        </li>
+                        <li>
+                            <p>
+                                le nombre positif <m>\varepsilon</m> étant donné arbitrairement petit, on peut trouver un autre nombre positif <m>R</m> tel que, pour <m>-\frac{\pi}{2} \lt \psi \leq \frac{\pi}{2}, \rho > R</m>, on ait
+                                <md>
+                                    |\varphi(z)| \lt e^{\varepsilon\rho}.
+                                </md>
+                            </p>
+                        </li>
+                    </ol>
+                </p>
+            </statement>
+        </hypothesis>
+        <p>
+            Ces conditions supposées remplies, la fonction <m>F(x)</m> peut se mettre sous la forme
+            <md>
+                F(x) = \frac{1}{2}\varphi(0) + H(x) + J(x),
+            </md>
+            <!-- page 307 (PDF 319) -->
+            où
+            <!-- The upper limit of the first integral is a faint small mark, read as the infinity sign. -->
+            <!-- UNREADABLE: PDF page 319, the upper limit of the integral in J(x) does not show on the scan; supplied as the infinity sign, as in H(x) and the formula (1). -->
+            <md>
+                <mrow>H(x) = -2\int_0^\infty \{p(0, t)\sin(t\log x) + q(0, t)\cos(t\log x)\}\frac{dt}{e^{2\pi t} - 1},</mrow>
+                <mrow>J(x) = \int_0^\infty \varphi(\tau)x^\tau\,d\tau,</mrow>
+            </md>
+            et de ces expressions on peut tirer successivement les conclusions suivantes:
+        </p>
+        <!-- Original: (a), set in italics, page 307 -->
+        <theorem xml:id="lindelof-1903-thm-a">
+            <title>a</title>
+            <statement>
+                <p>
+                    La fonction <m>H(x)</m> est holomorphe pour <m>-2\pi \lt \theta \lt 2\pi, r > 0</m>.
+                </p>
+            </statement>
+        </theorem>
+        <!-- Original: (b), set in italics, page 307 -->
+        <theorem xml:id="lindelof-1903-thm-b">
+            <title>b</title>
+            <statement>
+                <p>
+                    La fonction <m>J(x)</m> reste holomorphe dans tout le plan, excepté l'origine, à condition que le point <m>x</m> ne vienne pas traverser le segment <m>1 \ldots \infty</m> du rayon d'argument <m>\theta = 0</m>, ni se confondre avec un point de ce segment.
+                </p>
+            </statement>
+        </theorem>
+        <!-- Original: (c), set in italics, page 307 -->
+        <theorem xml:id="lindelof-1903-thm-c">
+            <title>c</title>
+            <statement>
+                <p>
+                    La fonction <m>F(x)</m> est holomorphe à l'intérieur du domaine <m>T</m>, formé du plan entier où l'on aura tracé la coupure <m>+1 \ldots +\infty</m> suivant l'axe réel.
+                </p>
+            </statement>
+        </theorem>
+        <!-- In the original this sentence, upright, runs on in the paragraph of (c). -->
+        <p>
+            Ce résultat avait déjà été établi par M. Le Roy<!-- Original: footnote 1, page 307 --><fn>
+                    <pubtitle>Sur les séries divergentes et les fonctions définies par un développement de Taylor</pubtitle> (<pubtitle>Annales de la Faculté des Sciences de Toulouse</pubtitle>, 2e Série, Tome II, 1900).
+                </fn>, mais par une voie beaucoup moins directe.
+        </p>
+        <!-- Original: (d), set in italics, page 307 -->
+        <theorem xml:id="lindelof-1903-thm-d">
+            <title>d</title>
+            <statement>
+                <p>
+                    La fonction <m>F(x)</m> tend vers zéro lorsque le point <m>x</m> tend vers l'infini avec un argument déterminé, en restant intérieur au domaine <m>T</m>.
+                </p>
+            </statement>
+        </theorem>
+        <!-- Original: (e), set in italics, except the parenthesis "(celle dont il est question dans le théorème (c))", which is upright. -->
+        <theorem xml:id="lindelof-1903-thm-e">
+            <title>e</title>
+            <statement>
+                <p>
+                    La différence entre une branche quelconque de la fonction <m>F(x)</m> et sa branche principale (celle dont il est question dans le théorème <xref ref="lindelof-1903-thm-c" text="custom">(c)</xref>) peut s'exprimer par la somme d'un nombre fini de termes dont chacun est un multiple entier, positif ou négatif, d'une branche de la fonction <m>J(x)</m>. Les singularités de <m>F(x)</m> sont donc toutes comprises parmi celles de <m>J(x)</m>.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Nous allons citer encore un théorème assez général et comportant plusieurs applications intéressantes, dont nous avons développé quelques-unes dans notre Mémoire.
+        </p>
+        <!-- Original: unnumbered theorem, set in italics, pages 307-308 -->
+        <theorem xml:id="lindelof-1903-thm-singular-points">
+            <statement>
+                <p>
+                    Supposons vérifiées les hypothèses suivantes:
+                    <ol marker="1°">
+                        <li>
+                            <p>
+                                <m>\varphi(z)</m> est holomorphe pour toute valeur <m>z</m> telle que <m>\tau \geq 0</m>;
+                            </p>
+                        </li>
+                        <li>
+                            <p>
+                                quelque grand que soit l'angle <m>\psi_0</m>, on peut trouver un nombre positif <m>R</m> tel que <m>\varphi(z)</m> soit holomorphe pour <m>-\psi_0 \lt \psi \lt \psi_0, \rho > R</m> (sauf peut-être à l'infini);
+                            </p>
+                        </li>
+                        <li>
+                            <!-- page 308 (PDF 320) -->
+                            <p>
+                                quelque grand que soit <m>\psi_0</m> et quelque petit que soit <m>\varepsilon</m>, on a
+                                <md>
+                                    |\varphi(z)| \lt e^{\varepsilon\rho} \quad \text{pour} \quad -\psi_0 \lt \psi \lt \psi_0,
+                                </md>
+                                dès que <m>\rho</m> dépassera une certaine limite.
+                            </p>
+                        </li>
+                    </ol>
+                </p>
+                <p>
+                    Dans ces conditions, on peut affirmer que la fonction <m>F(x)</m> ne peut admettre d'autres points singuliers que <m>0, 1</m> et <m>\infty</m> (le point <m>0</m> étant en général point singulier pour toute branche de <m>F(x)</m> autre que la branche principale).
+                </p>
+            </statement>
+        </theorem>
+    </section>
+
+    <!-- Original: article 3. -->
+    <section xml:id="lindelof-1903-art-3">
+        <title/>
+        <p>
+            Nous dirons en second lieu quelques mots sur l'application de la formule <xref ref="lindelof-1903-eq-1"/> à la fonction <m>\zeta(s)</m> de Riemann. Comme conséquence immédiate, cette formule entraîne l'égalité
+            <!-- "ζ(s) =" prints very faintly and broken, and the fraction bars do not show; the upper limit of the integral is a faint small mark, read as the infinity sign. -->
+            <md>
+                \zeta(s) = \frac{1}{2} + \frac{1}{s-1} + 2\int_0^\infty (1+t^2)^{-\frac{s}{2}}\sin(s\operatorname{arctg} t)\frac{dt}{e^{2\pi t} - 1},
+            </md>
+            et par une petite modification, on en déduit
+            <!-- UNREADABLE: PDF page 320, the minus sign of the exponent -s/2 does not show on the scan (the exponent s/2 alone is visible, with a gap before it); supplied, as in the display above. The upper limit is a faint small mark, read as the infinity sign. -->
+            <md>
+                \zeta(s) = \frac{2^{s-1}}{s-1} - 2\int_0^\infty \left(\frac{1}{4} + t^2\right)^{-\frac{s}{2}}\sin(s\operatorname{arctg} 2t)\frac{dt}{e^{2\pi t} + 1}.
+            </md>
+            Ces expressions définissent la fonction <m>\zeta(s)</m> dans tout le plan et en mettent en évidence plusieurs propriétés intéressantes.
+        </p>
+        <p>
+            Par une autre modification de la formule <xref ref="lindelof-1903-eq-1"/>, on arrive à l'égalité
+            <!-- The upper limit of the integral is a faint small mark, read as the infinity sign. -->
+            <md>
+                \zeta(s) = 2\sin\left(\frac{\pi s}{2}\right)\int_0^\infty \frac{t^{-s}\,dt}{e^{2\pi t} - 1},
+            </md>
+            d'où résulte immédiatement le théorème fondamental de Riemann suivant lequel l'expression
+            <!-- Original: (2) -->
+            <md xml:id="lindelof-1903-eq-2" number="yes">
+                \chi(s) = \pi^{-\frac{s}{2}}\Gamma\left(\frac{s}{2}\right)\zeta(s)
+            </md>
+            ne change pas de valeur lorsqu'on y substitue <m>1 - s</m> à <m>s</m>.
+        </p>
+        <p>
+            Nous insisterons un peu plus sur l'égalité
+            <!-- "ζ(s) =" and the term 1/2^s print very faintly; read as in the formula (3). The upper limit of the integral is a faint small mark, read as the infinity sign. -->
+            <md>
+                <mrow>\zeta(s) = 1 + \frac{1}{2^s} + \dots + \frac{1}{(n-1)^s} + \frac{1}{2n^s} + \frac{n^{1-s}}{s-1}</mrow>
+                <mrow>+ 2n^{-s}\int_0^\infty \left(1 + \frac{t^2}{n^2}\right)^{-\frac{s}{2}}\sin\left(s\operatorname{arctg}\frac{t}{n}\right)\frac{dt}{e^{2\pi t} - 1},</mrow>
+            </md>
+            <!-- page 309 (PDF 321) -->
+            qui se déduit également de la formule <xref ref="lindelof-1903-eq-1"/>. En développant le dernier terme suivant les puissances de <m>\frac{1}{n}</m>, on trouve
+            <!-- Original: (3) -->
+            <md xml:id="lindelof-1903-eq-3" number="yes">
+                \zeta(s) = 1 + \frac{1}{2^s} + \dots + \frac{1}{(n-1)^s} + \frac{1}{2n^s} + \frac{n^{1-s}}{s-1} + \sum_1^k T_\nu + R_k,
+            </md>
+            avec
+            <!-- The fraction bars do not show on the scan. -->
+            <md>
+                T_\nu = (-1)^{\nu+1}\frac{B_\nu}{2\nu}\,\frac{s(s+1)\dots(s+2\nu-2)}{1\cdot 2\cdots(2\nu-1)}\cdot\frac{1}{n^{s+2\nu-1}},
+            </md>
+            <m>B_\nu</m> désignant, comme d'ordinaire, le <m>\nu^{\text{ème}}</m> nombre de Bernoulli. On voit que cette dernière expression de <m>\zeta(s)</m> est précisément celle que fournit la formule sommatoire d'Euler, et le reste <m>R_k</m> peut donc se présenter p. ex. sous la forme
+            <!-- The upper limit of the integral is a faint small mark, read as the infinity sign. -->
+            <md>
+                R_k = -\frac{s(s+1)\dots(s+2k+1)}{1\cdot 2\cdots(2k+2)}\int_n^\infty \frac{P_{2k+2}(\tau)}{\tau^{s+2k+2}}\,d\tau,
+            </md>
+            <m>P_{2k+2}(\tau)</m> désignant la fonction périodique à la période <m>1</m> qui, pour <m>0 \leq \tau \leq 1</m>, se confond avec le polynôme de Bernoulli:
+            <md>
+                P_{2k+2}(\tau) = \tau^{2k+2} - (k+1)\tau^{2k+1} + C_{2k+2}^{(2)}B_1\tau^{2k} - C_{2k+2}^{(4)}B_2\tau^{2k-2} + \dots.
+            </md>
+        </p>
+        <p>
+            En tenant compte des propriétés bien connues de ce polynôme, et en posant <m>s = x + iy</m>, on peut tirer de l'expression ci-dessus, pour le module du reste <m>R_k</m>, la limite supérieure suivante:
+            <!-- Original: (4) -->
+            <md xml:id="lindelof-1903-eq-4" number="yes">
+                |R_k| \lt |s + 2k + 1|\left(\frac{1}{x + 2k + 1} + \frac{1}{2n}\right)|T_{k+1}|.
+            </md>
+        </p>
+        <p>
+            La formule <xref ref="lindelof-1903-eq-3"/> est intéressante sous plusieurs rapports, et surtout parce qu'elle fournit le seul moyen vraiment pratique pour le calcul numérique des valeurs de la fonction <m>\zeta(s)</m>. En particulier, on peut s'en servir pour chercher les zéros de <m>\zeta(s)</m> qui sont compris sur la droite <m>D</m> parallèle à l'axe imaginaire et passant par le point <m>s = \frac{1}{2}</m>, et à cet effet on peut profiter de la remarque très simple que voici:
+        </p>
+        <p>
+            Du théorème de Riemann, on peut conclure que la fonction <m>\chi(s)</m>, définie par l'expression <xref ref="lindelof-1903-eq-2"/>, prend des valeurs réelles sur la droite <m>D</m>. Pour
+            <!-- page 310 (PDF 322) -->
+            un point quelconque <m>s</m> de cette droite, le reste suivant le module <m>2\pi</m> de la quantité
+            <md>
+                \Omega = \arg\pi^{-\frac{s}{2}} + \arg\Gamma\left(\frac{s}{2}\right) + \arg\zeta(s)
+            </md>
+            est donc égal à <m>0</m> ou à <m>\pi</m>, suivant que <m>\chi(s)</m> est positif ou négatif. Comme <m>\chi(s)</m> ne change évidemment de signe qu'en s'annulant, et comme cette fonction, d'autre part, présente sur la droite en question précisément les mêmes zéros que <m>\zeta(s)</m>, on voit dès lors que, pour séparer les zéros de la fonction <m>\zeta(s)</m> compris sur un segment donné de la droite <m>D</m>, on n'aura qu'à calculer, <em>avec une erreur moindre que <m>\frac{\pi}{2}</m></em>, la valeur de la quantité <m>\Omega</m> pour une suite de points suffisamment rapprochés de ce segment.
+        </p>
+        <p>
+            Nous nous permettrons de publier ici les résultats numériques<!-- Original: footnote 1, page 310 --><fn>
+                    Nous avions communiqué ces résultats à M. Mittag-Leffler dans une lettre datée du 22 janvier 1902.
+                </fn> que nous avait fournis un calcul de quelques jours entrepris au commencement de l'année, résultats qui sont certes beaucoup moins précis que ceux qu'a fait connaître dernièrement M. Gram<!-- Original: footnote 2, page 310 --><fn>
+                    <pubtitle>Note sur les zéros de la fonction <m>\zeta(s)</m> de Riemann</pubtitle> (présentée à l'Académie des Sciences de Copenhague le 7 février 1902; réimprimée ci-dessus, <xref ref="gram-1903" text="custom">p. 289</xref>).
+                </fn>, mais qui suffisent cependant pour illustrer la méthode que nous venons d'esquisser.
+        </p>
+        <p>
+            Dans le tableau qui suit, <m>\xi(y)</m> et <m>\eta(y)</m> désignent respectivement les parties réelle et imaginaire de la quantité <m>\zeta\left(\frac{1}{2} + iy\right)</m>, et <m>\omega</m> désigne le reste suivant le module <m>2\pi</m> (converti en degrés) de la valeur approchée qu'a fournie notre calcul pour la quantité <m>\Omega</m>. Les valeurs de <m>\xi(y)</m> et de <m>\eta(y)</m> ont été calculées à l'aide de la formule <xref ref="lindelof-1903-eq-3"/>, en y faisant <m>n = 10, k = 1</m> et en négligeant le reste.
+        </p>
+
+        <!-- page 311 (PDF 323) -->
+        <!-- Original: unnumbered, uncaptioned table, page 311.  The headers of the fourth and eighth columns print the same glyph as the quantity Ω of page 310 (the text calls the column ω). -->
+        <!-- The fourth column of the right half prints very faintly: where a degree sign or a decimal digit does not show, the entry is kept as it shows, with a comment. -->
+        <table xml:id="lindelof-1903-table-values">
+            <title/>
+            <tabular top="minor" halign="right">
+                <row header="yes" bottom="medium">
+                    <cell halign="center"><m>y</m></cell>
+                    <cell halign="center"><m>\xi(y)</m></cell>
+                    <cell halign="center"><m>\eta(y)</m></cell>
+                    <cell halign="center"><m>\Omega</m></cell>
+                    <cell halign="center"><m>y</m></cell>
+                    <cell halign="center"><m>\xi(y)</m></cell>
+                    <cell halign="center"><m>\eta(y)</m></cell>
+                    <cell halign="center"><m>\Omega</m></cell>
+                </row>
+                <row>
+                    <cell halign="left"><m>12</m></cell>
+                    <cell><m>1.016</m></cell>
+                    <cell><m>-0.744</m></cell>
+                    <cell><m>180^\circ\;1'</m></cell>
+                    <cell halign="left"><m>32</m></cell>
+                    <cell><m>0.86</m></cell>
+                    <cell><m>-0.20</m></cell>
+                    <!-- UNREADABLE: PDF page 323, y = 32: no degree sign or further figure shows after 180. -->
+                    <cell><m>180</m></cell>
+                </row>
+                <row>
+                    <cell halign="left"><m>13</m></cell>
+                    <cell><m>0.444</m></cell>
+                    <cell><m>-0.656</m></cell>
+                    <cell><m>180^\circ\;3'</m></cell>
+                    <cell halign="left"><m>34</m></cell>
+                    <cell><m>0.52</m></cell>
+                    <cell><m>1.62</m></cell>
+                    <cell><m>0^\circ.2</m></cell>
+                </row>
+                <row>
+                    <cell halign="left"><m>14</m></cell>
+                    <cell><m>0.021</m></cell>
+                    <!-- The minus sign prints broken, as a short dash and a dot. -->
+                    <cell><m>-0.104</m></cell>
+                    <cell><m>179^\circ\;19'</m></cell>
+                    <cell halign="left"><m>36</m></cell>
+                    <cell><m>2.35</m></cell>
+                    <cell><m>-1.19</m></cell>
+                    <cell><m>-0^\circ.4</m></cell>
+                </row>
+                <row>
+                    <cell halign="left"><m>14.25</m></cell>
+                    <cell><m>-0.012</m></cell>
+                    <cell><m>0.092</m></cell>
+                    <cell><m>0^\circ\;47'</m></cell>
+                    <cell halign="left"><m>38</m></cell>
+                    <cell><m>0.47</m></cell>
+                    <cell><m>0.56</m></cell>
+                    <!-- UNREADABLE: PDF page 323, y = 38: no degree sign or further figure shows after 177. -->
+                    <cell><m>177</m></cell>
+                </row>
+                <row>
+                    <cell halign="left"><m>15</m></cell>
+                    <cell><m>0.148</m></cell>
+                    <cell><m>0.706</m></cell>
+                    <cell><m>-0^\circ\;1'</m></cell>
+                    <cell halign="left"><m>40</m></cell>
+                    <cell><m>0.83</m></cell>
+                    <cell><m>-1.03</m></cell>
+                    <!-- UNREADABLE: PDF page 323, y = 40: no decimal shows after 181°. -->
+                    <cell><m>181^\circ</m></cell>
+                </row>
+                <row>
+                    <cell halign="left"><m>18</m></cell>
+                    <cell><m>2.331</m></cell>
+                    <cell><m>-0.187</m></cell>
+                    <cell><m>0^\circ\;2'</m></cell>
+                    <cell halign="left"><m>42</m></cell>
+                    <cell><m>1.02</m></cell>
+                    <cell><m>0.42</m></cell>
+                    <!-- UNREADABLE: PDF page 323, y = 42: only the figure 2 shows; no degree sign or decimal. -->
+                    <cell><m>2</m></cell>
+                </row>
+                <row>
+                    <cell halign="left"><m>20</m></cell>
+                    <cell><m>0.427</m></cell>
+                    <cell><m>-1.062</m></cell>
+                    <cell><m>-0^\circ\;7'</m></cell>
+                    <cell halign="left"><m>44</m></cell>
+                    <cell><m>-0.05</m></cell>
+                    <cell><m>1.37</m></cell>
+                    <cell><m>182^\circ.3</m></cell>
+                </row>
+                <row>
+                    <cell halign="left"><m>22</m></cell>
+                    <cell><m>0.718</m></cell>
+                    <cell><m>0.665</m></cell>
+                    <cell><m>179^\circ\;53'</m></cell>
+                    <cell halign="left"><m>46</m></cell>
+                    <cell><m>3.29</m></cell>
+                    <cell><m>-1.46</m></cell>
+                    <!-- UNREADABLE: PDF page 323, y = 46: the decimal figure after "179°." does not show. -->
+                    <cell><m>179^\circ.</m></cell>
+                </row>
+                <row>
+                    <cell halign="left"><m>24</m></cell>
+                    <cell><m>0.958</m></cell>
+                    <cell><m>-0.585</m></cell>
+                    <cell><m>180^\circ\;0'</m></cell>
+                    <cell halign="left"><m>47</m></cell>
+                    <cell><m>0.24</m></cell>
+                    <cell><m>-1.95</m></cell>
+                    <cell><m>177^\circ.6</m></cell>
+                </row>
+                <row>
+                    <cell halign="left"><m>26</m></cell>
+                    <cell><m>0.504</m></cell>
+                    <cell><m>1.344</m></cell>
+                    <cell><m>-0^\circ\;2'</m></cell>
+                    <cell halign="left"><m>48</m></cell>
+                    <cell><m>0.07</m></cell>
+                    <cell><m>0.05</m></cell>
+                    <!-- UNREADABLE: PDF page 323, y = 48: "−5°." shows, preceded by a stray mark; the decimal figure after it is illegible. -->
+                    <cell><m>-5^\circ.</m></cell>
+                </row>
+                <row>
+                    <cell halign="left"><m>28</m></cell>
+                    <cell><m>2.713</m></cell>
+                    <cell><m>-0.679</m></cell>
+                    <cell><m>-0^\circ\;2'</m></cell>
+                    <cell halign="left"><m>49</m></cell>
+                    <cell><m>0.65</m></cell>
+                    <!-- The sign prints as a short faint dash, smaller than the other minus signs; read as a minus sign. -->
+                    <cell><m>-0.31</m></cell>
+                    <!-- UNREADABLE: PDF page 323, y = 49: the decimal figure after "−8°." does not show. -->
+                    <cell><m>-8^\circ.</m></cell>
+                </row>
+                <row>
+                    <cell halign="left"><m>30</m></cell>
+                    <!-- The minus sign prints faint and short. -->
+                    <cell><m>-0.124</m></cell>
+                    <cell><m>-0.598</m></cell>
+                    <cell><m>-0^\circ\;3'</m></cell>
+                    <cell halign="left"><m>50</m></cell>
+                    <cell><m>-0.16</m></cell>
+                    <cell><m>0.42</m></cell>
+                    <!-- UNREADABLE: PDF page 323, y = 50: the decimal figure after "186°." does not show. -->
+                    <cell><m>186^\circ.</m></cell>
+                </row>
+            </tabular>
+        </table>
+        <p>
+            A l'aide de l'inégalité <xref ref="lindelof-1903-eq-4"/>, on s'assure facilement que la valeur exacte de la quantité désignée par <m>\Omega</m>, pour l'un quelconque des arguments <m>y</m> indiqués dans le tableau (excepté <m>y = 48</m>), est bien égale à celle des quantités <m>0^\circ</m> et <m>180^\circ</m> qui s'écarte le moins de la valeur calculée de <m>\omega</m>. Par suite, les chiffres qui précèdent nous permettent d'énoncer ce résultat que <em>le segment de la droite <m>D</m> qui correspond à l'intervalle <m>12</m><ndash/><m>50</m> de l'ordonnée <m>y</m>, renferme certainement dix zéros de la fonction <m>\zeta(s)</m> dont les ordonnées sont respectivement comprises entre les limites:</em>
+            <md>
+                <mrow>14\text{–}14.25, \quad 20\text{–}22, \quad 24\text{–}26, \quad 30\text{–}32, \quad 32\text{–}34,</mrow>
+                <mrow>36\text{–}38, \quad 40\text{–}42, \quad 42\text{–}44, \quad 47\text{–}49, \quad 49\text{–}50.</mrow>
+            </md>
+        </p>
+        <p>
+            Les zéros une fois séparés, on pourra les calculer avec telle approximation qu'on désire, en prenant dans la formule <xref ref="lindelof-1903-eq-3"/> l'entier <m>n</m> suffisamment grand, et en choisissant convenablement l'entier <m>k</m>.
+        </p>
+    </section>
+    <!-- page 312 (PDF 324) is blank. -->
 </chapter>
