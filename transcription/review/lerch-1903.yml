@@ -1,0 +1,39 @@
+entry: lerch-1903
+decisions:
+  - pdf_page: 353
+    where: "§ I, display (3), end of the first line"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "Zoomed: the line ends 'sin 2νπ(x − x_2' with no closing parenthesis. The transcription had supplied it. Now kept as printed (x - x_2 without the parenthesis), with a comment saying so."
+  - pdf_page: 358
+    where: "§ II, display defining χ(z) (after (6)), and the substitution e^{-αx} = z before it"
+    reviewers: [claude]
+    severity: meaning
+    verdict: fixed
+    cause: mended
+    note: "Settled on the 400-dpi photograph (zooms chi-denoms-photo and chi-paren3-photo for the place, subst-exp3-photo for the substitution, compared with mualpha3-photo, int-mualpha3-photo, a-prime-photo and a-coeffs-photo). Both denominators in the χ(z) display print the italic a: an open left arc beside a separate upright stem with a foot, the same shape as a', a_0 and a_1 on this page. The α of μα (line 1 and the exponent e^{-μαx}) has a closed oval bowl crossed by a slanting stroke instead. The exponent of the substitution e^{-αx} = z has the same shape as the α of e^{-μαx}, so α is right there and unchanged. The χ(z) display is therefore a misprint, a for α. The transcription had set it right silently. It is now kept as printed (a), with a comment saying that the substitution requires α. The verdict rests on the letter shapes in the photograph; the mathematics only explains why it is a misprint. READING 1, its reading and its reader_note are removed."
+  - pdf_page: 358
+    where: "§ II, the display after 'Faisant usage de la valeur (7), j'en tire'"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "Zoomed at the largest useful size. The visible pieces (∫ with limits, χ, faint (z)² dz, δ∫ϑχ, dz) all agree with ∫χ(z)²dz = δ∫ϑχ(z)dz. The equation is forced: it follows from ∫χG dz = 0 with G = χ − ϑδ from (7), and the next line on PDF 359 turns it into the inequality. The existing comment records what the page shows. The mathematics is not in doubt, so this is not a question."
+  - pdf_page: 362
+    where: "§ III, display after 'd'où l'on tire' (S = ...)"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "Zoomed: S, 1/(2Γ(a)), e^u, the two integrals from 0 to u, e^{-u}, e^x, x^{a-1}, dx and the stop are visible; no bracket can be made out in the faint print. The form is forced: S = ½u^a[φ(u)+φ(−u)] with Euler's series gives exactly e^u∫_0^u e^{-x}x^{a-1}dx + e^{-u}∫_0^u e^x x^{a-1}dx over 2Γ(a), and (10) on PDF 363 prints the same bracketed expression. The comment already says what was supplied."
+  - pdf_page: 355
+    pdf_pages: [355, 356, 358, 359]
+    where: "δ throughout (δ/3, 2δ/3, < δ, the constant δ, ϑδ)"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "Every occurrence is an arbitrarily small constant in inequalities (|f − G| < δ, G = χ − ϑδ), where ∂ cannot make sense. δ is certain here, and the comment at the head of the chapter records the curled-back shape. The book-wide δ/∂ rule in conventions.md stays open; settling it is for a person and was not changed here."
+summary: "One certain departure was fixed: the closing parenthesis in display (3), which the page does not print, is now kept as printed. The a/α question on PDF 358 was settled on the 400-dpi photograph. The χ(z) display prints a, a misprint for α, and is now kept as printed with a comment. The substitution prints α. No questions remain. The two faint reconstructed displays and the δ readings were checked on the scan and kept, because the mathematics forces them."
