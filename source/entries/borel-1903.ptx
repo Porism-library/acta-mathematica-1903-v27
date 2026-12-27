@@ -1,8 +1,120 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="borel-1903" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Sur les périodes des intégrales abéliennes et sur un nouveau problème très général</title>
+    <!-- Byline as printed: "par Emile Borel à Paris." -->
     <author>Emile Borel</author>
-    <p>
-        Not yet transcribed (printed pages 313-316).
-    </p>
+
+    <!-- page 313 (PDF 325) -->
+    <!-- Original: 1. -->
+    <section xml:id="borel-1903-art-1">
+        <title/>
+        <p>
+            Beaucoup de problèmes d'Analyse peuvent être ramenés au problème de la détermination des relations linéaires à coefficients entiers qui peuvent exister entre des nombres transcendants; par exemple entre les périodes de certaines intégrales elliptiques ou abéliennes. C'est ainsi que M. Painlevé a ramené plusieurs problèmes de la théorie des équations différentielles au suivant: reconnaître si une certaine intégrale abélienne n'a que deux périodes.<!-- Original: footnote 1, page 313 --><fn xml:id="borel-1903-fn-stockholm">Voir par exemple ses <pubtitle>Leçons de Stockholm</pubtitle>.</fn>
+        </p>
+        <p>
+            Je ne prétends pas indiquer ici une solution à cette difficile question, qui restera sans doute longtemps encore au dessus des moyens de l'analyse; je voudrais seulement chercher à attirer l'attention des géomètres sur quelques réflexions simples qui sont peut être de nature à suggérer une méthode nouvelle pour aborder toute une classe de problèmes comprenant celui-ci comme cas très particulier.
+        </p>
+    </section>
+
+    <!-- Original: 2. -->
+    <section xml:id="borel-1903-art-2">
+        <title/>
+        <p>
+            Faisons d'abord quelques remarques générales. Il est évidemment nécessaire que les coefficients constants dont dépendent les périodes considérées soient définis d'une manière précise et non pas connus seulement avec quelque approximation. Or, les seuls nombres connus primitivement d'une manière précise sont les nombres entiers; par une infinité de procédés de nature algébrique ou transcendante, on peut, à l'aide des nombres
+            <!-- page 314 (PDF 326) -->
+            entiers, définir une infinité d'autres nombres, qui seront, eux aussi, connus<!-- The comma after "aussi" is faint and set low on the page; kept. --> d'une manière précise.<!-- Original: footnote 1, page 314 --><fn xml:id="borel-1903-fn-e-pi">Par exemple, on peut définir les nombres <m>e</m> et <m>\pi</m> par les relations
+            <!-- The original sets this formula as a display; a PreTeXt fn holds no md, so it is inline here. -->
+            <m>\displaystyle \pi = 2\int_{0}^{1} \frac{dx}{\sqrt{1 - x^2}}; \qquad 1 = \int_{1}^{e} \frac{dx}{x}.</m>
+            <!-- UNREADABLE: PDF page 326, footnote 1: the lower limit of the first integral shows nothing at 1200 dpi (the upper limit 1 is printed); 0 supplied, as 2 times the integral from 0 to 1 is what gives pi. -->
+            <!-- The upper limit e of the second integral is a worn fragment of the letter; e supplied, as the footnote defines e. -->
+            Nous donnons ces exemples simplement à titre d'indication.</fn> Nous supposerons que l'on a fait un choix entre ces divers procédés, c'est à dire que l'on en a conservé un nombre limité à l'exclusion des autres. De plus, nous supposerons que l'on a choisi un nombre entier <m>N</m> auquel on supposera inférieurs tous les nombres entiers introduits dans les calculs, et tel de plus que le nombre des opérations d'une nature quelconque que l'on suppose effectuées sur ces nombres entiers, soit inférieur à <m>N</m>. Par exemple, si l'on veut introduire un nombre algébrique, les coefficients et le degré de l'équation qui le définit, seront inférieurs à <m>N</m>, etc.
+        </p>
+    </section>
+
+    <!-- Original: 3. -->
+    <section xml:id="borel-1903-art-3">
+        <title/>
+        <p>
+            Il est clair que l'on définit ainsi un nombre limité de nombres; avec ces nombres choisis comme coefficients, on peut former un nombre limité d'intégrales elliptiques de première espèce
+            <!-- The dots at the ends of the integral sign are its ball terminals, not limits. -->
+            <md>
+                <mrow>\int \frac{dx}{\sqrt{a_0 x^4 + 4a_1 x^3 + 6a_2 x^2 + 4a_3 x + a_4}};</mrow>
+            </md>
+            et chacune de ces intégrales a seulement deux périodes <em>principales</em>, c'est à dire périodes primitives de module minimum.<!-- Original: footnote 2, page 314 --><fn xml:id="borel-1903-fn-jordan">Voir, par exemple, Jordan, <pubtitle>Cours d'Analyse</pubtitle>, <m>2^{\text{me}}</m> édition, tome II, p. 338.</fn> Supposons qu'entre plusieurs de ces périodes convenablement choisies, <m>\omega_1, \omega_2, \ldots, \omega_q</m>,<!-- The subscript of the last omega is worn to a single stroke; read q, as everywhere else. --> il y ait des relations linéaires à coefficients entiers de la forme:
+            <!-- Original: (1) -->
+            <md>
+                <mrow xml:id="borel-1903-eq-1" number="yes">m_1\omega_1 + m_2\omega_2 + m_3\omega_3 + \ldots + m_q\omega_q = 0.</mrow>
+            </md>
+            Nous pouvons toujours supposer que, parmi les relations linéaires où figurent effectivement <m>\omega_1, \omega_2, \ldots, \omega_q</m> la relation <xref ref="borel-1903-eq-1"/> est celle pour laquelle la somme
+            <md>
+                <mrow>A = m_1^2 + m_2^2 + \ldots + m_q^2</mrow>
+            </md>
+            a la plus petite valeur. Il y aura ainsi au plus autant de valeurs pour <m>A</m> qu'il y a de manières d'associer les périodes <m>q</m> à <m>q</m>, <m>q</m> étant arbitraire.
+        </p>
+        <!-- page 315 (PDF 327) -->
+        <p>
+            Dès lors il est clair, que <em>le nombre <m>N</m> étant donné il y a un nombre limité de valeurs pour <m>A</m>;</em> nous désignerons la plus grande d'entre elles par <m>\varphi(N)</m>; on aura ainsi
+            <!-- Original: (2) -->
+            <md>
+                <mrow xml:id="borel-1903-eq-2" number="yes">A \lt \varphi(N).</mrow>
+            </md>
+            Si la fonction <m>\varphi(N)</m> était connue, le problème qui consiste à reconnaître s'il peut exister une relation telle que <xref ref="borel-1903-eq-1"/> entre des périodes <m>\omega_1, \omega_2, \ldots, \omega_q</m> se trouverait décomposé en un nombre <em>limité</em> de problèmes plus simples: <em>reconnaitre si la relation <xref ref="borel-1903-eq-1"/> est vérifiée, les nombres entiers <m>m_1, m_2, \ldots, m_q</m> étant donnés, et les nombres <m>\omega_1, \omega_2, \ldots; \omega_q</m> étant définis par des conditions transcendantes.</em>
+        </p>
+    </section>
+
+    <!-- Original: 4. -->
+    <section xml:id="borel-1903-art-4">
+        <title/>
+        <p>
+            Si, en calculant avec approximation le premier membre de la relation <xref ref="borel-1903-eq-1"/> on trouve que sa valeur est sûrement différente de zéro, on est certain que la relation <xref ref="borel-1903-eq-1"/> n'a pas lieu; il n'y a doute que si l'on trouve une valeur de plus en plus voisine de zéro à mesure que l'on pousse plus loin l'approximation.
+        </p>
+        <p>
+            Il est bien certain que, si la quantité
+            <!-- Original: (3) -->
+            <md>
+                <mrow xml:id="borel-1903-eq-3" number="yes">m_1\omega_1 + \ldots + m_q\omega_q</mrow>
+            </md>
+            est différente de zéro, on s'en apercevra sûrement au bout d'un nombre limité d'opérations; mais ce nombre limité ne peut pas être fixé d'avance.
+        </p>
+        <p>
+            Voici ce que l'on peut dire à ce sujet; considérons toujours les quantités <m>\omega</m>, en nombre limité, que nous avons définies, et choisissons de toutes les manières possibles les entiers positifs ou négatifs <m>m_i</m>, tels que <m>A</m> soit inférieur à <m>\varphi(N)</m>; nous définissons ainsi un nombre limité de quantités <xref ref="borel-1903-eq-3"/>; si nous désignons par <m>\psi(N)</m> le module de la plus petite d'entre elles, en excluant celles qui sont nulles, on aura sûrement
+            <md>
+                <mrow>|m_1\omega_1 + \ldots + m_q\omega_q| \geqq \psi(N)</mrow>
+            </md>
+            dans le cas où la relation <xref ref="borel-1903-eq-1"/> n'est pas satisfaite. Donc <em>la connaissance des deux fonctions <m>\varphi(N)</m> et <m>\psi(N)</m> permettrait de résoudre sûrement le problème qui nous occupe, par un nombre limité d'opérations, fixé d'avance.</em>
+        </p>
+    </section>
+
+    <!-- Original: 5. -->
+    <section xml:id="borel-1903-art-5">
+        <title/>
+        <p>
+            Je ne suis malheureusement pas en état de proposer une méthode qui permette d'obtenir ces deux fonctions, de sorte que les remarques précédentes substituent simplement à un problème très difficile un autre
+            <!-- page 316 (PDF 328) -->
+            problème qui ne paraît pas moins difficile. Mais ce nouveau problème me paraît présenter un très grand intérêt en lui même et avoir une portée très générale; c'est ce que je voudrais indiquer ici très brièvement, en omettant les généralisations pour ainsi dire illimitées que l'on pourrait ajouter aux considérations précédentes.
+        </p>
+    </section>
+
+    <!-- Original: 6. -->
+    <section xml:id="borel-1903-art-6">
+        <title/>
+        <p>
+            Lorsque l'on définit un nombre entier déterminé au moyen de nombres entiers en nombre fini et d'opérations arithmétiques, il est toujours possible de fixer d'avance une limite supérieure du nombre défini en fonction de ceux qui servent à le définir; on peut exprimer ce fait en disant que la <em>puissance des opérations arithmétiques est connue et limitée.</em>
+        </p>
+        <p>
+            Il en est de même pour certains procédés algébriques de nature bien plus compliquée; par exemple si un nombre entier est défini comme étant le quotient incomplet de rang déterminé du développement en fraction continue d'un nombre algébrique donné, on sait limiter ce nombre au moyen des données; à savoir: les coefficients de l'équation qui définit le nombre algébrique, le degré<!-- A stray speck stands before "de"; not transcribed. --> de cette équation et le rang du quotient incomplet.
+        </p>
+        <p>
+            Ceci peut être étendu, comme je l'ai montré, au cas on<!-- As printed: "on" (for "où"). --> l'on adjoint le nombre <m>e</m> au domaine de rationalité.<!-- Original: footnote 1, page 316 --><fn xml:id="borel-1903-fn-comptes-rendus"><pubtitle>Comptes rendus</pubtitle>, t. CXXVIII, p. 596 (6 mars 1899).</fn>
+        </p>
+        <p>
+            Dans ces divers cas, il est d'ailleurs évident que l'on doit toujours s'arranger pour définir un nombre unique ou tout au moins des nombres en nombre limité; peu importe, d'ailleurs, le procédé plus ou moins artificiel par lequel cette limitation est obtenue.
+        </p>
+        <p>
+            Le principe général sur lequel je voudrais attirer l'attention et qui est évident d'après les considérations précédentes, c'est que les divers procédés transcendants par lesquels on peut définir des nombres entiers ont aussi une <em>puissance limitée;</em> c'est ainsi que l'on peut traduire le fait de l'existence de la fonction <m>\varphi(N)</m>; il faudrait déterminer cette fonction pour limiter effectivement cette puissance; c'est là le problème que je tenais à signaler à cause de son caractère très général et de l'importance qu'il me paraît avoir au point de vue des principes.
+        </p>
+        <p>
+            Paris, janvier 1902.
+        </p>
+    </section>
 </chapter>
