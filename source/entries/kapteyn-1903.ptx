@@ -161,6 +161,7 @@
         </p>
         <p>
             En effet, on voit d'abord que <m>A_1</m> doit être différent de zéro, parce que dans le cas contraire les deux membres de l'identité supposée ne présenteraient pas les mêmes points critiques. On trouvera donc
+            <!-- delta (PDF 344): same curled-top glyph, the coefficient of x^2; conventions leave delta / partial to be flagged. -->
             <md>
                 <mrow>(x - \alpha)^m = \frac{C}{\lambda^{A_1}} \biggl[A_1 \frac{\gamma + 2\delta x + \ldots + n\lambda x^{n-1}}{\beta + \gamma x + \ldots + \lambda x^n} + \frac{A_{n+1}}{x - a_{n+1}} + \ldots + \frac{A_l}{x - a_l}\biggr]</mrow>
                 <mrow>\times (\beta + \gamma x + \ldots + \lambda x^n)^{A_1 - p - 1} (x - a_{n+1})^{A_{n+1}} \ldots (x - a_l)^{A_l}.</mrow>
@@ -169,6 +170,7 @@
         <p>
             Remarquons ensuite, que le premier membre de cette équation est indépendant de <m>a_1 , a_2 , \ldots , a_n</m>; il faut donc que l'ordre <m>A_1 - p - 1</m> des zéros ou des poles <m>a_1 , a_2 , \ldots , a_n</m> du second membre soit aussi zéro. En introduisant cette égalité, l'équation précédente s'écrit
             <!-- The dot after (1 + p) is printed on the line, as a multiplication sign; written \cdot. As printed (PDF 344), the factor (beta + gamma x + ... + lambda x^n) of the second line has no exponent. -->
+            <!-- delta (PDF 344): same curled-top glyph, the coefficient of x^2; conventions leave delta / partial to be flagged. -->
             <md>
                 <mrow>(x - \alpha)^m = \frac{C}{\lambda^{1+p}} \biggl[(1 + p) \cdot \frac{\gamma + 2\delta x + \ldots + n\lambda x^{n-1}}{\beta + \gamma x + \ldots + \lambda x^n} + \frac{A_{n+1}}{x - a_{n+1}} + \ldots + \frac{A_l}{x - a_l}\biggr]</mrow>
                 <mrow>\times (\beta + \gamma x + \ldots + \lambda x^n)(x - a_{n+1})^{A_{n+1}} \ldots (x - a_l)^{A_l}.</mrow>
@@ -198,12 +200,14 @@
             Si, au contraire <m>A_{n+1} = 0</m>, le second membre ne saurait admettre le point <m>\alpha</m> comme pôle, tandis qu'un zéro d'ordre <m>m</m> ne serait pas impossible. Il faut donc distinguer deux cas et examiner sous quelles conditions les identités suivantes peuvent exister.
             <!-- Original: (I) -->
             <!-- As printed (PDF 345): the denominator of (1 + m)/(x - a) has the shape of italic a, where the second line prints alpha in (x - alpha). -->
+            <!-- delta (PDF 345): same curled-top glyph, the coefficient of x^2; conventions leave delta / partial to be flagged. -->
             <md>
                 <mrow xml:id="kapteyn-1903-eq-I">1 = \frac{C}{\lambda^{1+p}} \biggl[(1 + p) \frac{\gamma + 2\delta x + \ldots + n\lambda x^{n-1}}{\beta + \gamma x + \ldots + \lambda x^n} + \frac{1 + m}{x - a} + \frac{A_{n+2}}{x - a_{n+2}} + \ldots + \frac{A_l}{x - a_l}\biggr] \tag{I}</mrow>
                 <mrow>\times (\beta + \gamma x + \ldots + \lambda x^n)(x - \alpha)(x - a_{n+2})^{A_{n+2}} \ldots (x - a_l)^{A_l}</mrow>
             </md>
             et
             <!-- Original: (II) -->
+            <!-- delta (PDF 345): same curled-top glyph, the coefficient of x^2; conventions leave delta / partial to be flagged. -->
             <md>
                 <mrow xml:id="kapteyn-1903-eq-II">(x - \alpha)^m = \frac{C}{\lambda^{1+p}} \biggl[(1 + p) \frac{\gamma + 2\delta x + \ldots + n\lambda x^{n-1}}{\beta + \gamma x + \ldots + \lambda x^n} + \frac{A_{n+2}}{x - a_{n+2}} + \ldots + \frac{A_l}{x - a_l}\biggr] \tag{II}</mrow>
                 <mrow>\times (\beta + \gamma x + \ldots + \lambda x^n)(x - a_{n+2})^{A_{n+2}} \ldots (x - a_l)^{A_l}</mrow>
@@ -225,6 +229,7 @@
             les équations <xref ref="kapteyn-1903-eq-I" text="custom">(I)</xref> et <xref ref="kapteyn-1903-eq-II" text="custom">(II)</xref> se réduisent aux suivantes
             <!-- Original: (8) -->
             <!-- As printed (PDF 346): the denominator of (1 + m)/(x - a) has the shape of italic a, where the third line prints alpha in (x - alpha). -->
+            <!-- delta (PDF 346): same curled-top glyph, the coefficient of x^2; conventions leave delta / partial to be flagged. -->
             <md>
                 <mrow xml:id="kapteyn-1903-eq-8" number="yes">1 = \frac{C}{\lambda^{1+p}} \biggl[(1 + p) \frac{\gamma + 2\delta x + \ldots + n\lambda x^{n-1}}{\beta + \gamma x + \ldots + \lambda x^n} + \frac{1 + m}{x - a}</mrow>
                 <mrow>\qquad + \frac{i x^{i-1} + (i - 1) A_1 x^{i-2} + \ldots + A_{i-1}}{x^i + A_1 x^{i-1} + \ldots + A_i}\biggr]</mrow>
@@ -233,6 +238,7 @@
             et
             <!-- Original: (9) -->
             <!-- As printed (PDF 346): the left member is (x - a)^m, with the shape of italic a, where (II) prints (x - alpha)^m. The last term of the numerator is A_i, as printed. -->
+            <!-- delta (PDF 346): same curled-top glyph, the coefficient of x^2; conventions leave delta / partial to be flagged. -->
             <md>
                 <mrow xml:id="kapteyn-1903-eq-9" number="yes">(x - a)^m = \frac{C}{\lambda^{1+p}} \biggl[(1 + p) \frac{\gamma + 2\delta x + \ldots + n\lambda x^{n-1}}{\beta + \gamma x + \ldots + \lambda x^n}</mrow>
                 <mrow>\qquad + \frac{i x^{i-1} + (i - 1) A_1 x^{i-2} + \ldots + A_i}{x^i + A_1 x^{i-1} + \ldots + A_i}\biggr]</mrow>
