@@ -1,8 +1,1140 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="koch-1903" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Sur le prolongement analytique d'une série de Taylor</title>
+    <!-- Byline as printed: "par Helge von Koch à Stockholm." -->
     <author>Helge von Koch</author>
-    <p>
-        Not yet transcribed (printed pages 79-104).
-    </p>
+
+    <!-- page 79 (PDF 91) -->
+    <introduction>
+        <p>
+            La question de trouver une expression générale pour le prolongement analytique d'une série de Taylor en dehors de son cercle de convergence, abordée en 1896 par M. Borel à l'aide de sa méthode de sommation exponentielle, a fait dans les dernières années des progrès considérables<!-- Original: footnote 1, page 79 --><fn xml:id="koch-1903-fn-ouvrages">On trouve un exposé des principaux travaux se rapportant à ce sujet dans les livres suivants: Borel, <pubtitle>Leçons sur les séries divergentes</pubtitle>; Paris, Gauthier-Villars, 1901; Hadamard, <pubtitle>La série de Taylor et son prolongement analytique</pubtitle>; Paris, C. Naud, 1901.<!-- The footnote prints the two books on lines of their own; fn holds no paragraphs, so they run on. --></fn>, grâce surtout aux recherches de M. Mittag-Leffler<!-- Original: footnote 2, page 79 --><fn xml:id="koch-1903-fn-mittag-leffler"><articletitle>Sur la représentation analytique d'une branche uniforme d'une fonction monogène</articletitle>: <pubtitle>Acta Mathem.</pubtitle>; t. 23, p. 43; t. 24, p. 183 et 205.</fn>.
+        </p>
+        <p>
+            Le théorème fondamental démontré par M. Mittag-Leffler, qui est le résultat le plus complet obtenu jusqu' à présent sur ce sujet, peut s'énoncer de la manière suivante.
+        </p>
+        <p>
+            Soit
+            <md>
+                <mrow>\mathfrak{P}(z \mid a) = c_0 + c_1(z - a) + c_2(z - a)^2 + \ldots</mrow>
+            </md>
+            une série de Taylor convergente dans le voisinage de <m>z = a</m>; on peut former avec les coefficients <m>c</m> <mdash/> et cela de plusieurs manières différentes <mdash/> une série de polynômes <m>S(z)</m> qui à l'intérieur de l'étoile principale <m>A</m> appartenant aux coefficients <m>c</m><!-- Original: footnote 3, page 79 --><fn xml:id="koch-1903-fn-etoile">Pour la définition de <em>l'étoile</em>, voir le mém. cité de M. Mittag-Leffler (voir notamment <pubtitle>Acta Math.</pubtitle> t. 23, p. 47 ou t. 24, p. 183 et t. 24, p. 200). Un point <m>z</m> est, par définition, situé à <em>l'intérieur</em> de <m>A</m> si le prolongement analytique de <m>\mathfrak{P}(z \mid a)</m> obtenu en suivant le chemin rectiligne entre les points <m>a</m> et <m>z</m> est <em>holomorphe</em> tout le long de ce chemin.<!-- The footnote prints two paragraphs; fn holds no paragraphs, so they run on. --></fn> converge et représente la branche uniforme
+            <!-- page 80 (PDF 92) -->
+            <m>f(z)</m> de fonction analytique définie par l'élément <m>\mathfrak{P}(z \mid a)</m> et par son prolongement analytique à l'intérieur de <m>A</m>.
+        </p>
+        <p>
+            L'étoile principale étant un continuum <em>limité</em> (sauf dans le cas particulier où la série <m>\mathfrak{P}(z \mid a)</m> converge pour toute valeur de l'argument) et les expressions <m>S(z)</m> de M. Mittag-Leffler cessant, en général, de converger ou de représenter <m>f(z)</m> sur la limite de <m>A</m>, on doit se proposer, pour les points appartenant à cette limite, une question analogue à celle qu'a proposé Abel (<pubtitle>Journal de Crelle</pubtitle>, t. 2; <pubtitle>Oeuvres complètes</pubtitle>, Edition Sylow-Lie, t. 1, p. 618), concernant la valeur que prend <m>f(z)</m> en un point appartenant au cercle de convergence de la série <m>\mathfrak{P}(z \mid a)</m>.
+        </p>
+        <p>
+            La question que nous avons en vue peut se formuler de la manière suivante:
+        </p>
+        <!-- Original: unnumbered italic question, page 80 -->
+        <question xml:id="koch-1903-question">
+            <statement>
+                <p>
+                    Quelle valeur prend la branche <m>f(z)</m> en un point appartenant à la limite de l'étoile principale?
+                </p>
+            </statement>
+        </question>
+        <p>
+            L'objet du présent travail est de résoudre cette question pour une partie <m>L</m> de cette limite qui sera définie au <xref ref="koch-1903-sec-3" text="custom">§ 3</xref>.
+        </p>
+        <p>
+            Le résultat final auquel nous arrivons au <xref ref="koch-1903-sec-3" text="custom">§ 3</xref> peut s'énoncer ainsi:
+        </p>
+        <!-- Original: unnumbered italic statement, page 80 -->
+        <theorem xml:id="koch-1903-thm-resultat">
+            <statement>
+                <p>
+                    On peut former avec les coefficients <m>c</m> une expression qui converge et représente <m>f(z)</m> non seulement à l'intérieur de l'étoile principale, mais aussi en tout point de <m>L</m> où <m>f(x)</m> est holomorphe.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Pour éclaircir dès maintenant cet énoncé par un exemple, considérons le cas où <m>f(z)</m> est méromorphe dans tout le plan; dans ce cas <m>L</m> n'est autre que la limite complète de <m>A</m>, et notre expression fournit la valeur de <m>f(z)</m> <em>dans toute l'étendue du plan</em> (les pôles étant seuls exclus).
+        </p>
+        <p>
+            Dans le dernier paragraphe, nous montrons comment les expressions obtenues s'appliquent à la recherche des points singuliers situés dans le domaine considéré.
+        </p>
+    </introduction>
+
+    <!-- Original: § 1. -->
+    <section xml:id="koch-1903-sec-1">
+        <title>Démonstration d'une formule fondamentale</title>
+
+        <!-- Original: 1. -->
+        <subsection xml:id="koch-1903-art-1">
+            <title/>
+            <p>
+                La méthode que nous allons employer repose sur la propriété suivante de la fonction exponentielle: si <m>x</m> et <m>s</m> sont des nombres réels et positifs on a
+                <md>
+                    <!-- No equation number is visible beside this display (the next ones are numbered (2), (3)); the display is printed very faint, and the subscript s = ∞ is barely visible. -->
+                    <mrow>\lim_{s=\infty} x^s e^{-x^s} = \begin{cases} 0 \\ e^{-1} \end{cases}</mrow>
+                </md>
+                <!-- page 81 (PDF 93) -->
+                selon que <m>x</m> est <em>différent de un</em> ou <em>égal à un</em>; plus généralement, si <m>\sigma</m> et <m>\tau</m> désignent des polynômes en <m>s</m> prenant des valeurs positives dès que <m>s</m> est suffisamment grand, la fonction
+                <md>
+                    <!-- UNREADABLE: PDF page 93, the exponent of e is not printed (two faint specks only); supplied as -x^τ, the generalization of the display above that the expansion of E(x/z, s) on page 85 (PDF 97) requires. -->
+                    <mrow>E(x , s) = x^\sigma e^{-x^\tau}</mrow>
+                </md>
+                jouit de la propriété
+                <md>
+                    <mrow xml:id="koch-1903-eq-2">\lim_{s=\infty} E(x , s) = \begin{cases} 0 \\ e^{-1} \end{cases} \tag{2}</mrow>
+                </md>
+                selon que
+                <md>
+                    <!-- The original sets ≠ as = crossed by a vertical stroke. -->
+                    <mrow>x \begin{array}{l} \neq 1 \\ = 1 \end{array}</mrow>
+                </md>
+                et pour les dérivées de cette fonction par rapport à <m>x</m> on a aussi
+                <md>
+                    <!-- The s of the subscript s = ∞ is too faint to see. -->
+                    <mrow xml:id="koch-1903-eq-3">\lim_{s=\infty} \frac{d^k}{dx^k} E(x , s) = 0 \qquad (k = 1, 2, 3, \ldots) \tag{3}</mrow>
+                </md>
+                pourvu que
+                <md>
+                    <mrow>x \neq 1 ;</mrow>
+                </md>
+                quant aux valeurs que prennent ces dérivées pour <m>x = 1</m> nous n'en aurons besoin que dans un cas particulier qui sera étudié plus tard.
+            </p>
+            <p>
+                A côté de ces propriétés, nous aurons besoin de la remarque suivante: si <m>s</m> est réel et positif et que <m>z</m> désigne une variable complexe, on a
+                <md>
+                    <mrow>\lim_{s=\infty} z^s e^{-z^s} = 0</mrow>
+                </md>
+                et plus généralement
+                <md>
+                    <mrow>\lim_{s=\infty} E(z , s) = 0</mrow>
+                </md>
+                tant que
+                <md>
+                    <mrow>|z| \lt 1 .</mrow>
+                </md>
+            </p>
+            <p>
+                Dans tout ce qui va suivre, la lettre <m>s</m> désignera un nombre <em>entier</em> et <em>positif</em>. Si <m>u</m> est une fonction de <m>s</m>, le symbole
+                <md>
+                    <!-- The subscript s = ∞ is printed very faint (two specks). -->
+                    <mrow>\lim_{s=\infty} u</mrow>
+                </md>
+                désignera toujours la limite vers laquelle tend <m>u</m> quand <m>s</m> augmente indéfiniment en parcourant la suite des nombres entiers et positifs. Enfin,
+                <!-- page 82 (PDF 94) -->
+                <m>\sigma</m> et <m>\tau</m> désigneront deux polynômes donnés en <m>s</m> assujettis à la seule condition d'être égaux à des nombres positifs entiers quand <m>s</m> est positif et entier.
+            </p>
+        </subsection>
+
+        <!-- Original: 2. -->
+        <subsection xml:id="koch-1903-art-2">
+            <title/>
+            <p>
+                Considérons une série de Taylor
+                <md>
+                    <mrow xml:id="koch-1903-eq-4">c_0 + c_1 z + c_2 z^2 + \ldots \tag{4}</mrow>
+                </md>
+                convergente dans le voisinage de l'origine; il existe toujours un nombre positif <m>R</m> tel que la fonction <m>f(z)</m> définie dans le cercle <m>|z| = R</m> par prolongement analytique de la série proposée, jouisse des deux propriétés suivantes:
+            </p>
+            <p>
+                1<degree/> <m>f(z)</m> est <em>méromorphe</em> à l'intérieur du domaine
+                <md>
+                    <mrow xml:id="koch-1903-eq-5">|z| \lt R; \tag{5}</mrow>
+                </md>
+            </p>
+            <p>
+                2<degree/> tous les points singuliers de <m>f(z)</m> dans ce domaine sont situés sur la partie positive de l'axe réel.
+            </p>
+            <p>
+                Dans certains cas, la valeur maximum qu'on peut donner à <m>R</m> coïncide avec la valeur du rayon de convergence de la série donnée; c'est ainsi, par exemple, de la fonction <m>\log(1 - z)</m> qui cesse d'être uniforme dans le voisinage de <m>z = 1</m>. Dans d'autres cas, au contraire, <m>R</m> peut avoir des valeurs plus grandes; par exemple, si la fonction définie par la série <xref ref="koch-1903-eq-4" text="custom">(4)</xref> n'a d'autres singularités que des pôles situés sur la partie positive de l'axe réel, le nombre <m>R</m> peut être pris aussi grand que l'on veut.
+            </p>
+            <p>
+                Quoiqu'il en soit, il résulte des hypothèses faites que si <m>f(z)</m> a des points singuliers à l'intérieur du cercle <xref ref="koch-1903-eq-5" text="custom">(5)</xref> et qu'on désigne ces points par
+                <md>
+                    <!-- The last subscript is faint; m, as in (k = 1, 2, ..., m) below. -->
+                    <mrow>a_1 , a_2 , \ldots , a_m</mrow>
+                </md>
+                on a
+                <md>
+                    <mrow>0 \lt a_k \lt R \qquad (k = 1, 2, \ldots, m)</mrow>
+                </md>
+                et <m>f(z)</m> peut, dans le voisinage de <m>z = a_k</m>, être représenté par une expression de la forme suivante:
+                <md>
+                    <mrow>f(z) = G_k\left(\frac{1}{z - a_k}\right) + \mathfrak{P}_k(z - a_k),</mrow>
+                </md>
+                <!-- As printed (PDF 94): 1/(x - a_k), where the polynomial G_k is in 1/(z - a_k). -->
+                <m>G_k\left(\frac{1}{z - a_k}\right)</m> désignant un polynôme en <m>\frac{1}{x - a_k}</m> et <m>\mathfrak{P}_k(z - a_k)</m> étant une série de Taylor en <m>z - a_k</m>, convergente dans le voisinage de <m>z = a_k</m>.
+            </p>
+        </subsection>
+
+        <!-- page 83 (PDF 95) -->
+        <!-- Original: 3. -->
+        <subsection xml:id="koch-1903-art-3">
+            <title/>
+            <p>
+                Soit maintenant <m>x</m> un point régulier de <m>f(z)</m> situé sur l'axe réel entre 0 et <m>R</m>; désignons par <m>R_1</m> un nombre plus petit que <m>R</m> mais plus grand que <m>x</m> et les <m>a_k</m>:
+                <md>
+                    <mrow>0 \leq x \lt R_1 \lt R; \qquad 0 \lt a_k \lt R_1 \lt R;</mrow>
+                </md>
+                décrivons de l'origine comme centre avec le rayon <m>R_1</m> un cercle <m>C_1</m> et considérons l'intégrale suivante, prise dans le sens positif le long de <m>C_1</m>:
+                <md>
+                    <mrow>I = \int_{C_1} \frac{f(z)}{z - x} E\left(\frac{x}{z} , s\right) dz</mrow>
+                </md>
+                <m>E</m> désignant la fonction définie plus haut.
+            </p>
+            <p>
+                Comme on a, pour tout point <m>z</m> de <m>C_1</m>:
+                <md>
+                    <mrow>\left| E\left(\frac{x}{z} , s\right) \right| \lt e \cdot \left(\frac{x}{R_1}\right)^\sigma</mrow>
+                </md>
+                et que
+                <md>
+                    <!-- The subscript of lim is not printed (one speck); s = ∞, as everywhere in the entry. -->
+                    <mrow>\lim_{s=\infty} \sigma = +\infty</mrow>
+                </md>
+                il en résulte que
+                <md>
+                    <mrow>\lim_{s=\infty} I = 0 .</mrow>
+                </md>
+            </p>
+            <p>
+                D'autre part, comme la fonction sous le signe d'intégration est uniforme et n'admet à l'intérieur de <m>C_1</m> qu'un nombre fini de points singuliers, savoir les points
+                <md>
+                    <!-- UNREADABLE: PDF page 95, the line is printed very faint: the subscript of a and the bracket at the right margin are mostly lost; read as a_k and (k = 1, 2, ..., m), as the next display and page 82 have them. -->
+                    <mrow>0 , x , a_k \qquad (k = 1, 2, \ldots, m)</mrow>
+                </md>
+                le théorème de Cauchy est applicable et l'on peut écrire, en abrégé:
+                <md>
+                    <mrow>\int_{C_1} = \int_{(0)} + \int_{(x)} + \sum_{k=1}^{m} \int_{(a_k)}</mrow>
+                </md>
+                <m>(0) , (x) , (a_k)</m> désignant des petits cercles décrits respectivement des points <m>0 , x , a_k</m> comme centres et tels que, à l'intérieur de chacun d'eux, le centre soit le seul point singulier de la fonction
+                <md>
+                    <mrow xml:id="koch-1903-eq-6">\frac{f(z)}{z - x} E\left(\frac{x}{z} , s\right) . \tag{6}</mrow>
+                </md>
+            </p>
+            <p>
+                Le résidu de cette fonction pour <m>z = x</m> étant égal à <m>e^{-1}f(x)</m> on a
+                <md>
+                    <mrow>\int_{(x)} = 2\pi i \cdot e^{-1} f(x) .</mrow>
+                </md>
+            </p>
+            <!-- page 84 (PDF 96) -->
+            <p>
+                <!-- As printed (PDF 96): "q'on". -->
+                Pour calculer le résidu correspondant à un pôle quelconque <m>z = a_k</m>, désignons pour abréger ce pôle par <m>a</m> et remarquons q'on peut écrire, dans un certain voisinage de <m>z = a_k</m>:
+                <md>
+                    <mrow>\frac{f(z)}{z - x} = \frac{A_1}{z - a} + \frac{A_2}{(z - a)^2} + \ldots + \frac{A_\alpha}{(z - a)^\alpha} + \mathfrak{P}(z - a)</mrow>
+                </md>
+                <m>\alpha</m> étant l'ordre du pôle considéré, les <m>A</m> étant indépendants de <m>z</m> et <m>\mathfrak{P}</m> étant holomorphe pour <m>z = a</m>. Le résidu cherché est donc égal à
+                <md>
+                    <mrow>A_1 E\left(\frac{x}{a} , s\right) + A_2 \frac{d}{da} E\left(\frac{x}{a} , s\right) + \ldots + A_\alpha \frac{1}{(\alpha - 1)!} \frac{d^{\alpha-1}}{da^{\alpha-1}} E\left(\frac{x}{a} , s\right)</mrow>
+                </md>
+                ce qui nous permet d'écrire
+                <md>
+                    <mrow>\int_{(a)} = 2\pi i \cdot \sum_{\nu=1}^{\alpha} A_\nu \frac{1}{(\nu - 1)!} \frac{d^{\nu-1}}{da^{\nu-1}} E\left(\frac{x}{a} , s\right) .</mrow>
+                </md>
+            </p>
+            <p>
+                Or comme <m>\frac{x}{a}</m> peut être, selon les cas, soit inférieur à 1, soit supérieur à 1 mais n'est égal à 1 pour aucun des pôles <m>a</m>, il résulte de ce qui a été dit plus haut concernant la fonction <m>E</m> et ses dérivées, que l'expression obtenue tend vers <em>zéro</em> quand <m>s</m> croît indéfiniment. Nous avons donc:
+                <md>
+                    <mrow>\lim_{s=\infty} \sum_{k=1}^{m} \int_{(a_k)} = 0 .</mrow>
+                </md>
+            </p>
+            <p>
+                Il reste à considérer l'intégrale <m>\int_{(0)}</m>. En convenant de désigner généralement par <m>[F(z)]_{z^{-1}}</m> le coefficient de <m>z^{-1}</m> dans le développement d'une fonction <m>F</m> en série de Laurent dans le voisinage de <m>z = 0</m>, nous avons
+                <md>
+                    <!-- UNREADABLE: PDF page 96, the display is printed very faint: the parentheses of f(z), the fraction bars, the x of x/z and the subscript z^{-1} are mostly lost; read as the bracket of the next display. -->
+                    <mrow>\int_{(0)} = 2\pi i \left[\frac{f(z)}{z - x} E\left(\frac{x}{z} , s\right)\right]_{z^{-1}} .</mrow>
+                </md>
+            </p>
+            <p>
+                Combinant les résultats obtenus nous obtenons donc enfin
+                <md>
+                    <mrow>e^{-1} f(x) = -\lim_{s=\infty} \left[\frac{f(z)}{z - x} E\left(\frac{x}{z} , s\right)\right]_{z^{-1}}</mrow>
+                </md>
+            </p>
+            <!-- page 85 (PDF 97) -->
+            <p>
+                Pour calculer cette expression, remarquons que l'on a, dans le voisinage de <m>z = 0</m>:
+                <md>
+                    <mrow>\frac{f(z)}{z - x} = -\left(\frac{c_0}{x} + \frac{c_0 + c_1 x}{x^2} z + \ldots + \frac{c_0 + c_1 x + \ldots + c_\nu x^\nu}{x^{\nu+1}} z^\nu + \ldots\right)</mrow>
+                    <mrow>E\left(\frac{x}{z} , s\right) = \left(\frac{x}{z}\right)^\sigma - \frac{1}{1!}\left(\frac{x}{z}\right)^{\sigma+\tau} + \frac{1}{2!}\left(\frac{x}{z}\right)^{\sigma+2\tau} - \ldots</mrow>
+                </md>
+            </p>
+            <p>
+                Le coefficient de <m>z^{-1}</m> dans le développement dont il s'agit est donc égal à
+                <md>
+                    <mrow xml:id="koch-1903-eq-7">-\sum_{\nu=0}^{\infty} \frac{(-1)^\nu}{\nu!} (c_0 + c_1 x + \ldots + c_{\sigma+\nu\tau-1} x^{\sigma+\nu\tau-1}) . \tag{7}</mrow>
+                </md>
+            </p>
+        </subsection>
+
+        <!-- Original: 4. -->
+        <subsection xml:id="koch-1903-art-4">
+            <title/>
+            <p>
+                Il est facile de voir que, quel que soit <m>s</m>, cette série converge pour toute valeur de <m>x</m> et représente une fonction <em>entière</em> de cette variable. En effet, désignons par <m>\rho</m> un nombre positif inférieur au rayon de convergence de la série <xref ref="koch-1903-eq-4" text="custom">(4)</xref>. Pour toute valeur (réelle ou complexe) de <m>x</m> remplissant la condition
+                <md>
+                    <mrow xml:id="koch-1903-eq-8">|x| \leq \rho \tag{8}</mrow>
+                </md>
+                l'expression
+                <md>
+                    <mrow xml:id="koch-1903-eq-9">c_0 + c_1 x + \ldots + c_{\sigma+\nu\tau-1} x^{\sigma+\nu\tau-1} \tag{9}</mrow>
+                </md>
+                est, en valeur absolue, moindre qu'une certaine constante <m>g</m> ce qui montre que la série <xref ref="koch-1903-eq-7" text="custom">(7)</xref> converge <em>uniformément</em> dans le domaine <xref ref="koch-1903-eq-8" text="custom">(8)</xref>. D'ailleurs on a, d'après un théorème bien connu
+                <md>
+                    <!-- The c is set upright here (a wrong-font letter); it is the coefficient c_ν. -->
+                    <mrow>|c_\nu| \lt g\rho^{-\nu}</mrow>
+                </md>
+                <m>g</m> désignant la valeur maximum de <m>|f(x)|</m> pour tous des points du domaine <xref ref="koch-1903-eq-8" text="custom">(8)</xref>. Par là il résulte facilement que, pour toute valeur de <m>x</m> du domaine suivant
+                <md>
+                    <mrow xml:id="koch-1903-eq-10">|x| \geq \rho \tag{10}</mrow>
+                </md>
+                l'expression <xref ref="koch-1903-eq-9" text="custom">(9)</xref> est inférieure en valeur absolue à l'expression
+                <md>
+                    <!-- The parentheses round σ + ντ are printed very faint. -->
+                    <mrow>(\sigma + \nu\tau) \cdot g \cdot \left|\frac{x}{\rho}\right|^{\sigma+\nu\tau}</mrow>
+                </md>
+                <!-- page 86 (PDF 98) -->
+                ce qui prouve que la série <xref ref="koch-1903-eq-7" text="custom">(7)</xref> converge uniformément dans le domaine
+                <md>
+                    <!-- The second sign is printed faint: a > with a broken stroke beneath it, read as ≧ (compare (10)). A reviewer should check it. -->
+                    <mrow>K \gt |x| \geq \rho</mrow>
+                </md>
+                <m>K</m> étant aussi grand qu'on le veut.
+            </p>
+            <p>
+                Par conséquent, la série étant uniformément convergente à l'intérieur de tout domaine fini, représente nécessairement, comme nous l'avons dit, une fonction entière de <m>x</m>.
+            </p>
+            <p>
+                Le résultat auquel nous sommes ainsi conduits peut s'énoncer de la manière suivante:
+            </p>
+            <!-- Original: Théorème I. -->
+            <theorem xml:id="koch-1903-thm-1">
+                <title>I</title>
+                <statement>
+                    <p>
+                        Soit
+                        <md>
+                            <!-- The original prints the label (4) again here. -->
+                            <mrow>c_0 + c_1 z + c_2 z^2 + \ldots \tag{4}</mrow>
+                        </md>
+                        une série de Taylor convergente dans le voisinage de <m>z = 0</m>; soient <m>\sigma</m> et <m>\tau</m> deux polynômes en <m>s</m> prenant des valeurs entières et positives toutes les fois que <m>s</m> est égal à un entier positif et formons la fonction entière
+                        <md>
+                            <mrow xml:id="koch-1903-eq-11">F(x , s) = e \cdot \sum_{\nu=0}^{\infty} \frac{(-1)^\nu}{\nu!} (c_0 + c_1 x + \ldots + c_{\sigma+\nu\tau-1} x^{\sigma+\nu\tau-1}) . \tag{11}</mrow>
+                        </md>
+                    </p>
+                    <p>
+                        Pour toute valeur réelle et positive <m>x</m> telle que la fonction <m>f(z)</m>, définie par prolongement analytique de la série <xref ref="koch-1903-eq-4" text="custom">(4)</xref> à l'intérieur du cercle
+                        <md>
+                            <mrow xml:id="koch-1903-eq-12">|z| \leq x , \tag{12}</mrow>
+                        </md>
+                        n'admet en dedans ou sur la limite de ce cercle d'autres singularités que des pôles réels, positifs et inférieurs à <m>x</m> on aura
+                        <md>
+                            <mrow xml:id="koch-1903-eq-13">f(x) = \lim_{s=\infty} F(x , s) . \tag{13}</mrow>
+                        </md>
+                    </p>
+                </statement>
+            </theorem>
+        </subsection>
+
+        <!-- Original: 5. -->
+        <subsection xml:id="koch-1903-art-5">
+            <title/>
+            <p>
+                Parmi les diverses valeurs qu'on peut choisir pour <m>\sigma</m> et <m>\tau</m>, les plus simples sont
+                <md>
+                    <mrow xml:id="koch-1903-eq-14">\sigma = s \text{ et } \tau = s ; \tag{14}</mrow>
+                </md>
+                pour ces valeurs la formule obtenue prend la forme suivante:
+                <md>
+                    <mrow xml:id="koch-1903-eq-15">f(x) = e \lim_{s=\infty} \sum_{\nu=0}^{\infty} \frac{(-1)^\nu}{\nu!} (c_0 + c_1 x + \ldots + c_{s+\nu s-1} x^{s+\nu s-1}) . \tag{15}</mrow>
+                </md>
+            </p>
+            <!-- page 87 (PDF 99) -->
+            <p>
+                Mais nous verrons plus tard<!-- Original: footnote 1, page 87 --><fn xml:id="koch-1903-fn-plus-tard">Voir la note à la fin du n:o <xref ref="koch-1903-art-16" text="custom">16</xref>.</fn> qu'il y a avantage à remplacer les valeurs <xref ref="koch-1903-eq-14" text="custom">(14)</xref> par les suivantes
+                <md>
+                    <mrow xml:id="koch-1903-eq-16">\sigma = s^2 , \tau = s \tag{16}</mrow>
+                </md>
+                ce qui fournit la formule
+                <md>
+                    <mrow xml:id="koch-1903-eq-17">f(x) = e \lim_{s=\infty} \sum_{\nu=0}^{\infty} \frac{(-1)^\nu}{\nu!} (c_0 + c_1 x + \ldots + c_{ss+\nu s-1} x^{ss+\nu s-1}) \tag{17}</mrow>
+                </md>
+                valable, comme les précédentes, pour les valeurs positives de <m>x</m> définies dans le théorème <xref ref="koch-1903-thm-1" text="custom">I</xref>.
+            </p>
+            <p>
+                Pour abréger, nous désignerons la série figurant au second membre de <xref ref="koch-1903-eq-17" text="custom">(17)</xref> par le nom de fonction <em>associée</em> de la série de Taylor <xref ref="koch-1903-eq-4" text="custom">(4)</xref> et nous emploierons la notation
+                <md>
+                    <mrow>\mathit{Ass.}\, \sum_{\nu=0}^{\infty} c_\nu z^\nu = e \cdot \sum_{\nu=0}^{\infty} \frac{(-1)^\nu}{\nu!} (c_0 + c_1 z + \ldots + c_{ss+\nu s-1} z^{ss+\nu s-1}) .</mrow>
+                </md>
+            </p>
+        </subsection>
+
+        <!-- Original: 6. -->
+        <subsection xml:id="koch-1903-art-6">
+            <title/>
+            <p>
+                La fonction associée jouit de quelques propriétés simples qu'on vérifie immédiatement et dont nous aurons besoin dans la suite. Nous nous bornerons à les énoncer:
+            </p>
+            <p>
+                Si <m>f(z)</m> est une série de Taylor donnée et <m>K</m> une constante quelconque on a
+                <md>
+                    <mrow>\mathit{Ass.}\, K f(z) = K \,\mathit{Ass.}\, f(z) ;</mrow>
+                </md>
+                si <m>f_1(z) , f_2(z) , \ldots , f_m(z)</m> sont des séries de Taylor données et <m>K_1 , K_2 , \ldots , K_m</m> des constantes quelconques on a
+                <md>
+                    <!-- As printed (PDF 99): the upper limit of the sum is n, where the functions run to f_m. -->
+                    <mrow>\mathit{Ass.}\, \bigl(K_1 f_1(z) + \ldots + K_m f_m(z)\bigr) = \sum_{\nu=1}^{n} K_\nu \,\mathit{Ass.}\, f_\nu(z) .</mrow>
+                </md>
+            </p>
+            <p>
+                Pour
+                <md>
+                    <!-- The display is printed very faint; the parentheses of f(z), the z's and the signs = are barely visible. -->
+                    <mrow>f(z) = 1 + z + z^2 + \ldots = \frac{1}{1 - z}</mrow>
+                </md>
+                on a
+                <md>
+                    <!-- UNREADABLE: PDF page 99, the display is printed very faint: of the numerator only "1", the e, a z with an exponent containing 2, and the second e show, and the sign = is lost; supplied as 1 - e z^{s^2} e^{-z^s}, as the next display (PDF 100, case k = 0) and the definition of Ass. give it. -->
+                    <mrow>\mathit{Ass.}\, \frac{1}{1 - z} = \frac{1 - e z^{s^2} e^{-z^s}}{1 - z} ;</mrow>
+                </md>
+                <!-- page 88 (PDF 100) -->
+                si <m>k</m> est un entier positif on a
+                <md>
+                    <!-- The sign = is printed faint (dots only). As printed (PDF 100): d^k/dx^k, where the variable is z. -->
+                    <mrow>\mathit{Ass.}\, \frac{1}{(1 - z)^{k+1}} = \frac{1}{k!} \frac{d^k}{dx^k} \frac{1 - e z^{k+s^2} e^{-z^s}}{1 - z} ;</mrow>
+                </md>
+                plus généralement, si <m>a</m> est une constante on a
+                <md>
+                    <!-- UNREADABLE: PDF page 100, the numerator is printed very faint: "1 - e(·/a)" with a faint exponent, then "e" and "( · )"; supplied as 1 - e(z/a)^{s^2} e^{-(z/a)^s}, as the next display has it with k = 0. -->
+                    <mrow>\mathit{Ass.}\, \frac{1}{a - z} = \frac{1 - e\left(\frac{z}{a}\right)^{s^2} e^{-\left(\frac{z}{a}\right)^s}}{a - z}</mrow>
+                </md>
+                <md>
+                    <!-- UNREADABLE: PDF page 100, the exponent s of (z/a) in the exponent of e is not printed; supplied from the definition of E. As printed: d^k/dx^k, where the variable is z. -->
+                    <mrow>\mathit{Ass.}\, \frac{1}{(a - z)^{k+1}} = \frac{1}{k!} \frac{d^k}{dx^k} \frac{1 - e\left(\frac{z}{a}\right)^{k+s^2} e^{-\left(\frac{z}{a}\right)^s}}{a - z} .</mrow>
+                </md>
+            </p>
+        </subsection>
+    </section>
+
+    <!-- Original: § 2. -->
+    <section xml:id="koch-1903-sec-2">
+        <title>Remarques diverses</title>
+
+        <!-- Original: 7. -->
+        <subsection xml:id="koch-1903-art-7">
+            <title/>
+            <p>
+                Il est facile de transformer les expressions obtenues en des séries de polynômes. Nous nous bornerons à le montrer pour le cas de l'expression <xref ref="koch-1903-eq-17" text="custom">(17)</xref>.
+            </p>
+            <p>
+                Remarquons à cet effet que l'on a, d'après ce qui a été dit plus haut concernant l'expression <xref ref="koch-1903-eq-9" text="custom">(9)</xref>
+                <md>
+                    <!-- As printed (PDF 100): no + before the last term c_{ss+νs-1} x^{ss+νs-1}. -->
+                    <mrow>|c_0 + c_1 x + \ldots c_{ss+\nu s-1} x^{ss+\nu s-1}| \lt g + g(s^2 + \nu s)\left(\frac{x}{\rho}\right)^{ss+\nu s}</mrow>
+                </md>
+                <m>x</m> désignant un nombre positif quelconque et <m>g</m> et <m>\rho</m> ayant la même signification que plus haut. Par là s'obtient facilement, <m>m</m> désignant un entier positif quelconque,
+                <md>
+                    <!-- UNREADABLE: PDF page 100, the fraction bars and the factorial signs under m and m - 1 are printed too faint to see (the corresponding display on page 98, PDF 110, prints them clearly); supplied as there. The upper limit of the sum is faint (∞). -->
+                    <mrow>\sum_{\nu=m}^{\infty} \frac{1}{\nu!} |c_0 + c_1 x + \ldots + c_{ss+\nu s-1} x^{ss+\nu s-1}|</mrow>
+                    <mrow xml:id="koch-1903-eq-18">\lt \frac{ge}{m!} + \frac{gs}{(m - 1)!} \left(\frac{x}{\rho}\right)^{ss+ms} \cdot e^{\left(\frac{x}{\rho}\right)^s} \cdot \left(1 + \frac{s}{m}\right) . \tag{18}</mrow>
+                </md>
+            </p>
+            <p>
+                <!-- UNREADABLE: PDF page 100, the factorial sign of the first m is not visible; supplied as m!, which the comparison with m^m e^{-m} and the display (18) require. The exponent of s in m > s^s is a tiny glyph, read as s (compare page 98, PDF 110). -->
+                Or, <m>m!</m> étant d'un ordre de grandeur supérieur à celui de <m>m^m e^{-m}</m>, on voit que, si l'on prend <m>m \gt s^s</m>, le second membre de <xref ref="koch-1903-eq-18" text="custom">(18)</xref> tend certainement vers zéro quand <m>s</m> augmente indéfiniment. Il en résulte que si l'on pose
+                <!-- page 89 (PDF 101) -->
+                <md>
+                    <mrow xml:id="koch-1903-eq-19">F(x , s) = e \cdot \sum_{\nu=0}^{\infty} \frac{(-1)^\nu}{\nu!} (c_0 + c_1 x + \ldots + c_{ss+\nu s-1} x^{ss+\nu s-1}) \tag{19}</mrow>
+                </md>
+                <md>
+                    <!-- The upper limit of the sum is s with a tiny exponent, read as s^s (as in m > s^s). -->
+                    <mrow xml:id="koch-1903-eq-20">P(x , s) = e \cdot \sum_{\nu=0}^{s^s} \frac{(-1)^\nu}{\nu!} (c_0 + c_1 x + \ldots + c_{ss+\nu s-1} x^{ss+\nu s-1}) \tag{20}</mrow>
+                </md>
+                on aura, quel que soit <m>x</m>:
+                <md>
+                    <mrow>\lim_{s=\infty} F(x , s) = \lim_{s=\infty} P(x , s) .</mrow>
+                </md>
+            </p>
+            <p>
+                Nous obtenons donc le théorème suivant:
+            </p>
+            <!-- Original: Théorème II. -->
+            <theorem xml:id="koch-1903-thm-2">
+                <title>II</title>
+                <statement>
+                    <p>
+                        Si l'on forme le polynôme <m>P(x , s)</m> défini par la formule <xref ref="koch-1903-eq-20" text="custom">(20)</xref> la fonction <m>f(x)</m> est représentée par l'expression
+                        <md>
+                            <mrow xml:id="koch-1903-eq-21">f(x) = \lim_{s=\infty} P(x , s) \tag{21}</mrow>
+                        </md>
+                        pour toute valeur réelle et positive <m>x</m> telle que <m>f(z)</m> soit méromorphe en dedans et sur la limite du cercle
+                        <md>
+                            <mrow>|z| = x</mrow>
+                        </md>
+                        et que cette fonction n'admet dans ce cercle que des pôles réels situés entre 0 et <m>x</m>.
+                    </p>
+                </statement>
+            </theorem>
+            <p>
+                Comme on peut écrire
+                <md>
+                    <mrow>\lim_{s=\infty} P(x , s) = P(x , 1) + \sum_{\nu=2}^{\infty} \bigl(P(x , \nu) - P(x , \nu - 1)\bigr)</mrow>
+                </md>
+                on obtient par là un développement de <m>f(x)</m> en série de polynômes, valable pour les valeurs réelles et positives de <m>x</m> qui viennent d'être définies.
+            </p>
+        </subsection>
+
+        <!-- Original: 8. -->
+        <subsection xml:id="koch-1903-art-8">
+            <title/>
+            <p>
+                Nous nous sommes borné, dans ce qui précède, à considérer des valeurs réelles et <em>positives</em> de la variable <m>x</m>. Pour trouver des formules valables aussi pour des valeurs <em>négatives</em>, on n'a qu'à remplacer, dans les formules <xref ref="koch-1903-eq-13" text="custom">(13)</xref>, <xref ref="koch-1903-eq-15" text="custom">(15)</xref>, <xref ref="koch-1903-eq-17" text="custom">(17)</xref>, <xref ref="koch-1903-eq-21" text="custom">(21)</xref>, le nombre <m>s</m> par <m>2s</m>, <m>s</m> étant toujours
+                <!-- page 90 (PDF 102) -->
+                un nombre entier et positif. Pour le voir, il suffit de remarquer que la fonction <m>E(x , s)</m> introduite plus haut satisfait aux conditions
+                <md>
+                    <mrow>\lim_{s=\infty} E(x , 2s) = \begin{cases} 0 \\ e^{-1} \end{cases}</mrow>
+                </md>
+                selon que le nombre <em>réel</em> (positif ou négatif) <m>x</m> est différent de 1 ou égal à 1 et que l'on a
+                <md>
+                    <mrow>\lim_{s=\infty} \frac{d^k}{dx^k} E(x , 2s) = 0 \qquad (k = 1, 2, \ldots)</mrow>
+                </md>
+                pourvu que le nombre réel <m>x</m> soit distinct de 1.
+            </p>
+            <p>
+                Les développements ainsi obtenus convergent et représentent <m>f(x)</m> en tout point réel <m>x</m> tel que <m>f(z)</m> est holomorphe dans le voisinage de <m>z = x</m> et n'admet, à l'intérieur ou sur la limite du cercle
+                <md>
+                    <mrow>|z| = |x|</mrow>
+                </md>
+                d'autres singularités que des pôles réels.
+            </p>
+            <p>
+                Plus généralement, on parvient par un raisonnement analogue à l'énoncé suivant:
+            </p>
+            <!-- Original: Théorème III. (the statement is set in roman type) -->
+            <theorem xml:id="koch-1903-thm-3">
+                <title>III</title>
+                <statement>
+                    <p>
+                        Si dans les formules <xref ref="koch-1903-eq-13" text="custom">(13)</xref>, <xref ref="koch-1903-eq-15" text="custom">(15)</xref>, <xref ref="koch-1903-eq-17" text="custom">(17)</xref>, <xref ref="koch-1903-eq-21" text="custom">(21)</xref> on remplace <m>s</m> par <m>ns</m>, <m>n</m> désignant un entier positif quelconque, ces formules seront valables pour toute valeur de <m>x</m> de la forme
+                        <md>
+                            <mrow>x = re^{\frac{2k\pi i}{n}}</mrow>
+                        </md>
+                        <m>k</m> étant un nombre quelconque de la suite
+                        <md>
+                            <mrow>0 , 1 , 2 , \ldots , n - 1</mrow>
+                        </md>
+                        et <m>r</m> étant un nombre positif et réel satisfaisant à la condition suivante: <m>f(z)</m> est holomorphe dans le voisinage de <m>z = x</m> et n'admet à l'intérieur ou sur la limite du cercle
+                        <md>
+                            <!-- Printed faint: the z, the upper bar of = and the x are broken. -->
+                            <mrow>|z| = |x|</mrow>
+                        </md>
+                        d'autres singularités que des pôles
+                        <md>
+                            <!-- UNREADABLE: PDF page 102, the subscript of the last a is lost in the faint print; m supplied, as in the list of poles on page 82 (PDF 94). -->
+                            <mrow>a_1 , a_2 , \ldots , a_m</mrow>
+                        </md>
+                        <!-- page 91 (PDF 103) -->
+                        tels que
+                        <md>
+                            <mrow>|a_\nu| \lt |x| , \qquad a_\nu^n = |a_\nu|^n .</mrow>
+                        </md>
+                    </p>
+                </statement>
+            </theorem>
+            <p>
+                Supposons, par exemple, que la série proposée <xref ref="koch-1903-eq-4" text="custom">(4)</xref> représente une fonction <m>f(z)</m> méromorphe dans tout le plan et que tous les pôles <m>a_\nu</m> de cette fonction satisfassent à la condition
+                <md>
+                    <mrow>a_\nu^n = |a_\nu|^n</mrow>
+                </md>
+                <m>n</m> étant un entier positif donné.
+            </p>
+            <p>
+                <!-- As printed (PDF 103): "egaux", without the accent. -->
+                Les coupures définissant dans ce cas l'étoile principale de M. Mittag-Leffler sont des demi-droites issues des pôles les plus voisins de l'origine et faisant avec l'axe réel des angles respectivement egaux à
+                <md>
+                    <mrow>0 , \frac{2\pi}{n} , 2 \cdot \frac{2\pi}{n} , \ldots , (n - 1)\frac{2\pi}{n} .</mrow>
+                </md>
+            </p>
+            <p>
+                Les expressions de M. Mittag-Leffler fournissent la valeur de <m>f(z)</m> dans tout le plan, <em>sauf</em> sur les coupures.
+            </p>
+            <p>
+                L'expression au contraire que l'on obtient en remplaçant <m>s</m> par <m>ns</m> dans la formule <xref ref="koch-1903-eq-21" text="custom">(21)</xref>, représente (en dehors du cercle de convergence de la série <xref ref="koch-1903-eq-4" text="custom">(4)</xref>) la fonction <m>f(z)</m> <em>seulement</em> sur les coupures dont il s'agit.
+            </p>
+        </subsection>
+    </section>
+
+    <!-- Original: § 3. -->
+    <section xml:id="koch-1903-sec-3">
+        <title>Prolongement analytique à l'intérieur de l'étoile méromorphe</title>
+
+        <!-- Original: 9. -->
+        <subsection xml:id="koch-1903-art-9">
+            <title/>
+            <p>
+                Soit
+                <md>
+                    <mrow xml:id="koch-1903-eq-22">\mathfrak{P}(z \mid a) = c_0 + c_1(z - a) + c_2(z - a)^2 + \ldots \tag{22}</mrow>
+                </md>
+                une série de Taylor convergente dans le voisinage de <m>z = a</m>. Rappelons comment on définit, d'après M. Mittag-Leffler, <em>l'étoile principale</em> correspondant aux constantes <m>c</m>.
+            </p>
+            <p>
+                Considérons une ligne droite <m>l_\theta</m> issue du point <m>z = a</m> et faisant un angle <m>\theta</m> avec l'axe réel; formons le prolongement analytique de la série <m>\mathfrak{P}(z \mid a)</m> en suivant cette droite. Il pourra se faire qu'on arrive à un point au delà duquel le prolongement analytique est impossible; si un tel point existe nous le désignerons par <m>P_\theta</m> et nous désignerons par <m>l'_\theta</m> la demi-droite obtenue en prolongeant indéfiniment <m>l_\theta</m> au delà du point <m>P_\theta</m>.
+            </p>
+            <!-- page 92 (PDF 104) -->
+            <p>
+                Enfin, <m>\theta</m> variant depuis <m>\theta = 0</m> jusqu'à <m>\theta = 2\pi</m>, nous ferons correspondre à chaque valeur de <m>\theta</m> une <em>coupure</em> savoir la demi-droite <m>l'_\theta</m> qui vient d'être définie (dans le cas où <m>P_\theta</m> est infiniment éloigné de <m>z = a</m>, il n'y aura pas de coupure correspondante).
+            </p>
+            <p>
+                Ce qui reste du plan après qu'on a fait toutes ces coupures est l'étoile principale introduite par M. Mittag-Leffler.
+            </p>
+            <p>
+                C'est un domaine simplement connexe <m>A</m>, à l'intérieur duquel la série <m>\mathfrak{P}(z \mid a)</m> et son prolongement analytique définissent une branche uniforme d'une fonction analytique.
+            </p>
+            <p>
+                Dans ce qui suit nous désignerons cette branche par <m>f(z)</m>.
+            </p>
+            <p>
+                Les points <m>P_\theta</m> sont appelés par M. Mittag-Leffler des <em>sommets</em> de l'étoile <m>A</m>. Le <em>sommet</em> correspondant à une valeur déterminé <m>\theta</m> n'est donc autre chose que le premier point singulier de la branche <m>f(z)</m> qu'on rencontre en parcourant la demi-droite <m>l_\theta</m>.
+            </p>
+            <p>
+                Les expressions découvertes par M. Mittag-Leffler fournissent, comme on sait, la valeur de <m>f(z)</m> dans tout le plan sauf sur les coupures <m>l'_\theta</m>. Ce qui reste à faire, c'est de chercher la valeur de <m>f(z)</m> quand la variable <m>z</m>, en suivant un chemin intérieur à l'étoile <m>A</m>, se rapproche d'un point appartenant à une coupure.
+            </p>
+            <p>
+                Considérons un sommet quelconque <m>P_\theta</m>; si ce sommet n'est qu'un <em>pôle</em> de <m>f(z)</m> il pourra arriver qu'en partant de <m>P_\theta</m> et parcourant la coupure <m>l'_\theta</m>, on ne rencontre jamais d'autres singularités de <m>f(z)</m> que des <em>pôles</em>; dans ce cas nous désignerons la coupure <m>l'_\theta</m> par <m>l''_\theta</m>. Dans le cas contraire, on rencontre, en parcourant <m>l'_\theta</m>, un premier point singulier de <m>f(z)</m> qui ne soit pas un pôle. Nous désignerons le segment entre ce point et le point <m>P_\theta</m> par <m>l''_\theta</m>.
+            </p>
+            <p>
+                L'ensemble des segments <m>l''_\theta</m> qu'on obtient ainsi en faisant varier <m>\theta</m> de 0 jusqu'à <m>2\pi</m>, sera désigné par <m>L</m>.
+            </p>
+            <p>
+                Nous nous proposons de former des expressions qui représentent <m>f(z)</m> non seulement à l'intérieur de <m>A</m> mais aussi pour les points appartenant à <m>L</m>.
+            </p>
+            <p>
+                Si à l'ensemble des points intérieurs à l'étoile <m>A</m> on joint l'ensemble <m>L</m>, on obtient une étoile nouvelle <m>M</m> qui pourra s'appeler <em>l'étoile méromorphe</em> appartenant aux constantes <m>c</m> puisque c'est l'étoile la plus étendue
+                <!-- page 93 (PDF 105) -->
+                à l'intérieur de laquelle <m>f(z)</m> est méromorphe<!-- Original: footnote 1, page 93 --><fn xml:id="koch-1903-fn-interieur-M">Un point <m>z</m> est à considérer comme intérieur à l'étoile <m>M</m> si on peut décrire autour du segment rectiligne joignant les points <m>a</m> et <m>z</m> un contour fermé <m>T</m> tel que <m>f(z)</m> soit <em>méromorphe</em> à l'intérieur de <m>T</m>.</fn>. Pour en distinguer l'étoile <m>A</m>, on pourrait appeler celle-ci <em>l'étoile holomorphe</em> appartenant aux constantes <m>c</m>.
+            </p>
+            <p>
+                En adoptant cette terminologie, le problème que nous nous proposons à résoudre peut se formuler ainsi:
+            </p>
+            <!-- Original: unnumbered italic problem, page 93 -->
+            <problem xml:id="koch-1903-problem-meromorphe">
+                <statement>
+                    <p>
+                        Former une expression de <m>f(z)</m> valable en tout point régulier <m>z</m> à l'intérieur de l'étoile méromorphe <m>M</m>.
+                    </p>
+                </statement>
+            </problem>
+        </subsection>
+
+        <!-- Original: 10. -->
+        <subsection xml:id="koch-1903-art-10">
+            <title/>
+            <p>
+                <!-- The opening guillemet before "fonction génératrice" is printed; the closing one is not (end of the line). -->
+                Pour ramener ce problème au cas étudié au <xref ref="koch-1903-sec-1" text="custom">§ 1</xref>, nous allons nous servir de la méthode de représentation conforme employée par M. Mittag-Leffler dans la troisième note (<pubtitle>Acta mathematica</pubtitle>, t. 24, p. 205). Cette méthode dépend d'une fonction dite <q>fonction génératrice</q> qui peut être définie d'une infinité de manières différentes. Pour notre but, la fonction génératrice la plus commode paraît être celle introduite et employée par M. Fredholm<!-- Original: footnote 2, page 93 --><fn xml:id="koch-1903-fn-fredholm"><pubtitle>Öfversigt af Kongl. Vet. Ak. Förh.</pubtitle> 1901, p. 203. Voir aussi une note de M. Mittag-Leffler: <articletitle>Sur une formule de M. Fredholm</articletitle>, <pubtitle>Comptes rendus</pubtitle> (Paris), le 25 Mars 1901.</fn>. Cette fonction est définie par l'égalité
+                <md>
+                    <!-- UNREADABLE: PDF page 105, the display is printed very faint: of the numerator only "log(1" and "βu" show, of the denominator "log(1" and "β"; the minus signs and the closing parentheses are supplied, as the formula (39) on page 100 (PDF 112) prints them. -->
+                    <mrow xml:id="koch-1903-eq-23">\varphi(u , \beta) = \frac{\log(1 - \beta u)}{\log(1 - \beta)} \tag{23}</mrow>
+                </md>
+                où <m>\beta</m> est un nombre réel assujetti aux conditions
+                <md>
+                    <mrow xml:id="koch-1903-eq-24">0 \leq \beta \lt 1 , \tag{24}</mrow>
+                </md>
+                et jouit des propriétés suivantes:
+            </p>
+            <p>
+                Quand <m>u</m> décrit la circonférence
+                <md>
+                    <mrow xml:id="koch-1903-eq-25">|u| = 1 \tag{25}</mrow>
+                </md>
+                dans le sens positif, <m>\varphi</m> décrit dans le même sens un contour fermé <m>S_\beta</m> comprenant dans son intérieur le segment <m>0</m><ndash/><m>1</m> de l'axe réel; aux valeurs
+                <md>
+                    <!-- Printed faint. -->
+                    <mrow>u = 0 , u = 1</mrow>
+                </md>
+                <!-- page 94 (PDF 106) -->
+                correspondent respectivement les valeurs
+                <md>
+                    <mrow>\varphi = 0 , \varphi = 1</mrow>
+                </md>
+                et à une valeur réelle <m>u</m> entre 0 et 1 correspond une valeur de <m>\varphi</m> entre 0 et 1; pour <m>\beta = 0</m> le contour <m>S</m> se réduit à une circonférence décrite de l'origine comme centre avec un rayon égal à un; enfin, quand <m>\beta</m> tend vers la valeur <em>un</em>, le contour <m>S_\beta</m> devient de plus en plus mince et se confond, à la limite, avec le segment <m>0</m><ndash/><m>1</m>.
+            </p>
+            <p>
+                Ceci rappelé, désignons par <m>x</m> un point à l'intérieur de l'étoile méromorphe <m>M</m> dans le voisinage duquel <m>f(z)</m> est holomorphe. Posons
+                <md>
+                    <mrow xml:id="koch-1903-eq-26">\frac{z - a}{x - a} = \varphi(u , \beta) ; \tag{26}</mrow>
+                </md>
+                la fonction <m>z</m> de <m>u</m> définie par cette formule réalise la représentation conforme du cercle <xref ref="koch-1903-eq-25" text="custom">(25)</xref> sur un contour <m>S'_\beta</m> semblable à <m>S_\beta</m> et jouissant des propriétés suivantes: aux valeurs
+                <md>
+                    <mrow>u = 0 , u = 1</mrow>
+                </md>
+                correspondent les valeurs
+                <md>
+                    <!-- Printed faint. -->
+                    <mrow>z = a , z = x ;</mrow>
+                </md>
+                quand <m>u</m> décrit le segment <m>0</m><ndash/><m>1</m>, <m>z</m> décrit le segment <m>a</m><ndash/><m>x</m>; pour <m>\beta = 0</m> <m>S'_\beta</m> se réduit à la circonférence
+                <md>
+                    <mrow>|z - a| = |x - a|</mrow>
+                </md>
+                et quand <m>\beta</m> tend vers l'unité, <m>S'_\beta</m> s'aplatit et se raccourcit indéfiniment et se confond, à la limite, avec le segment <m>a</m><ndash/><m>x</m>.
+            </p>
+            <p>
+                Or <m>f(z)</m> étant méromorphe tout le long du segment <m>a</m><ndash/><m>x</m> et holomorphe aux extrémités <m>z = a</m> et <m>z = x</m>, on en conclut qu'il existe un nombre positif <m>B \lt 1</m> tel que, pour toute valeur de <m>\beta</m> satisfaisant aux conditions
+                <md>
+                    <mrow xml:id="koch-1903-eq-27">B \leq \beta \lt 1 , \tag{27}</mrow>
+                </md>
+                <m>f(z)</m> soit méromorphe à l'intérieur du contour <m>S'_\beta</m> et sur ce contour et que, en outre, tous les pôles de <m>f(z)</m> appartenant à ce domaine soient situés sur le segment rectiligne joignant les points <m>a</m> et <m>x</m>.
+            </p>
+            <!-- page 95 (PDF 107) -->
+            <p>
+                Donc, par le changement de variable <xref ref="koch-1903-eq-26" text="custom">(26)</xref> (où <m>\beta</m> est assujetti aux conditions <xref ref="koch-1903-eq-27" text="custom">(27)</xref>), <m>f(z)</m> se transforme en une fonction <m>f_1(u)</m> méromorphe à l'intérieur et sur la limite du cercle
+                <md>
+                    <!-- The upper bar of = is printed faint. -->
+                    <mrow>|u| = 1</mrow>
+                </md>
+                et n'admettant dans ce domaine que des pôles réels situés entre <m>u = 0</m> et <m>u = 1</m>.
+            </p>
+        </subsection>
+
+        <!-- Original: 11. -->
+        <subsection xml:id="koch-1903-art-11">
+            <title/>
+            <p>
+                Les résultats obtenus au <xref ref="koch-1903-sec-1" text="custom">§ 1</xref> sont donc applicables à cette fonction <m>f_1(u)</m>.
+            </p>
+            <p>
+                D'après la formule de M. Fredholm (loc. cit. p. 205), le développement de <m>f_1(u)</m> en série de Taylor dans le voisinage de <m>u = 0</m> peut s'écrire sous la forme symbolique très simple
+                <md>
+                    <mrow>f_1(u) = \sum_{n=0}^{\infty} \frac{\beta^n u^n}{n!} \frac{x - a}{H} \frac{d}{da} \left(\frac{x - a}{H} \frac{d}{da} + 1\right) \ldots \left(\frac{x - a}{H} \frac{d}{da} + n - 1\right) f(a)</mrow>
+                </md>
+                où l'on a posé
+                <md>
+                    <mrow>H = -\log(1 - \beta) ;</mrow>
+                </md>
+                les coefficients
+                <md>
+                    <mrow>\frac{1}{\nu!} \frac{d^\nu}{da^\nu} f(a) = c_\nu</mrow>
+                </md>
+                qui y figurent sont identiques aux coefficients définissant la série donnée <xref ref="koch-1903-eq-22" text="custom">(22)</xref><!-- Original: footnote 1, page 95 --><fn xml:id="koch-1903-fn-produit-symbolique">En posant <m>\lambda(\lambda + 1) \ldots (\lambda + n - 1) = \lambda^n + E_1^{(n)} \lambda^{n-1} + \ldots + E_{n-1}^{(n)} \lambda</m> le produit symbolique <m>\frac{x - a}{H} \frac{d}{da} \left(\frac{x - a}{H} \frac{d}{da} + 1\right) \ldots \left(\frac{x - a}{H} \frac{d}{da} + n - 1\right) f(a)</m> peut être remplacé par le polynôme <m>E_{n-1}^{(n)} c_1 \frac{x - a}{H} + \ldots + E_1^{(n)} (n - 1)! \cdot c_{n-1} \left(\frac{x - a}{H}\right)^{n-1} + n! \cdot c_n \cdot \left(\frac{x - a}{H}\right)^n</m><!-- The footnote sets these three formulas as displays; a footnote holds no display, so they are inline here. --></fn>.
+            </p>
+            <p>
+                Comme <m>z</m> se réduit à <m>x</m> pour <m>u = 1</m> on a
+                <md>
+                    <mrow>f(x) = f_1(1)</mrow>
+                </md>
+                <!-- page 96 (PDF 108) -->
+                et il suffit donc à appliquer à <m>f_1(u)</m> les développements des paragraphes précédents pour avoir l'expression cherchée de <m>f(x)</m> dans toute l'étoile méromorphe.
+            </p>
+            <p>
+                En posant pour abréger:
+                <md>
+                    <mrow xml:id="koch-1903-eq-28">\begin{cases} C_0(x , \beta) = f(a) , \\ C_n(x , \beta) = \frac{\beta^n}{n!} \frac{x - a}{H} \frac{d}{da} \left(\frac{x - a}{H} \frac{d}{da} + 1\right) \ldots \left(\frac{x - a}{H} \frac{d}{da} + n - 1\right) f(a) \end{cases} \tag{28}</mrow>
+                </md>
+                on a, en employant la notation introduite au n:o <xref ref="koch-1903-art-6" text="custom">6</xref>,
+                <md>
+                    <!-- The upper limit of the sum and the exponent ν of (-1) are printed faint; ∞ and ν as in (29). -->
+                    <mrow>\mathit{Ass.}\, f_1(u) = e \cdot \sum_{\nu=0}^{\infty} \frac{(-1)^\nu}{\nu!} (C_0 + C_1 u + \ldots + C_{ss+\nu s-1} u^{ss+\nu s-1}) .</mrow>
+                </md>
+            </p>
+            <p>
+                Mettant <m>u = 1</m> et appliquant le théorème <xref ref="koch-1903-thm-1" text="custom">I</xref> nous obtenons donc le théorème suivant:
+            </p>
+            <!-- Original: Théorème IV. -->
+            <theorem xml:id="koch-1903-thm-4">
+                <title>IV</title>
+                <statement>
+                    <p>
+                        Si l'on choisit un nombre positif <m>\beta</m> d'après les conditions <xref ref="koch-1903-eq-27" text="custom">(27)</xref> et qu'on forme la fonction suivante:
+                        <md>
+                            <mrow xml:id="koch-1903-eq-29">F(x , \beta , s) = e \cdot \sum_{\nu=0}^{\infty} \frac{(-1)^\nu}{\nu!} (C_0 + C_1 + \ldots + C_{ss+\nu s-1}) \tag{29}</mrow>
+                        </md>
+                        où les <m>C</m> sont des polynômes en <m>x</m> définis par les formules <xref ref="koch-1903-eq-28" text="custom">(28)</xref>, on aura
+                        <md>
+                            <!-- The subscript s = ∞ is printed too faint to see. -->
+                            <mrow xml:id="koch-1903-eq-30">f(x) = \lim_{s=\infty} F(x , \beta , s) \tag{30}</mrow>
+                        </md>
+                        <m>x</m> étant un point régulier de <m>f(z)</m> à l'intérieur de l'étoile méromorphe <m>M</m>.
+                    </p>
+                </statement>
+            </theorem>
+            <p>
+                Le point <m>x</m> étant fixé, le nombre <m>\beta</m> doit être supérieur à un certain nombre <m>B</m> qui dépend, en général, de <m>x</m>; si l'on fixe la valeur de <m>\beta</m>, la formule <xref ref="koch-1903-eq-30" text="custom">(30)</xref> n'est valable que dans un certain domaine <m>M'</m> intérieur à <m>M</m>. Mais nous savons d'après ce qui précède que, quand <m>\beta</m> croît indéfiniment vers la valeur <em>un</em>, le domaine <m>M'</m> s'étend de plus en plus et se confond, à la limite, avec <m>M</m>. Il en résulte que l'expression
+                <md>
+                    <!-- The subscripts β = 1 and s = ∞ are printed faint. -->
+                    <mrow>\lim_{\beta=1} \lim_{s=\infty} F(x , \beta , s)</mrow>
+                </md>
+                converge et représente la valeur de <m>f(x)</m> en tout point régulier <m>x</m> à l'intérieur de l'étoile méromorphe.
+            </p>
+        </subsection>
+
+        <!-- page 97 (PDF 109) -->
+        <!-- Original: 12. -->
+        <subsection xml:id="koch-1903-art-12">
+            <title/>
+            <p>
+                On peut simplifier la formule ainsi obtenue:
+                <md>
+                    <mrow xml:id="koch-1903-eq-31">f(x) = \lim_{\beta=1} \lim_{s=\infty} F(x , \beta , s) \tag{31}</mrow>
+                </md>
+                de la manière suivante.
+            </p>
+            <p>
+                <!-- As printed (PDF 109): "en point", for "un point". -->
+                Soit <m>x</m> en point régulier fixe de <m>f(z)</m> à l'intérieur de l'étoile méromorphe et soit <m>E</m> un nombre positif aussi petit qu'on le veut; d'après ce que nous avons vu, on peut faire correspondre à tout nombre <m>\beta</m> remplissant <xref ref="koch-1903-eq-27" text="custom">(27)</xref> un nombre positif <m>s'</m> tel que l'on ait
+                <md>
+                    <mrow xml:id="koch-1903-eq-32">|f(x) - F(x , \beta , s)| \lt \frac{E}{2} \tag{32}</mrow>
+                </md>
+                dès que:
+                <md>
+                    <mrow>s \gt s' .</mrow>
+                </md>
+            </p>
+            <p>
+                Soit <m>\rho_1</m> un nombre positif inférieur au rayon de convergence de la série <xref ref="koch-1903-eq-22" text="custom">(22)</xref> et désignons par <m>G</m> le maximum du module de cette série à l'intérieur du domaine
+                <md>
+                    <mrow xml:id="koch-1903-eq-33">|z - a| \leq \rho_1 . \tag{33}</mrow>
+                </md>
+            </p>
+            <p>
+                Soit <m>\rho</m> un nombre positif tel que, pour toute valeur de <m>u</m> du domaine
+                <md>
+                    <mrow xml:id="koch-1903-eq-34">|u| \leq \rho \tag{34}</mrow>
+                </md>
+                la valeur correspondante de <m>z</m>, définie par l'égalité <xref ref="koch-1903-eq-26" text="custom">(26)</xref>, satisfasse à la condition
+                <md>
+                    <mrow>|z - a| \leq \rho_1 .</mrow>
+                </md>
+            </p>
+            <p>
+                Comme on a
+                <md>
+                    <mrow>|f(z)| \leq G</mrow>
+                </md>
+                quand <m>z</m> appartient au domaine <xref ref="koch-1903-eq-33" text="custom">(33)</xref>, on a
+                <md>
+                    <mrow>|f_1(u)| \leq G</mrow>
+                </md>
+                tant que <m>u</m> reste dans le domaine <xref ref="koch-1903-eq-34" text="custom">(34)</xref>.
+            </p>
+            <p>
+                Il en résulte que les coefficients <m>C_\nu(x , \beta)</m> figurant dans le développement
+                <md>
+                    <mrow>f_1(u) = \sum_{\nu=0}^{\infty} C_\nu(x , \beta) u^\nu</mrow>
+                </md>
+                satisfont à la condition suivante:
+                <md>
+                    <mrow>|C_\nu(x , \beta)| \leq G\rho^{-\nu}</mrow>
+                </md>
+                <!-- page 98 (PDF 110) -->
+                d'où résulte, par le même raisonnement qui nous a conduit à l'inégalité <xref ref="koch-1903-eq-18" text="custom">(18)</xref>, que l'on a
+                <md>
+                    <!-- The upper limit of the sum is printed faint (∞). -->
+                    <mrow>\sum_{\nu=m}^{\infty} \frac{1}{\nu!} |C_0 + C_1 + \ldots + C_{ss+\nu s-1}|</mrow>
+                    <mrow>\lt \frac{Ge}{m!} + \frac{Gs}{(m - 1)!} \left(\frac{1}{\rho}\right)^{ss+ms} e^{\left(\frac{1}{\rho}\right)^s} \left(1 + \frac{s}{m}\right)</mrow>
+                </md>
+                <m>m</m> étant un entier positif quelconque.
+            </p>
+            <p>
+                Or, le second membre dans cette formule tendant vers zéro avec <m>\frac{1}{s}</m> si l'on prend
+                <md>
+                    <!-- The exponent is a tiny glyph, read as s. -->
+                    <mrow>m \gt s^s ,</mrow>
+                </md>
+                on aura, en posant
+                <md>
+                    <mrow xml:id="koch-1903-eq-35">P(x , \beta , s) = e \cdot \sum_{\nu=0}^{s^s} \frac{(-1)^\nu}{\nu!} \{C_0(x , \beta) + C_1(x , \beta) + \ldots + C_{ss+\nu s-1}(x , \beta)\} \tag{35}</mrow>
+                </md>
+                l'inégalité suivante:
+                <md>
+                    <mrow xml:id="koch-1903-eq-36">|F(x , \beta , s) - P(x , \beta , s)| \lt \frac{E}{2} \tag{36}</mrow>
+                </md>
+                dès que
+                <md>
+                    <mrow>s \gt s''</mrow>
+                </md>
+                où <m>s''</m> est un nombre positif suffisamment grand.
+            </p>
+            <p>
+                <!-- As printed (PDF 110): "(32) et (35)"; the inequality just proved is (36). -->
+                Il résulte alors des formules <xref ref="koch-1903-eq-32" text="custom">(32)</xref> et <xref ref="koch-1903-eq-35" text="custom">(35)</xref> que l'on a
+                <md>
+                    <mrow>|f(x) - P(x , \beta , s)| \lt E</mrow>
+                </md>
+                tant que l'entier positif <m>s</m> est supérieur à <m>s'</m> et à <m>s''</m>.
+            </p>
+            <p>
+                Nous pouvons, par conséquent, énoncer le théorème suivant:
+            </p>
+            <!-- Original: Théorème V. -->
+            <theorem xml:id="koch-1903-thm-5">
+                <title>V</title>
+                <statement>
+                    <p>
+                        Soit
+                        <md>
+                            <mrow>c_0 + c_1(z - a) + c_2(z - a)^2 + \ldots</mrow>
+                        </md>
+                        une série de Taylor convergente dans le voisinage de <m>z = a</m> et désignons par <m>f(z)</m> la branche uniforme de fonction analytique définie par cette série et son prolongement analytique à l'intérieur de l'étoile méromorphe <m>M</m> appartenant aux constantes <m>c</m>. Si l'on définit les polynômes <m>C_n</m> par la formule <xref ref="koch-1903-eq-28" text="custom">(28)</xref> et le polynôme <m>P(x , \beta , s)</m> par l'égalité <xref ref="koch-1903-eq-35" text="custom">(35)</xref> on aura
+                        <md>
+                            <mrow xml:id="koch-1903-eq-37">f(x) = \lim_{\beta=1} \lim_{s=\infty} P(x , \beta , s) \tag{37}</mrow>
+                        </md>
+                        en tout point régulier de <m>f(x)</m> à l'intérieur de l'étoile <m>M</m>.
+                    </p>
+                </statement>
+            </theorem>
+            <!-- page 99 (PDF 111) -->
+            <p>
+                On peut en déduire facilement que <m>f(x)</m> est représentable à l'intérieur de <m>M</m> par une <em>série de polynômes</em>.
+            </p>
+        </subsection>
+
+        <!-- Original: 13. -->
+        <subsection xml:id="koch-1903-art-13">
+            <title/>
+            <p>
+                Par définition, l'étoile <m>M</m> est un domaine continu comprenant d'une part tous les points appartenant à l'étoile holomorphe (ou principale) <m>A</m>, d'autre part la partie des coupures <m>l'_\theta</m> que nous avons désignée par <m>L</m>.
+            </p>
+            <p>
+                Soit <m>X</m> un domaine compris tout entier en dedans de <m>A</m>; il résulte facilement des formules précédentes que le développement <xref ref="koch-1903-eq-37" text="custom">(37)</xref> converge <em>uniformément</em> dans <m>X</m>.
+            </p>
+            <p>
+                <!-- As printed (PDF 111): "autré", with an accent. -->
+                Soit d'autré part <m>L_1</m> un segment d'une coupure quelconque appartenant à <m>L</m> tel qu'il n'y a sur ce segment (y compris les points qui le limitent) aucun point singulier de <m>f(x)</m>. La formule <xref ref="koch-1903-eq-37" text="custom">(37)</xref> non seulement a lieu le long de <m>L_1</m>, mais le second membre converge <em>uniformément</em> sur ce segment.
+            </p>
+            <p>
+                Au contraire, dans une aire embrassant un tel segment <m>L_1</m>, l'expression ne converge pas uniformément puisque le nombre <m>B</m> (n:o <xref ref="koch-1903-art-10" text="custom">10</xref>) tend vers <em>l'unité</em> quand <m>x</m> se rapproche de <m>L</m><!-- Original: footnote 1, page 99 --><fn xml:id="koch-1903-fn-phragmen">D'ailleurs, d'après une remarque que je dois à M. Phragmén, <em>aucune</em> série de polynômes représentant <m>f(x)</m> dans <m>M</m> ne saurait converger uniformément dans une telle aire.</fn>.
+            </p>
+        </subsection>
+
+        <!-- Original: 14. -->
+        <subsection xml:id="koch-1903-art-14">
+            <title/>
+            <p>
+                Dans le cas particulier où tous les pôles de <m>f(x)</m> à l'intérieur de l'étoile méromorphe sont situés sur une ligne droite <m>l</m> issue du point <m>a</m>, il suffit, pour avoir une expression de <m>f(x)</m> valable sur <m>l</m>, de mettre dans les formules précédentes <m>\beta = 0</m> ce qui donne
+                <md>
+                    <mrow>H = 0</mrow>
+                </md>
+                <md>
+                    <mrow>C_n(x , \beta) = \frac{(x - a)^n}{n!} \frac{d^n}{da^n} f(a) = c_n(x - a)^n</mrow>
+                </md>
+                <md>
+                    <!-- The upper limit of the sum is printed faint (a small s-like mark); read as s^s, as in (35). -->
+                    <mrow>P(x , \beta , s) = e \cdot \sum_{\nu=0}^{s^s} \frac{(-1)^\nu}{\nu!} (c_0 + c_1(x - a) + \ldots + c_{ss+\nu s-1}(x - a)^{ss+\nu s-1})</mrow>
+                </md>
+                et enfin
+                <md>
+                    <!-- The upper limit of the sum is printed faint; read as s^s, as in (35). -->
+                    <mrow>f(x) = e \cdot \lim_{s=\infty} \sum_{\nu=0}^{s^s} \frac{(-1)^\nu}{\nu!} (c_0 + c_1(x - a) + \ldots + c_{ss+\nu s-1}(x - a)^{ss+\nu s-1})</mrow>
+                </md>
+                pour tout point régulier situé sur <m>l</m>.
+            </p>
+            <p>
+                La formule générale <xref ref="koch-1903-eq-37" text="custom">(37)</xref> se réduit donc, dans le cas envisagé, à celle que nous avons obtenu au <xref ref="koch-1903-sec-2" text="custom">§ 2</xref>.
+            </p>
+        </subsection>
+
+        <!-- page 100 (PDF 112) -->
+        <!-- Original: 15. -->
+        <subsection xml:id="koch-1903-art-15">
+            <title/>
+            <p>
+                Comme application du résultat obtenu, considérons le cas où la série <xref ref="koch-1903-eq-22" text="custom">(22)</xref> définit une fonction <m>f(z)</m> méromorphe dans tout domaine fini. Dans ce cas, l'étoile méromorphe <m>M</m> embrasse tout le plan et nous avons le résultat suivant:
+            </p>
+            <!-- Original: unnumbered italic statement, page 100 -->
+            <theorem xml:id="koch-1903-thm-plan">
+                <statement>
+                    <p>
+                        l'expression:
+                        <md>
+                            <!-- The subscripts β = 1 and s = ∞ are printed faint. -->
+                            <mrow>\lim_{\beta=1} \lim_{s=\infty} P(x , \beta , s)</mrow>
+                        </md>
+                        définie plus haut converge et représente <m>f(x)</m> en tout point régulier du plan.
+                    </p>
+                </statement>
+            </theorem>
+        </subsection>
+    </section>
+
+    <!-- Original: § 4. -->
+    <section xml:id="koch-1903-sec-4">
+        <title>Recherche des points singuliers. <mdash/> Conclusion</title>
+
+        <!-- Original: 16. -->
+        <subsection xml:id="koch-1903-art-16">
+            <title/>
+            <p>
+                Dans ce qui précède nous avons formé des expressions de <m>f(x)</m> valables en tout point régulier de <m>f(x)</m> à l'intérieur de l'étoile méromorphe <m>M</m>.
+            </p>
+            <p>
+                Une question qui se pose nécessairement est donc la suivante: étant donné un point <m>\xi</m> à l'intérieur de l'étoile <m>M</m>, décider si <m>\xi</m> est un point <em>régulier</em> ou un point <em>singulier</em> pour <m>f(x)</m>.
+            </p>
+            <p>
+                Pour étudier cette question, il convient d'employer les notations introduites au n:o <xref ref="koch-1903-art-6" text="custom">6</xref>.
+            </p>
+            <p>
+                Supposons qu'un point donné <m>\xi</m> à l'intérieur de l'étoile <m>M</m> soit un point singulier de <m>f(z)</m>; comme <m>f(z)</m> est méromorphe dans le voisinage de <m>z = \xi</m> nous pouvons écrire
+                <md>
+                    <!-- The closing part of 𝔓(z - ξ) is printed faint; the minus sign is barely visible. -->
+                    <mrow xml:id="koch-1903-eq-38">f(z) = \frac{A_1}{\xi - z} + \frac{A_2}{(\xi - z)^2} + \ldots + \frac{A_\alpha}{(\xi - z)^\alpha} + \mathfrak{P}(z - \xi) \tag{38}</mrow>
+                </md>
+                en désignant par <m>\alpha</m> l'ordre du pôle <m>\xi</m>, par <m>A</m> certaines constantes et par <m>\mathfrak{P}</m> une fonction holomorphe au point <m>z = \xi</m>.
+            </p>
+            <p>
+                Par la transformation
+                <md>
+                    <mrow xml:id="koch-1903-eq-39">z - a = (\xi - a) \frac{\log(1 - \beta u)}{\log(1 - \beta)} \tag{39}</mrow>
+                </md>
+                employée plus haut <m>f(z)</m> se transforme en une fonction <m>f_1(u)</m>; d'après ce qui précède, il y a un nombre positif <m>B \lt 1</m> tel que, pour toute valeur de <m>\beta</m> remplissant les conditions
+                <md>
+                    <mrow xml:id="koch-1903-eq-40">B \leq \beta \lt 1 , \tag{40}</mrow>
+                </md>
+                <!-- page 101 (PDF 113) -->
+                cette fonction <m>f_1(u)</m> soit méromorphe à l'intérieur et sur le contour du cercle
+                <md>
+                    <mrow xml:id="koch-1903-eq-41">|u| = 1 \tag{41}</mrow>
+                </md>
+                et que tous les pôles de <m>f_1(u)</m> dans ce domaine soient réels et positifs. Comme les points <m>z = \xi</m>, <m>u = 1</m> se correspondent, le point <m>u = 1</m> est un pôle de <m>f_1(u)</m> et l'on peut écrire
+                <md>
+                    <!-- The end of 𝔓_1(u - 1) is printed faint: the minus sign and the closing parenthesis are barely visible. -->
+                    <mrow xml:id="koch-1903-eq-42">f_1(u) = \frac{B_1}{1 - u} + \frac{B_2}{(1 - u)^2} + \ldots + \frac{B_\alpha}{(1 - u)^\alpha} + \mathfrak{P}_1(u - 1) \tag{42}</mrow>
+                </md>
+                les <m>B</m> étant des constantes qui s'expriment linéairement par rapport aux <m>A</m> et <m>\mathfrak{P}_1</m> étant holomorphe pour <m>u = 1</m>.
+            </p>
+            <p>
+                Il nous faut maintenant calculer la valeur de la fonction <em>associée</em> de <m>f_1(u)</m> pour <m>u = 1</m> c'est-à-dire la valeur de la fonction <m>F(x , \beta , s)</m>, définie par la formule <xref ref="koch-1903-eq-29" text="custom">(29)</xref>, au point correspondant <m>x = \xi</m>.
+            </p>
+            <p>
+                En vertu des propriétés de la fonction associée (n:o <xref ref="koch-1903-art-6" text="custom">6</xref>) on a
+                <md>
+                    <mrow xml:id="koch-1903-eq-43">\mathit{Ass.}\, f_1(u) \amp = \mathit{Ass.}\, \mathfrak{P}_1(u - 1) + \sum_{k=0}^{\alpha-1} B_{k+1} \,\mathit{Ass.}\, \frac{1}{(1 - u)^{k+1}} \tag{43}</mrow>
+                    <mrow>\amp = \mathit{Ass.}\, \mathfrak{P}_1(u - 1) + \sum_{k=0}^{\alpha-1} \frac{B_{k+1}}{k!} \frac{d^k}{du^k} \frac{1 - e u^{k+\sigma} e^{-u^s}}{1 - u}</mrow>
+                </md>
+                où l'on a posé <m>s^2 = \sigma</m> pour abréger.
+            </p>
+            <p>
+                Or comme
+                <md>
+                    <mrow>\frac{1 - e u^{k+\sigma} e^{-u^s}}{1 - u} = e \sum_{\nu=0}^{\infty} \frac{(-1)^\nu}{\nu!} (1 + u + u^2 + \ldots + u^{\sigma+\nu s+k-1})</mrow>
+                </md>
+                on peut écrire
+                <md>
+                    <mrow>\frac{d^k}{du^k} \frac{1 - e u^{k+\sigma} e^{-u^s}}{1 - u} = e \sum_{\nu=0}^{\infty} \frac{(-1)^\nu}{\nu!} \frac{d^k}{du^k} \frac{1 - u^{k+\sigma+\nu s}}{1 - u}</mrow>
+                </md>
+                et il suffit donc de calculer la valeur de la fonction
+                <md>
+                    <mrow>\frac{d^k}{du^k} \frac{1 - u^{k+\sigma+\nu s}}{1 - u}</mrow>
+                </md>
+                <!-- page 102 (PDF 114) -->
+                pour <m>u = 1</m>. A cet effet, remarquons que l'on a, <m>m</m> désignant un entier positif quelconque,
+                <md>
+                    <mrow>\left(\frac{d^k}{du^k} \frac{1 - u^{k+m}}{1 - u}\right)_{u=1} = \sum_{\nu=k}^{m+k-1} \nu(\nu - 1) \ldots (\nu - k + 1) = \frac{m(m + 1) \ldots (m + k)}{k + 1} .</mrow>
+                </md>
+            </p>
+            <p>
+                Il en résulte
+                <md>
+                    <mrow>\left(\frac{d^k}{du^k} \frac{1 - e u^{k+\sigma} e^{-u^s}}{1 - u}\right)_{u=1} \amp = e \cdot \sum_{\nu=0}^{\infty} \frac{(-1)^\nu}{\nu!} \frac{(\sigma + \nu s)(\sigma + \nu s + 1) \ldots (\sigma + \nu s + k)}{k + 1}</mrow>
+                    <mrow>\amp = \frac{e}{k + 1} \left(\frac{d^{k+1}}{du^{k+1}} u^{k+\sigma} e^{-u^s}\right)_{u=1}</mrow>
+                </md>
+                quel que soit l'entier positif <m>k</m>. (Pour <m>k = 0</m>, il faut supprimer l'opération <m>\frac{d^k}{du^k}</m> devant la fraction dans le premier membre.)
+            </p>
+            <p>
+                En formant, d'après la formule classique, la dérivée <m>k^{\text{me}}</m> du produit des deux fonctions
+                <md>
+                    <mrow>u^{k+\sigma} \text{ et } e^{-u^s}</mrow>
+                </md>
+                on obtient, pour <m>u = 1</m>, une expression de la forme suivante:
+                <md>
+                    <mrow>\left(\frac{d^{k+1}}{du^{k+1}} u^{k+\sigma} e^{-u^s}\right)_{u=1} = \theta_k(\sigma , s)</mrow>
+                </md>
+                où <m>\theta_k</m> désigne un polynôme entier de degré <m>k + 1</m> en <m>\sigma</m> et <m>s</m> dans lequel le coefficient de <m>\sigma^{k+1}</m> est égal à <m>e^{-1}</m>. Pour <m>\sigma = s^2</m>, on obtient, donc un polynôme <m>\theta_k(s^2 , s)</m> dans lequel le coefficient de la plus haute puissance de <m>s</m>, savoir <m>s^{2k+2}</m>, est égal à <m>e^{-1}</m>.
+            </p>
+            <p>
+                Nous pouvons donc écrire
+                <md>
+                    <mrow>\left(\frac{d^k}{du^k} \frac{1 - e u^{k+\sigma} e^{-u^s}}{1 - u}\right)_{u=1} = \frac{s^{2k+2}}{k + 1} + \ldots .</mrow>
+                </md>
+                les termes omis du second membre étant de degré inférieur à <m>2k + 2</m> par rapport à <m>s</m>.
+            </p>
+            <p>
+                Portant ces valeurs dans la formule <xref ref="koch-1903-eq-43" text="custom">(43)</xref> et mettant <m>u = 1</m> on obtient, en se rappelant la relation
+                <md>
+                    <mrow>(\mathit{Ass.}\, f_1(u))_{u=1} = F(\xi , \beta , s) ,</mrow>
+                </md>
+                <!-- page 103 (PDF 115) -->
+                la formule suivante
+                <md>
+                    <mrow xml:id="koch-1903-eq-44">F(\xi , \beta , s) = K_s + \frac{B_\alpha}{\alpha!} s^{2\alpha} + \ldots \tag{44}</mrow>
+                </md>
+                les termes omis étant linéaires et homogènes par rapport à <m>B_{\alpha-1} \ldots B_1</m> et de degré moindre que <m>2\alpha - 1</m> par rapport à <m>s</m>; <m>K_s</m> désigne la valeur que prend la fonction
+                <md>
+                    <mrow>\mathit{Ass.}\, \mathfrak{P}_1(u - 1)</mrow>
+                </md>
+                pour <m>u = 1</m>.
+            </p>
+            <p>
+                Comme <m>\mathfrak{P}_1(u - 1)</m> est holomorphe au point <m>u = 1</m> on a d'après le théorème <xref ref="koch-1903-thm-1" text="custom">I</xref>,
+                <md>
+                    <!-- The subscript s = ∞ is printed faint. -->
+                    <mrow>\lim_{s=\infty} K_s = \mathfrak{P}_1(0) .</mrow>
+                </md>
+            </p>
+            <p>
+                Le nombre <m>\beta</m> ayant une valeur fixe satisfaisant aux conditions <xref ref="koch-1903-eq-40" text="custom">(40)</xref> et <m>A_\alpha</m> désignant par hypothèse le coefficient de la plus haute puissance négative de <m>\xi - z</m> dans le développement de <m>f(z)</m>, on voit sans difficulté que <m>B_\alpha</m> est une quantité différente de zéro.
+            </p>
+            <p>
+                La formule <xref ref="koch-1903-eq-44" text="custom">(44)</xref> montre, par suite, que le pôle <m>\xi</m> satisfait nécessairement à la condition<!-- Original: footnote 1, page 103 --><fn xml:id="koch-1903-fn-facteur">Si au lieu des valeurs <xref ref="koch-1903-eq-16" text="custom">(16)</xref> de <m>\sigma</m> et <m>\tau</m> nous avions choisi les valeurs plus simples <xref ref="koch-1903-eq-14" text="custom">(14)</xref>, c'est-à-dire si nous nous étions servi de <m>x^s e^{-x^s}</m> comme facteur de discontinuité au lieu de <m>x^{s^2} e^{-x^s}</m>, la formule <xref ref="koch-1903-eq-45" text="custom">(45)</xref> n'aurait pas eu lieu en général.</fn>
+                <md>
+                    <mrow xml:id="koch-1903-eq-45">\lim_{s=\infty} |F(\xi , \beta , s)| = \infty . \tag{45}</mrow>
+                </md>
+            </p>
+        </subsection>
+
+        <!-- Original: 17. -->
+        <subsection xml:id="koch-1903-art-17">
+            <title/>
+            <p>
+                Ce résultat fournit déjà un critère pour décider si <m>\xi</m> est singulier ou régulier. Mais on peut le simplifier en remplaçant <m>F</m> par le polynôme <m>P</m> défini par la formule <xref ref="koch-1903-eq-35" text="custom">(35)</xref>.
+            </p>
+            <p>
+                En effet, <m>\beta</m> étant un nombre satisfaisant aux conditions <xref ref="koch-1903-eq-40" text="custom">(40)</xref> et <m>\xi</m> étant un point quelconque à l'intérieur de l'étoile méromorphe, nous savons, d'après ce qui a été démontré au n:o <xref ref="koch-1903-art-12" text="custom">12</xref> que l'on a
+                <md>
+                    <!-- The subscript s = ∞ is printed faint. -->
+                    <mrow xml:id="koch-1903-eq-46">\lim_{s=\infty} (F(\xi , \beta , s) - P(\xi , \beta , s)) = 0 \tag{46}</mrow>
+                </md>
+                d'où l'on voit que la condition
+                <md>
+                    <!-- The subscript s = ∞ is printed faint. -->
+                    <mrow>\lim_{s=\infty} |P(\xi , \beta , s)| = \infty</mrow>
+                </md>
+                <!-- page 104 (PDF 116) -->
+                est <em>nécessaire</em> pour que <m>\xi</m> soit un pôle de <m>f(z)</m>. Cette condition est d'ailleurs <em>suffisante</em> aussi, car pour un point <em>régulier</em> <m>\xi</m> l'égalité <xref ref="koch-1903-eq-45" text="custom">(45)</xref> ne peut pas avoir lieu puisque nous savons que l'on a
+                <md>
+                    <mrow>\lim_{s=\infty} P(\xi , \beta , s) = f(\xi)</mrow>
+                </md>
+                dans ce cas.
+            </p>
+            <p>
+                On peut ajouter que, une fois décidé si <m>\xi</m> est un pôle ou non, les formules précédentes permettent d'évaluer les valeurs des coefficients <m>A</m> figurant dans le développement <xref ref="koch-1903-eq-38" text="custom">(38)</xref>.
+            </p>
+        </subsection>
+
+        <conclusion>
+            <p>
+                Dans ce qui précède, je me suis borné à former et à étudier le prolongement analytique d'une série de Taylor à l'intérieur de son étoile <em>méromorphe</em>.<!-- Original: footnote 1, page 104 --><fn xml:id="koch-1903-fn-resume">Un résumé de cette recherche a été publié précédemment dans ma note <articletitle>Applications nouvelles de la fonction exponentielle</articletitle> (<pubtitle>Bih. till K. Svenska Vet.-Ak. Förh.</pubtitle>, 12 Février 1902).</fn> Mais par la considération de certains exemples, j'ai trouvé que les formules obtenues restent vraies dans des domaines encore plus étendus. Et il me paraît probable que les méthodes employées doivent pouvoir s'étendre à la solution de ce problème général:
+            </p>
+            <!-- Original: unnumbered problem, page 104 (set in roman type, with "uniforme" in italics) -->
+            <problem xml:id="koch-1903-problem-uniforme">
+                <statement>
+                    <p>
+                        Former le prolongement analytique de <m>f(z)</m> à l'intérieur de son étoile <em>uniforme</em>, c'est-à-dire dans l'étoile la plus étendue de centre <m>a</m> à l'intérieur de laquelle <m>f(z)</m> reste uniforme.
+                    </p>
+                </statement>
+            </problem>
+            <p>
+                Mais cette nouvelle question m'entraînerait trop loin et je me borne à la signaler.<!-- Original: footnote 2, page 104 --><fn xml:id="koch-1903-fn-painleve">Pendant l'impression du présent travail j'ai eu connaissance d'une note très intéressante que vient de publier M. Painlevé sur le même sujet (<pubtitle>Comptes rendus</pubtitle>, 7 Juillet 1902). Par une méthode entièrement différente de la nôtre M. Painlevé arrive à des résultats qui ont beaucoup de rapport aux précédents et parvient même, dans certains cas, à une représentation de la fonction à l'extérieur de l'étoile uniforme. Cependant il me semble que les formules que j'ai obtenues présentent, dans leur domaine de validité, certains avantages. Dans la recherche des singularités, par exemple, elles ne sauraient être remplacées par les formules de M. Painlevé, car celles-ci n'indiquent pas, semble-t-il, si un point du domaine considéré est singulier ou non.</fn>
+            </p>
+        </conclusion>
+    </section>
 </chapter>

@@ -1,0 +1,17 @@
+entry: mansion-1903
+decisions:
+  - pdf_page: 367
+    where: "nº 2, paragraph after Théorème I: \"celui de 1 - k^2 t^2 sera compris entre 0 et -π + α\""
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "At 300 dpi the page shows 'entre o et   π + α' with a blank space the width of a minus sign before π: the sign was set but did not ink. The sentence before (-π + α) and the one after (-½π + ½α) require it. The transcription reads -π + α and has a comment saying what the page shows, as the method prescribes for an uninked mark whose reading is certain. No change."
+  - pdf_page: 375
+    where: "nº 6, IV: S = α + β + γ + δ, the display for sn S and the text after it"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The curled-back letter is δ by context: S = α + β + γ + δ is a sum of four arguments, and ξ_2 = β + δ follows. No ∂ makes sense here. The transcription writes \\delta and has a comment on the glyph. The reviewer flagged it only because conventions.md asks for each occurrence to be flagged, and agrees with the reading. No change."
+summary: "Both findings were checked on the scan and rejected, and the transcription is unchanged. The minus sign on PDF 367 is an uninked sort in a visible gap; the sentences on either side require it, and the transcription supplies it with a comment. The δ on PDF 375 is δ by context. The book-wide δ/∂ rule in conventions.md is still marked unsettled, and this entry gives one more case where context decides δ."

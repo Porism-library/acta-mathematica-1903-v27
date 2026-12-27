@@ -1,0 +1,62 @@
+entry: schottky-1903
+decisions:
+  - pdf_page: 248
+    pdf_pages: [248, 266, 267, 292, 300]
+    where: "the word \"ausgedrückt\" (also PDF 266, 267, 292, 300)"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: misread
+    note: "The zoom on PDF 248 clearly shows \"ausgedrückt\". \"ausgedrüekt\" is the OCR reading c as e, as it also does in \"zurüek\" and \"geometriseh\" on the same page."
+  - pdf_page: 254
+    where: "§ 2, display after 'so nennen wir auch die Reihe der n + 1 Functionen:'"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "The last term prints \\theta_{\\alpha\\kappa}, with no n, while the small 1 of \\kappa_1 beside it is clear. Kept as printed, with an XML comment naming the misprint, instead of silently supplying \\kappa_n. The sense is unambiguous, so no reader note."
+  - pdf_page: 261
+    where: "§ 3, display after 'Wendet man hier die Permutation 34 = 1256 an, ... so folgt:' (A_1 c_{134}^2 = \\pm A_2 c_{234}^2) and the sum after it"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: glyph
+    glyphs: ["c_{134}^2 = \\pm A_2 c_{234}^2", "c_{256}^2 = \\pm A_2 c_{156}^2"]
+    note: "The archive's full-size photograph (zooms p261-display1, p261-display1-subscripts, p261-display2-subscripts) prints both displays sharply: A_1 c_{256}^2 = \\pm A_2 c_{156}^2 and \\sum_{\\alpha=1}^{4}(\\pm c_{\\alpha 56}^2\\theta_\\alpha^2) = 0. The digits 2, 1, 5, 6 have the same shapes as in '1256' in the line above. Both \\pm have their lower bar, and the = is printed. The subscript \\alpha has the same shape as in A_\\alpha and \\theta_\\alpha beside it. The transcription had supplied c_{134}, c_{234}, c_{\\alpha 1234}, which are the same functions written with the other name of the permutation (34 = 1256). It now follows the page. The two UNREADABLE comments were removed."
+  - pdf_page: 267
+    where: "§ 3, display after 'Setzt man specieller:'"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: added
+    note: "The page prints \\int^{x,y} with only an upper limit, as the display just above does (\\int^{x_\\nu,y_\\nu}). Nothing sits under the sign but a speck. The text's 'indem man beide Grenzen als variabel ansieht' fits an implicit lower limit. The supplied lower limit x', y' was removed and the comment rewritten."
+  - pdf_page: 269
+    where: "§ 3, display \\sum_{=1}^{3}(\\pm p_{\\alpha 45}p_{\\alpha 46}) = 0 after 'denn es besteht die Gleichung:'"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "The lower limit is cleanly printed as '=1', with no \\alpha. Kept as printed (\\sum_{=1}^{3}), with a misprint comment."
+  - pdf_page: 269
+    where: "§ 3, first display on the page, \\sum \\pm p_{\\alpha 56}\\sqrt{w_\\alpha}\\sqrt{w'_\\alpha}) = 0"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "The display is cleanly printed and has no opening parenthesis. The supplied '(' was removed and the misprint is now kept as printed, with a comment."
+  - pdf_page: 276
+    pdf_pages: [276, 279, 280, 281, 294, 299]
+    where: "§ 4, \\pi_\\alpha = \\prod(C_{\\alpha\\kappa}) and the later \\pi's"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: misread
+    note: "At 300 dpi the glyph is this font's italic π, a flat bar over two curved legs, not an ω-shaped ϖ. No other π appears beside it to set it apart, so \\pi stays."
+  - pdf_page: 285
+    where: "§ 6, the sign before the determinant named f_{\\kappa\\lambda\\mu}"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "This determinant is almost unprinted: even its vertical bars and subscripts are lost, as the existing comment records. A missing lower bar of ± is therefore expected and is not evidence for +. \\pm matches D_{\\kappa\\lambda\\mu} = \\pm l_\\kappa l_\\lambda l_\\mu |…| just above, where the ± is clearly printed."
+summary: "Three misprints that are really on the page (θ_{ακ} on PDF 254; '=1' and the missing parenthesis on PDF 269) are now kept as printed instead of silently mended. A lower limit the page does not print (PDF 267) was removed. The ausgedrückt, ϖ and PDF 285 ± findings were rejected. The archive's full-size photograph settled the one remaining question, on PDF 261: the displays print c_{256}, c_{156} and c_{\\alpha 56}, and the entry now follows them. No questions remain."
