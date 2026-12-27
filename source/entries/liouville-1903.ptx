@@ -1,8 +1,860 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="liouville-1903" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Sur une équation différentielle du premier ordre</title>
+    <!-- Byline as printed: "par R. Liouville à Paris". -->
     <author>R. Liouville</author>
-    <p>
-        Not yet transcribed (printed pages 55-78).
-    </p>
+
+    <!-- page 55 (PDF 67) -->
+    <introduction>
+        <p>
+            Abel a consacré quelques pages (<pubtitle>Oeuvres</pubtitle>, tome 2, n<degree/> 5), à l'étude des cas dans lesquels on sait intégrer l'équation suivante,
+            <md>
+                <!-- Original: (1) -->
+                <mrow xml:id="liouville-1903-eq-1" number="yes">(y + s)\frac{dy}{dx} + p + qy + ry^2 = 0,</mrow>
+            </md>
+            où <m>p</m>, <m>q</m>, <m>r</m>, <m>s</m> désignent des fonctions de <m>x</m>.
+        </p>
+        <p>
+            Ce type d'équations différentielles, le plus simple de tous ceux du premier ordre, après celui de Riccati, présente, pour cette raison, un véritable intérêt et, depuis les travaux d'Abel, il a été, à plusieurs reprises et sous des formes diverses, l'objet d'assez nombreuses recherches.
+        </p>
+        <p>
+            On peut, en ce qui le concerne, se placer à deux points de vue bien différents et presque opposés, selon que l'on s'attache à reconnaitre s'il existe une intégrale, dépendant de <m>y</m> d'une façon indiquée, par exemple algébrique, ou bien à trouver les caractères essentiels de la relation établie, d'après la nature même de l'équation proposée, entre l'inconnue <m>y</m> et la constante arbitraire qui s'y trouve impliquée, abstraction faite d'ailleurs du choix adopté pour la variable <m>x</m>.
+        </p>
+        <p>
+            Voici comment on peut concevoir ce qu'il y a d'essentiel dans une relation de cette espèce: il est clair que, si la formule
+            <md>
+                <!-- Original: (1), printed a second time with the same label as the equation above -->
+                <mrow xml:id="liouville-1903-eq-1b">y = f(x, c), \tag{1}</mrow>
+            </md>
+            définit, quel que soit <m>c</m>, une solution de l'équation <xref ref="liouville-1903-eq-1"/>, il est permis de substituer à ce paramètre une fonction <m>\varphi(c)</m>, quelconque, ne renfermant pas <m>x</m>; après cette substitution, l'inconnue, <m>y</m>, conserve certaines propriétés
+            <!-- page 56 (PDF 68) -->
+            inaltérées, parce que c'est en fait une fonction de deux variables; ces propriétés doivent être regardées comme des caractères propres au type d'équations différentielles qu'on étudie; ils sont visiblement liés à la nature de ses invariants, mais, pour découvrir cette liaison si cachée, les moyens dont on dispose ne possèdent jusqu'à présent aucune généralité. Tout se réduit donc encore à la discussion de quelques cas particuliers, les plus nombreux et variés que l'on sache construire, afin de préparer des vues plus étendues sur la question.
+        </p>
+        <p>
+            C'est ainsi que, dans le Mémoire cité, Abel déduit d'hypothèses diverses, relatives au multiplicateur, des cas d'intégration, qui semblent même d'abord former une suite indéfinie. J'aurai l'occasion de donner un peu plus de précision à ces résultats.
+        </p>
+        <p>
+            D'autres, dépendant d'une analyse toute différente, ont été signalés dans des travaux plus récents ou le seront dans cet article.
+        </p>
+        <p>
+            Je m'attacherai surtout à faire ressortir ce qui est spécial au type d'équations différentielles dont il s'agit.
+        </p>
+        <p>
+            Enfin, j'aurai quelques remarques à présenter au sujet d'une de ces équations, dont l'intégrale n'est pas connue et ne peut être algébrique, bien que l'on en sache trouver une propriété simple et entièrement explicite.
+        </p>
+    </introduction>
+
+    <!-- Original: § 1. -->
+    <section xml:id="liouville-1903-sec-1">
+        <title>Invariants et forme canonique</title>
+        <p>
+            Au sujet de l'équation générale <xref ref="liouville-1903-eq-1"/>, Abel démontre d'abord qu'elle peut être réduite à la suivante
+            <md>
+                <!-- Original: (2) -->
+                <mrow xml:id="liouville-1903-eq-2" number="yes">\frac{zdz}{dx} + p + qz = 0,</mrow>
+            </md>
+            ou à celle-ci
+            <md>
+                <!-- Original: (2') -->
+                <mrow xml:id="liouville-1903-eq-2p">(p + qz)\frac{dz}{dx} + z = 0, \tag{2'}</mrow>
+            </md>
+            <m>p</m> et <m>q</m> étant des fonctions de la seule variable <m>x</m>. Dans ce qui va suivre, nous adopterons une forme un peu différente. Si l'on établit entre l'inconnue définie par l'équation <xref ref="liouville-1903-eq-1"/>, et une autre inconnue, <m>z</m>, cette relation
+            <md>
+                <!-- Original: (3) -->
+                <!-- The denominator z is printed faint; read as z, the unknown just named. -->
+                <mrow xml:id="liouville-1903-eq-3" number="yes">y + s = \frac{1}{z},</mrow>
+            </md>
+            <!-- page 57 (PDF 69) -->
+            on reconnait sans peine que la fonction <m>z</m> est déterminée par une équation de cette espèce,
+            <md>
+                <!-- Original: (4) -->
+                <mrow xml:id="liouville-1903-eq-4" number="yes">\frac{dz}{dx} + a_1z^3 + 3a_2z^2 + 3a_3z + a_4 = 0,</mrow>
+            </md>
+            dans laquelle <m>a_1 , a_2 , \ldots , a_4</m> ne dépendent que de <m>x</m>; c'est à cette forme que nous nous arrêterons d'ordinaire, mais il va de soi que cette manière de représenter les équations différentielles dont il s'agit n'est d'aucune importance.
+        </p>
+        <p>
+            Le type <xref ref="liouville-1903-eq-4"/> se conserve 1<degree/> quand on change la variable d'une façon arbitraire, la nouvelle, <m>x_1</m>, étant liée à l'ancienne par la relation
+            <md>
+                <mrow>\frac{dx_1}{dx} = f(x);</mrow>
+            </md>
+            2<degree/> lorsqu'on remplace l'inconnue, <m>z</m>, par une autre, <m>z_1</m>, qui lui est liée par la formule,
+            <md>
+                <!-- Original: (2). As printed: the label is (2) (checked at 600 dpi), where (5) is expected between (4) and (6); no equation (5) is printed. -->
+                <mrow xml:id="liouville-1903-eq-2b">z = z_1\varphi + \psi \tag{2}</mrow>
+            </md>
+            <m>\varphi</m> et <m>\psi</m> étant des fonctions quelconques de <m>x</m>. J'ai montré déjà (<pubtitle>Comptes Rendus de l'Académie des Sciences</pubtitle>, 6 septembre 1886), que, pendant ces transformations, l'expression
+            <md>
+                <!-- Original: (6) -->
+                <mrow xml:id="liouville-1903-eq-6">s_3 = a_2a_1' - a_1a_2' + a_1^2a_4 - 3a_1a_2a_3 + 2a_2^3 \tag{6}</mrow>
+            </md>
+            est un invariant relatif, <em>de poids</em> 3, c'est à dire se reproduit, multipliée par <m>\left(\frac{\varphi}{f}\right)^3</m> et ne contient pas <m>\psi</m>; en outre, si <m>s_{2m-1}</m> représente un invariant, de poids <m>2m - 1</m>, il en existe un autre, donné par l'expression
+            <md>
+                <!-- Original: (7) -->
+                <mrow xml:id="liouville-1903-eq-7">s_{2m+1} = a_1s_{2m-1}' - (2m - 1)[a_1' + 3(a_2^2 - a_1a_3)]s_{2m-1}. \tag{7}</mrow>
+            </md>
+            Celui-ci est de poids <m>2m + 1</m> et il est clair que les relations <xref ref="liouville-1903-eq-6" text="custom">(6)</xref> et <xref ref="liouville-1903-eq-7" text="custom">(7)</xref> permettent de construire des invariants absolus, en nombre aussi grand que l'on veut et de définir ainsi les caractères essentiels de chaque équation analogue à <xref ref="liouville-1903-eq-4"/>, par une relation entre deux de ces invariants, (<pubtitle>Comptes Rendus de l'Académie des Sciences</pubtitle>, 12 septembre 1887).
+        </p>
+        <p>
+            En reprenant ces recherches pour l'équation <xref ref="liouville-1903-eq-4"/> et les étendant à d'autres types moins particuliers, Mr<!-- Printed "M" with a superscript "r". --> Appell adoptait le même point de vue dans son Mémoire <articletitle>Sur les invariants de quelques équations différentielles</articletitle>,
+            <!-- page 58 (PDF 70) -->
+            (<pubtitle>Journal de Mathématiques</pubtitle>, tome 5, 1889). Il donnait alors le moyen de réduire l'équation proposée à la forme canonique,
+            <md>
+                <!-- Original: (8) -->
+                <mrow xml:id="liouville-1903-eq-8">\frac{dY}{dX} = Y^3 + J(X), \tag{8}</mrow>
+            </md>
+            dont le seul coefficient variable, <m>J</m>, est un invariant absolu.
+        </p>
+        <p>
+            Toutefois ce n'est point ce que j'ai appelé un <em>invariant proprement dit</em>, je veux dire qu'il ne se déduit pas de <m>a_1 , a_2 , \ldots , a_4</m> par de simples opérations algébriques et différentielles; il exige au contraire une quadrature. Par suite, quand les coefficients de l'équation proposée, <xref ref="liouville-1903-eq-4"/>, sont des fonctions algébriques de <m>x</m>, sa représentante, <xref ref="liouville-1903-eq-8" text="custom">(8)</xref>, ne jouit pas, en général, de cette propriété. C'est pour éviter cet inconvénient que nous emploierons une autre équation canonique; voici comment on y parvient.
+        </p>
+        <p>
+            Soit <m>t = s_5^3s_3^{-5}</m>, un invariant absolu, qui sera pris pour la nouvelle variable et soit <m>z_1</m>, une inconnue liée à <m>z</m> par la relation
+            <md>
+                <!-- Original: (9) -->
+                <mrow xml:id="liouville-1903-eq-9">z = \frac{s_3^2z_1}{a_1s_5} - \frac{a_2}{a_1}; \tag{9}</mrow>
+            </md>
+            Un calcul des plus simples donne, pour l'équation différentielle transformée de <xref ref="liouville-1903-eq-4"/>, la suivante,
+            <md>
+                <!-- Original: (10) -->
+                <mrow xml:id="liouville-1903-eq-10">\frac{dz_1}{dt} + \frac{1}{T}\left(z_1^3 + \frac{1 - T}{3t}z_1 + \frac{1}{t}\right) = 0, \tag{10}</mrow>
+            </md>
+            dans laquelle,
+            <md>
+                <!-- Original: (11) -->
+                <mrow xml:id="liouville-1903-eq-11">T = \frac{3s_3s_7 - 5s_5^2}{s_5^2}, \tag{11}</mrow>
+            </md>
+            est un invariant absolu. L'équation <xref ref="liouville-1903-eq-10" text="custom">(10)</xref> est canonique, puisque ses coefficients sont des invariants absolus et il est clair qu'entre <m>T</m> et <m>t</m> il existe une relation, caractéristique pour chaque équation différentielle du type <xref ref="liouville-1903-eq-4"/>. A ce théorème, qui apparait d'abord sur l'équation <xref ref="liouville-1903-eq-10" text="custom">(10)</xref>, équivaut celui que Mr<!-- Printed "M" with a superscript "r". --> Appell a démontré dans son Mémoire déjà cité.
+        </p>
+        <p>
+            Il y a des cas où la forme <xref ref="liouville-1903-eq-10" text="custom">(10)</xref> ne peut être adoptée; il<!-- As printed: "il" (for "ils"). --> se présentent si <m>t = 0</m>, <m>t = \infty</m> ou <m>T = 0</m>. Dans la dernière hypothèse,
+            <md>
+                <!-- Original: (12) -->
+                <!-- As printed: the subscript of the right-hand side reads 6 (it has the ascender of a 6, at 1000 dpi), where s_5 is expected, as in (11) and (13). Reviewer to check. -->
+                <mrow xml:id="liouville-1903-eq-12">3s_3s_7 = 5s_6^2 \tag{12}</mrow>
+            </md>
+            <!-- page 59 (PDF 71) -->
+            et, d'après l'identité <xref ref="liouville-1903-eq-7" text="custom">(7)</xref>, ceci signifie que
+            <md>
+                <!-- Original: (13) -->
+                <mrow xml:id="liouville-1903-eq-13">\frac{3s_5'}{s_5} = \frac{5s_3'}{s_3}, \tag{13}</mrow>
+            </md>
+            c'est à dire <m>t =</m> Constante; quant aux premières hypothèses (<m>t = 0 , t = \infty</m>), elles sont des cas particuliers de la précédente. J'ai montré ailleurs (<pubtitle>C. R de l'Ac. des Sc.</pubtitle>, 6 sept. 1886), comment alors l'équation <xref ref="liouville-1903-eq-4"/> doit être traitée; la propriété essentielle de son intégrale s'exprime, si l'on veut, de cette manière curieuse.
+        </p>
+        <p>
+            Si l'on introduit une inconnue nouvelle, <m>Y</m>, ainsi définie,
+            <md>
+                <!-- Original: (14) -->
+                <mrow xml:id="liouville-1903-eq-14">z = \frac{dY}{dx}\varphi(x), \tag{14}</mrow>
+            </md>
+            après un choix convenable de <m>\varphi</m>, il y a entre <m>Y</m> et <m>x</m>, une équation de cette espèce
+            <md>
+                <!-- Original: (15) -->
+                <mrow xml:id="liouville-1903-eq-15">c_1f_1(x , Y) + c_2f_2(x , Y) + c_3f_3(x , Y) = 0; \tag{15}</mrow>
+            </md>
+            <m>c_1 , c_2 , c_3</m> sont des constantes arbitraires qui n'entrent pas dans <m>f_1 , f_2 , f_3</m> et, par suite, figurent toutes trois, au premier degré seulement, dans l'intégrale, (loc. cit., 6 sept. 1886).
+        </p>
+        <p>
+            J'indiquerai, à la fin de ce Mémoire, <xref ref="liouville-1903-sec-4" text="custom">§ 4</xref>, toute une série de cas présentant une grande analogie avec celui qui vient d'être indiqué.
+        </p>
+    </section>
+
+    <!-- Original: § 2. -->
+    <section xml:id="liouville-1903-sec-2">
+        <title>Cas d'intégration</title>
+        <p>
+            Les exemples traités par Abel sont tous obtenus par une étude du multiplicateur. On suppose que l'équation différentielle,
+            <md>
+                <!-- Original: (16) -->
+                <mrow xml:id="liouville-1903-eq-16">zz' + p + qz = 0, \tag{16}</mrow>
+            </md>
+            admette un multiplicateur, <m>\mu</m>, dont le logarithme soit une fonction entière de <m>z</m>, les coefficients de cette dernière pouvant d'ailleurs renfermer <m>x</m>. Les conditions auxquelles cette fonction se trouve ainsi assujettie, quel que soit son degré, sont calculées sans peine et l'on semble possèder par ce moyen une série indéfinie de cas d'intégration. En fait, c'est pour le second degré seulement que la forme explicite de l'équation <xref ref="liouville-1903-eq-16" text="custom">(16)</xref> a été in<!-- page 60 (PDF 72) -->diquée par Abel. En prenant <m>q = 1</m>, chose permise si la variable indépendante est choisie comme il convient et posant <m>z = \frac{1}{y}</m>, on trouve que l'équation <xref ref="liouville-1903-eq-16" text="custom">(16)</xref> équivaut alors à la suivante,
+            <md>
+                <!-- Original: (17) -->
+                <mrow xml:id="liouville-1903-eq-17">y' + \frac{y^3}{x} + 3y^2 = 0. \tag{17}</mrow>
+            </md>
+            Ses invariants <m>t</m> et <m>T</m> s'expriment ainsi,
+            <md>
+                <!-- Original: (18) -->
+                <!-- As printed: the second invariant is named P here (a closed bowl, at 600 dpi), where the text says T. The first factor of its numerator reads x^3 - 2 (the exponent has the shape of the 3s on this line); x^2 - 2 as in t would be expected. Reviewer to check both. -->
+                <mrow xml:id="liouville-1903-eq-18">t = \frac{(1 - 3x^2 - 18x^4)^3}{x^2(x^2 - 2)^5}, \qquad P = \frac{4(x^3 - 2)(270x^6 - 45x^4 - 24x^2 + 1)}{(1 - 3x^2 - 18x^4)^2} - 5 \tag{18}</mrow>
+            </md>
+            et sont liés par une relation qui caractérise l'équation <xref ref="liouville-1903-eq-17" text="custom">(17)</xref>; la courbe, dont <m>t</m> et <m>T</m> sont les coordonnées cartésiennes, sera dite <em>attachée</em> à l'équation différentielle proposée; on voit qu'elle est unicursale et du degré 10.
+        </p>
+        <p>
+            Quand <m>\log\mu</m> est un polynôme cubique en <m>z</m>, soit
+            <md>
+                <!-- Original: (19) -->
+                <mrow xml:id="liouville-1903-eq-19">\alpha + \alpha_1z + \alpha_2z^2 + \alpha_3z^3, \tag{19}</mrow>
+            </md>
+            <m>\alpha , \alpha_1 , \ldots , \alpha_3</m>, sont définies par le système
+            <md>
+                <!-- Original: (20) -->
+                <!-- As printed: the letter differentiated in each numerator has the shape of italic a (an upright right stem), the other terms the shape of alpha (a crossing tail), compared at 1000 dpi. Transcribed by shape; reviewer to check. -->
+                <mrow xml:id="liouville-1903-eq-20">\left\lbrace\begin{aligned} \amp \frac{da_3}{dx} = 0, \qquad \frac{da_2}{dx} + 3\alpha_3 = 0, \qquad \frac{da_1}{dx} + 2\alpha_2 - 3p\alpha_3 = 0,\\ \amp \qquad\qquad \frac{da}{dx} + \alpha_1 - 2p\alpha_2 = 0, \end{aligned}\right. \tag{20}</mrow>
+            </md>
+            où j'ai fait <m>q = -1</m>. On en déduit
+            <md>
+                <!-- Original: (21) -->
+                <mrow xml:id="liouville-1903-eq-21">p' + 6kxp^2 + 3kp^3 = 0, \tag{21}</mrow>
+            </md>
+            la constante <m>k</m> étant arbitraire et l'équation <xref ref="liouville-1903-eq-16" text="custom">(16)</xref> est ainsi donnée d'une façon explicite, si l'on sait obtenir <m>p</m>.
+        </p>
+        <p>
+            J'ai donné ailleurs le moyen d'y parvenir (<pubtitle>C. R. de l'Ac. des Sc.</pubtitle>, 12 sept. 1887). Soit en effet, <m>Y' = p</m>: <m>Y</m> est déterminée par l'équation suivante
+            <md>
+                <!-- Original: (22) -->
+                <mrow xml:id="liouville-1903-eq-22">\frac{d^2x}{dY^2} - 6k\frac{xdx}{dY} - 3k = 0, \tag{22}</mrow>
+            </md>
+            dérivée d'une équation de Riccati fort simple,
+            <md>
+                <!-- Original: (23) -->
+                <!-- UNREADABLE: PDF page 72, the second digit of the label is broken (only a speck is printed); read as (23), between (22) and (24). -->
+                <mrow xml:id="liouville-1903-eq-23">\frac{dx}{dY} - 3kx^2 - 3kY - 3h = 0. \tag{23}</mrow>
+            </md>
+            <!-- page 61 (PDF 73) -->
+            Celle-ci se ramène à l'équation linéaire
+            <md>
+                <!-- Original: (24) -->
+                <mrow xml:id="liouville-1903-eq-24">\frac{d^2u}{dY^2} + qku(kY + h) = 0, \tag{24}</mrow>
+            </md>
+            dont les solutions s'expriment, comme il est bien connu, par des intégrales définies.
+        </p>
+        <p>
+            L'équation d'Abel peut alors être représentée ainsi qu'il suit
+            <md>
+                <!-- Original: (25) -->
+                <mrow xml:id="liouville-1903-eq-25">\frac{dy}{dY} - \frac{1}{\left(\frac{du}{dY}\right)}\cdot y^3 + \frac{1}{3ku^2}\left[\left(\frac{du}{dY}\right)^2 - u\frac{d^2u}{dY^2}\right]\frac{1}{\left(\frac{du}{dY}\right)}\cdot y^2 = 0, \tag{25}</mrow>
+            </md>
+            avec la relation <xref ref="liouville-1903-eq-24" text="custom">(24)</xref> pour déterminer <m>u</m> et la courbe qui lui est <em>attachée</em> est manifestement transcendante.
+        </p>
+        <p>
+            Quant à l'équation auxiliaire <xref ref="liouville-1903-eq-21" text="custom">(21)</xref>, ses invariants <m>t</m> et <m>T</m> sont des fonctions rationnelles de <m>k^2x^3</m>; il est facile de les calculer et la courbe attachée est unicursale et du degré 8.
+        </p>
+        <p>
+            Si l'on voulait poursuivre ces recherches, il faudrait d'abord imaginer que <m>\log\mu</m> est un polynôme du 4<degree/> degré en <m>z</m>; on trouverait alors, pour définir <m>p</m>, une équation différentielle, du second ordre, non linéaire et bien plus compliquée que l'équation <xref ref="liouville-1903-eq-16" text="custom">(16)</xref>. On ne peut donc obtenir explicitement aucune des équations du type <xref ref="liouville-1903-eq-16" text="custom">(16)</xref>, auxquelles appartient un multiplicateur de la nature indiquée. Les cas suivants sont plus complexes encore, en sorte que les équations différentielles <xref ref="liouville-1903-eq-17" text="custom">(17)</xref> et <xref ref="liouville-1903-eq-25" text="custom">(25)</xref> doivent être regardées comme représentant toutes celles qu'il est possible d'étudier dans la série indiquée.
+        </p>
+        <p>
+            Les autres hypothèses, faites par Abel au sujet du multiplicateur, lui donnent encore deux cas d'intégration; ils correspondent à ces équations,
+            <md>
+                <!-- Original: (26) -->
+                <!-- As printed: the second equation has no "= 0". -->
+                <mrow xml:id="liouville-1903-eq-26">y' - \frac{4y^2}{3} - \frac{4y^3(x^2 + 1)^2}{9x^3} = 0, \qquad y' - \frac{4y^2}{3} - \frac{4y^3}{9x^3}[(x^2 + 1)^2 - cx^4], \tag{26}</mrow>
+            </md>
+            dans lesquelles <m>c</m> désigne une constante arbitraire. Leurs invariants s'expriment par des fonctions rationnelles de <m>x</m> et le degré de la courbe attachée, toujours algébrique et unicursale, est assez élevé.
+        </p>
+        <p>
+            J'ajoute un cas analogue à celui de l'équation <xref ref="liouville-1903-eq-21" text="custom">(21)</xref>. Considérons l'équation différentielle
+            <md>
+                <!-- Original: (27) -->
+                <mrow xml:id="liouville-1903-eq-27">y' + (3mx^2 + 4m^2x + m_1)y^3 + 3xy^2 = 0, \tag{27}</mrow>
+            </md>
+            <!-- page 62 (PDF 74) -->
+            dans laquelle <m>m</m> et <m>m_1</m> sont des constantes à volonté. Si l'on introduit une inconnue nouvelle, <m>Y</m>, en posant
+            <md>
+                <mrow>\frac{dY}{dx} = y,</mrow>
+            </md>
+            on change l'équation précédente en une autre, du second ordre, qui peut ainsi s'écrire
+            <md>
+                <!-- Original: (28) -->
+                <mrow xml:id="liouville-1903-eq-28">\frac{d^2x}{dY^2} - 3x\frac{dx}{dY} - (3mx^2 + 4m^2x + m_1) = 0; \tag{28}</mrow>
+            </md>
+            or elle est visiblement identique à celle-ci,
+            <md>
+                <!-- Original: (29) -->
+                <mrow xml:id="liouville-1903-eq-29">\frac{d}{dY}\left[\frac{dx}{dY} - \frac{3x^2}{2} - 2mx\right] + 2m\left[\frac{dx}{dY} - \frac{3x^2}{2} - 2mx\right] - m_1 = 0, \tag{29}</mrow>
+            </md>
+            dont l'intégration s'aperçoit d'abord: elle est donnée par la formule,
+            <md>
+                <!-- Original: (30) -->
+                <mrow xml:id="liouville-1903-eq-30">\frac{dx}{dY} - \frac{3x^2}{2} - 2mx = \frac{m_1 + e^{-mY}}{2m}; \tag{30}</mrow>
+            </md>
+            la transformation
+            <md>
+                <mrow>x = -\frac{2}{3}\frac{d\log u}{dY}, \qquad e^{-mY} = v</mrow>
+            </md>
+            change l'équation précédente en une autre, linéaire et du second ordre,
+            <md>
+                <!-- Original: (11). As printed: the label is (11) (checked at 800 dpi), where (31) is expected between (30) and (32). -->
+                <mrow xml:id="liouville-1903-eq-31">v^2\frac{d^2u}{dv^2} + 3v\frac{du}{dv} + \frac{3u}{2m^3}(v + m_1) = 0, \tag{11}</mrow>
+            </md>
+            d'étude facile, qui définit des transcendantes spéciales.
+        </p>
+        <p>
+            A l'équation différentielle <xref ref="liouville-1903-eq-27" text="custom">(27)</xref> est attachée une courbe unicursale, du degré 25.
+        </p>
+        <p>
+            Dans son Mémoire déjà rappelé, Mr<!-- Printed "M" with a superscript "r". --> Appell a signalé un nouveau mode d'intégration; le procédé employé par Mr Appell consistait à permuter la variable et l'inconnue dans une équation différentielle du type (1')<!-- As printed: "(1')"; the article prints no equation (1'). Perhaps (2') is meant (liouville-1903-eq-2p); not linked. --> et à la ramener ensuite à la forme <xref ref="liouville-1903-eq-4"/>, adoptée dans ce travail, à l'aide de la substitution <xref ref="liouville-1903-eq-3"/>. Quand la permutation indiquée est faite dans une équation du type <xref ref="liouville-1903-eq-21" text="custom">(21)</xref>, par exemple, l'intégration est immédiate et c'est ainsi que se trouve résolue l'équation différentielle,
+            <md>
+                <!-- Original: (32) -->
+                <!-- UNREADABLE: PDF page 74, this display is printed very faint. The label is not legible (read as (32), between (31) and (33)); the sign between y^3 and the fraction, and the fraction bar, are not printed visibly, and are left out; the exponent of x in the denominator reads 2. -->
+                <mrow xml:id="liouville-1903-eq-32">\frac{dy}{dx} - y^3 \quad \frac{3y^2}{x^2} = 0, \tag{32}</mrow>
+            </md>
+            à laquelle est attachée une courbe unicursale du 10e<!-- Printed "10" with a superscript "e". --> degré.
+        </p>
+        <p>
+            <!-- page 63 (PDF 75) -->
+            Enfin, dans deux communications à l'Académie des Sciences<!-- Printed in spaced type, like the journal titles of this article; it names the Academy, not a publication, so it is plain text. -->, Halphen a étudié l'équation
+            <md>
+                <!-- Original: (33) -->
+                <mrow xml:id="liouville-1903-eq-33">\frac{dy}{dx} = \frac{3y(y + 1) - 4x}{x(8y - 1)} \tag{33}</mrow>
+            </md>
+            et montré comment elle s'intègre, soit à l'aide des fonctions elliptiques, soit même sous forme algébrique. Les rapports de cette équation avec la multiplication de l'argument dans les fonctions elliptiques et l'élégante discussion d'Halphen lui donnent un intérêt tout particulier. Ce sont ces rapports même qui fournissent les éléments nécessaires à son étude. Il est facile de lui donner la forme <xref ref="liouville-1903-eq-4"/>, en posant
+            <md>
+                <!-- Original: (34) -->
+                <mrow xml:id="liouville-1903-eq-34">4x - 3y(y + 1) = \frac{1}{z}, \tag{34}</mrow>
+            </md>
+            ce qui implique
+            <md>
+                <!-- Original: (35) -->
+                <mrow xml:id="liouville-1903-eq-35">\frac{dz}{dy} - 3y(y + 1)(8y - 1)z^3 - 2(7y + 1)z^2 = 0. \tag{35}</mrow>
+            </md>
+            La courbe attachée est unicursale, du degré 25.
+        </p>
+        <p>
+            Une importante propriété de l'équation d'Halphen consiste en ceci, c'est qu'elle se change en elle-même par une infinité de substitutions rationnelles.
+        </p>
+        <p>
+            A ce point de vue, on en peut rapprocher une équation que j'ai signalée ailleurs et qui mérite, semble-t-il, une étude plus complète; le paragraphe suivant lui est consacré.
+        </p>
+    </section>
+
+    <!-- Original: § 3. -->
+    <section xml:id="liouville-1903-sec-3">
+        <title>Examen d'une équation particulière, admettant une transformation rationnelle en elle-même, mais aucune intégrale algébrique</title>
+        <p>
+            L'équation dont je veux parler est la suivante, où <m>n_1 , n_2</m>, sont des paramètres arbitraires,
+            <md>
+                <!-- Original: (36) -->
+                <mrow xml:id="liouville-1903-eq-36">\frac{dy}{dx} + 2y^3(n_1^2x^3 - n_2^2x) + 3n_2y^2 = 0. \tag{36}</mrow>
+            </md>
+            <!-- page 64 (PDF 76) -->
+            Si l'on introduit une inconnue nouvelle, <m>Y</m>, d'après l'équation <m>\frac{dY}{dx} = y</m>, elle devient celle-ci,
+            <md>
+                <!-- Original: (37) -->
+                <mrow xml:id="liouville-1903-eq-37">\frac{d^2x}{dY^2} - 3n_2\frac{dx}{dY} - 2(n_1^2x^3 - n_2^2x) = 0, \tag{37}</mrow>
+            </md>
+            du second ordre et d'une catégorie pour laquelle a été indiquée une transformation spéciale, (<articletitle>Sur les invariants de certaines équations différentielles</articletitle>, <pubtitle>Journal de l'Ecole Polytechnique</pubtitle>, 59 cahier, 1890). Soit en effet, <m>x_1</m>, une variable nouvelle ainsi définie,
+            <md>
+                <!-- Original: (38) -->
+                <mrow xml:id="liouville-1903-eq-38">\frac{dx}{dY} + n_1x^2 - n_2x = 2n_1x_1^2; \tag{38}</mrow>
+            </md>
+            on trouve d'abord
+            <md>
+                <!-- Original: (39) -->
+                <mrow xml:id="liouville-1903-eq-39">\frac{dx_1}{dY} = (n_1x + n_2)x_1, \tag{39}</mrow>
+            </md>
+            et, comme conséquence,
+            <md>
+                <!-- Original: (40) -->
+                <mrow xml:id="liouville-1903-eq-40">\frac{d^2x_1}{dY^2} - 3n_2\frac{dx_1}{dY} - 2(n_1^2x_1^3 - n_2^2x_1) = 0. \tag{40}</mrow>
+            </md>
+            Ayant donc pris <m>\frac{dx_1}{dY} = \frac{1}{y_1}</m>, on en conclura
+            <md>
+                <!-- Original: (41) -->
+                <mrow xml:id="liouville-1903-eq-41">\frac{dy_1}{dx_1} + 2y_1^3(n_1^2x_1^3 - n_2^2x_1) + 3n_2y_1^2 = 0, \tag{41}</mrow>
+            </md>
+            ce qui est, sauf les notations, l'équation proposée elle-même. On en déduit ce théorème:
+        </p>
+        <!-- Original: unnumbered theorem, set in italics without a heading, page 64 -->
+        <theorem xml:id="liouville-1903-theorem-transformation">
+            <statement>
+                <p>
+                    L'équation
+                    <md>
+                        <mrow>\frac{dy}{dx} + 2y^3(n_1^2x^3 - n_2^2x) + 3n_2y^2 = 0</mrow>
+                    </md>
+                    se change en elle-même par la transformation,
+                    <md>
+                        <!-- Original: (42) -->
+                        <mrow xml:id="liouville-1903-eq-42">\frac{1}{y} + n_1x^2 - n_2x = 2n_1x_1^2, \qquad \frac{1}{x_1y_1} = n_1x + n_2, \tag{42}</mrow>
+                    </md>
+                    qui détermine, pour <m>x</m> et <m>y</m>, des fonctions rationnelles de <m>x_1 , y_1 , \ldots</m>.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Cette propriété engage à rechercher si l'équation <xref ref="liouville-1903-eq-36" text="custom">(36)</xref>, dont la solution n'est pas jusqu'à présent connue, admet une intégrale algébrique. C'est ce point que je vais maintenant étudier.
+        </p>
+        <p>
+            <!-- page 65 (PDF 77) -->
+            Il est clair d'abord qu'une telle intégrale, si elle existe, peut être regardée comme rationnelle en <m>x</m> et <m>y</m>. J'omets les preuves de cette proposition, car elles dépendent de principes qui sont bien connus.
+        </p>
+        <p>
+            Soit donc
+            <md>
+                <!-- Original: (43) -->
+                <mrow xml:id="liouville-1903-eq-43">\frac{R}{S} = \text{constante}, \tag{43}</mrow>
+            </md>
+            cette intégrale, <m>R</m> et <m>S</m> étant des polynômes entiers en <m>x</m> et <m>y</m>. L'équation différentielle, à laquelle elle satisfait, possède une homogénéité particulière: lorsqu'on y remplace <m>y</m> par <m>ky</m>, <m>x</m> par <m>k^{-1}x</m>, <m>n_1</m> par <m>n_1k</m>, sans toucher à <m>n_2</m>, elle demeure inaltérée. Il est alors manifeste que <m>R</m> et <m>S</m> peuvent être choisis de manière à présenter la même homogénéité. J'écrirai, pour abréger,
+            <md>
+                <mrow>2n_1^2 = -\mu</mrow>
+            </md>
+            et, d'après ce qui précède, <m>R</m> et <m>S</m> peuvent être développés selon les puissances entières et positives de <m>\mu</m>, de cette manière
+            <md>
+                <!-- Original: (44) -->
+                <mrow xml:id="liouville-1903-eq-44">R = R_0 + R_1\mu + \ldots, \qquad S = S_0 + S_1\mu + \ldots; \tag{44}</mrow>
+            </md>
+            <m>R_0 , \ldots , S_1 , \ldots</m> sont encore des polynômes entiers en <m>x</m> et <m>y</m>. Pour déterminer les premiers termes de ces développements, je remplace <m>\mu</m> par zéro dans l'équation <xref ref="liouville-1903-eq-36" text="custom">(36)</xref>, qui devient ainsi la suivante
+            <md>
+                <!-- Original: (45) -->
+                <mrow xml:id="liouville-1903-eq-45">\frac{dy}{dx} - 2n_2^2xy^3 + 3n_2y^2 = 0. \tag{45}</mrow>
+            </md>
+            Celle-ci s'intègre sans peine; il suffit de poser
+            <md>
+                <!-- Original: (46) -->
+                <mrow xml:id="liouville-1903-eq-46">n_2xy = z \tag{46}</mrow>
+            </md>
+            et l'on trouve ainsi
+            <md>
+                <!-- Original: (47) -->
+                <mrow xml:id="liouville-1903-eq-47">\frac{x(2z - 1)^2}{z(z - 1)} = \text{constante } C. \tag{47}</mrow>
+            </md>
+            Par suite <m>\frac{R_0}{S_0}</m> dépend uniquement de l'expression
+            <md>
+                <!-- The denominator is printed faint (the closing parenthesis is not visible); read as in (47). -->
+                <mrow>\frac{x(2z - 1)^2}{z(z - 1)},</mrow>
+            </md>
+            homogène et de degré égal à 1; ce doit en être une simple puissance,
+            <!-- page 66 (PDF 78) -->
+            puisque <m>\frac{R_0}{S_0}</m> doit être, nous l'avons vu, rationnelle en <m>x</m> et <m>z</m> et homogène. Ainsi
+            <md>
+                <!-- Original: (48) -->
+                <mrow xml:id="liouville-1903-eq-48">\frac{R_0}{S_0} = \frac{x^N(2z - 1)^{2N}}{z^N(z - 1)^N}, \tag{48}</mrow>
+            </md>
+            <m>N</m> étant un nombre entier, qu'on peut toujours supposer positif. Mais <m>R_0 , S_0</m>, sont des polynômes entiers en <m>x</m> et <m>y</m>, de sorte que
+            <md>
+                <!-- Original: (49) -->
+                <!-- As printed: S_0 = z^N(z - 1), with no exponent on (z - 1), where (48) has (z - 1)^N. -->
+                <mrow xml:id="liouville-1903-eq-49">R_0 = x^N(2z - 1)^{2N}, \qquad S_0 = z^N(z - 1). \tag{49}</mrow>
+            </md>
+            Comme <m>R = 0</m> doit donner une solution particulière de l'équation <xref ref="liouville-1903-eq-36" text="custom">(36)</xref>,
+            <md>
+                <!-- Original: (36') -->
+                <mrow xml:id="liouville-1903-eq-36p">\frac{dy}{dx} - y^3(\mu x^3 + 2n_2^2x) + 3n_2y^2 = 0, \tag{36'}</mrow>
+            </md>
+            une identité semblable à celle-ci,
+            <md>
+                <!-- Original: (50) -->
+                <mrow xml:id="liouville-1903-eq-50">\frac{\partial R}{\partial x} + \frac{\partial R}{\partial y}[y^3(\mu x^3 + 2n_2^2x) - 3n_2y^2] = \lambda R, \tag{50}</mrow>
+            </md>
+            est vérifiée, <m>\lambda</m> et <m>R</m> représentant des polynômes entiers en <m>\mu</m>. Le premier membre de cette équation est, à l'égard de <m>\mu</m>, de degré plus élevé que le second, d'une unité et l'on en conclut que le développement
+            <md>
+                <mrow>\lambda = \lambda_0 + \lambda_1\mu + \ldots</mrow>
+            </md>
+            se réduit à ses deux premiers termes, c'est à dire à <m>\lambda_0 + \lambda_1\mu</m>; de plus, <m>R</m> est homogène et du degré <m>N</m>; les deux membres de l'équation <xref ref="liouville-1903-eq-50" text="custom">(50)</xref> sont aussi homogènes et du degré <m>N + 1</m>; il en résulte que <m>\lambda</m> lui-même est homogène et du premier degré. Comme d'ailleurs
+            <md>
+                <!-- Original: (51) -->
+                <!-- As printed: the second derivative is written with denominator \partial x (checked at 900 dpi), where \partial y is expected, as in (50). -->
+                <mrow xml:id="liouville-1903-eq-51">\frac{\partial R_0}{\partial x} + \frac{\partial R_0}{\partial x}[2n_2^2xy^3 - 3n_2y^2] = \lambda_0R_0, \quad \text{avec} \quad R_0 = x^N(2z - 1)^{2N}, \tag{51}</mrow>
+            </md>
+            on en déduit
+            <md>
+                <!-- Original: (52) -->
+                <!-- The fraction bar is not printed visibly, and a speck follows the sign =; read as the plain fraction, which is what (51) gives. -->
+                <mrow xml:id="liouville-1903-eq-52">\lambda_0 = \frac{N(2z - 1)^2}{x}. \tag{52}</mrow>
+            </md>
+            Un calcul semblable, fait au moyen de <m>S_0</m>, ne fait que confirmer cette expression.
+        </p>
+        <p>
+            <!-- page 67 (PDF 79) -->
+            Quant à l'équation différentielle proposée, en y introduisant <m>z</m> à la place de <m>y</m>, elle devient
+            <md>
+                <!-- Original: (53) -->
+                <mrow xml:id="liouville-1903-eq-53">\frac{xdz}{dx} - z^3\left[2 + \frac{\mu x^2}{n_2^2}\right] + 3z^2 - z = 0. \tag{53}</mrow>
+            </md>
+            D'après cela, voici l'équation satisfaite par un terme <m>S_n</m> quelconque, du développement de <m>S</m>,
+            <md>
+                <!-- Original: (54) -->
+                <mrow xml:id="liouville-1903-eq-54">\frac{\partial S_n}{\partial x} + \frac{z(z - 1)(2z - 1)}{x}\frac{\partial S_n}{\partial z} + \frac{z^3x}{n_2^2}\frac{\partial S_{n-1}}{\partial z} = \lambda_0S_n + \lambda_1S_{n-1}. \tag{54}</mrow>
+            </md>
+            De plus, à cause de l'homogénéité,
+            <md>
+                <!-- Original: (55) -->
+                <!-- The capital A here and below is an italic Latin A (no crossbar visible at 900 dpi); it could be read as a capital lambda beside lambda_1. Reviewer to check. -->
+                <mrow xml:id="liouville-1903-eq-55">S_n = x^{2n}\cdot\sigma_n, \qquad \lambda_1 = A_1x \tag{55}</mrow>
+            </md>
+            et <m>A_1 , \sigma_n</m> ne dépendent plus que de <m>z</m>. Ainsi donc
+            <md>
+                <!-- Original: (56) -->
+                <mrow xml:id="liouville-1903-eq-56">z(z - 1)(2z - 1)\frac{\partial\sigma_n}{\partial z} - [N(2z - 1)^2 - 2n]\sigma_n - A_1\sigma_{n-1} + \frac{z^3}{n_2^2}\frac{\partial\sigma_{n-1}}{\partial z} = 0. \tag{56}</mrow>
+            </md>
+            Si <m>S_{n-1}</m> est le dernier terme de <m>S</m>, <m>\sigma_n</m> est nulle et il reste
+            <md>
+                <!-- Original: (57) -->
+                <!-- UNREADABLE: PDF page 79, the sign = before 0 is not printed visibly; supplied. -->
+                <mrow xml:id="liouville-1903-eq-57">\frac{\partial\sigma_{n-1}}{\sigma_{n-1}\partial z} - \frac{n_2^2A_1}{z^3} = 0. \tag{57}</mrow>
+            </md>
+            Or <m>\sigma_{n-1}</m> est une fonction entière de <m>z</m> et, comme <m>\frac{z^3\partial\sigma_{n-1}}{\sigma_{n-1}\partial z}</m>, d'après l'égalité précédente, est encore un polynôme, il ne peut y avoir, dans <m>\sigma_{n-1}</m>, aucun autre facteur que <m>z</m> lui-même. Soit donc <m>\sigma_{n-1} = \alpha_{n-1}z^{n'}</m>, <m>\alpha_{n-1}</m> étant une certaine constante et <m>n'</m>, un nombre entier positif, nous en devrons conclure
+            <md>
+                <!-- Original: (58) -->
+                <!-- The exponent of z is printed faint; read as 2, as (57) and (70) give. -->
+                <mrow xml:id="liouville-1903-eq-58">A_1 = \frac{n'z^2}{n_2^2}. \tag{58}</mrow>
+            </md>
+            Voici maintenant l'équation différentielle satisfaite par <m>R_1</m>,
+            <md>
+                <!-- Original: (59) -->
+                <!-- As printed: the denominator of the second derivative is dz, not \partial z (checked at 900 dpi). -->
+                <mrow xml:id="liouville-1903-eq-59">\frac{\partial R_1}{\partial x} + \frac{z(z - 1)(2z - 1)}{x}\frac{\partial R_1}{dz} + \frac{xz^3}{n_2^2}\frac{\partial R_0}{\partial z} = \lambda_0R_1 + \lambda_1R_0. \tag{59}</mrow>
+            </md>
+            Le degré d'homogénéité de <m>R_1</m> étant <m>-(N + 2)</m>, je puis le représenter ainsi,
+            <md>
+                <!-- Original: (60) -->
+                <mrow xml:id="liouville-1903-eq-60">R_1 = \rho_1x^{N+2}, \tag{60}</mrow>
+            </md>
+            <!-- page 68 (PDF 80) -->
+            <m>\rho_1</m> ne dépendant que de <m>z</m>. Cette dernière fonction satisfait à l'équation suivante
+            <md alignment="gather">
+                <!-- Original: (61) -->
+                <mrow xml:id="liouville-1903-eq-61">z(z - 1)(2z - 1)\frac{\partial\rho_1}{\partial z} - \rho_1[N(2z - 1)^2 - (N + 2)]</mrow>
+                <mrow>= A_1(2z - 1)^{2N} - \frac{4Nz^3}{n_2^2}(2z - 1)^{2N-1}, \tag{61}</mrow>
+            </md>
+            dont tous les termes sont divisibles par <m>2z - 1</m>, excepté le produit <m>(N + 2)\rho_1</m>, au premier membre.
+        </p>
+        <p>
+            Il faut donc admettre que <m>\rho_1</m> est divisible par une certaine puissance de <m>2z - 1</m>; soit
+            <md>
+                <mrow>\rho_1 = \rho_{1.1}(2z - 1)^{\alpha_1},</mrow>
+            </md>
+            <m>\alpha_1</m> désignant un nombre entier positif. L'équation <xref ref="liouville-1903-eq-61" text="custom">(61)</xref> devient ainsi
+            <md alignment="gather">
+                <!-- Original: (62) -->
+                <mrow xml:id="liouville-1903-eq-62">z(z - 1)(2z - 1)^{\alpha_1+1}\frac{\partial\rho_{1.1}}{\partial z} + (2z - 1)^{\alpha_1}\rho_{1.1}[2\alpha_1z(z - 1) - N(2z - 1)^2 + N + 2]</mrow>
+                <mrow>= (2z - 1)^{2N-1}\left[(2z - 1)A_1 - \frac{4Nz^3}{n_2^2}\right]. \tag{62}</mrow>
+            </md>
+            Cela étant, si <m>\alpha_1</m> était supérieur à <m>2N - 1</m>, tout serait, dans l'identité divisible par <m>(2z - 1)^{2N-1}</m> et, la division faite, <m>2z - 1</m> resterait en facteur dans tous les termes du premier membre; il n'en pourrait être ainsi pour le second. Si <m>\alpha_1</m> était inférieur à <m>2N - 1</m>, après division des deux membres par <m>(2z - 1)^{\alpha_1}</m>, il faudrait conclure que
+            <md>
+                <mrow>\rho_{1.1}[2\alpha_1z(z - 1) - N(2z - 1)^2 + N + 2]</mrow>
+            </md>
+            est encore divisible par <m>2z - 1</m>, ce qui est impossible, puisque <m>2z - 1</m> ne divise plus <m>\rho_{1.1}</m> et, pour <m>\alpha_1 \lt 2N - 1</m>, ne peut non plus diviser le trinôme entre parenthèses. La conséquence est
+            <md>
+                <mrow>\alpha_1 = 2N - 1,</mrow>
+            </md>
+            ce qui change l'équation <xref ref="liouville-1903-eq-62" text="custom">(62)</xref> en celle-ci,
+            <md>
+                <!-- Original: (63) -->
+                <mrow xml:id="liouville-1903-eq-63">z(z - 1)(2z - 1)\frac{\partial\rho_{1.1}}{\partial z} - 2\rho_{1.1}(z^2 - z - 1) = (2z - 1)A_1 - \frac{4Nz^3}{n_2^2}. \tag{63}</mrow>
+            </md>
+            On en déduit
+            <md>
+                <!-- Original: (64) -->
+                <!-- The exponents are printed faint: read as 5 in the numerator (the shape of the 5 in (65)) and 2, 2 in the denominator. -->
+                <mrow xml:id="liouville-1903-eq-64">\rho_{1.1} = \frac{H(2z - 1)^5}{z^2(z - 1)^2}, \tag{64}</mrow>
+            </md>
+            <!-- page 69 (PDF 81) -->
+            avec
+            <md>
+                <!-- Original: (65) -->
+                <mrow xml:id="liouville-1903-eq-65">H = \int\frac{z(z - 1)A_1dz}{(2z - 1)^5} - \frac{4N}{n_2^2}\int\frac{z^4(z - 1)dz}{(2z - 1)^6}. \tag{65}</mrow>
+            </md>
+            Soit, pour un instant
+            <md>
+                <mrow>z = z' + \frac{1}{2},</mrow>
+            </md>
+            de sorte que
+            <md>
+                <!-- Original: (66) -->
+                <mrow xml:id="liouville-1903-eq-66">H = \int\frac{z'^2 - \frac{1}{4}}{2^5z'^5}A_1dz' - \frac{N}{n_2^2}\int\frac{\left(z'^2 - \frac{1}{4}\right)\left(z'^2 + \frac{1}{2}\right)^3}{2^4\cdot z'^6}dz'. \tag{66}</mrow>
+            </md>
+            La première des deux intégrales qui entrent dans cette formule s'exprime encore ainsi, <m>A_1' , A_1'' , \ldots</m> désignant les dérivées successives de <m>A_1</m>,
+            <md>
+                <!-- The exponent of z' in the last denominator is printed faint; read as 3, as in (67). -->
+                <mrow>\frac{1}{2^5}\left|\frac{A_1'}{48z'^3} + \frac{A_1}{16z'^4} + \int\left(A_1 - \frac{A_1''}{48}\right)\frac{dz'}{z'^3}\right|.</mrow>
+            </md>
+            Or
+            <md>
+                <!-- Original: (67) -->
+                <!-- UNREADABLE: PDF page 81, this display is printed faint: the sign = after the first integral is not visible (supplied), the minus sign in the second parenthesis and the last denominator z' are barely visible. -->
+                <mrow xml:id="liouville-1903-eq-67">\int\left(A_1 - \frac{A_1''}{48}\right)\frac{dz'}{z'^3} = \left(\frac{A_1''}{48} - A_1\right)\frac{1}{2z'^2} + \left(A_1' - \frac{A_1'''}{48}\right)\frac{1}{2z'} + \frac{1}{2}\int\left(A_1'' - \frac{A_1^{\mathrm{iv}}}{48}\right)\frac{dz'}{z'}. \tag{67}</mrow>
+            </md>
+            Le logarithme, s'il y en avait un dans <m>H</m>, proviendrait du dernier terme de l'équation précédent<!-- As printed: "précédent". -->, où il aurait pour coefficient
+            <md>
+                <!-- Original: (68) -->
+                <mrow xml:id="liouville-1903-eq-68">\frac{1}{2^6}\left(A_1'' - \frac{A_1^{\mathrm{iv}}}{48}\right)_{(z'=0)} \tag{68}</mrow>
+            </md>
+            et de la seconde intégrale que contient <m>H</m>, où il entrerait multiplié par <m>\frac{N}{16n_2^2}</m>. Aucun logarithme ne pouvant subsister, tous calculs faits, dans <m>H</m>, il faut que
+            <md>
+                <!-- Original: (69) -->
+                <mrow xml:id="liouville-1903-eq-69">\left(A_1'' - \frac{A_1^{\mathrm{iv}}}{48}\right)_{(z'=0)} = \frac{4N}{n_2^2}. \tag{69}</mrow>
+            </md>
+            Mais, <m>A_1</m> étant donné par la formule <xref ref="liouville-1903-eq-58" text="custom">(58)</xref>, <m>A_1^{\mathrm{iv}} = 0</m>, <m>A_1'' = \frac{2n'}{n_2^2}</m>, en sorte que <m>n' = 2N</m>, c'est à dire
+            <md>
+                <!-- Original: (70) -->
+                <mrow xml:id="liouville-1903-eq-70">A_1 = \frac{2Nz^2}{n_2^2}. \tag{70}</mrow>
+            </md>
+            <!-- page 70 (PDF 82) -->
+            Ceci permet de simplifier l'équation <xref ref="liouville-1903-eq-65" text="custom">(65)</xref>, qui devient
+            <md>
+                <!-- Original: (71) -->
+                <mrow xml:id="liouville-1903-eq-71">H = -\frac{2N}{n_2^2}\int\frac{z^3(z - 1)dz}{(2z - 1)^6} = -\frac{N}{2^5n_2^2}\int\frac{\left(z'^2 - \frac{1}{4}\right)\left(z' + \frac{1}{2}\right)^2dz'}{z'^6}. \tag{71}</mrow>
+            </md>
+            L'intégration en est immédiate et introduit une constante arbitraire; l'expression de <m>H</m>, qui en résulte, multipliée par
+            <md>
+                <!-- UNREADABLE: PDF page 82, this display is printed very faint: the fraction bar and the exponent of z' in the numerator are not visible; the exponent is supplied as 5, the factor (2z - 1)^5 of (64) written in z'. -->
+                <mrow>2^5\cdot\frac{z'^5}{\left(z'^2 - \frac{1}{4}\right)^2},</mrow>
+            </md>
+            doit donner le polynôme entier, <m>\rho_{1.1}</m>. Or on reconnait sans peine que le produit de <m>z'^5</m> par l'intégrale
+            <md>
+                <!-- Printed faint: the fraction bar and the exponent of z' in the denominator are barely visible; read as in (71). -->
+                <mrow>\int\frac{\left(z'^2 - \frac{1}{4}\right)\left(z' + \frac{1}{2}\right)^2dz'}{z'^6}</mrow>
+            </md>
+            est un polynôme que ne divise pas <m>z'^2 - \frac{1}{4}</m>, ce qui implique contradiction.
+        </p>
+        <p>
+            L'équation différentielle proposée n'admet donc aucune intégrale algébrique. La courbe qui lui est attachée est une des moins compliquées qui se soient rencontrées jusqu'ici.
+        </p>
+        <p>
+            Lorsqu'on y prend <m>T</m> et <m>\tau = \frac{1}{t}</m> pour les coordonnées cartésiennes, c'est une cubique unicursale, définie, si l'on veut, par les équations
+            <md>
+                <!-- Original: (72) -->
+                <mrow xml:id="liouville-1903-eq-72">\tau = -\frac{9n_2^2}{7^3}\cdot\frac{u^2}{(u + n_2^2)^3}, \qquad T = \frac{31u^2 + 8n_2^2u - 8n_2^4}{7(u + n_2^2)^2}, \tag{72}</mrow>
+            </md>
+            ou par celle qui en résulte, après l'élimination de <m>u</m>. Cette dernière est facile à construire d'après les propriétés mises en évidence par les relations <xref ref="liouville-1903-eq-72" text="custom">(72)</xref>.
+        </p>
+        <p>
+            L'équation <m>\frac{dy}{dx} + 2y^3(n_1^2x^3 - n_2^2x) + 3n_2y^2 = 0</m> offre cet intérêt, c'est qu'on en connait une propriété simple, celle de n'être point altérée par les substitutions rationnelles <xref ref="liouville-1903-eq-42" text="custom">(42)</xref>; cependant son intégrale ne peut être algébrique, en sorte qu'elle définit une transcendante, vraisemblablement nouvelle.
+        </p>
+        <p>
+            <!-- page 71 (PDF 83) -->
+            Ses seuls points critiques correspondent aux valeurs infinies de <m>x</m> et aux valeurs, <m>x_0</m>, de cette même variable, qui rendent l'une des solutions, <m>y</m>, infinie. Auprès des dernières, deux solutions présentent cette singularité; leurs produits par <m>(x - x_0)^{\frac{1}{2}}</m> sont des séries, d'abord convergentes, développées selon les puissances entières et positives de <m>x - x_0</m>.
+        </p>
+        <p>
+            Les formules <xref ref="liouville-1903-eq-42" text="custom">(42)</xref>, où l'on regarde <m>x_1</m> et <m>y_1</m> comme les variables primitives, montrent que tous les points critiques à distance finie correspondent, soit à <m>x_1 = 0</m>, soit à <m>x = -\frac{n_2}{n_1}</m>. Leur distribution dans le plan, pour chaque solution particulière, est ainsi rattachée par des formules commodes aux valeurs que reçoit, en un point ordinaire, une autre solution, liée à la première d'une façon connue.
+        </p>
+        <p>
+            On peut rapprocher du cas précédent celui d'une équation du second ordre, qui se change aussi en elle-même par des substitutions qu'on sait calculer.
+        </p>
+        <p>
+            Voici d'une façon précise, la proposition dont il s'agit, que je me borne à énoncer.
+        </p>
+        <!-- Original: unnumbered proposition, printed between guillemets » ... « without a heading, page 71 -->
+        <proposition xml:id="liouville-1903-proposition-second-order">
+            <statement>
+                <p>
+                    L'équation différentielle
+                    <md>
+                        <mrow>y'' - \alpha y^3 - \frac{y}{6}\left(\frac{\alpha''}{\alpha} - \frac{7\alpha'^2}{\alpha^2}\right) = 0,</mrow>
+                    </md>
+                    quelle que soit la fonction de <m>x</m> désignée par <m>\alpha</m>, se reproduit, si l'on remplace <m>y</m> par une nouvelle inconnue
+                    <md>
+                        <mrow>y_1,</mrow>
+                    </md>
+                    ainsi définie,
+                    <md>
+                        <!-- The exponent of the second y has the shape of a 7 (a 2 with its foot missing?), checked at 800 dpi; read as 2. Reviewer to check. -->
+                        <mrow>y' + \frac{\alpha^{\frac{1}{2}}}{\sqrt{2}}y^2 + \frac{\alpha'y}{6\alpha} = y_1^2\alpha^{\frac{1}{2}}.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </proposition>
+        <p>
+            Il est manifeste que la méthode employée dans ce paragraphe est susceptible de s'appliquer, sans modifications essentielles, à des exemples très variés.
+        </p>
+        <p>
+            Je l'ai employée notamment pour étudier ce qui correspond à l'une des relations les plus simples qu'on puisse établir entre <m>T</m> et <m>\tau</m>, (exception faite de <m>T = 0</m>, déjà traitée), je veux dire le cas défini par l'égalité
+            <md>
+                <!-- Original: (73) -->
+                <mrow xml:id="liouville-1903-eq-73">T = a\tau \tag{73}</mrow>
+            </md>
+            <!-- page 72 (PDF 84) -->
+            <m>a</m> désignant une constante. L'équation différentielle est alors celle-ci
+            <md>
+                <!-- Original: (74) -->
+                <!-- The sign = before 0 is printed faint. -->
+                <mrow xml:id="liouville-1903-eq-74">\frac{dy}{dx} - \frac{1}{a}\left|\frac{y^3}{x^3} + \frac{1 - ax}{3x}y + \frac{1}{x}\right| = 0. \tag{74}</mrow>
+            </md>
+            En y substituant <m>\frac{y}{\mu}</m> et <m>\frac{x}{\mu}</m>, au lieu de <m>x</m> et <m>y</m>, on voit d'abord qu'elle peut s'écrire
+            <md>
+                <!-- Original: (75) -->
+                <mrow xml:id="liouville-1903-eq-75">9ax^3\frac{dy}{dx} - [3y^3 + (\mu - 3ax)xy + 3\mu^2x] = 0; \tag{75}</mrow>
+            </md>
+            le paramètre <m>\mu</m> joue ici le même rôle que dans l'équation <xref ref="liouville-1903-eq-36p" text="custom">(36')</xref> et permet une analyse toute semblable. Malgré la simplicité apparente de la relation <xref ref="liouville-1903-eq-73" text="custom">(73)</xref>, j'ai pu me convaincre ainsi qu'il n'existe pour l'équation <xref ref="liouville-1903-eq-74" text="custom">(74)</xref> aucune intégrale algébrique. J'omets, pour abréger, les preuves de cette proposition.
+        </p>
+        <p>
+            Quant à la recherche des transformations telles que <xref ref="liouville-1903-eq-42" text="custom">(42)</xref>, elle est analogue à celle des intégrales algébriques, mais constitue en général un problème plus compliqué, que je ne veux point aborder dans ce travail.
+        </p>
+    </section>
+
+    <!-- Original: § 4. -->
+    <section xml:id="liouville-1903-sec-4">
+        <title>Nouvelles intégrations. <mdash/> Liens qui existent, entre les équations différentielles proposées et certains systèmes linéaires</title>
+        <p>
+            L'un des cas remarqués d'abord dans l'étude de l'équation différentielle
+            <md>
+                <!-- Original: (76) -->
+                <mrow xml:id="liouville-1903-eq-76">\frac{dy}{dx} + a_1y^3 + 3a_2y^2 + 3a_3y + a_4 = 0, \tag{76}</mrow>
+            </md>
+            est, on l'a vu, celui qui correspond à l'hypothèse <m>t =</m> constante, ou bien, ce qui est la même chose, <m>T = 0</m>. L'intégration résulte alors des relations que présente l'équation proposée avec un système d'équations linéaires qui lui est associé, (<xref ref="liouville-1903-sec-1" text="custom">§ 1</xref>, in fine).
+        </p>
+        <p>
+            Les cas, auxquels est consacré ce paragraphe, doivent être rapprochés de celui-là, mais leur complication est beaucoup plus grande. Voici comment on y parvient:
+        </p>
+        <p>
+            Soit <m>z</m> une fonction de deux variables, <m>x</m> et <m>y</m> et, d'une façon générale
+            <md>
+                <mrow>z^{(i.k)} = \frac{\partial^{i+k}z}{\partial x^i\partial y^k},</mrow>
+            </md>
+            <!-- page 73 (PDF 85) -->
+            l'une quelconque de ses dérivées partielles. Je considère trois équations linéaires, aux dérivées partielles du troisième ordre,
+            <md>
+                <!-- Original: (77) -->
+                <!-- The sign under each sum is printed as a less-than sign over a double bar (U+2266), written \leq here and in the sums below. The first index of z^{(0.3)} in the third line is printed faint. -->
+                <mrow xml:id="liouville-1903-eq-77">\left|\begin{gathered} z^{(1.2)} + p_{3.0}z^{(0.3)} + \sum_{(i+k\leq 2)}p_{k.i}z^{(i.k)} = 0,\\ z^{(2.1)} + p_{3.0}'z^{(0.3)} + \sum_{(i+k\leq 2)}p_{k.i}'z^{(i.k)} = 0,\\ z^{(3.0)} + p_{3.0}''z^{(0.3)} + \sum_{(i+k\leq 2)}p_{k.i}''z^{(i.k)} = 0, \end{gathered}\right. \tag{77}</mrow>
+            </md>
+            ayant 7 solutions communes distinctes, tous les coefficients <m>p_{k.i} , \ldots , p_{k.i}' , \ldots</m>, <m>p_{3.0}'' , \ldots</m>, dépendant uniquement de la variable <m>x</m>. Si j'établis entre cette variable et <m>y</m> une relation quelconque, <m>z , z^{(1.0)} , z^{(0.1)} , \ldots</m>, deviennent des fonctions de <m>x</m>, entre lesquelles sont établies en particulier les équations suivantes,
+            <md>
+                <!-- Original: (78) -->
+                <mrow xml:id="liouville-1903-eq-78">\left\lbrace\begin{gathered} dz^{(1.0)} - z^{(2.0)}dx - z^{(1.1)}dy = 0, \qquad dz^{(0.1)} - z^{(1.1)}dx - z^{(0.2)}dy = 0,\\ d^2z^{(1.0)} - z^{(2.0)}d^2x - z^{(1.1)}d^2y + S_{3.0}z^{(0.3)} + \sum_{(i+k\leq 2)}S_{k.i}z^{(i.k)} = 0,\\ d^2z^{(0.1)} - z^{(1.1)}d^2x - z^{(0.2)}d^2y + R_{3.0}z^{(0.3)} + \sum_{(i+k\leq 2)}R_{k.i}z^{(i.k)} = 0, \end{gathered}\right. \tag{78}</mrow>
+            </md>
+            après qu'on a posé, pour abréger,
+            <md>
+                <!-- Original: (79) -->
+                <!-- The point in the subscript of p''_{3.0} in the second line is not printed visibly. -->
+                <mrow xml:id="liouville-1903-eq-79">\left\lbrace\begin{gathered} R_{3.0} = -dy^2 + 2p_{3.0}dxdy + p_{3.0}'dx^2, \qquad R_{k.i} = 2p_{k.i}dxdy + p_{k.i}'dx^2,\\ S_{3.0} = p_{3.0}dy^2 + 2p_{3.0}'dxdy + p_{3.0}''dx^2,\\ S_{k.i} = p_{k.i}dy^2 + 2p_{k.i}'dxdy + p_{k.i}''dx^2; \end{gathered}\right. \tag{79}</mrow>
+            </md>
+            tant que la liaison entre <m>x</m> et <m>y</m> reste arbitraire, il n'existe, entre <m>z , z^{(1.0)}</m>, <m>z^{(0.1)}</m> et leurs différentielles des deux premiers ordres, aucune relation qui ne contienne aussi <m>z^{(0.3)}</m>; mais le contraire est vrai pour un choix convenable de la liaison supposée entre <m>x</m> et <m>y</m>; <m>\alpha_1 , \alpha_2 , \beta_1 , \beta_2</m>, représentant des multiplicateurs, déterminés de cette manière,
+            <md>
+                <!-- Original: (80) -->
+                <mrow xml:id="liouville-1903-eq-80">\left\lbrace\begin{gathered} \alpha_1(S_{0.2} - d^2x) + \alpha_2R_{0.2} - \beta_1dx = 0,\\ \alpha_1(S_{1.1} - d^2y) + \alpha_2(R_{1.1} - d^2x) - \beta_1dy - \beta_2dx = 0,\\ \alpha_1S_{2.0} + \alpha_2(R_{2.0} - d^2y) - \beta_2dy = 0, \qquad \alpha_1S_{3.0} + \alpha_2R_{3.0} = 0, \end{gathered}\right. \tag{80}</mrow>
+            </md>
+            <!-- page 74 (PDF 86) -->
+            il est satisfait à cette équation,
+            <md>
+                <!-- Original: (81) -->
+                <!-- As printed: the third term has beta with no subscript (checked at 800 dpi), and the sum runs over i + k \leq 1. -->
+                <mrow xml:id="liouville-1903-eq-81">\alpha_1d^2z^{(1.0)} + \alpha_2d^2z^{(0.1)} + \beta dz^{(1.0)} + \beta_2dz^{(0.1)} + \sum_{(i+k\leq 1)}(\alpha_2R_{k.i} + \alpha_1S_{k.i})z^{(i.k)} = 0, \tag{81}</mrow>
+            </md>
+            qui est bien de l'espèce demandée. Comme d'ailleurs les équations <xref ref="liouville-1903-eq-80" text="custom">(80)</xref> sont homogènes et linéaires, il en résulte
+            <md alignment="gather">
+                <!-- Original: (82) -->
+                <!-- The opening parenthesis of (R_{3.0}S_{0.2} - R_{0.2}S_{3.0}) is printed below the line, as a dropped type; set in its place. -->
+                <mrow xml:id="liouville-1903-eq-82">(R_{3.0}dy + S_{3.0}dx)(dxd^2y - dyd^2x) + (R_{3.0}S_{0.2} - R_{0.2}S_{3.0})dy^2</mrow>
+                <mrow>+ (R_{3.0}S_{1.1} - R_{1.1}S_{3.0})dxdy + (R_{3.0}S_{2.0} - R_{2.0}S_{3.0})dx^2 = 0, \tag{82}</mrow>
+            </md>
+            ce qui est, pour <m>y</m>, une équation différentielle, du second ordre. On voit, d'après <xref ref="liouville-1903-eq-79" text="custom">(79)</xref>, qu'elle exprime <m>dxd^2y - dyd^2x</m> par une fraction rationnelle, dont le numérateur est un polynôme, du 6<degree/> degré, homogène, en <m>dx , dy</m> et le dénominateur, un polynôme du 3<degree/> degré.
+        </p>
+        <p>
+            L'équation <xref ref="liouville-1903-eq-82" text="custom">(82)</xref> se réduit évidemment au premier ordre, si l'on écrit <m>\frac{dy}{dx} = v</m>. Cette substitution faite, s'il arrive que le dénominateur divise exactement le numérateur, tous deux étant regardés comme des fonctions entières de <m>v</m>, cette inconnue se trouve définie par une équation du type <xref ref="liouville-1903-eq-76" text="custom">(76)</xref>. Nous allons voir comment sa signification même en fait connaître un mode d'intégration.
+        </p>
+        <p>
+            Et, d'abord, le système <xref ref="liouville-1903-eq-77" text="custom">(77)</xref> s'intègre sans peine. Soient <m>P_{k.i} , P_{k.i}' , \ldots</m>, des quantités définies par les relations
+            <md>
+                <!-- Original: (83) -->
+                <mrow xml:id="liouville-1903-eq-83">\left|\begin{gathered} P_{k.i}' + p_{3.0}P_{k.i} + p_{k-1.i} - p_{0.2}p_{k.i}' - p_{1.1}'p_{k.i} = 0,\\ p_{3.0}P_{k.i}' - p_{3.0}'P_{k.i} + \frac{\partial p_{k.i}}{\partial x} + p_{k.i-1} - p_{k-1.i}' - p_{0.2}p_{k.i}''\\ + (p_{0.2}' - p_{1.1})p_{k.i}' + (p_{1.1}' - p_{2.0})p_{k.i} = 0; \end{gathered}\right. \tag{83}</mrow>
+            </md>
+            les trois équations aux dérivées partielles dont il s'agit, ayant 7 solutions communes, équivalent au système suivant d'équations différentielles totales linéaires,
+            <md alignment="gather">
+                <!-- Original: (84), printed across the turn of the page, with a bar at the left: the first three lines on page 74, the last four, with the label (84), on page 75. Set as one display of seven lines, without the bar, so that the page comment can stand between its lines. -->
+                <mrow xml:id="liouville-1903-eq-84">dz^{(0.3)} + \left[P_{3.0}'z^{(0.3)} + \sum_{(i+k\leq 2)}P_{k.i}'z^{(i.k)}\right]dx + \left[P_{3.0}z^{(0.3)} + \sum_{(i+k\leq 2)}P_{k.i}z^{(i.k)}\right]dy = 0,</mrow>
+                <mrow>dz^{(2.0)} + \left[p_{3.0}''z^{(0.3)} + \sum_{(i+k\leq 2)}p_{k.i}''z^{(i.k)}\right]dx + \left[p_{3.0}'z^{(0.3)} + \sum_{(i+k\leq 2)}p_{k.i}'z^{(i.k)}\right]dy = 0,</mrow>
+                <mrow>dz^{(1.1)} + \left[p_{3.0}'z^{(0.3)} + \sum_{(i+k\leq 2)}p_{k.i}'z^{(i.k)}\right]dx + \left[p_{3.0}z^{(0.3)} + \sum_{(i+k\leq 2)}p_{k.i}z^{(i.k)}\right]dy = 0,</mrow>
+                <!-- page 75 (PDF 87) -->
+                <mrow>dz^{(0.2)} + \left[z^{(0.3)}p_{3.0} + \sum_{(i+k\leq 2)}p_{k.i}z^{(i.k)}\right]dx - z^{(0.3)}dy = 0, \tag{84}</mrow>
+                <mrow>dz^{(1.0)} - z^{(2.0)}dx - z^{(1.1)}dy = 0,</mrow>
+                <mrow>dz^{(0.1)} - z^{(1.1)}dx - z^{(0.2)}dy = 0,</mrow>
+                <mrow>dz - z^{(1.0)}dx - z^{(0.1)}dy = 0.</mrow>
+            </md>
+            Imaginons que ces équations soient ajoutées, après multiplication par des facteurs, <m>\lambda_1 , \lambda_2 , \ldots , \lambda_7</m>, où n'entre pas <m>y</m>. Ceux-ci peuvent être choisis de manière à vérifier l'identité,
+            <md>
+                <!-- Original: (85) -->
+                <mrow xml:id="liouville-1903-eq-85">\frac{\partial\log}{\partial y}[\lambda_1z^{(0.3)} + \lambda_2z^{(2.0)} + \lambda_3z^{(1.1)} + \lambda_4z^{(0.2)} + \lambda_5z^{(1.0)} + \lambda_6z^{(0.1)} + \lambda_7z] + m = 0, \tag{85}</mrow>
+            </md>
+            dans laquelle <m>m</m> est une constante. Il s'ensuit, à cause de <xref ref="liouville-1903-eq-84" text="custom">(84)</xref>, les identités,
+            <md>
+                <!-- Original: (86) -->
+                <mrow xml:id="liouville-1903-eq-86">\left\lbrace\begin{gathered} \lambda_1(P_{3.0} + m) + \lambda_2p_{3.0}' + \lambda_3p_{3.0} - \lambda_4 = 0, \ \ldots,\\ \lambda_1P_{1.0} + \lambda_2p_{1.0}' + \lambda_3p_{1.0} + m\lambda_6 - \lambda_7 = 0,\\ \lambda_1P_0 + \lambda_2p_0' + \lambda_3p_0 + m\lambda_7 = 0, \end{gathered}\right. \tag{86}</mrow>
+            </md>
+            qui font connaître, non pas les quantités <m>\lambda_1 , \ldots , \lambda_7</m>, mais leurs rapports à l'une d'elles. Celle-ci même est déterminée, si l'on veut que la condition
+            <md>
+                <!-- Original: (87) -->
+                <mrow xml:id="liouville-1903-eq-87">\frac{\partial}{\partial x}[\lambda_1z^{(0.3)} + \lambda_2z^{(2.0)} + \lambda_3z^{(1.1)} + \lambda_4z^{(0.2)} + \lambda_5z^{(1.0)} + \lambda_6z^{(0.1)} + \lambda_7z] = 0, \tag{87}</mrow>
+            </md>
+            soit remplie; de cette dernière il résulte en effet
+            <md>
+                <!-- Original: (88) -->
+                <mrow xml:id="liouville-1903-eq-88">\frac{d\lambda_1}{dx} = \lambda_1P_{3.0}' + \lambda_2p_{3.0}'' + \lambda_3p_{3.0}' + \lambda_4p_{3.0}, \ \ldots, \ \frac{d\lambda_7}{dx} = \lambda_1P_0' + \lambda_2p_0'' + \lambda_3p_0' + \lambda_4p_0. \tag{88}</mrow>
+            </md>
+            Or le système proposé, <xref ref="liouville-1903-eq-77" text="custom">(77)</xref>, ayant sept solutions distinctes, il est clair qu'il peut être satisfait à la fois aux équations <xref ref="liouville-1903-eq-85" text="custom">(85)</xref> et <xref ref="liouville-1903-eq-87" text="custom">(87)</xref>, en sorte que les relations, entre <m>P_{k.i} , \ldots , p_{k.i}''</m>, et leurs dérivées, déduites de cet ensemble, sont précisément celles qui assurent l'intégrabilité de ce système.
+        </p>
+        <p>
+            Soient
+            <md alignment="gather">
+                <mrow>m^4 + m^3P_{3.0} + m^2P_{2.0} + mP_{1.0} + P_0 = M'',</mrow>
+                <mrow>m^3p_{3.0}' + m^2p_{2.0}' + mp_{1.0}' + p_0' = M',</mrow>
+                <mrow>m^3p_{3.0} + m^2p_{2.0} + mp_{1.0} + p_0 = M;</mrow>
+            </md>
+            <!-- page 76 (PDF 88) -->
+            les équations <xref ref="liouville-1903-eq-86" text="custom">(86)</xref> ont pour conséquence celle-ci,
+            <md>
+                <!-- Original: (89) -->
+                <mrow xml:id="liouville-1903-eq-89">\begin{vmatrix} M'' , \amp M' , \amp M\\ P_{0.2} , \amp p_{0.2}' + m , \amp p_{0.2}\\ mP_{1.1} + P_{0.1} , \amp mp_{1.1}' + p_{0.1}' , \amp m^2 + mp_{1.1} + p_{0.1} \end{vmatrix} = 0, \tag{89}</mrow>
+            </md>
+            qui est algebrique<!-- As printed: "algebrique", without the accent. --> en <m>m</m> et du septième degré. Le coefficient de la puissance la plus élevée de <m>m</m> est l'unité; tous les autres doivent être aussi des constantes, d'ailleurs arbitraires, ce qui donne sept équations; sept autres s'obtiennent d'une façon semblable, en substituant, dans les relations <xref ref="liouville-1903-eq-86" text="custom">(86)</xref>, différentiées, les expressions <xref ref="liouville-1903-eq-88" text="custom">(88)</xref> de <m>\frac{\partial\lambda_1}{\partial x} , \ldots , \frac{\partial\lambda_7}{\partial x}</m>. Les nouvelles constantes qui s'introduisent ont les mêmes valeurs que les précédentes et l'on a par ce moyen toutes les conditions d'intégrabilité du système <xref ref="liouville-1903-eq-77" text="custom">(77)</xref>, sous une forme qui présente des avantages particuliers.
+        </p>
+        <p>
+            La conclusion de cette analyse est que l'inconnue <m>z</m> s'exprime par une formule de cette espèce,
+            <md>
+                <!-- Original: (90) -->
+                <mrow xml:id="liouville-1903-eq-90">z = \sum_{(1\leq i\leq 7)}c_i\zeta_i(x)e^{m_iy}, \tag{90}</mrow>
+            </md>
+            <m>m_1 , m_2 , \ldots</m> étant les racines de l'équation <xref ref="liouville-1903-eq-89" text="custom">(89)</xref>, les <m>\zeta_i</m> des fonctions qu'on sait construire, et les <m>c_i</m> des constantes arbitraires; <m>z^{(1.0)} , \ldots , z^{(0.3)}</m>, sont données par des formules analogues, qui s'en déduisent. Je suppose maintenant que les équations <xref ref="liouville-1903-eq-77" text="custom">(77)</xref> ne soient pas données, mais seulement l'équation différentielle <xref ref="liouville-1903-eq-82" text="custom">(82)</xref>, qui leur est associée<!-- A speck under the c reads like a cedilla. -->. Celle-ci ne changerait pas, si <m>z</m> était multipliée par une fonction donnée quelconque, c'est un point que met en lumière sa définition même. Je puis donc<!-- A speck between "puis" and "donc" reads like a hyphen. --> faire que le déterminant, <m>\delta</m>, des solutions du système <xref ref="liouville-1903-eq-84" text="custom">(84)</xref> soit une constante et, comme
+            <md>
+                <!-- Original: (91) -->
+                <!-- delta here and in the text around it: the glyph has the curled top that conventions.md leaves unsettled between delta and \partial; it names the determinant, so read as delta. Reviewer to check. -->
+                <mrow xml:id="liouville-1903-eq-91">d\log\delta + (P_{3.0}' + p_{2.0} + p_{1.1}' + p_{0.2}'')dx + (P_{3.0} + p_{1.1} + p_{0.2}')dy = 0, \tag{91}</mrow>
+            </md>
+            c'est établir les deux équations
+            <md>
+                <!-- Original: (92) -->
+                <mrow xml:id="liouville-1903-eq-92">P_{3.0}' + p_{2.0} + p_{1.1}' + p_{0.2}'' = 0, \qquad P_{3.0} + p_{1.1} + p_{0.2}' = 0; \tag{92}</mrow>
+            </md>
+            elles remplacent, avec l'hypothèse d'après laquelle <m>d\delta</m> s'évanouit, l'une des sept premiers<!-- As printed: "premiers". --> conditions d'int'grabilité<!-- As printed: "int'grabilité". -->. Mais cells-ci<!-- As printed: "cells-ci". -->, jointes aux deux relations précédentes, permettent de calculer <m>P_{3.0} , P_{3.0}' , P_{3.0}''</m> et <m>p_{k.i} , p_{k.i}' , p_{k.i}''</m>, pour <m>i + k</m> inférieur ou égal à 2, étant donnés les coefficients qui figurent
+            <!-- page 77 (PDF 89) -->
+            dans l'équation <xref ref="liouville-1903-eq-82" text="custom">(82)</xref>, si par exemple <m>p_0 , p_0' , p_0''</m>, sont déjà nuls, ce que je vais supposer.
+        </p>
+        <p>
+            Il est ainsi associé, à l'équation <xref ref="liouville-1903-eq-82" text="custom">(82)</xref>, un système linéaire <xref ref="liouville-1903-eq-77" text="custom">(77)</xref>, dont la détermination est complète. Il reste à vérifier les dernières conditions d'intégrabilité, dont le nombre est réduit à six par les hypothèses faites sur <m>p_0 , p_0' , p_0''</m>.
+        </p>
+        <p>
+            Cela fait, je dis que l'équation <xref ref="liouville-1903-eq-82" text="custom">(82)</xref> peut être intégrée sans peine. Elle implique en effet la relation <xref ref="liouville-1903-eq-81" text="custom">(81)</xref>, dans laquelle <m>z^{(1.0)}</m>, <m>z^{(0.1)}</m> et <m>z</m> sont maintenant connues et représentées par des formules analogues à <xref ref="liouville-1903-eq-90" text="custom">(90)</xref><!-- No stop is printed here. --> Celle-ci constitue donc, entre <m>x , y</m> et ses deux premières dérivées, une équation contenant, d'une façon linéaire et homogène, sept constantes arbitraires. Elle comprend toutes les solutions de l'équation différentielle proposée et l'on peut d'abord, à l'aide de cette dernière, en éliminer <m>\frac{d^2y}{dx^2}</m>; elle reste ainsi rationnelle à l'égard de <m>\frac{dy}{dx}</m>; mais l'équation dont l'agissait<!-- As printed: "l'agissait". --> est celle, du premier ordre, qui se déduit de <xref ref="liouville-1903-eq-82" text="custom">(82)</xref> par la substitution <m>\frac{dy}{dx} = v</m>. L'intégrale de celle-ci résulte des considérations précédentes. Il suffit en effet de différentier cinq fois l'équation <xref ref="liouville-1903-eq-81" text="custom">(81)</xref> et d'en faire disparaitre les dérivées de <m>y</m>, d'ordre supérieur à l'unité, à l'aide de l'équation différentielle elle-même, <xref ref="liouville-1903-eq-82" text="custom">(82)</xref>. On a ainsi construit un système de six équations linéaires et homogènes entre les sept quantités <m>c_ie^{m_iy}</m>; leurs coefficients sont des fonctions de <m>x</m> et de <m>v</m>, rationnelles pour cette dernière variable et, comme l'expression
+            <md>
+                <mrow>\left[c_ic_k^{-1}e^{(m_i-m_k)y}\right]^{m_{i'}-m_k}\left[c_{i'}c_k^{-1}e^{(m_{i'}-m_k)y}\right]^{m_k-m_i}</mrow>
+            </md>
+            est une simple constante<!-- A speck after "simple" reads like a hyphen. -->, il suffit d'y remplacer les facteurs <m>c_ie^{m_iy}</m>, dont les rapports seuls y figurent, par les valeurs proportionnelles, qui fait connaitre le système indiqué, pour obtenir l'intégrale cherchée. Le cas où l'une des racines <m>m</m> est égale à zéro ne fait pas exception et n'exige même en général aucune modification essentielle des calculs précédents.
+        </p>
+        <p>
+            Si les différences de trois racines <m>m_i</m> sont des nombres rationnels, l'intégrale obtenue est algébrique à l'égard de l'inconnue <m>v</m>, mais son degré est d'ordinaire fort élevé.
+        </p>
+        <p>
+            J'ajoute qu'il est facile de former effectivement des équations différentielles de l'espèce qui vient d'être étudiée, car il est visiblement possible
+            <!-- page 78 (PDF 90) -->
+            de former des systèmes, tels que <xref ref="liouville-1903-eq-77" text="custom">(77)</xref>, ayant 7 solutions communes distinces<!-- As printed: "distinces". --> et nous avons montré comment s'en déduit l'équation <xref ref="liouville-1903-eq-82" text="custom">(82)</xref>.
+        </p>
+        <p>
+            Quant à celles du type proposé,
+            <md>
+                <!-- Original: (93) -->
+                <mrow xml:id="liouville-1903-eq-93">\frac{dv}{dx} + a_1v^3 + 3a_2v^2 + 3a_3v + a_4 = 0, \tag{93}</mrow>
+            </md>
+            nous les avons vues apparaître quand l'expression <m>R_{3.0}dy + S_{3.0}dx</m> divise exactement celle-ci,
+            <md>
+                <!-- Original: (94) -->
+                <mrow xml:id="liouville-1903-eq-94">(R_{3.0}S_{0.2} - R_{0.2}S_{3.0})dy^2 + (R_{3.0}S_{1.1} - R_{1.1}S_{3.0})dxdy + (R_{3.0}S_{2.0} - R_{2.0}S_{3.0})dx^2; \tag{94}</mrow>
+            </md>
+            Mais il reste à voir comment, l'équation <xref ref="liouville-1903-eq-93" text="custom">(93)</xref> étant donnée, on y peut rattacher une équation <xref ref="liouville-1903-eq-82" text="custom">(82)</xref>, remplissant s'il est possible les conditions déjà mentionnées.
+        </p>
+        <p>
+            <m>a_1 , a_2 , \ldots , a_4</m> étant des fonctions connues de <m>x</m>, tous les coefficients <m>p_{k.i} , p_{k.i}' , p_{k.i}''</m>, dans lesquels <m>i + k</m> est égal à 2, sont exprimés, par suite de la divisibilité supposée, au moyen de <m>p_{3.0} , p_{3.0}' , p_{3.0}''</m>. Ces derniers coefficients, en même temps, qu'une relation invariante entre <m>a_1 , a_2 , \ldots , a_4</m>, résultent des conditions d'intégrabilité auxquelles le système <xref ref="liouville-1903-eq-77" text="custom">(77)</xref> est assujetti et l'équation <xref ref="liouville-1903-eq-82" text="custom">(82)</xref> est ainsi déterminée d'une façon complète. On peut donc toujours vérifier si une équation différentielle donnée, du type <xref ref="liouville-1903-eq-93" text="custom">(93)</xref>, correspond à un système <xref ref="liouville-1903-eq-77" text="custom">(77)</xref> intégrable et construire, lorsqu'il en est ainsi, l'expression
+            <md>
+                <!-- Original: (95) -->
+                <mrow xml:id="liouville-1903-eq-95">R_{3.0}dy + S_{3.0}dx, \tag{95}</mrow>
+            </md>
+            sorte de multiplicateur qui permet de lui donner la forme <xref ref="liouville-1903-eq-82" text="custom">(82)</xref> et, comme conséquence, de l'intégrer.
+        </p>
+        <p>
+            Des considérations semblables s'appliquent, sans difficultés nouvelles, à toute une série de cas, dont le précédent est le plus simple; mais les calculs qu'ils exigent sont trop longs pour présenter une utilité véritable; leur existence est, pour la théorie des équations différentielles du type <xref ref="liouville-1903-eq-4"/>, le seul point qu'il importe de connaître.
+        </p>
+        <p>
+            St<!-- Printed "S" with a superscript "t". --> Mandé, le 30 décembre 1901.
+        </p>
+    </section>
 </chapter>
