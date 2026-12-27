@@ -1,8 +1,343 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="berry-1903" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- page 157 (PDF 169) -->
+    <!-- The title is printed in capitals. -->
     <title>A generalisation of a theorem of M. Picard with regard to integrals of the first kind of total differentials</title>
+    <!-- Byline as printed: "BY / ARTHUR BERRY, / of CAMBRIDGE (Engl.)" -->
     <author>Arthur Berry</author>
+
+    <!-- Proper names are printed in small capitals (Abel, Picard, Liouville, Simart, Salmon); written here in ordinary case. -->
     <p>
-        Not yet transcribed (printed pages 157-162).
+        To the integrals connected with a plane curve, which are associated
+        with the name of Abel, correspond two distinct classes of integrals connected
+        with an algebraic surface, viz. double integrals and integrals of
+        total differentials. The latter were introduced into mathematical science
+        by M. Picard and a large part of what is at present known about them
+        is due to him<fn xml:id="berry-1903-fn-1">M. Picard's first important memoir on the subject appeared in
+        <pubtitle>Liouville's Journal</pubtitle>, sér. IV, t. 1 (1885); the chief results are to be found in the
+        <pubtitle>Théorie des fonctions algébriques de deux variables indépendantes</pubtitle>, which he published in 1897
+        in conjunction with M. Simart. All the results which I use are contained in chapter V of this book.</fn>.
+    </p>
+
+    <p>
+        If a surface of order <m>n</m>,
+        <md xml:id="berry-1903-eq-1" number="yes">
+            f(x, y, z, w) = 0,
+        </md>
+        admits of an integral of the <em>first</em> kind, it is necessary that four homogeneous
+        polynomials, <m>\theta_1, \theta_2, \theta_3, \theta_4</m>,<!-- The subscript of θ₃ is faint (PDF 169); read as 3, as in (2). -->
+        of order <m>n - 3</m>, should exist, which
+        satisfy the identity
+        <md xml:id="berry-1903-eq-2" number="yes">
+            \theta_1 f_x + \theta_2 f_y + \theta_3 f_z + \theta_4 f_w = 0,
+        </md>
+        and that the determinants of order <m>n - 2</m>, belonging to the array
+        <!-- The text cites this array as (3) (PDF 171), but no label is printed beside it (PDF 169). -->
+        <md xml:id="berry-1903-eq-3">
+            \left\| \begin{matrix} \theta_1 , \amp \theta_2 , \amp \theta_3 , \amp \theta_4 \\ x , \amp y , \amp z , \amp w \end{matrix} \right\| .
+        </md>
+        <!-- The array ends with a full stop on PDF 169, although the sentence goes on overleaf; kept as printed. -->
+        <!-- page 158 (PDF 170) -->
+        should vanish at every singular point of the surface. They must also
+        satisfy further conditions, at present imperfectly known, at points of higher
+        multiplicity.
+    </p>
+
+    <p>
+        It is also known that, if an integral of the first kind exists, the
+        surface must have at least one singular point. The object of this note
+        is to generalize this result.
+    </p>
+
+    <p>
+        Let us take two points <m>(P, Q)</m> in space with coordinates <m>(\lambda, \mu, \nu, \varpi)</m>
+        and <m>(\lambda', \mu', \nu', \varpi')</m>; then if we avoid special positions we can take <m>\infty^4</m>
+        positions of <m>PQ</m> such that the tangent planes through <m>PQ</m> touch the surface
+        in <m>n'</m> distinct points, which do not lie on any singular line or at
+        any singular points of the surface; <m>n'</m> is then the <em>class</em> of the surface.
+    </p>
+
+    <p>
+        The coordinates of these <m>n'</m> points satisfy the equations
+        <!-- Equation (4) is faintly printed (PDF 170): its label, the subscripts y, z, w and the sign = are barely visible; read as in (5). -->
+        <md xml:id="berry-1903-eq-4">
+            \lambda f_x + \mu f_y + \nu f_z + \varpi f_w = 0 \tag{4}
+        </md>
+        <md xml:id="berry-1903-eq-5">
+            \lambda' f_x + \mu' f_y + \nu' f_z + \varpi' f_w = 0 \tag{5}
+        </md>
+        as well as
+        <md xml:id="berry-1903-eq-6">
+            n f \equiv x f_x + y f_y + z f_z + w f_w = 0 . \tag{6}
+        </md>
+    </p>
+
+    <p>
+        Also, by hypothesis, <m>f_x, f_y, f_z, f_w</m> do not all vanish at these points; hence
+        eliminating these differential coefficients between
+        <xref ref="berry-1903-eq-4" text="custom">(4)</xref>, <xref ref="berry-1903-eq-5" text="custom">(5)</xref>,
+        <xref ref="berry-1903-eq-6" text="custom">(6)</xref> and the identical
+        relation <xref ref="berry-1903-eq-2" text="custom">(2)</xref>, we have:
+        <md xml:id="berry-1903-eq-7">
+            F \equiv \begin{vmatrix} \theta_1 , \amp \theta_2 , \amp \theta_3 , \amp \theta_4 \\ x , \amp y , \amp z , \amp w \\ \lambda , \amp \mu , \amp \nu , \amp \varpi \\ \lambda' , \amp \mu' , \amp \nu' , \amp \varpi' \end{vmatrix} = 0 . \tag{7}
+        </md>
+    </p>
+
+    <p>
+        This is a surface of order <m>n - 2</m>, on which the <m>n'</m> points also lie.
+    </p>
+
+    <p>
+        Thus the <m>n'</m> points lie on each of the surfaces
+        <xref ref="berry-1903-eq-4" text="custom">(4)</xref>, <xref ref="berry-1903-eq-5" text="custom">(5)</xref>,
+        <xref ref="berry-1903-eq-7" text="custom">(7)</xref>; but these
+        surfaces cannot meet in more than <m>(n - 1)^2 (n - 2)</m> points, unless they have
+        a common curve.
+    </p>
+
+    <p>
+        If possible let these three surfaces have a common curve; then if this
+        curve also lie on <m>f = 0</m> it follows from <xref ref="berry-1903-eq-4" text="custom">(4)</xref>
+        and <xref ref="berry-1903-eq-5" text="custom">(5)</xref> that the tangent plane
+        at every point of it passes through <m>PQ</m>, which is impossible unless it be
+        <!-- page 159 (PDF 171) -->
+        a double (or multiple) curve on <m>f = 0</m>. We may therefore assume that
+        along this curve, assumed not to be a multiple curve on <m>f = 0</m>,
+        <md xml:id="berry-1903-eq-8">
+            x f_x + y f_y + z f_z + w f_w = k , \tag{8}
+        </md>
+        where <m>k \neq 0</m>, except at a finite number of points where the curve meets
+        <m>f = 0</m>.
+    </p>
+
+    <p>
+        Solving for <m>f_w</m> from <xref ref="berry-1903-eq-2" text="custom">(2)</xref>,
+        <xref ref="berry-1903-eq-4" text="custom">(4)</xref>, <xref ref="berry-1903-eq-5" text="custom">(5)</xref>
+        and <xref ref="berry-1903-eq-8" text="custom">(8)</xref> we have
+        <md>
+            f_w \,.\, F = k \begin{vmatrix} \theta_1 , \amp \theta_2 , \amp \theta_3 \\ \lambda , \amp \mu , \amp \nu \\ \lambda' , \amp \mu' , \amp \nu' \end{vmatrix} .
+        </md>
+        But <m>F = 0</m> along the curve, therefore also along it
+        <md xml:id="berry-1903-eq-9">
+            \begin{vmatrix} \theta_1 , \amp \theta_2 , \amp \theta_3 \\ \lambda , \amp \mu , \amp \nu \\ \lambda' , \amp \mu' , \amp \nu' \end{vmatrix} = 0 . \tag{9}
+        </md>
+    </p>
+
+    <p>
+        Thus the curve in question is some part of the intersection of the
+        surfaces <xref ref="berry-1903-eq-5" text="custom">(5)</xref> and
+        <xref ref="berry-1903-eq-9" text="custom">(9)</xref>; but these are independent of <m>\varpi</m>, so that the curve
+        remains fixed as <m>\varpi</m> varies continuously; accordingly it lies on all the surfaces
+        given by <xref ref="berry-1903-eq-4" text="custom">(4)</xref> as <m>\varpi</m> varies continuously; hence it lies on <m>f_w = 0</m>.
+        Similarly it lies on <m>f_x = 0</m>, <m>f_y = 0</m>, <m>f_z = 0</m>; it is therefore a double curve
+        on <m>f = 0</m>.
+    </p>
+
+    <p>
+        Again, since <m>F</m> is a linear combination of the determinants
+        <xref ref="berry-1903-eq-3" text="custom">(3)</xref>, the
+        surface <m>F = 0</m> passes, with a certain multiplicity, through the multiple
+        points and curves of <m>f = 0</m>; let us suppose that these singularities absorb <m>q</m>
+        of the intersections of <xref ref="berry-1903-eq-4" text="custom">(4)</xref>,
+        <xref ref="berry-1903-eq-5" text="custom">(5)</xref>, <xref ref="berry-1903-eq-7" text="custom">(7)</xref>,
+        so that the remaining points of intersection are diminished to
+        <md>
+            (n - 1)^2 (n - 2) - q .
+        </md>
+    </p>
+
+    <p>
+        We have thus the inequality
+        <!-- The sign is printed with a double bar, ≦. -->
+        <md xml:id="berry-1903-eq-10">
+            n' \leq (n - 1)^2 (n - 2) - q . \tag{10}
+        </md>
+        <!-- page 160 (PDF 172) -->
+        But for a non singular surface
+        <md>
+            n' = (n - 1)^2 n ,
+        </md>
+        so that there must be enough singularities to diminish the class of the
+        surface by at least
+        <md>
+            2 (n - 1)^2 + q .
+        </md>
+    </p>
+
+    <p>
+        We can obtain a second inequality of a similar character by considering
+        the number of points of intersection of one of the polars, say
+        <xref ref="berry-1903-eq-4" text="custom">(4)</xref>,
+        with <m>f = 0</m>, <m>F = 0</m>. By similar reasoning we can shew that these three
+        surfaces can have no common curve other than a multiple curve on <m>f = 0</m>,
+        so that the number of points of intersection distinct from singularities is
+        <m>n(n - 1)(n - 2) - r</m>, where <m>r</m> is the number of intersections of the three
+        surfaces absorbed by the singularities of <m>f = 0</m>. We thus obtain
+        <md xml:id="berry-1903-eq-11">
+            n' \leq n(n - 1)(n - 2) - r , \tag{11}
+        </md>
+        so that there must be enough singularities to diminish the class by at least
+        <md>
+            n(n - 1) + r .
+        </md>
+    </p>
+
+    <p>
+        In the case of the simplest kinds of singular points and singular lines
+        the numbers <m>q</m> and <m>r</m> can be calculated without difficulty; but in the
+        more complicated cases I do not know of any methods that are generally
+        applicable. Accordingly I only illustrate these inequalities by some very
+        simple cases.
+    </p>
+
+    <p>
+        If any multiple point of <m>f = 0</m> is equivalent to the same number
+        of intersections of <m>f = 0</m> with two polars on the one hand, and with one
+        polar and <m>F = 0</m> on the other hand, its presence effects both sides of
+        <xref ref="berry-1903-eq-11" text="custom">(11)</xref>
+        equally. This is the case with an ordinary conical point of order 2,
+        which diminishes the class by 2, and with a biplanar point of the
+        simplest kind, which diminishes the class by 3 and also counts triply as
+        an intersection of <m>F = 0</m> with <m>f = 0</m> and a polar, since it can easily be
+        shewn that <m>F = 0</m>, like a polar, has a tangent plane passing through the
+        intersection of the two tangent planes to the surface at the biplanar point.
+        It follows that if the only singularities of the surface are double points of
+        these two species, the inequality <xref ref="berry-1903-eq-11" text="custom">(11)</xref>
+        is impossible. We thus get the result:
+    </p>
+
+    <!-- Original: an unheaded statement in italics, beginning with a small letter after "We thus get the result:" -->
+    <theorem xml:id="berry-1903-thm-1">
+        <statement>
+            <p>
+                <!-- page 161 (PDF 173) -->
+                a surface, the only singularities of which are double points which diminish
+                the class by 2 or 3, can have no integral of the first kind of a
+                total differential.
+            </p>
+        </statement>
+    </theorem>
+
+    <p>
+        Let us next suppose that the only singularity is a nodal double curve,
+        reducible or otherwise, of order <m>m</m>, with <m>h</m> apparent double points and <m>t</m>
+        actual triple points; then if there are no further singularities on the curve,
+        other than those which result necessarily from these characteristics, it is
+        known<fn xml:id="berry-1903-fn-2">Salmon's <pubtitle>Geometry of three Dimensions</pubtitle>, § 94. I follow the notation of § 386,
+        which is different from that of this article.</fn> that the curve diminishes the class of <m>f = 0</m> by
+        <md>
+            m (7n - 4m - 8) + 8h + 9t .
+        </md>
+        Also since <m>F = 0</m> and the two polars pass through this curve it absorbs
+        at least
+        <md>
+            q \equiv m (n - 1 + n - 1 + n - 2 - m - 1) + 2h
+        </md>
+        of the points of intersection of the three surfaces<fn xml:id="berry-1903-fn-3"><em>Ib.</em> § 386.</fn>.
+    </p>
+
+    <p>
+        Similarly the curve absorbs at least
+        <md>
+            r \equiv m \{ n + 2 (n - 1) + 2 (n - 2) - 2m - 2 \} + 4h
+        </md>
+        of the points of intersection of <m>F = 0</m>, a polar and <m>f = 0</m>.
+    </p>
+
+    <p>
+        Substituting in <xref ref="berry-1903-eq-10" text="custom">(10)</xref> and
+        <xref ref="berry-1903-eq-11" text="custom">(11)</xref> we have the inequalities
+        <!-- The signs in (12) and (13) are printed with a double bar, ≧. -->
+        <md xml:id="berry-1903-eq-12">
+            m (4n - 3m - 3) + 6h + 9t \geq 2 (n - 1)^2 \tag{12}
+        </md>
+        and
+        <md xml:id="berry-1903-eq-13">
+            2m (n - m) + 4h + 9t \geq n (n - 1) . \tag{13}
+        </md>
+        These formulæ may be illustrated by the cases of quartic and quintic surfaces.
+    </p>
+
+    <p>
+        In the case of a quartic surface (<m>n = 4</m>), if <m>m \gt 2</m>, the surface is
+        rational or reducible; rejecting these cases we see that the only admissible
+        solution of these inequalities is given by
+        <md>
+            m = 2 , \qquad h = 1 , \qquad t = 0 .
+        </md>
+    </p>
+
+    <p>
+        The nodal curve accordingly consists of two non-intersecting straight
+        lines; and it is known that this quartic does admit of an integral of the
+        first kind.
+    </p>
+
+    <!-- page 162 (PDF 174) -->
+    <p>
+        In the case of a quintic surface (<m>n = 5</m>), we can exclude for the same
+        reason as before the cases of <m>m \gt 5</m>; the inequalities reduce to
+        <md>
+            m (17 - 3m) + 6h + 9t \geq 32
+        </md>
+        and
+        <md>
+            m (10 - 2m) + 4h + 9t \geq 20 .
+        </md>
+    </p>
+
+    <p>
+        The inequalities obviously cannot be satisfied by <m>m = 1</m> or <m>m = 2</m>.
+        If <m>m = 3</m>, then
+        <md>
+            6h + 9t \geq 8 , \qquad 4h + 9t \geq 8 ,
+        </md>
+        whence
+        <!-- Faded print (PDF 174): the page shows h > 2 and t > 1 with plain signs, and a colon-like mark after 2 (perhaps a worn semicolon or comma). The double bars of ≧ seem to be worn away in this faded band (a speck is left under the first sign); read as ≧, to be checked by a reviewer. -->
+        <md>
+            h \geq 2 ; \quad \text{or} \quad t \geq 1 .
+        </md>
+    </p>
+
+    <p>
+        In the former case we have a conic and a straight line, or three
+        straight lines which are not coplanar, and in either case it is easily shewn
+        that the surface is rational or reducible; in the latter case we have three
+        straight lines meeting in a point.
+        If <m>m = 4</m>, then
+        <md>
+            6h + 9t \geq 12 , \qquad 4h + 9t \geq 12 ,
+        </md>
+        whence
+        <md>
+            h \geq 3 , \quad \text{or} \quad h \geq 1 , \; t \geq 1 , \quad \text{or} \quad t \geq 2 .
+        </md>
+    </p>
+
+    <p>
+        It is easy to verify that in all these cases the quintic must be
+        rational or reducible.
+        If <m>m = 5</m>, then
+        <!-- Faded print (PDF 174): both signs show as plain >, and 6h, 9t are broken; the double bars seem worn away. Read as ≧, to be checked by a reviewer. -->
+        <md>
+            6h + 9t \geq 22 , \qquad 4h + 9t \geq 20 ,
+        </md>
+        whence
+        <!-- Faded print (PDF 174): the last sign shows as plain > (t > 3); the other signs on the line have the double bar. Read as ≧, to be checked by a reviewer. -->
+        <md>
+            h \geq 5 , \quad \text{or} \quad h \geq 3 , \; t \geq 1 , \quad \text{or} \quad h \geq 1 , \; t \geq 2 , \quad \text{or} \quad t \geq 3 .
+        </md>
+    </p>
+
+    <p>
+        It is again easy to verify that in all cases except the first the
+        quintic must be rational or reducible if it can exist at all; and that we
+        have left the case in which the double curve is an irreducible quintic
+        with 5 apparent double points. I have verified by other methods that
+        such a quintic effectively possesses an integral of the first kind.
+    </p>
+
+    <p>
+        Cambridge, Jan. 1902.
     </p>
 </chapter>
