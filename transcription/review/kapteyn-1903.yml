@@ -1,0 +1,11 @@
+entry: kapteyn-1903
+decisions:
+  - pdf_page: 344
+    pdf_pages: [344, 345, 346]
+    where: "§ 2, the numerator γ + 2δx + … + nλx^{n-1} in the second and third displays on PDF 344, (I) and (II) on PDF 345, (8) and (9) on PDF 346"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: convention
+    note: "The page prints the same curled-top δ each time. It is the coefficient of x² (β + γx + δx² + …), so \\delta stays. conventions.md leaves δ / ∂ open and asks for every occurrence to be flagged, but only the first display on PDF 344 had a flag. A flag comment now stands before each of the six other displays."
+summary: "The single finding was right under the conventions. The δ in γ + 2δx + … had a flag only at its first occurrence, so flag comments were added at the six other displays on PDF 344–346. The mathematics is unchanged."
