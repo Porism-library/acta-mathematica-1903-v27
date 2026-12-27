@@ -166,8 +166,9 @@
                 <mrow>\qquad - 2\varphi_1 \Delta_{13} - 2\varphi_2 \Delta_{23} - (\Delta_{13} + \Delta_{23})[(e_1 - e_2)^2 \Delta_{12}^2 - \varphi_1 - \varphi_2],</mrow>
             </md>
             and in virtue of
+            <!-- As printed: the last factor prints (e_1 - c_2), with no crossbar in the second letter (300 dpi), for e_2; possibly a worn e. -->
             <md>
-                <mrow>(e_2 - e_3)\Delta_{23} + (e_3 - e_1)\Delta_{31} + (e_1 - e_2)\Delta_{12} = 0</mrow>
+                <mrow>(e_2 - e_3)\Delta_{23} + (e_3 - e_1)\Delta_{31} + (e_1 - c_2)\Delta_{12} = 0</mrow>
             </md>
             this reduces to
             <!-- PDF 151: the denominator of the first fraction is faded; read as (e_1 - e_2)^2 F(e_1) F(e_2) F(e_3) from the parts that survive. -->
