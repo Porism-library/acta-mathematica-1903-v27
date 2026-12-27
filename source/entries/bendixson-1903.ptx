@@ -489,8 +489,8 @@
         <md>
             <mrow>\psi(t_1 , t , \theta_2^\nu x_1) = H_1(t_1 , t , R' , \ldots , R^s , V_1 , \ldots , \omega_{q-2}^\nu V_{q-2}) , \quad \nu = 0 , 1 , \ldots , p_{q-2} - 1 ,</mrow>
         </md>
-        <!-- The accent of "quantités" does not show on the scan (PDF 339); read with it. -->
-        on sait qu'une telle fonction est une fonction rationnelle de <m>R' , \ldots , R^s</m>, <m>V_1 , \ldots , V_{q-3}</m>, ce qui fait voir que les quantités <m>\psi(t_1 , t , \theta_2^\nu x_1)</m> sont les racines d'une équation abélienne à coefficients rationnelles en <m>R' , \ldots , R^s</m>, <m>V_1 , \ldots , V_{q-3}</m>.
+        <!-- As printed (PDF 339, zoomed at 300 dpi): "quantites" without accent, a misprint; the accents of "abélienne" on the next line print clearly. -->
+        on sait qu'une telle fonction est une fonction rationnelle de <m>R' , \ldots , R^s</m>, <m>V_1 , \ldots , V_{q-3}</m>, ce qui fait voir que les quantites <m>\psi(t_1 , t , \theta_2^\nu x_1)</m> sont les racines d'une équation abélienne à coefficients rationnelles en <m>R' , \ldots , R^s</m>, <m>V_1 , \ldots , V_{q-3}</m>.
     </p>
     <p>
         On aura donc
