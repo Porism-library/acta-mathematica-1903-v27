@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Transcribed from: Acta mathematica, Stockholm, Beijers Bokförlagsaktiebolag, 1903. -->
+<!-- Catalog record: books/acta-mathematica-1903-v27.yml.  Scan: internet-archive actamathematica27upps. -->
+<!-- Each entry is its own file in entries/, written by one entry job; the working papers are in ../transcription. -->
+<pretext xml:lang="fr-FR" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <docinfo>
+        <directories external="../assets"/>
+        <!-- Macros for the whole book, in forms MathJax accepts.  An entry job adds the -->
+        <!-- ones its entry needs, one per line, and never changes or removes another's.  -->
+        <macros>
+        </macros>
+    </docinfo>
+
+    <book xml:id="book-acta-mathematica-1903-v27">
+        <title>Acta mathematica</title>
+
+        <frontmatter>
+            <!-- The authors and the colophon's text, kept up to date by the catalog. -->
+            <xi:include href="bibinfo.ptx"/>
+            <titlepage>
+                <titlepage-items/>
+            </titlepage>
+            <colophon xml:id="porism-colophon">
+                <colophon-items/>
+            </colophon>
+
+        </frontmatter>
+
+        <!-- Original: Sur les fonctions qui admettent un théorème d'addition, printed pages 1-54 -->
+        <xi:include href="entries/painleve-1903.ptx"/>
+        <!-- Original: Sur une équation différentielle du premier ordre, printed pages 55-78 -->
+        <xi:include href="entries/liouville-1903.ptx"/>
+        <!-- Original: Sur le prolongement analytique d'une série de Taylor, printed pages 79-104 -->
+        <xi:include href="entries/koch-1903.ptx"/>
+        <!-- Original: Sur la stratification d'une masse fluide en équilibre, printed pages 105-124 -->
+        <xi:include href="entries/volterra-1903.ptx"/>
+        <!-- Original: Beweis eines Satzes von Abel über die Gleichung xⁿ + yⁿ + zⁿ = 0, printed pages 125-128 -->
+        <xi:include href="entries/stackel-1903.ptx"/>
+        <!-- Original: Sur un problème d'inversion résolu par Abel, printed pages 129-134 -->
+        <xi:include href="entries/goursat-1903.ptx"/>
+        <!-- Original: On a system of differential equations leading to periodic functions, printed pages 135-156 -->
+        <xi:include href="entries/baker-1903.ptx"/>
+        <!-- Original: A generalisation of a theorem of M. Picard with regard to integrals of the first kind of total differentials, printed pages 157-162 -->
+        <xi:include href="entries/berry-1903.ptx"/>
+        <!-- Original: Über die metacyklischen Gleichungen von Primzahlgrad, printed pages 163-176 -->
+        <xi:include href="entries/wiman-1903.ptx"/>
+        <!-- Original: Deux théorèmes d'Abel sur la convergence des séries, printed pages 177-184 -->
+        <xi:include href="entries/hadamard-1903.ptx"/>
+        <!-- Original: Quelques propriétés arithmétiques des intégrales elliptiques et leurs applications à la théorie des fonctions entières transcendantes, printed pages 185-208 -->
+        <xi:include href="entries/stormer-1903.ptx"/>
+        <!-- Original: On the integration of series, printed pages 209-216 -->
+        <xi:include href="entries/hobson-1903.ptx"/>
+        <!-- Original: On soluble irreducible groups of linear substitutions in a prime number of variables, printed pages 217-224 -->
+        <xi:include href="entries/burnside-1903.ptx"/>
+        <!-- Original: Über Abel's Summation endlicher Differenzenreihen, printed pages 225-234 -->
+        <xi:include href="entries/weber-1903.ptx"/>
+        <!-- Original: Über die Moduln der Thetafunctionen, printed pages 235-288 -->
+        <xi:include href="entries/schottky-1903.ptx"/>
+        <!-- Original: Note sur les zéros de la fonction ζ(s) de Riemann, printed pages 289-304 -->
+        <xi:include href="entries/gram-1903.ptx"/>
+        <!-- Original: Sur une formule sommatoire générale, printed pages 305-312 -->
+        <xi:include href="entries/lindelof-1903.ptx"/>
+        <!-- Original: Sur les périodes des intégrales abéliennes et sur un nouveau problème très général, printed pages 313-316 -->
+        <xi:include href="entries/borel-1903.ptx"/>
+        <!-- Original: Détermination des équations résolubles algébriquement, printed pages 317-328 -->
+        <xi:include href="entries/bendixson-1903.ptx"/>
+        <!-- Original: Sur l'intégration des différentielles binômes, printed pages 329-338 -->
+        <xi:include href="entries/kapteyn-1903.ptx"/>
+        <!-- Original: Sur un point de la théorie des fonctions génératrices d'Abel, printed pages 339-352 -->
+        <xi:include href="entries/lerch-1903.ptx"/>
+        <!-- Original: Sur la méthode d'Abel pour l'inversion de la première intégrale elliptique, dans le cas où le module a une valeur imaginaire complexe, printed pages 353-364 -->
+        <xi:include href="entries/mansion-1903.ptx"/>
+        <!-- Original: Sur une classe d'équations fonctionnelles, printed pages 365-390 -->
+        <xi:include href="entries/fredholm-1903.ptx"/>
+
+        <backmatter>
+            <!-- Original: Fac-similé d'une lettre d'Abel, printed pages 391 -->
+            <xi:include href="entries/abel-facsimile.ptx"/>
+        </backmatter>
+    </book>
+</pretext>
