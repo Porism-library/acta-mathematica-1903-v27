@@ -1,0 +1,17 @@
+entry: hobson-1903
+decisions:
+  - pdf_page: 226
+    where: "paragraph 'We first consider the integral taken through the intervals θ'', the integral in 'It thus appears that |∫ R(x, y)dx|'"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: added
+    note: "Under the integral sign the page shows x_1 above and at most a speck below, with no legible x_0. The transcription had filled in x_0 without saying so. I kept x_0, since the same integral prints it on PDF 225 and 227, and added a comment saying that it was filled in. The sense is unchanged: the text itself says the integral is taken through the intervals θ'."
+  - pdf_page: 227
+    where: "first paragraph, 'where τ' are intervals in which the fluctuation of R for a fixed y, is > α'"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The page image shows a plain >, with no visible bar under it, the same as the > in 'is > an assigned number' a few lines above. The reviewer was not sure either (low confidence). Whether the sign is > or ≥ makes no difference to the argument: Στ' is made arbitrarily small either way. I could not run ./scan zoom (the shell is blocked in this session), so I judged this on the 150 dpi page alone."
+summary: "Two findings from one reviewer. On PDF 226 the transcription had filled in a lower limit x_0 without saying so; it is now marked with a comment. On PDF 227 the reported possible ≥ is rejected, because the page shows > and the difference does not affect the argument."
