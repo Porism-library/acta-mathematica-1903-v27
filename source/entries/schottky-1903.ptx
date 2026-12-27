@@ -222,9 +222,9 @@
         </p>
         <p>
             Ist <m>\kappa_1 , \kappa_2 , \ldots , \kappa_n</m> eine geschlossene Reihe von Permutationen, und <m>n</m> eine ungerade Zahl, so nennen wir auch die Reihe der <m>n + 1</m> Functionen:
-            <!-- The subscript n of the last kappa is not printed (the page shows \theta_{\alpha\kappa}); supplied. -->
+            <!-- Misprint kept as printed: the page shows \theta_{\alpha\kappa} for \theta_{\alpha\kappa_n} (the subscript n of the last kappa is not printed). -->
             <md>
-                <mrow>\theta_\alpha , \theta_{\alpha\kappa_1} , \ldots , \theta_{\alpha\kappa_n}</mrow>
+                <mrow>\theta_\alpha , \theta_{\alpha\kappa_1} , \ldots , \theta_{\alpha\kappa}</mrow>
             </md>
             eine geschlossene. Sie ist dadurch charakterisirt, dass der Quotient den wir enthalten, wenn wir die Hälfte dieser Functionen als Faktoren in den Zähler, die andere Hälfte in den Nenner aufnehmen, immer eine Abel'sche Function der Klasse ist.
         </p>
@@ -433,14 +433,12 @@
             </md>
             <!-- page 249 (PDF 261) -->
             Wendet man hier die Permutation <m>34 = 1256</m> an, und setzt dann <m>u = 0</m>, so folgt:
-            <!-- UNREADABLE: PDF page 261, this display is barely printed: "A_1 c^2_{...}   \pm A_2 c_{...}." with a gap where the sign = would stand.  Supplied as the text forces it (the permutation 34 takes \theta_1, \theta_2 into \theta_{134}, \theta_{234}; cf. A_1 c_2^2 = \pm A_2 c_1^2 on PDF 260).  A reviewer should check. -->
             <md>
-                <mrow>A_1 c_{134}^2 = \pm A_2 c_{234}^2 .</mrow>
+                <mrow>A_1 c_{256}^2 = \pm A_2 c_{156}^2 .</mrow>
             </md>
             Hiernach bestimmen sich die Coefficienten <m>A_\alpha</m>; es ergiebt sich:
-            <!-- UNREADABLE: PDF page 261, this display is barely printed: "\sum^{4}_{.. 1}(\pm c^2_{...} \theta   . 0."  The subscript of c is supplied as the text forces it (A_1 is proportional to c_{234}^2 = c^2_{1\cdot 1234}; cf. the general form \sum(\pm c_{\alpha\kappa}^2\theta_\alpha^2) = 0 just below).  A reviewer should check. -->
             <md>
-                <mrow>\sum_{\alpha=1}^{4}(\pm c_{\alpha 1234}^2\theta_\alpha^2) = 0.</mrow>
+                <mrow>\sum_{\alpha=1}^{4}(\pm c_{\alpha 56}^2\theta_\alpha^2) = 0.</mrow>
             </md>
             Wir können sagen, dass hiermit die Relation gegeben ist, die zwischen vier ungeraden Theta besteht, oder auch, allgemeiner, zwischen irgend vier Theta, die eine azygetische Reihe bilden; sie hat die Form
             <md>
@@ -637,9 +635,9 @@
         </p>
         <p>
             Setzt man specieller:
-            <!-- UNREADABLE: PDF page 267, the lower limit of the integral is not printed (only a speck below the sign) and the subscript of u is faint.  The lower limit x', y' is supplied from "beide Grenzen" and (x', y') in the next lines. -->
+            <!-- PDF page 267: the integral prints only the upper limit x, y (only a speck below the sign), as in the display above; the lower limit is left implicit, as printed.  The subscript of u is faint. -->
             <md>
-                <mrow>u_\alpha = \int_{x' , y'}^{x , y} H_\alpha(x , y)dx ,</mrow>
+                <mrow>u_\alpha = \int^{x , y} H_\alpha(x , y)dx ,</mrow>
             </md>
             indem man beide Grenzen als variabel ansieht, so gehen die Abel'schen Functionen über in rationale Functionen von <m>(x , y)</m> und <m>(x' , y')</m>, die geraden in symmetrische, die ungeraden in alternirende. Der Quotient zweier ungeraden Theta aber wird ein Produkt zweier Faktoren, von denen der eine nur von <m>(x , y)</m> abhängt, der andere dieselbe Function von <m>(x' , y')</m> ist. Die Faktoren bestimmen sich, indem man beide Punkte zusammenfallen lässt; man findet leicht:
             <md>
@@ -697,9 +695,9 @@
             </md>
             <!-- page 257 (PDF 269) -->
             ist, und <m>w'_\alpha</m> dieselbe Function von <m>x' , y'</m> bedeutet. Dies giebt:
-            <!-- The opening parenthesis is not visible in the print; supplied. -->
+            <!-- Misprint kept as printed: the page has no opening parenthesis (the display is cleanly printed). -->
             <md>
-                <mrow>\sum_{\alpha=1}^{4}(\pm p_{\alpha 56}\sqrt{w_\alpha}\sqrt{w'_\alpha}) = 0.</mrow>
+                <mrow>\sum_{\alpha=1}^{4}\pm p_{\alpha 56}\sqrt{w_\alpha}\sqrt{w'_\alpha}) = 0.</mrow>
             </md>
             Hieraus folgt, dass die vier Grössen <m>\sqrt{w_1} , \sqrt{w_2} , \sqrt{w_3} , \sqrt{w_4}</m> durch zwei lineare Gleichungen verbunden sind, und dass, wenn wir
             <md>
@@ -718,9 +716,9 @@
             </md>
             <!-- The footnote sets its two formulas as displays; a footnote holds no display in PreTeXt, so they are inline here. -->
             annimmt;<!-- Original: footnote 1, page 257 --><fn xml:id="schottky-1903-fn-vorzeichen">Eigentlich folgt aus unsern Formeln nur, dass diese Produkte proportional <m>\pm A_\alpha^2</m> sind. Dass <m>A_\alpha^2 = + p_{\alpha 45}p_{\alpha 46}p_{\alpha 56}</m> gesetzt werden darf, ergiebt sich daraus, dass die Vorzeichen in der Gleichung <m>\displaystyle\sum_{\alpha=1}^{3}(\pm p_{\alpha 45}p_{\alpha 46}) = 0</m> übereinstimmen mit den drei ersten Vorzeichen der Gleichung <m>\displaystyle\sum_{\alpha=1}^{4}(\pm p_{\alpha 56}P_\alpha) = 0</m>, was leicht zu beweisen ist.</fn> denn es besteht die Gleichung:
-            <!-- The \alpha of the lower limit is not printed ("_{=1}"). -->
+            <!-- Misprint kept as printed: the lower limit reads "=1", with no \alpha (cleanly printed). -->
             <md>
-                <mrow>\sum_{\alpha=1}^{3}(\pm p_{\alpha 45}p_{\alpha 46}) = 0,</mrow>
+                <mrow>\sum_{=1}^{3}(\pm p_{\alpha 45}p_{\alpha 46}) = 0,</mrow>
             </md>
             die zur Kategorie der Formeln <m>\sum(\pm q_\alpha) = 0</m> gehört. Wir erhalten demnach:
             <!-- Original: (12) -->
