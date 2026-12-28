@@ -12,4 +12,104 @@ decisions:
     severity: minor
     verdict: rejected
     note: "At 300 dpi the inline z^{-1} is set at text size beside the bracket, while the displays just below set it as a subscript. This is the same notation, defined in that sentence, and the flat inline setting is only the compositor's. Writing [F(z)]z^{-1} would read as a product, so the subscript, which matches the displays it defines, stays."
+  - pdf_page: 94
+    where: 'p. 82'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'un polynôme en <m>\frac{1}{x - a_k}</m>'
+    corrected: 'un polynôme en <m>\frac{1}{z - a_k}</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 96
+    where: 'p. 84'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'remarquons q''on'
+    corrected: 'remarquons qu''on'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 100
+    where: 'p. 88'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{d^k}{dx^k} \frac{1 - e z'
+    corrected: '\frac{d^k}{dz^k} \frac{1 - e z'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 100
+    where: 'p. 88'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{d^k}{dx^k} \frac{1 - e\left'
+    corrected: '\frac{d^k}{dz^k} \frac{1 - e\left'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 100
+    where: 'p. 88'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'c_1 x + \ldots c_{ss'
+    corrected: 'c_1 x + \ldots + c_{ss'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 103
+    where: 'p. 91'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'respectivement egaux'
+    corrected: 'respectivement égaux'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 104
+    where: 'p. 92'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'une valeur déterminé'
+    corrected: 'une valeur déterminée'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 106
+    where: 'p. 94'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'le contour <m>S</m> se réduit'
+    corrected: 'le contour <m>S_\beta</m> se réduit'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 109
+    where: 'p. 97'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'Soit <m>x</m> en point'
+    corrected: 'Soit <m>x</m> un point'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 111
+    where: 'p. 99'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'Soit d''autré part'
+    corrected: 'Soit d''autre part'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 110
+    where: 'p. 98'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<xref ref="koch-1903-eq-36" text="custom">(35)</xref> que'
+    corrected: '<xref ref="koch-1903-eq-36" text="custom">(36)</xref> que'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "One finding was checked on the scan and rejected: the inline [F(z)]_{z^{-1}} stays a subscript, the same notation as the displays it defines. The other is left as a question: the page prints the old angle factorial and the text writes n!, as other entries do, but conventions.md needs a book-wide rule on it; the full-size photograph of PDF 96 confirms the angle sign but cannot supply that rule. No changes were made to the entry."
+corrections: "2026-12-28: 11 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

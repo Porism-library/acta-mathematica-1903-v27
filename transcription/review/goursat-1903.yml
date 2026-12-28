@@ -21,4 +21,23 @@ decisions:
     verdict: fixed
     cause: convention
     note: "The page prints the doubled \"si si\"; it was kept but had no comment saying so; added the misprint comment. The text is unchanged."
+  - pdf_page: 143
+    where: 'p. 131'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'prenaut'
+    corrected: 'prenant'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 144
+    where: 'p. 132'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'car si si'
+    corrected: 'car si'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The only finding ('prenaut' on PDF 143) is a real misprint on the page, so it is rejected and the word stays as printed. I added misprint comments to it and to the doubled 'si si' on PDF 144. The Claude reviewer found nothing else."
+corrections: "2026-12-28: 2 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

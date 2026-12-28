@@ -8,4 +8,122 @@ decisions:
     verdict: fixed
     cause: convention
     note: "The page prints the same curled-top δ each time. It is the coefficient of x² (β + γx + δx² + …), so \\delta stays. conventions.md leaves δ / ∂ open and asks for every occurrence to be flagged, but only the first display on PDF 344 had a flag. A flag comment now stands before each of the six other displays."
+  - pdf_page: 342
+    where: 'p. 330, the numerator of the first sum'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\sum_{i=1}^{i=l} \frac{a_i}{x - a_i} = \sum'
+    corrected: '\sum_{i=1}^{i=l} \frac{\alpha_i}{x - a_i} = \sum'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 344
+    where: 'p. 332, the last term'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '+ \gamma x^n);</mrow>'
+    corrected: '+ \lambda x^n);</mrow>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 344
+    where: 'p. 332, the second line'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\lambda x^n)^{A_1 - p - 1} (x'
+    corrected: '\lambda x^n)^{A_1 - p} (x'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 345
+    where: 'p. 333, the first line'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{1 + m}{x - a} + \frac{A_{n+2}}{x - a_{n+2}}'
+    corrected: '\frac{1 + m}{x - \alpha} + \frac{A_{n+2}}{x - a_{n+2}}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 346
+    where: 'p. 334, the first line'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{1 + m}{x - a}</mrow>'
+    corrected: '\frac{1 + m}{x - \alpha}</mrow>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 346
+    where: 'p. 334, the left side'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'number="yes">(x - a)^m'
+    corrected: 'number="yes">(x - \alpha)^m'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 346
+    where: 'p. 334'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '(x - a)^{1+m}'
+    corrected: '(x - \alpha)^{1+m}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 346
+    where: 'p. 334, the second line'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '(i - 1) A_1 x^{i-2} + \ldots + A_i}{'
+    corrected: '(i - 1) A_1 x^{i-2} + \ldots + A_{i-1}}{'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 345
+    where: 'p. 333'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\ldots = A_{l-1} = 0.'
+    corrected: '\ldots = A_l - 1 = 0.'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 347
+    where: 'p. 335, the first parenthesis'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\ldots + \gamma x^n)^{1+p} (x^i'
+    corrected: '\ldots + \lambda x^n)^{1+p} (x^i'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 347
+    where: 'p. 335, the second line'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{2n}{m + 1 + (x - 1)n} \cdot \frac{rn}{m + 1 + n} \frac{b^{r-1}}'
+    corrected: '\frac{2n}{m + 1 + (r - 1)n} \cdot \frac{rn}{m + 1 + n} \frac{b^{r-1}}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 349
+    where: 'p. 337, the third equation'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\left(\frac{x}{2} - 2\right)'
+    corrected: '\left(\frac{r}{2} - 2\right)'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 344
+    where: 'p. 332'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'poles'
+    corrected: 'pôles'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The single finding was right under the conventions. The δ in γ + 2δx + … had a flag only at its first occurrence, so flag comments were added at the six other displays on PDF 344–346. The mathematics is unchanged."
+corrections: "2026-12-28: 13 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

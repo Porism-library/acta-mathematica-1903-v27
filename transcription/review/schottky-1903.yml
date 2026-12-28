@@ -59,4 +59,131 @@ decisions:
     verdict: rejected
     cause: already-right
     note: "This determinant is almost unprinted: even its vertical bars and subscripts are lost, as the existing comment records. A missing lower bar of ± is therefore expected and is not evidence for +. \\pm matches D_{\\kappa\\lambda\\mu} = \\pm l_\\kappa l_\\lambda l_\\mu |…| just above, where the ± is clearly printed."
+  - pdf_page: 254
+    where: 'p. 242'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '{\theta_{\alpha\omega}\theta_{\alpha\omega\kappa_\nu}} \amp\amp (\nu = 1, 2, \ldots , \nu)'
+    corrected: '{\theta_{\alpha\omega}\theta_{\alpha\omega\kappa_\nu}} \amp\amp (\nu = 1, 2, \ldots , n)'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 254
+    where: 'p. 242'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'den wir enthalten, wenn'
+    corrected: 'den wir erhalten, wenn'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 257
+    where: 'p. 245, the second term'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\theta_{12} , \theta_{12} , \ldots'
+    corrected: '\theta_{12} , \theta_{13} , \ldots'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 260
+    where: 'p. 248'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'Coefficienten sicht'
+    corrected: 'Coefficienten sich'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 263
+    where: 'p. 251'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '67 ist diejenigen'
+    corrected: '67 ist diejenige'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 269
+    where: 'p. 257'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\sum_{\alpha=1}^{4}\pm p_{\alpha 56}\sqrt{w_\alpha}'
+    corrected: '\sum_{\alpha=1}^{4}(\pm p_{\alpha 56}\sqrt{w_\alpha}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 276
+    where: 'p. 264'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\prod_{\kappa}(\theta_{\alpha\lambda})'
+    corrected: '\prod_{\kappa}(\theta_{\alpha\kappa})'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 277
+    where: 'p. 265'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'alle diesen Formeln'
+    corrected: 'alle diese Formeln'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 280
+    where: 'p. 268'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '= \rho e_\mu , \qquad \sqrt[2^{2\rho-1}]{\pi_n} = \rho ,'
+    corrected: '= R e_\mu , \qquad \sqrt[2^{2\rho-1}]{\pi_n} = R ,'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 285
+    where: 'p. 273'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\pm l_\kappa l_\lambda l_\lambda \begin{vmatrix} a_\kappa \amp b_\kappa \amp c_\kappa \\ a_\lambda \amp b_\lambda \amp c_\lambda \\ a_\mu \amp b_\mu \amp c_\alpha'
+    corrected: '\pm l_\kappa l_\lambda l_\mu \begin{vmatrix} a_\kappa \amp b_\kappa \amp c_\kappa \\ a_\lambda \amp b_\lambda \amp c_\lambda \\ a_\mu \amp b_\mu \amp c_\mu'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 287
+    where: 'p. 275'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'das dritte überfahren'
+    corrected: 'das dritte überführen'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 296
+    where: 'p. 284, the first term'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<mrow>Q_{157} , Q_{256} , Q_{356}'
+    corrected: '<mrow>Q_{156} , Q_{256} , Q_{356}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 297
+    where: 'p. 285'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '(a_\alpha , b_\alpha , e_\alpha , d_\alpha)'
+    corrected: '(a_\alpha , b_\alpha , c_\alpha , d_\alpha)'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 298
+    where: 'p. 286, the last factor'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'f_{\alpha\kappa\sigma\nu}'
+    corrected: 'f_{\alpha\kappa\sigma\tau}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "Three misprints that are really on the page (θ_{ακ} on PDF 254; '=1' and the missing parenthesis on PDF 269) are now kept as printed instead of silently mended. A lower limit the page does not print (PDF 267) was removed. The ausgedrückt, ϖ and PDF 285 ± findings were rejected. The archive's full-size photograph settled the one remaining question, on PDF 261: the displays print c_{256}, c_{156} and c_{\\alpha 56}, and the entry now follows them. No questions remain."
+corrections: "2026-12-28: 14 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

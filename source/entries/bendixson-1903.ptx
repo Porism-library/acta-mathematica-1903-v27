@@ -264,16 +264,15 @@
         <md>
             <mrow>R(\psi(t , \theta_1 x_1)) = R(\psi(t , x_1))</mrow>
         </md>
-        et en général
-        <!-- As printed: the left side has one closing parenthesis, R(psi(t, theta_1^nu x_1) (PDF 335). -->
+        et en général<fn xml:id="bendixson-1903-corrected-1">The original prints one closing parenthesis on the left, an apparent typo.</fn>
         <md>
-            <mrow>R(\psi(t , \theta_1^\nu x_1) = R(\psi(t , x_1)) .</mrow>
+            <mrow>R(\psi(t , \theta_1^\nu x_1)) = R(\psi(t , x_1)) .</mrow>
         </md>
         On en conclut que la fonction
         <md>
             <mrow>\psi_1(t_1 , t , \theta_2 x_1) = \frac{1}{n_1} \big| R(\psi(t , x_1)) + R(\psi(t , \theta_1 x_1)) + \ldots + R(\psi(t , \theta_1^{n_1-1} x_1)) \big|</mrow>
         </md>
-        est une fonction symétrique de <m>\psi(t , x_1) , \psi(t , \theta_1 x) , \ldots , \psi(t , \theta_1^{n_1-1} x_1)</m>, c'est à dire une fonction rationnelle de <m>\psi_1(t_1 , t , x_1)</m>. c. q. f. d.
+        est une fonction symétrique de <m>\psi(t , x_1) , \psi(t , \theta_1 x_1) , \ldots , \psi(t , \theta_1^{n_1-1} x_1)</m><fn xml:id="bendixson-1903-corrected-2">The original prints <m>x</m>, an apparent misprint.</fn>, c'est à dire une fonction rationnelle de <m>\psi_1(t_1 , t , x_1)</m>. c. q. f. d.
     </p>
     <p>
         En continuant ainsi on parvient au théorème que voici:
@@ -282,12 +281,11 @@
     <theorem xml:id="bendixson-1903-theorem">
         <statement>
             <p>
-                Etant donnée une équation dont chaque racine peut s'exprimer en fonction rationnelle <m>\theta_\nu x_1</m> de l'une d'entre elles <m>x_1</m>, si entre les fonctions <m>\theta_\nu x_1</m> les relations suivantes ont lieu
+                Etant donnée une équation dont chaque racine peut s'exprimer en fonction rationnelle <m>\theta_\nu x_1</m> de l'une d'entre elles <m>x_1</m>, si entre les fonctions <m>\theta_\nu x_1</m> les relations suivantes ont lieu<fn xml:id="bendixson-1903-corrected-3">The original prints <m>\theta_\alpha\theta_{\alpha-1}</m> in the last line, an apparent misprint.</fn><fn xml:id="bendixson-1903-corrected-4">The original prints <m>\theta_1 x_1</m> in the first line, an apparent misprint. The other lines, and equation (4), have the two functions.</fn>
                 <!-- Original: (7) -->
-                <!-- As printed: the first line reads theta_1 x_1 on the left, without the theta of (4) (PDF 335, zoomed at 600 dpi). -->
                 <!-- The subscripts of the two thetas on the left of the last line are not the nu of that line's right side: they have the shape of the alpha in the exponents, and are kept as alpha, alpha - 1 (PDF 335). -->
                 <md>
-                    <mrow xml:id="bendixson-1903-eq-7" number="yes">\left|\begin{array}{ll} \theta_1 x_1 \amp = \theta^{\alpha_1}\theta_1 x_1 , \\ \theta_2\theta x_1 \amp = \theta^{\alpha_2}\theta_1^{\beta_2}\theta_2 x_1 , \\ \theta_2\theta_1 x_1 \amp = \theta^{\alpha'_2}\theta_1^{\beta'_2}\theta_2 x_1 , \\ \cdots\cdots\cdots \amp \cdots\cdots\cdots\cdots\cdots \\ \theta_\nu\theta x_1 \amp = \theta^{\alpha_\nu}\theta_1^{\beta_\nu} \ldots \theta_{\nu-1}^{k_\nu}\theta_\nu x_1 , \\ \theta_\nu\theta_1 x_1 \amp = \theta^{\alpha'_\nu}\theta_1^{\beta'_\nu} \ldots \theta_{\nu-1}^{k'_\nu}\theta_\nu x_1 , \\ \cdots\cdots\cdots \amp \cdots\cdots\cdots\cdots\cdots \\ \theta_\alpha\theta_{\alpha-1} x_1 \amp = \theta^{\alpha_\nu^{\nu-1}}\theta_1^{\beta_\nu^{\nu-1}} \ldots \theta_{\nu-1}^{k_\nu^{\nu-1}}\theta_\nu x_1 , \\ \cdots\cdots\cdots \amp \cdots\cdots\cdots\cdots\cdots \end{array}\right.</mrow>
+                    <mrow xml:id="bendixson-1903-eq-7" number="yes">\left|\begin{array}{ll} \theta_1\theta x_1 \amp = \theta^{\alpha_1}\theta_1 x_1 , \\ \theta_2\theta x_1 \amp = \theta^{\alpha_2}\theta_1^{\beta_2}\theta_2 x_1 , \\ \theta_2\theta_1 x_1 \amp = \theta^{\alpha'_2}\theta_1^{\beta'_2}\theta_2 x_1 , \\ \cdots\cdots\cdots \amp \cdots\cdots\cdots\cdots\cdots \\ \theta_\nu\theta x_1 \amp = \theta^{\alpha_\nu}\theta_1^{\beta_\nu} \ldots \theta_{\nu-1}^{k_\nu}\theta_\nu x_1 , \\ \theta_\nu\theta_1 x_1 \amp = \theta^{\alpha'_\nu}\theta_1^{\beta'_\nu} \ldots \theta_{\nu-1}^{k'_\nu}\theta_\nu x_1 , \\ \cdots\cdots\cdots \amp \cdots\cdots\cdots\cdots\cdots \\ \theta_\nu\theta_{\nu-1} x_1 \amp = \theta^{\alpha_\nu^{\nu-1}}\theta_1^{\beta_\nu^{\nu-1}} \ldots \theta_{\nu-1}^{k_\nu^{\nu-1}}\theta_\nu x_1 , \\ \cdots\cdots\cdots \amp \cdots\cdots\cdots\cdots\cdots \end{array}\right.</mrow>
                 </md>
                 l'équation donnée se réduit alors à une suite d'équations abéliennes, et elle est par conséquent résoluble par radicaux
             </p>
@@ -311,10 +309,10 @@
         <md>
             <mrow>x_1 = \varphi(R' , \ldots , R^s , V_1 , \ldots , V_q) ,</mrow>
         </md>
-        où <m>R' , \ldots , R^s</m> désignent les quantités qui définissent le domaine de rationalité donné, et où les quantités <m>V_\nu</m> satisfont aux équations suivantes
+        où <m>R' , \ldots , R^s</m> désignent les quantités qui définissent le domaine de rationalité donné, et où les quantités <m>V_\nu</m> satisfont aux équations suivantes<fn xml:id="bendixson-1903-corrected-5">The original prints <m>R'_1</m>, an apparent misprint. The argument is <m>R'</m> in the lines around it.</fn>
         <md>
             <mrow>V_1^{p_1} - \varphi_1(R' , \ldots , R^s) = 0 ,</mrow>
-            <mrow>V_2^{p_2} - \varphi_2(R'_1 , \ldots , R^s , V_1) = 0 ,</mrow>
+            <mrow>V_2^{p_2} - \varphi_2(R' , \ldots , R^s , V_1) = 0 ,</mrow>
             <mrow>\cdots\cdots\cdots\cdots\cdots\cdots\cdots\cdots</mrow>
             <mrow>V_q^{p_q} - \varphi_q(R' , \ldots , R^s , V_1 , \ldots , V_{q-1}) = 0 ,</mrow>
         </md>
@@ -451,11 +449,10 @@
             <mrow>\amp = \psi(t , \theta_1 x_3)</mrow>
         </md>
         <!-- page 327 (PDF 339) -->
-        On aura de la même manière
-        <!-- The minus sign of the subscript q-2 on the first line is worn (PDF 339); read q-2. As printed: the second line has no lambda before its bracket. -->
+        On aura de la même manière<fn xml:id="bendixson-1903-corrected-6">The original prints no <m>\lambda</m> before the bracket in the second line, an apparent misprint. The same line on the page before has it.</fn>
         <md>
             <mrow>\amp H(t , R' , \ldots , R^s , V_1 , \ldots , \omega_{q-2} V_{q-2} , \omega_{q-1}^2 \overline{V}_{q-1})</mrow>
-            <mrow>\amp = [H(t , R' , \ldots , R^s , V_1 , \ldots , \omega_{q-2} V_{q-2} , \omega_{q-1} \overline{V}_{q-1})]</mrow>
+            <mrow>\amp = \lambda[H(t , R' , \ldots , R^s , V_1 , \ldots , \omega_{q-2} V_{q-2} , \omega_{q-1} \overline{V}_{q-1})]</mrow>
             <mrow>\amp = \lambda^2 \psi(t , x_3)</mrow>
             <mrow>\amp = \psi(t , \theta_1^2 x_3)</mrow>
         </md>
@@ -463,10 +460,9 @@
         <md>
             <mrow>H(t , R' , \ldots , R^s , V_1 , \ldots , \omega_{q-2} V_{q-2} , \omega_{q-1}^\nu \overline{V}_{q-1}) = \psi(t , \theta_1^\nu x_3) .</mrow>
         </md>
-        Formons enfin la fonction
-        <!-- As printed (PDF 339): psi without subscript in the first factor, psi_1 in the others; the second factor closes with ] and no parenthesis. -->
+        Formons enfin la fonction<fn xml:id="bendixson-1903-corrected-7">The original prints no closing parenthesis in the second factor, an apparent typo.</fn>
         <md>
-            <mrow>\psi_1(t_1 , t , x_1) \amp = [t_1 - \psi(t , x_1)][t_1 - \psi_1(t , \theta_1 x_1] \ldots [t_1 - \psi_1(t , \theta_1^{p_{q-1}-1} x_1)]</mrow>
+            <mrow>\psi_1(t_1 , t , x_1) \amp = [t_1 - \psi(t , x_1)][t_1 - \psi_1(t , \theta_1 x_1)] \ldots [t_1 - \psi_1(t , \theta_1^{p_{q-1}-1} x_1)]</mrow>
             <mrow>\amp = H_1(t_1 , t , R' , \ldots , R^s , V_1 , \ldots , V_{q-2})</mrow>
         </md>
         où nous supposerons pour plus de simplicité, que la fonction <m>V_{q-2}</m> soit réellement contenue dans <m>H_1</m>.
@@ -489,8 +485,7 @@
         <md>
             <mrow>\psi(t_1 , t , \theta_2^\nu x_1) = H_1(t_1 , t , R' , \ldots , R^s , V_1 , \ldots , \omega_{q-2}^\nu V_{q-2}) , \quad \nu = 0 , 1 , \ldots , p_{q-2} - 1 ,</mrow>
         </md>
-        <!-- As printed (PDF 339, zoomed at 300 dpi): "quantites" without accent, a misprint; the accents of "abélienne" on the next line print clearly. -->
-        on sait qu'une telle fonction est une fonction rationnelle de <m>R' , \ldots , R^s</m>, <m>V_1 , \ldots , V_{q-3}</m>, ce qui fait voir que les quantites <m>\psi(t_1 , t , \theta_2^\nu x_1)</m> sont les racines d'une équation abélienne à coefficients rationnelles en <m>R' , \ldots , R^s</m>, <m>V_1 , \ldots , V_{q-3}</m>.
+        on sait qu'une telle fonction est une fonction rationnelle de <m>R' , \ldots , R^s</m>, <m>V_1 , \ldots , V_{q-3}</m>, ce qui fait voir que les quantités <m>\psi(t_1 , t , \theta_2^\nu x_1)</m><fn xml:id="bendixson-1903-corrected-8">The original prints <q>quantites</q>, an apparent typo.</fn> sont les racines d'une équation abélienne à coefficients rationnels en <m>R' , \ldots , R^s</m>, <m>V_1 , \ldots , V_{q-3}</m>.<fn xml:id="bendixson-1903-corrected-9">The original prints <q>rationnelles</q>, an apparent typo.</fn>
     </p>
     <p>
         On aura donc
@@ -500,7 +495,7 @@
         </md>
         <m>\mu</m> désignant une fonction rationnelle.
         <!-- page 328 (PDF 340) -->
-        Or chaque fonction <m>H(t , R' , \ldots , R^s , V_1 , \ldots , \omega'_{q-1} V_{q-1})</m> étant irréductible dans le domaine <m>R' , \ldots , R^s , V_1 , \ldots , V_{q-1}</m>, on conclut que la fonction
+        Or chaque fonction <m>H(t , R' , \ldots , R^s , V_1 , \ldots , \omega^\nu_{q-1} V_{q-1})</m> étant irréductible dans le domaine <m>R' , \ldots , R^s , V_1 , \ldots , V_{q-1}</m>, on conclut que la fonction
         <!-- Upper limit of the product: p, subscript q, and a raised 1; the sign between them does not show (PDF 340). Read p_q - 1. -->
         <md>
             <mrow>\prod_{\nu=1}^{p_q-1} H(t , R' , \ldots , R^s , V_1 , \ldots , \omega_{q-1}^\nu V_{q-1}) = H_1(0 , t , R' , \ldots , R^s , V_1 , \ldots , V_{q-2})</mrow>

@@ -14,4 +14,68 @@ decisions:
     verdict: rejected
     cause: already-right
     note: "The curled-back letter is δ by context: S = α + β + γ + δ is a sum of four arguments, and ξ_2 = β + δ follows. No ∂ makes sense here. The transcription writes \\delta and has a comment on the glyph. The reviewer flagged it only because conventions.md asks for each occurrence to be flagged, and agrees with the reading. No change."
+  - pdf_page: 366
+    where: 'p. 354'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'en posant <m>t_2 = [s^2'
+    corrected: 'en posant <m>t^2 = [s^2'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 367
+    where: 'p. 355'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'quantitées'
+    corrected: 'quantités'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 368
+    where: 'p. 356'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'en même que'
+    corrected: 'en même temps que'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 373
+    where: 'p. 361'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'z''i = \int_0^s'
+    corrected: 'z''i = i\int_0^s'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 373
+    where: 'p. 361'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\sin^2\psi} = \dn(z'' , k)'
+    corrected: '\sin^2\psi} = \dn(z'' , k'')'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 373
+    where: 'p. 361'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'à <m>\infty</m>, ou de <m>\varphi</m>'
+    corrected: 'à <m>\infty</m>, ou de <m>\psi</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 373
+    where: 'p. 361'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'croitre'
+    corrected: 'croître'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "Both findings were checked on the scan and rejected, and the transcription is unchanged. The minus sign on PDF 367 is an uninked sort in a visible gap; the sentences on either side require it, and the transcription supplies it with a comment. The δ on PDF 375 is δ by context. The book-wide δ/∂ rule in conventions.md is still marked unsettled, and this entry gives one more case where context decides δ."
+corrections: "2026-12-28: 7 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

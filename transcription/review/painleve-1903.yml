@@ -37,4 +37,131 @@ decisions:
     severity: minor
     verdict: rejected
     note: "The closing parenthesis is broken off in printing, like the subscript of the exponent (only a dot is left). This is worn type, not text the author left out, and the entry supplies worn marks with a comment elsewhere (PDF 34). A comment here already says the parenthesis is supplied. The exponent is kept as it shows."
+  - pdf_page: 16
+    where: 'p. 4, the first line'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\dfrac{\sigma(u - a)}{\sigma(u)}, \amp (\alpha\'
+    corrected: '\dfrac{\sigma(u - \alpha)}{\sigma(u)}, \amp (\alpha\'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 19
+    where: 'p. 7'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'd''expriment'
+    corrected: 's''expriment'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 26
+    where: 'p. 14'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'au plus trois couples le'
+    corrected: 'au plus trois couples de'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 27
+    where: 'p. 15, the first line'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'P (x , y , z)du + Q (x'
+    corrected: 'P (x , y , z)dx + Q (x'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 28
+    where: 'p. 16'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<m>\wp(x , g_2 , g_3)</m></em>'
+    corrected: '<m>\wp(v , g_2 , g_3)</m></em>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 28
+    where: 'p. 16'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\sqrt{2(y - e_1)(y'
+    corrected: '\sqrt{4(y - e_1)(y'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 33
+    where: 'p. 21'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'Inversement <m>\wp(v) , \wp(v)</m>'
+    corrected: 'Inversement <m>\wp(v) , \wp''(v)</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 37
+    where: 'p. 25'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<m>x(u + h , y + k) = R('
+    corrected: '<m>x(u + h , v + k) = R('
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 41
+    where: 'p. 29'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'l''hypothèses'
+    corrected: 'l''hypothèse'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 51
+    where: 'p. 39'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<m>e^{J_1}</m> et <m>e^{J_2}</m>'
+    corrected: '<m>e^{I_1}</m> et <m>e^{J_2}</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 58
+    where: 'p. 46'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'fonction suniformes'
+    corrected: 'fonctions uniformes'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 59
+    where: 'p. 47'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'tend vsrs'
+    corrected: 'tend vers'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 63
+    where: 'p. 51'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'l''intégrale génerale'
+    corrected: 'l''intégrale générale'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 65
+    where: 'p. 53'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'indépendent'
+    corrected: 'indépendant'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "Two glyphs fixed: e^U, not e^V, in the first of the five systems of the principal proposition (PDF 23), and α in ζ(v − α) (PDF 32). The guillemets, the footnote α and the supplied parenthesis are rejected. A new conventions rule says how statements printed between guillemets are marked up."
+corrections: "2026-12-28: 14 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

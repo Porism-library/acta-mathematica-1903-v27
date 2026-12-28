@@ -7,4 +7,86 @@ decisions:
     verdict: fixed
     cause: mended
     note: "At 300 dpi the page prints 'quantites' with no accent, while the accents of 'abélienne' on the next line print clearly. This is a misprint: it is now kept as printed, with a comment. The earlier 'des quantités' on the same page does print its accent and stays unchanged."
+  - pdf_page: 335
+    where: 'p. 323'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<mrow>R(\psi(t , \theta_1^\nu x_1) = R('
+    corrected: '<mrow>R(\psi(t , \theta_1^\nu x_1)) = R('
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 335
+    where: 'p. 323, the first line'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\begin{array}{ll} \theta_1 x_1 \amp = \theta^{\alpha_1}'
+    corrected: '\begin{array}{ll} \theta_1\theta x_1 \amp = \theta^{\alpha_1}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 335
+    where: 'p. 323, the last line'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\theta_\alpha\theta_{\alpha-1} x_1 \amp = \theta^{\alpha_\nu'
+    corrected: '\theta_\nu\theta_{\nu-1} x_1 \amp = \theta^{\alpha_\nu'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 335
+    where: 'p. 323'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\psi(t , \theta_1 x) , \ldots'
+    corrected: '\psi(t , \theta_1 x_1) , \ldots'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 336
+    where: 'p. 324'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\varphi_2(R''_1 , \ldots'
+    corrected: '\varphi_2(R'' , \ldots'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 339
+    where: 'p. 327, the second line'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\amp = [H(t , R'' , \ldots , R^s , V_1 , \ldots , \omega_{q-2} V_{q-2} , \omega_{q-1} \overline{V}_{q-1})]'
+    corrected: '\amp = \lambda[H(t , R'' , \ldots , R^s , V_1 , \ldots , \omega_{q-2} V_{q-2} , \omega_{q-1} \overline{V}_{q-1})]'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 339
+    where: 'p. 327, the second factor'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\theta_1 x_1] \ldots [t_1'
+    corrected: '\theta_1 x_1)] \ldots [t_1'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 339
+    where: 'p. 327'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'les quantites <m>\psi(t_1'
+    corrected: 'les quantités <m>\psi(t_1'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 339
+    where: 'p. 327'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'coefficients rationnelles en <m>R'' , \ldots , R^s</m>, <m>V_1 , \ldots , V_{q-3}</m>.'
+    corrected: 'coefficients rationnels en <m>R'' , \ldots , R^s</m>, <m>V_1 , \ldots , V_{q-3}</m>.'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The single finding is confirmed: 'quantites' on p. 327 is a printed misprint, now kept as printed with a comment. The other 'quantités' on that page does have its accent. Nothing else was changed."
+corrections: "2026-12-28: 9 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

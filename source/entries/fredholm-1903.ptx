@@ -66,17 +66,16 @@
 
     <!-- Original: § 1. -->
     <section xml:id="fredholm-1903-section-1">
-        <!-- "équaton" (for "équation") as printed. -->
-        <title>Sur la formation et les propriétés du déterminant de l'équaton fonctionnelle fondamentale</title>
+        <title>Sur la formation et les propriétés du déterminant de l'équation fonctionnelle fondamentale</title>
 
         <!-- Original: 1. -->
         <subsection xml:id="fredholm-1903-art-1">
             <title/>
             <p>
-                Supposons que <m>f(x , y)</m> soit une fonction finie et intégrable soit par rapport à une seule ou par rapport aux deux variables réelles <m>x</m> et <m>y</m> qui, pour fixer les idées, seront supposées positives et moindres que l'unité.
+                Supposons que <m>f(x , y)</m> soit une fonction finie et intégrable soit par rapport à une seule ou par rapport aux deux variables réelles <m>x</m> et <m>y</m> qui, pour fixer les idées, seront supposées positives et moindres que l'unité.<fn xml:id="fredholm-1903-corrected-1">In the heading of this section the original prints <q>équaton</q>, an apparent typo.</fn>
             </p>
             <p>
-                Dans ce cas il existe une quantité <m>D_f</m> qui joue par rapport à l'équation fonctionnelle <xref ref="fredholm-1903-eq-b" text="custom">(b)</xref> le même rôle que joue le déterminant par rapport à un système d'équation linéaires.
+                Dans ce cas il existe une quantité <m>D_f</m> qui joue par rapport à l'équation fonctionnelle <xref ref="fredholm-1903-eq-b" text="custom">(b)</xref> le même rôle que joue le déterminant par rapport à un système d'équations linéaires<fn xml:id="fredholm-1903-corrected-2">The original prints <q>d'équation</q>, an apparent typo.</fn>.
             </p>
             <p>
                 Pour définir <m>D_f</m> j'introduis la notation abrégée
@@ -201,11 +200,10 @@
             </p>
             <!-- page 370 (PDF 382) -->
             <p>
-                Multiplions les deux membres de cette identité par <m>dx_1 \ldots dx_\nu</m> et intégrons entre les limites <m>0</m> et <m>1</m>, nous aurons la formule
-                <!-- Second line: f(\xi , \eta_1) as printed, with no subscript on \xi. Third line: the leading minus sign and the brackets of f(\xi_1 , \eta_2) are too faint to see; the minus is supplied from the expansion above. -->
+                Multiplions les deux membres de cette identité par <m>dx_1 \ldots dx_\nu</m> et intégrons entre les limites <m>0</m> et <m>1</m>, nous aurons la formule<fn xml:id="fredholm-1903-corrected-3">The original prints <m>\xi</m> in the second line, an apparent misprint.</fn>
                 <md>
                     <mrow>\amp \int_0^1 \ldots \int_0^1 f\begin{pmatrix} \xi_1 \ldots \xi_n , x_1 \ldots x_\nu \\ \eta_1 \ldots \eta_n , x_1 \ldots x_\nu \end{pmatrix}dx_1 \ldots dx_\nu</mrow>
-                    <mrow>\amp = f(\xi , \eta_1)\int_0^1 \ldots \int_0^1 f\begin{pmatrix} \xi_2 \ldots \xi_n , x_1 \ldots x_\nu \\ \eta_2 \ldots \eta_n , x_1 \ldots x_\nu \end{pmatrix}dx_1 \ldots dx_\nu</mrow>
+                    <mrow>\amp = f(\xi_1 , \eta_1)\int_0^1 \ldots \int_0^1 f\begin{pmatrix} \xi_2 \ldots \xi_n , x_1 \ldots x_\nu \\ \eta_2 \ldots \eta_n , x_1 \ldots x_\nu \end{pmatrix}dx_1 \ldots dx_\nu</mrow>
                     <mrow>\amp \quad - f(\xi_1 , \eta_2)\int_0^1 \ldots \int_0^1 f\begin{pmatrix} \xi_2 , \xi_3 \ldots \xi_n , x_1 \ldots x_\nu \\ \eta_1 , \eta_3 \ldots \eta_n , x_1 \ldots x_\nu \end{pmatrix}dx_1 \ldots dx_\nu + \ldots</mrow>
                     <mrow>\amp \quad - \nu\int_0^1 \ldots \int_0^1 f(\xi_1 , \tau)f\begin{pmatrix} \tau , \xi_2 \ldots \xi_n , x_1 \ldots x_{\nu-1} \\ \eta_1 , \eta_2 \ldots \eta_n , x_1 \ldots x_{\nu-1} \end{pmatrix}d\tau dx_1 \ldots dx_{\nu-1}.</mrow>
                 </md>
@@ -297,7 +295,7 @@
                 et je dis que la transformation <m>S_f</m> appartient à la fonction <m>f(x , y)</m>.
             </p>
             <p>
-                <em>Les transformations</em> <xref ref="fredholm-1903-eq-7" text="custom">(7)</xref> <em>forment une groupe.</em> En effet, considérons une autre transformation <m>S_g</m> appartenant à la fonction <m>g(x , y)</m> qui remplit les mêmes conditions d'intégrabilité etc. que <m>f(x , y)</m>.
+                <em>Les transformations</em> <xref ref="fredholm-1903-eq-7" text="custom">(7)</xref> <em>forment un groupe.</em><fn xml:id="fredholm-1903-corrected-4">The original prints <q>une</q>, an apparent typo.</fn> En effet, considérons une autre transformation <m>S_g</m> appartenant à la fonction <m>g(x , y)</m> qui remplit les mêmes conditions d'intégrabilité etc. que <m>f(x , y)</m>.
             </p>
             <p>
                 Alors on trouve facilement qu'on peut poser
@@ -398,7 +396,7 @@
                 <md>
                     <mrow>S_f\varphi(x) = 0.</mrow>
                 </md>
-                Apellons <m>S_g</m> la transformation <em>pseudo-inverse</em> de <m>S_f</m>, si
+                Appelons<fn xml:id="fredholm-1903-corrected-5">The original prints <q>Apellons</q>, an apparent typo.</fn> <m>S_g</m> la transformation <em>pseudo-inverse</em> de <m>S_f</m>, si
                 <md>
                     <mrow>g(x , y) = -\frac{D_f\begin{pmatrix} x , \xi_1 \ldots \xi_n \\ y , \eta_1 \ldots \eta_n \end{pmatrix}}{D_f\begin{pmatrix} \xi_1 \ldots \xi_n \\ \eta_1 \ldots \eta_n \end{pmatrix}},</mrow>
                 </md>
@@ -445,13 +443,12 @@
                 <md>
                     <mrow>S_f\varphi(x) = 0</mrow>
                 </md>
-                quelles que soient les coefficients <m>A_\nu</m>.
+                quels que soient les coefficients<fn xml:id="fredholm-1903-corrected-6">The original prints <q>quelles</q>, an apparent typo.</fn> <m>A_\nu</m>.
             </p>
             <p>
-                Les <m>n</m> fonctions <m>\Phi_1 \ldots \Phi_n</m> sont linéairement indépendantes, car la formule <xref ref="fredholm-1903-eq-4" text="custom">(4)</xref> nous apprend que
-                <!-- First case "si \lambda \neq 0" as printed (the sense wants \lambda \neq \mu). -->
+                Les <m>n</m> fonctions <m>\Phi_1 \ldots \Phi_n</m> sont linéairement indépendantes, car la formule <xref ref="fredholm-1903-eq-4" text="custom">(4)</xref> nous apprend que<fn xml:id="fredholm-1903-corrected-7">The original prints <m>\lambda \neq 0</m> in the first case, an apparent misprint.</fn>
                 <md>
-                    <mrow>\int_0^1 f(\xi_\lambda , x)\Phi_\mu(x)dx = \begin{cases} 0 \amp \text{si} \quad \lambda \neq 0, \\ 1 \amp \text{si} \quad \lambda = \mu. \end{cases}</mrow>
+                    <mrow>\int_0^1 f(\xi_\lambda , x)\Phi_\mu(x)dx = \begin{cases} 0 \amp \text{si} \quad \lambda \neq \mu, \\ 1 \amp \text{si} \quad \lambda = \mu. \end{cases}</mrow>
                 </md>
                 Cela posé, l'hypothèse qu'il existe une relation linéaire entre les fonctions <m>\Phi_\nu</m> soit
                 <md>
@@ -543,10 +540,10 @@
                 Or, à cause de l'équation <xref ref="fredholm-1903-eq-4" text="custom">(4)</xref> on trouve que le premier membre est nul quelle que soit la fonction <m>\varphi(x)</m>.
             </p>
             <p>
-                Par conséquent <m>\psi(x)</m> doit satisfaire à l'équation
+                Par conséquent <m>\psi(x)</m> doit satisfaire à l'équation<fn xml:id="fredholm-1903-corrected-8">The original prints <m>b_1</m>, an apparent misprint. The upper row has the <m>a</m> from <m>a_1</m> to <m>a_n</m>, and <m>x</m> takes the first place below, as in the equation before.</fn>
                 <!-- Original: (15); no display is labelled (14) in the article. The lower row b_1 \ldots b_n is as printed (b_2 \ldots b_n above). -->
                 <md>
-                    <mrow xml:id="fredholm-1903-eq-15">\int_0^1 \psi(x)D_f\begin{pmatrix} a_1 , a_2 \ldots a_n \\ x , b_1 \ldots b_n \end{pmatrix}dx = 0 \tag{15}</mrow>
+                    <mrow xml:id="fredholm-1903-eq-15">\int_0^1 \psi(x)D_f\begin{pmatrix} a_1 , a_2 \ldots a_n \\ x , b_2 \ldots b_n \end{pmatrix}dx = 0 \tag{15}</mrow>
                 </md>
                 quels que soient les paramètres <m>a</m> et <m>b</m>. Le nombre de conditions paraît être infini, mais à cause de l'équation <xref ref="fredholm-1903-eq-13" text="custom">(13)</xref> le nombre se réduit à <m>n</m> à savoir les <m>n</m> équations
                 <!-- Original: (15') -->
@@ -817,10 +814,10 @@
                 <md>
                     <mrow>\varphi(\xi , \eta) = \frac{D_f\begin{pmatrix} \xi \\ \eta \end{pmatrix}}{D_f}</mrow>
                 </md>
-                satisfait à l'équation
+                satisfait à l'équation<fn xml:id="fredholm-1903-corrected-9">The original prints <m>dt</m>, an apparent misprint.</fn>
                 <!-- Original: (4_1), the label printed a second time (the first is on page 371); "dt" as printed. -->
                 <md>
-                    <mrow xml:id="fredholm-1903-eq-4-1-phi">\varphi(\xi , \eta) + \int_0^1 f(\xi , \tau)\varphi(\tau , \eta)dt = f(\xi , \eta). \tag{$4_1$}</mrow>
+                    <mrow xml:id="fredholm-1903-eq-4-1-phi">\varphi(\xi , \eta) + \int_0^1 f(\xi , \tau)\varphi(\tau , \eta)d\tau = f(\xi , \eta). \tag{$4_1$}</mrow>
                 </md>
             </p>
             <p>
@@ -832,11 +829,10 @@
                 où <m>\varphi_n(\xi , \eta)</m> soit de dimension <m>n</m> par rapport à <m>f</m>.
             </p>
             <p>
-                Introduisant cette série dans l'équation <xref ref="fredholm-1903-eq-4-1-phi" text="custom"><m>(4_1)</m></xref> on trouve, en égalant à zéro la somme des termes de la même dimension par rapport à <m>f</m>, les équations
-                <!-- "n = 2, 3, ." as printed, with one dot. "dt" as printed. -->
+                Introduisant cette série dans l'équation <xref ref="fredholm-1903-eq-4-1-phi" text="custom"><m>(4_1)</m></xref> on trouve, en égalant à zéro la somme des termes de la même dimension par rapport à <m>f</m>, les équations<fn xml:id="fredholm-1903-corrected-10">The original prints <m>dt</m>, an apparent misprint.</fn>
                 <md>
                     <mrow>\varphi_1(\xi , \eta) \amp = f(\xi , \eta),</mrow>
-                    <mrow>\varphi_n(\xi , \eta) \amp = \int_0^1 f(\xi , \tau)\varphi_{n-1}(\tau , \eta)dt \qquad n = 2 , 3 , .</mrow>
+                    <mrow>\varphi_n(\xi , \eta) \amp = \int_0^1 f(\xi , \tau)\varphi_{n-1}(\tau , \eta)d\tau \qquad n = 2 , 3 , .</mrow>
                 </md>
                 d'où il vient
                 <md>
@@ -894,7 +890,7 @@
                 nous aurons
                 <!-- Original: (24). The index under the sum is printed n = 1 (compare \mu = 1 in (23)). -->
                 <md>
-                    <mrow xml:id="fredholm-1903-eq-24">T_i\Psi_\lambda(x) = \sum_{n=1}^{n} q_{\lambda\mu}\Psi_\mu(x) \qquad (\lambda = 1 , \ldots , n) \tag{24}</mrow>
+                    <mrow xml:id="fredholm-1903-eq-24">T_i\Psi_\lambda(x) = \sum_{\mu=1}^{n} q_{\lambda\mu}\Psi_\mu(x) \qquad (\lambda = 1 , \ldots , n) \tag{24}</mrow>
                 </md>
                 <m>\Psi_1(x) \ldots \Psi_n(x)</m> étant les <m>n</m> solutions linéairement indépendantes de l'équation
                 <md>
@@ -949,9 +945,8 @@
                     <mrow>f(x , y) = (- 1)^{n-1}i_n(x , y).</mrow>
                 </md>
                 Si on a choisi <m>n</m> tel que
-                <!-- "1 - a" (italic a, for \alpha) as printed. -->
                 <md>
-                    <mrow>n \gt \frac{1}{1 - a}</mrow>
+                    <mrow>n \gt \frac{1}{1 - \alpha}</mrow>
                 </md>
                 <m>i_n(x , y)</m> ne devient plus infini.
             </p>
@@ -978,23 +973,21 @@
                 <md>
                     <mrow>|i_\nu(x , y)| \lt \frac{a_\nu}{|x - y|^{\nu\alpha-\nu+1}}</mrow>
                 </md>
-                tant que
+                tant que<fn xml:id="fredholm-1903-corrected-11">The original prints the sign <m>\lt</m>, an apparent misprint. So it agrees with the condition that follows.</fn>
                 <md>
-                    <mrow>\nu\alpha - \nu + 1 \lt 0</mrow>
+                    <mrow>\nu\alpha - \nu + 1 \gt 0</mrow>
                 </md>
                 c'est à dire tant que
-                <!-- "1 - a" (italic a, for \alpha) as printed, here and in the next display. -->
                 <md>
-                    <mrow>\nu \lt \frac{1}{1 - a}.</mrow>
+                    <mrow>\nu \lt \frac{1}{1 - \alpha}.</mrow>
                 </md>
                 Soit
                 <md>
-                    <mrow>\frac{1}{1 - a} - 1 \lt n - 1 \lt \frac{1}{1 - a}</mrow>
+                    <mrow>\frac{1}{1 - \alpha} - 1 \lt n - 1 \lt \frac{1}{1 - \alpha}</mrow>
                 </md>
                 nous aurons
-                <!-- "(n-1)a-n+2" (italic a, for \alpha) as printed in the first exponent. -->
                 <md>
-                    <mrow>|i_n(x , y)| \lt \int_0^1 \frac{a_{n-1}a \, . \, dt}{|x - t|^{(n-1)a-n+2}|t - y|^\alpha}.</mrow>
+                    <mrow>|i_n(x , y)| \lt \int_0^1 \frac{a_{n-1}a \, . \, dt}{|x - t|^{(n-1)\alpha-n+2}|t - y|^\alpha}.</mrow>
                 </md>
                 De cette inégalité il vient qu'il existe une limite supérieure finie pour <m>i_n(x , y)</m>.
             </p>
@@ -1005,7 +998,7 @@
         <subsection xml:id="fredholm-1903-art-16">
             <title/>
             <p>
-                Les résultats ainsi obtenus s'étendent prèsque immédiatement à des transformations plus générales
+                Les résultats ainsi obtenus s'étendent presque<fn xml:id="fredholm-1903-corrected-12">The original prints <q>prèsque</q>, an apparent typo.</fn> immédiatement à des transformations plus générales
                 <md>
                     <mrow>S_i\varphi(x_1 \ldots x_n) = \varphi(x_1 \ldots x_n) + \int_0^1 \ldots \int_0^1 i(x_1 \ldots x_n ; y_1 \ldots y_n)\varphi(y_1 \ldots y_n)dy_1 \ldots dy_n</mrow>
                 </md>
@@ -1036,14 +1029,12 @@
                     <mrow>i_\nu(x_1 \ldots x_n) = \int_0^1 \ldots \int_0^1 i(x_1 \ldots x_n ; t_1 \ldots t_n)i_{\nu-1}(t_1 \ldots t_n)dt_1 \ldots dt_n.</mrow>
                 </md>
                 Par un raisonnement analogue à celui employé dans le cas précédent nous arrivons à l'inégalité
-                <!-- "\lambda a" (italic a, for \alpha) as printed in the exponent. -->
                 <md>
-                    <mrow>|i_\lambda(x_1 \ldots x_n , y_1 \ldots y_n)| \lt \frac{a_\nu}{\{\prod|x_\nu - y_\nu|\}^{\frac{\lambda a}{n}-\lambda+1}};</mrow>
+                    <mrow>|i_\lambda(x_1 \ldots x_n , y_1 \ldots y_n)| \lt \frac{a_\nu}{\{\prod|x_\nu - y_\nu|\}^{\frac{\lambda \alpha}{n}-\lambda+1}};</mrow>
                 </md>
                 et de cette inégalité nous tirons le résultat que <m>i_\lambda</m> ne devient infini si
-                <!-- "1 - a/n" (italic a, for \alpha) as printed. -->
                 <md>
-                    <mrow>\lambda \gt \frac{1}{1 - \frac{a}{n}}.</mrow>
+                    <mrow>\lambda \gt \frac{1}{1 - \frac{\alpha}{n}}.</mrow>
                 </md>
             </p>
         </subsection>
@@ -1111,10 +1102,9 @@
             </p>
             <!-- page 389 (PDF 401) -->
             <p>
-                Par conséquent
-                <!-- The index under the sum is printed n = 1, as in (24). -->
+                Par conséquent<fn xml:id="fredholm-1903-corrected-13">The original prints <m>n=1</m>, an apparent misprint.</fn>
                 <md>
-                    <mrow>S_i\Phi_\lambda(x) = \sum_{n=1}^{n} p_{\lambda\mu}\Phi_\mu(x)</mrow>
+                    <mrow>S_i\Phi_\lambda(x) = \sum_{\mu=1}^{n} p_{\lambda\mu}\Phi_\mu(x)</mrow>
                 </md>
                 où le déterminant des coefficients <m>p_{\lambda\mu}</m> est différent de zéro, les fonctions <m>\Phi_\mu</m> étant linéairement indépendantes et l'équation
                 <md>
@@ -1138,15 +1128,14 @@
                 <md>
                     <mrow>\varphi_0(x) = S_g S_k\psi(x)</mrow>
                 </md>
-                nous aurons
-                <!-- \psi_\nu (lower-case) in the integral as printed; \Psi_\nu elsewhere. -->
+                nous aurons<fn xml:id="fredholm-1903-corrected-14">The original prints <m>\psi_\nu</m> in the second line, an apparent misprint.</fn>
                 <md>
                     <mrow>S_f\varphi_0(x) \amp = S_f S_g S_k\psi(x) = S_G S_k\psi(x)</mrow>
-                    <mrow>\amp = S_k\psi(x) - \sum_{\nu=1}^{n} f(x , \eta_\nu)\int_0^1 \psi_\nu(x)S_k\psi(x)dx.</mrow>
+                    <mrow>\amp = S_k\psi(x) - \sum_{\nu=1}^{n} f(x , \eta_\nu)\int_0^1 \Psi_\nu(x)S_k\psi(x)dx.</mrow>
                 </md>
-                Or on a identiquement
+                Or on a identiquement<fn xml:id="fredholm-1903-corrected-15">The original prints <m>\psi_\nu</m> twice, an apparent misprint.</fn>
                 <md>
-                    <mrow>\int_0^1 \psi_\nu(x)S_k\psi(x)dx = \int_0^1 \psi(x)T_k\psi_\nu(x)dx = 0.</mrow>
+                    <mrow>\int_0^1 \Psi_\nu(x)S_k\psi(x)dx = \int_0^1 \psi(x)T_k\Psi_\nu(x)dx = 0.</mrow>
                 </md>
             </p>
             <p>
@@ -1158,10 +1147,9 @@
                 <md>
                     <mrow>S_k\bigl(S_i\varphi_0(x) - \psi(x)\bigr) = 0</mrow>
                 </md>
-                d'où on conclut
-                <!-- The closing bracket after S_i\varphi_0(x is not printed (a gap stands where it belongs); kept as printed. -->
+                d'où on conclut<fn xml:id="fredholm-1903-corrected-16">The original prints no closing parenthesis on the left, an apparent typo.</fn>
                 <md>
-                    <mrow>S_i\varphi_0(x =\psi(x) + \sum_{\nu=1}^{n} a_\nu\Phi_\nu(x)</mrow>
+                    <mrow>S_i\varphi_0(x) =\psi(x) + \sum_{\nu=1}^{n} a_\nu\Phi_\nu(x)</mrow>
                 </md>
                 les <m>a_\nu</m> étant des nombres connus.
             </p>

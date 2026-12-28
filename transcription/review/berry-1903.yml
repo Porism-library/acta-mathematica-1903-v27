@@ -28,4 +28,14 @@ decisions:
     verdict: rejected
     cause: settled
     note: "The mark after 't ≧ 2' is where the line fades out (the 'or' that follows is faint), and it reads as a comma whose tail has worn off. The same separator is a comma in the m = 4 line and between the other alternatives on this line. It does not change the sense, so the comma stays."
+  - pdf_page: 172
+    where: 'p. 160'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'its presence effects'
+    corrected: 'its presence affects'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "Four findings, all on the faded lines of PDF 174, all rejected. The plain-looking > signs are ≧ with worn bars: the mathematics needs ≧, and the file's comments already record what the scan shows. The full stop after t ≧ 2 is a comma that has faded. The transcription is unchanged. Bash was not available in this session, so ./scan zoom could not be run: these decisions come from the whole-page image of PDF 174 and from checking the arithmetic."
+corrections: "2026-12-28: 1 apparent misprint, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

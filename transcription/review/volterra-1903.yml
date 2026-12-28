@@ -49,4 +49,95 @@ decisions:
     verdict: fixed
     cause: added
     note: "No bar is visible over the u at 300 dpi, though there is clear space above it. The bar over ȳ on PDF 125 prints plainly. The transcription had supplied the bar; it now keeps the printed u, with a comment that the display below has ū."
+  - pdf_page: 123
+    where: 'p. 111'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'limite supérieure, non aurons'
+    corrected: 'limite supérieure, nous aurons'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 125
+    where: 'p. 113, the integral'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\int_0^\xi \chi(1 - \xi)^{\frac{1}{2}} d\xi \tag{$7_'
+    corrected: '\int_0^\xi \chi(1 - \xi)\xi^{\frac{1}{2}} d\xi \tag{$7_'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 131
+    where: 'p. 119, the second line'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '+ \int_0^{\bar{u}} \chi(\xi) \frac{\partial}{\partial \xi} \left[ \frac{1}{(\bar{u}'
+    corrected: '+ \int_0^{\bar{u}} \psi(\xi) \frac{\partial}{\partial \xi} \left[ \frac{1}{(\bar{u}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 136
+    where: 'p. 124, the third fraction'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '= \frac{x_0}{\gamma}'
+    corrected: '= \frac{z_0}{\gamma}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 132
+    where: 'p. 120'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'que les fontions'
+    corrected: 'que les fonctions'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 121
+    where: 'p. 109'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'verifiée'
+    corrected: 'vérifiée'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 132
+    where: 'p. 120'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'Art. précédant'
+    corrected: 'Art. précédent'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 132
+    where: 'p. 120'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'une axe'
+    corrected: 'un axe'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 119
+    where: 'p. 107'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'Leurs succès'
+    corrected: 'Leur succès'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 117
+    where: 'p. 105'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'bien d''applications'
+    corrected: 'bien des applications'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "Six of the seven findings were real and are fixed: r² misread as x² (PDF 129), a semicolon (PDF 119), and four printed misprints or omissions now kept as printed with comments (\"non aurons\", (6_b), the (7_c) integrand, the unbarred u). The δ/∂ finding needs a book-wide ruling in conventions.md and is left as a question."
+corrections: "2026-12-28: 10 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

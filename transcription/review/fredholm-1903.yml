@@ -63,4 +63,149 @@ decisions:
     verdict: fixed
     cause: mended
     note: "The page prints 'S_iφ_0(x  =' with no closing bracket. The transcription had supplied the bracket. It is now kept as printed, with the comment changed to say so."
+  - pdf_page: 379
+    where: 'p. 367'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'l''équaton fonctionnelle fondamentale</title>'
+    corrected: 'l''équation fonctionnelle fondamentale</title>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 379
+    where: 'p. 367'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'd''équation linéaires'
+    corrected: 'd''équations linéaires'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 384
+    where: 'p. 372'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'forment une groupe'
+    corrected: 'forment un groupe'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 386
+    where: 'p. 374'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'Apellons'
+    corrected: 'Appelons'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 387
+    where: 'p. 375'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'quelles que soient les coefficients'
+    corrected: 'quels que soient les coefficients'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 382
+    where: 'p. 370, the second line'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\amp = f(\xi , \eta_1)\int'
+    corrected: '\amp = f(\xi_1 , \eta_1)\int'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 387
+    where: 'p. 375, the first case'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '0 \amp \text{si} \quad \lambda \neq 0, \\'
+    corrected: '0 \amp \text{si} \quad \lambda \neq \mu, \\'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 389
+    where: 'p. 377'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'a_n \\ x , b_1 \ldots b_n \end{pmatrix}dx = 0 \tag{15}'
+    corrected: 'a_n \\ x , b_2 \ldots b_n \end{pmatrix}dx = 0 \tag{15}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 395
+    where: 'p. 383'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\varphi(\tau , \eta)dt = f(\xi , \eta). \tag{$4_1$}'
+    corrected: '\varphi(\tau , \eta)d\tau = f(\xi , \eta). \tag{$4_1$}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 395
+    where: 'p. 383'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\varphi_{n-1}(\tau , \eta)dt'
+    corrected: '\varphi_{n-1}(\tau , \eta)d\tau'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 401
+    where: 'p. 389'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'S_i\Phi_\lambda(x) = \sum_{n=1}^{n}'
+    corrected: 'S_i\Phi_\lambda(x) = \sum_{\mu=1}^{n}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 398
+    where: 'p. 386'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\nu\alpha - \nu + 1 \lt 0'
+    corrected: '\nu\alpha - \nu + 1 \gt 0'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 399
+    where: 'p. 387'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'prèsque'
+    corrected: 'presque'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 401
+    where: 'p. 389, the second line'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\int_0^1 \psi_\nu(x)S_k\psi(x)dx.</mrow>'
+    corrected: '\int_0^1 \Psi_\nu(x)S_k\psi(x)dx.</mrow>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 401
+    where: 'p. 389'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\int_0^1 \psi_\nu(x)S_k\psi(x)dx = \int_0^1 \psi(x)T_k\psi_\nu(x)dx'
+    corrected: '\int_0^1 \Psi_\nu(x)S_k\psi(x)dx = \int_0^1 \psi(x)T_k\Psi_\nu(x)dx'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 401
+    where: 'p. 389'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'S_i\varphi_0(x =\psi(x)'
+    corrected: 'S_i\varphi_0(x) =\psi(x)'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "Fixed: two OCR 'parait' changed to 'paraît'. Printed misprints restored as printed, with comments: the missing bracket on PDF 401; italic a for α on PDFs 397–398 (1/(1 − a), and the exponent (n−1)a−n+2) and on PDF 399 (λa/n, 1/(1 − a/n)), the last two confirmed on the 400 dpi photographs. A misprint comment was added for 'équaton' (PDF 379). One question remains open: the unsettled δ/∂ rule in §§ 3–4. The photograph of PDF 391 shows the ∂ form clearly, but there is no δ or ∂ nearby to compare it with."
+corrections: "2026-12-28: 16 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

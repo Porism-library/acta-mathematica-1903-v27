@@ -7,4 +7,41 @@ decisions:
     verdict: fixed
     cause: mended
     note: "The italic word has no circumflex on the page; the upright 'entraîne' a few lines above shows its circumflex clearly at the same 150 dpi. The transcription had silently put the accent in. Now kept as printed, 'entraine', with a comment, as the entry already does for 'divergentee', 'a' and 'méme'. This was checked on the 150 dpi page image only: ./scan zoom could not be run in this session, so a closer look would confirm it."
+  - pdf_page: 189
+    where: 'p. 177'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'positifs et divergentee'
+    corrected: 'positifs et divergente'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 191
+    where: 'p. 179'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'conduit Abel a ce'
+    corrected: 'conduit Abel à ce'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 191
+    where: 'p. 179'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'est en méme temps'
+    corrected: 'est en même temps'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 192
+    where: 'p. 180, the second term'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '(\xi_1 - \xi_2) t_1'
+    corrected: '(\xi_2 - \xi_1) t_1'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The reviewer's one finding (an italic 'entraine' on PDF 190 printed without its circumflex) is confirmed at 150 dpi and the misprint is now kept as printed, with a comment. I could not run ./scan zoom in this session, so I made no higher-resolution check. I found no other errors."
+corrections: "2026-12-28: 4 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."
