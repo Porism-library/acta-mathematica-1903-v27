@@ -8,7 +8,7 @@
     <introduction>
         <!-- Original: 1. (an article number before § I; PreTeXt allows no division or paragraphs in an introduction, so the number is kept as text) -->
             <p xml:id="volterra-1903-intro-1">
-                1. Abel a été amené par un problème de mécanique à envisager pour la première fois la question de l'inversion des intégrales définies. En effet c'est le problème des <em>tautochrones</em> généralisé qui l'a conduit, par un vrai coup de génie, à sa célèbre formule d'inversion qui se trouve dans le mémoire qu'il a publié en 1823 sous le titre: <articletitle>Solution de quelques problèmes à l'aide d'intégrales définies</articletitle><!-- Original: footnote 1, page 105 --><fn xml:id="volterra-1903-fn-abel"><pubtitle>Magazin for Naturvidenskaberne</pubtitle>, Aargang I, Bind 2, Christiania 1823. <mdash/> <pubtitle>Oeuvres</pubtitle>, Christiania 1881, T. 1er page 11. Voir aussi le Mémoire: <articletitle>Resolution d'un problème de Mécanique</articletitle>. <pubtitle>Journ. f. d. reine und ang. Math.</pubtitle> her. v. Crelle, Bd. 1, Berlin 1826. <mdash/> <pubtitle>Oeuvres</pubtitle>, Christiania 1881. T. 1er page 97.<!-- The footnote prints two paragraphs ("Voir aussi ..." begins the second); fn holds no paragraphs, so they run on. "1er" is printed with a superscript "er". --></fn>. Cette formule qui correspond à un cas très-particulier d'inversion a reçu bien d'applications dans beaucoup de questions de physique mathématique, de mécanique et d'analyse. Liouville peu de temps après Abel, et sans connaître son résultat, a tâché de résoudre une classe intéressante de questions par l'invention d'un nouveau calcul qu'il appelait des différentielles à indices quelconques.
+                1. Abel a été amené par un problème de mécanique à envisager pour la première fois la question de l'inversion des intégrales définies. En effet c'est le problème des <em>tautochrones</em> généralisé qui l'a conduit, par un vrai coup de génie, à sa célèbre formule d'inversion qui se trouve dans le mémoire qu'il a publié en 1823 sous le titre: <articletitle>Solution de quelques problèmes à l'aide d'intégrales définies</articletitle><!-- Original: footnote 1, page 105 --><fn xml:id="volterra-1903-fn-abel"><pubtitle>Magazin for Naturvidenskaberne</pubtitle>, Aargang I, Bind 2, Christiania 1823. <mdash/> <pubtitle>Oeuvres</pubtitle>, Christiania 1881, T. 1er page 11. Voir aussi le Mémoire: <articletitle>Resolution d'un problème de Mécanique</articletitle>. <pubtitle>Journ. f. d. reine und ang. Math.</pubtitle> her. v. Crelle, Bd. 1, Berlin 1826. <mdash/> <pubtitle>Oeuvres</pubtitle>, Christiania 1881. T. 1er page 97.</fn>. Cette formule qui correspond à un cas très-particulier d'inversion a reçu bien des applications<fn xml:id="volterra-1903-corrected-1">The original prints <q>bien d'applications</q>, an apparent typo.</fn> dans beaucoup de questions de physique mathématique, de mécanique et d'analyse. Liouville peu de temps après Abel, et sans connaître son résultat, a tâché de résoudre une classe intéressante de questions par l'invention d'un nouveau calcul qu'il appelait des différentielles à indices quelconques.
             </p>
             <p>
                 Mais les formules de Liouville ne sont que des transformations de celle d'Abel.
@@ -38,10 +38,10 @@
                 déterminer des figures d'équilibre. Les calculs classiques de Mac-Laurin et de Jacobi, par exemple, ne sont que des vérifications que les ellipsoïdes peuvent être des figures d'équilibre. C'est pourquoi il y a un vrai intérêt à établir que certaines formes ou certaines stratifications sont impossibles. Mais dans la plupart des cas ces propositions négatives ne s'obtiennent qu'avec beaucoup d'effort.
             </p>
             <p>
-                Entre toutes ces propositions il y en a une qu'il est intéressant de mettre hors de doute d'une manière rigoureuse et complète. Rapportons nous aux méthodes de Mac Laurin et de Jacobi. Leurs succès ressort de la forme extrêmement simple du potentiel d'un ellipsoïde homogène. Or l'expression du potentiel reste aussi simple lorsque l'ellipsoïde étant hétérogène est stratifié par couches homothétiques et concentriques. Il s'agit donc de vérifier s'il y a des figures d'équilibre des fluides ainsi stratifiés.
+                Entre toutes ces propositions il y en a une qu'il est intéressant de mettre hors de doute d'une manière rigoureuse et complète. Rapportons nous aux méthodes de Mac Laurin et de Jacobi. Leur succès<fn xml:id="volterra-1903-corrected-2">The original prints <q>Leurs</q>, an apparent typo.</fn> ressort de la forme extrêmement simple du potentiel d'un ellipsoïde homogène. Or l'expression du potentiel reste aussi simple lorsque l'ellipsoïde étant hétérogène est stratifié par couches homothétiques et concentriques. Il s'agit donc de vérifier s'il y a des figures d'équilibre des fluides ainsi stratifiés.
             </p>
             <p>
-                Au premier abord cette question semble déja tranchée d'une manière négative par les remarquables résultats de M. Henry et de M. Poincaré; mais puisque ces auteurs se rapportent à une masse discontinue, on comprend, si on regarde plus de près, que la proposition n'est pas encore complète<!-- Original: footnote 1, page 107 --><fn xml:id="volterra-1903-fn-note-1">Voir la <xref ref="volterra-1903-note-1" text="custom">1ère Note</xref> à la fin du Mémoire.<!-- "1ère" is printed with a superscript "ère". --></fn>.
+                Au premier abord cette question semble déja tranchée d'une manière négative par les remarquables résultats de M. Henry et de M. Poincaré; mais puisque ces auteurs se rapportent à une masse discontinue, on comprend, si on regarde plus de près, que la proposition n'est pas encore complète<!-- Original: footnote 1, page 107 --><fn xml:id="volterra-1903-fn-note-1">Voir la <xref ref="volterra-1903-note-1" text="custom">1ère Note</xref> à la fin du Mémoire.</fn>.
             </p>
             <p>
                 Le but de ce mémoire est d'établir d'une manière générale cette proposition négative. C'est la généralité qu'on laisse à la densité qui engendre la difficulté de la question<!-- Original: footnote 2, page 107 --><fn xml:id="volterra-1903-fn-notes-2-3">Voir la <xref ref="volterra-1903-note-2" text="custom">IIème</xref> et la <xref ref="volterra-1903-note-3" text="custom">IIIème Note</xref> à la fin du Mémoire.</fn>. En effet on ne peut pas employer les procédés de M. Henry et de M. Poincaré, et dès qu'on impose à la densité la seule condition d'être une fonction intégrable, on tombe sur un problème d'inversion qui n'est soluble que par des méthodes nouvelles.
@@ -100,7 +100,7 @@
                 <md>
                     <mrow>0 \lt h_0 \lt h_1 \lt 1</mrow>
                 </md>
-                <m>\rho(h)</m> étant constant pour toutes les valeurs de <m>h</m> comprises entre <m>h_0</m> et <m>h_1</m>; et le cas où cette condition n'est pas verifiée.
+                <m>\rho(h)</m> étant constant pour toutes les valeurs de <m>h</m> comprises entre <m>h_0</m> et <m>h_1</m>; et le cas où cette condition n'est pas vérifiée<fn xml:id="volterra-1903-corrected-3">The original prints <q>verifiée</q>, an apparent typo.</fn>.
             </p>
             <p>
                 Dans le premier cas on peut démontrer que l'équilibre de la masse fluide n'est pas possible, en réduisant ce cas à celui envisagé par M. Poincaré. En effet, si l'équilibre était possible, il subsisterait même en retranchant la portion de fluide comprise entre la surface libre et l'ellipsoïde qui correspond au paramètre <m>h_0</m>. Alors on trouverait un fluide dont la partie externe est homogène et en même temps est comprise entre deux ellipsoïdes qui ne sont pas homofocaux. Cette condition est incompatible avec l'équilibre<!-- Original: footnote 1, page 109 --><fn xml:id="volterra-1903-fn-poincare"><pubtitle>Journal de Mathématiques</pubtitle> fondé par J. Liouville. IV Série. T. VI, 1890, page 69.</fn>.
@@ -136,8 +136,7 @@
             <p>
                 En effet pour <m>a = b = c</m>, on aurait
                 <md>
-                    <!-- As printed: the third term of both numerators is x^2 (the line below has z^2). -->
-                    <mrow>\mu = 1 - \frac{x^2 + y^2 + x^2}{a^2 + \lambda} \qquad h = 1 - \frac{x^2 + y^2 + x^2}{a^2}</mrow>
+                    <mrow>\mu = 1 - \frac{x^2 + y^2 + z^2}{a^2 + \lambda} \qquad h = 1 - \frac{x^2 + y^2 + z^2}{a^2}</mrow>
                 </md>
                 c'est pourquoi <m>V</m> et <m>\psi</m> seraient des fonctions de <m>x^2 + y^2 + z^2</m>.
             </p>
@@ -224,7 +223,7 @@
                 <md>
                     <mrow>\int_0^{\frac{r^2}{a^2} + \frac{z^2}{c^2}} \chi(1 - \xi) \frac{\lambda}{(a^2 + \lambda)^2 (c^2 + \lambda)^{\frac{3}{2}} \theta} d\xi = \frac{\omega^2}{2(a^2 - c^2)} .</mrow>
                 </md>
-                Si nous dérivons par rapport à <m>r^2</m> et à <m>z^2</m> en remarquant que la quantité sous l'intégrale s'annule à la limite supérieure, non aurons<!-- As printed: "non" (for "nous"). -->
+                Si nous dérivons par rapport à <m>r^2</m> et à <m>z^2</m> en remarquant que la quantité sous l'intégrale s'annule à la limite supérieure, nous aurons<fn xml:id="volterra-1903-corrected-4">The original prints <q>non</q>, an apparent typo.</fn>
                 <md>
                     <mrow xml:id="volterra-1903-eq-II-6">\int_0^{\frac{r^2}{a^2} + \frac{z^2}{c^2}} \chi(1 - \xi) \frac{\partial}{\partial r^2} \left[ \frac{\lambda}{(a^2 + \lambda)^2 (c^2 + \lambda)^{\frac{3}{2}} \theta} \right] d\xi = 0 . \tag{6}</mrow>
                 </md>
@@ -289,10 +288,9 @@
                 </md>
                 <md>
                     <mrow xml:id="volterra-1903-eq-II-6pc">\int_0^y \psi(\xi) \frac{\partial}{\partial \xi} \frac{y - \xi}{(y - \varepsilon \xi)^{\frac{5}{2}}} d\xi = 0 , \tag{$6'_{\mathrm{c}}$}</mrow>
-                </md>
+                </md><fn xml:id="volterra-1903-corrected-5">The original prints no <m>\xi</m> under the exponent <m>\frac{1}{2}</m> in the integral, an apparent misprint. Equation (7b) shows it.</fn>
                 <md>
-                    <!-- As printed: the integrand is χ(1 − ξ)^{1/2}, with no factor ξ; (7_b) and (5) of § III have χ(1 − ξ)ξ^{1/2}. -->
-                    <mrow xml:id="volterra-1903-eq-II-7c">\psi(\xi) = - \chi(1 - \xi) \xi^{\frac{3}{2}} + \frac{3}{2} \int_0^\xi \chi(1 - \xi)^{\frac{1}{2}} d\xi \tag{$7_{\mathrm{c}}$}</mrow>
+                    <mrow xml:id="volterra-1903-eq-II-7c">\psi(\xi) = - \chi(1 - \xi) \xi^{\frac{3}{2}} + \frac{3}{2} \int_0^\xi \chi(1 - \xi)\xi^{\frac{1}{2}} d\xi \tag{$7_{\mathrm{c}}$}</mrow>
                 </md>
                 Il est évident que <m>\psi(\xi)</m> et <m>\chi(1 - \xi)</m> sont des fonctions continues pour les mêmes valeurs de <m>\xi</m>.
             </p>
@@ -302,7 +300,7 @@
         <subsection xml:id="volterra-1903-sec-II-art-4">
             <title/>
             <p>
-                Cela posé dérivons l'équation <xref ref="volterra-1903-eq-II-6b" text="custom">(<m>6_{\mathrm{b}}</m>)</xref><!-- As printed: (6_b); the display that follows has ψ, as in (6_c). --> par rapport à <m>y</m>.
+                Cela posé dérivons l'équation <xref ref="volterra-1903-eq-II-6c" text="custom">(<m>6_{\mathrm{b}}</m>)</xref><!-- As printed: (6_b); the display that follows has ψ, as in (6_c). --> par rapport à <m>y</m>.
             </p>
             <p>
                 <m>\bar{y}</m> étant une valeur de <m>y</m> pour laquelle <m>f(y)</m> est continue, on aura
@@ -538,11 +536,10 @@
                 Dérivons <xref ref="volterra-1903-eq-III-4p" text="custom">(4')</xref> par rapport à <m>u</m>.
             </p>
             <p>
-                <m>u</m><!-- As printed: no bar over u (the display below has ū). --> étant un point de continuité de <m>\psi</m>, on aura
+                <m>\bar{u}</m> étant un point de continuité de <m>\psi</m>, on aura<fn xml:id="volterra-1903-corrected-6">The original prints <m>\chi</m> in the second line, an apparent misprint.</fn>
                 <md>
-                    <!-- As printed: the integrand of the second line has χ(ξ) where the equations (4') to (4''') have ψ(ξ). -->
                     <mrow>0 = - \psi(\bar{u}) \frac{1}{\bar{u}^2 (1 - \varepsilon_1)^{\frac{3}{2}} (1 - \varepsilon_2)^{\frac{1}{2}}}</mrow>
-                    <mrow>+ \int_0^{\bar{u}} \chi(\xi) \frac{\partial}{\partial \xi} \left[ \frac{1}{(\bar{u} - \varepsilon_1 \xi)^{\frac{3}{2}} (\bar{u} - \varepsilon_2 \xi)^{\frac{1}{2}}} - \frac{3}{2} \frac{\bar{u} - \xi}{(\bar{u} - \varepsilon_1 \xi)^{\frac{5}{2}} (\bar{u} - \varepsilon_2 \xi)^{\frac{1}{2}}} - \frac{1}{2} \frac{\bar{u} - \xi}{(\bar{u} - \varepsilon_1 \xi)^{\frac{3}{2}} (\bar{u} - \varepsilon_2 \xi)^{\frac{3}{2}}} \right] d\xi .</mrow>
+                    <mrow>+ \int_0^{\bar{u}} \psi(\xi) \frac{\partial}{\partial \xi} \left[ \frac{1}{(\bar{u} - \varepsilon_1 \xi)^{\frac{3}{2}} (\bar{u} - \varepsilon_2 \xi)^{\frac{1}{2}}} - \frac{3}{2} \frac{\bar{u} - \xi}{(\bar{u} - \varepsilon_1 \xi)^{\frac{5}{2}} (\bar{u} - \varepsilon_2 \xi)^{\frac{1}{2}}} - \frac{1}{2} \frac{\bar{u} - \xi}{(\bar{u} - \varepsilon_1 \xi)^{\frac{3}{2}} (\bar{u} - \varepsilon_2 \xi)^{\frac{3}{2}}} \right] d\xi .</mrow>
                 </md>
             </p>
             <p>
@@ -554,7 +551,7 @@
             </p>
             <!-- page 120 (PDF 132) -->
             <p>
-                En répétant la discussion que nous avons faite dans l'<xref ref="volterra-1903-sec-II" text="custom">Art. précédant</xref>, on trouve qu'on peut toujours supposer que les fontions <m>\chi(1 - \xi)</m>, <m>\rho(1 - \xi)</m>, <m>\psi(\xi)</m> soient continues pour <m>0 \lt \xi \lt 1</m>.
+                En répétant la discussion que nous avons faite dans l'<xref ref="volterra-1903-sec-II" text="custom">Art. précédent</xref><fn xml:id="volterra-1903-corrected-7">The original prints <q>précédant</q>, an apparent typo.</fn>, on trouve qu'on peut toujours supposer que les fonctions<fn xml:id="volterra-1903-corrected-8">The original prints <q>fontions</q>, an apparent typo.</fn> <m>\chi(1 - \xi)</m>, <m>\rho(1 - \xi)</m>, <m>\psi(\xi)</m> soient continues pour <m>0 \lt \xi \lt 1</m>.
             </p>
             <p>
                 Or <m>\frac{1}{(u - \varepsilon_1 \xi)^{\frac{3}{2}} (u - \varepsilon_2 \xi)^{\frac{1}{2}}}</m> est une fonction croissante par rapport à <m>\xi</m>, étant <m>0 \lt \xi \lt u</m>; par suite l'équation <xref ref="volterra-1903-eq-III-6" text="custom">(6)</xref> s'écrira
@@ -582,9 +579,8 @@
     <!-- Original: Note Ière (renumbered 4) -->
     <section xml:id="volterra-1903-note-1">
         <title>Note Ière</title>
-        <!-- "ère" is printed as a superscript. -->
         <p>
-            On peut montrer d'une manière très-simple que les raisonnements qu'on fait dans le cas de l'ellipsoïde discontinu, c'est à dire formé par un nombre fini de couches homogènes de densités différentes superposées les unes aux autres, ne peuvent pas s'appliquer, en général, au cas de l'ellipsoïde continu. Pour cela nous allons donner une démonstration directe, fort-simple, de la proposition qu'un ellipsoïde discontinu formé par <m>n</m> couches homogènes limitées par des ellipsoïdes homothétiques et concentriques, ne peut pas être en équilibre lorsqu'il tourne avec une vitesse constante autour d'une axe. On verra tout de suite que cette démonstration élémentaire ne peut pas s'étendre au cas où le nombre des couches augmente indéfiniment jusqu'à former un ellipsoïde continu.
+            On peut montrer d'une manière très-simple que les raisonnements qu'on fait dans le cas de l'ellipsoïde discontinu, c'est à dire formé par un nombre fini de couches homogènes de densités différentes superposées les unes aux autres, ne peuvent pas s'appliquer, en général, au cas de l'ellipsoïde continu. Pour cela nous allons donner une démonstration directe, fort-simple, de la proposition qu'un ellipsoïde discontinu formé par <m>n</m> couches homogènes limitées par des ellipsoïdes homothétiques et concentriques, ne peut pas être en équilibre lorsqu'il tourne avec une vitesse constante autour d'un axe<fn xml:id="volterra-1903-corrected-9">The original prints <q>une axe</q>, an apparent typo.</fn>. On verra tout de suite que cette démonstration élémentaire ne peut pas s'étendre au cas où le nombre des couches augmente indéfiniment jusqu'à former un ellipsoïde continu.
         </p>
         <!-- page 121 (PDF 133) -->
         <p>
@@ -687,10 +683,9 @@
                 <mrow>- \frac{\omega^2}{2} \{ (x - x_0)^2 (\beta^2 + \gamma^2) + (y - y_0)^2 (\gamma^2 + \alpha^2) + (z - z_0)^2 (\alpha^2 + \beta^2)</mrow>
                 <mrow>- 2(y - y_0)(z - z_0)\beta\gamma - 2(z - z_0)(x - x_0)\gamma\alpha - 2(x - x_0)(y - y_0)\alpha\beta \} .</mrow>
             </md>
-            Or puisque le premier membre de l'équation <xref ref="volterra-1903-eq-A" text="custom">(A)</xref> et <m>\psi(h)</m> ne changent pas, en changeant le signe des quantités <m>x, y, z</m>, il faut que l'on ait
+            Or puisque le premier membre de l'équation <xref ref="volterra-1903-eq-A" text="custom">(A)</xref> et <m>\psi(h)</m> ne changent pas, en changeant le signe des quantités <m>x, y, z</m>, il faut que l'on ait<fn xml:id="volterra-1903-corrected-10">The original prints <m>x_0</m> in the third fraction, an apparent misprint.</fn>
             <md>
-                <!-- As printed: the third numerator is x_0. -->
-                <mrow>\frac{x_0}{\alpha} = \frac{y_0}{\beta} = \frac{x_0}{\gamma}</mrow>
+                <mrow>\frac{x_0}{\alpha} = \frac{y_0}{\beta} = \frac{z_0}{\gamma}</mrow>
             </md>
             et que deux des cosinus <m>\alpha, \beta, \gamma</m> soient nuls.
         </p>

@@ -14,4 +14,14 @@ decisions:
     cause: glyph
     glyphs: ["\\geqq", "\\geq"]
     note: "The page prints ≥ with a single bar; \\geqq (two bars) replaced by \\geq."
+  - pdf_page: 328
+    where: 'p. 316'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'au cas on'
+    corrected: 'au cas où'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "Of the two findings, one was fixed: \\geqq became \\geq in the § 4 display (PDF 327). The other was rejected: the supplied lower limit 0 in the footnote on PDF 326 stays, because it is a worn mark whose only sensible reading is 0 and the file already says so in a comment."
+corrections: "2026-12-28: 1 apparent misprint, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

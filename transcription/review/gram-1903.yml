@@ -8,4 +8,140 @@ decisions:
     cause: glyph
     glyphs: ["x", "\\alpha"]
     note: "The archive's full-size photograph (zooms dalpha-display, dalpha-close) shows a sharp, unbroken dα: a closed round bowl with a short tail at the right, set upright and wider than an x. The x's in the same display (x^{s-1}, 1/x; zoom x-power-same-display) and the dx of the next display (dx-next-display2) and of (I'') (dx-eqIIp) are all two crossed curves with no bowl. The clean α's on PDF 304 (α_1, α_2, α_3; zoom alpha-304-display3) have exactly the same bowl-and-tail shape. So the page prints dα, a misprint for dx (as with the dt printed in (I')). This rests on the photograph, not on the mathematics. Set as d\\alpha with an 'As printed' comment. The old comment saying the strokes cross at 1200 dpi was wrong and is taken out."
+  - pdf_page: 302
+    where: 'p. 290'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'x^{s-1}\, d\alpha</mrow>'
+    corrected: 'x^{s-1}\, dx</mrow>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 302
+    where: 'p. 290'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'x^{s-1}\, dt, \quad \text{pour }'
+    corrected: 'x^{s-1}\, dx, \quad \text{pour }'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 302
+    where: 'p. 290'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'L''integrale'
+    corrected: 'L''intégrale'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 302
+    where: 'p. 290'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{s^2}{\lfact{2}} (lx)^2 + \ldots\right) dx = I_1'
+    corrected: '\frac{s^2}{\lfact{2}} (lx)^2 + \ldots\right) = I_1'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 303
+    where: 'p. 291, the first integral'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '= \int \varphi(x) - \frac{1}{2} \varphi(x) + 2'
+    corrected: '= \int \varphi(x)\,dx - \frac{1}{2} \varphi(x) + 2'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 315
+    where: 'p. 303'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'le même signe que <m>S''(\gamma)</m>'
+    corrected: 'le même signe que <m>S''(\gamma_\nu)</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 301
+    where: 'p. 289'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'précisement'
+    corrected: 'précisément'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 303
+    where: 'p. 291'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'déstiné'
+    corrected: 'destiné'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 304
+    where: 'p. 292'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'a été présenté a l''Académie'
+    corrected: 'a été présenté à l''Académie'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 310
+    where: 'p. 298'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'mon calcul m''a fournis'
+    corrected: 'mon calcul m''a fourni'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 310
+    where: 'p. 298'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'fonctionelle'
+    corrected: 'fonctionnelle'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 313
+    where: 'p. 301'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'rappellant'
+    corrected: 'rappelant'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 312
+    where: 'p. 300'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'termes d''ordres inférieures'
+    corrected: 'termes d''ordres inférieurs'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 315
+    where: 'p. 303'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'qu''il y à'
+    corrected: 'qu''il y a'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 303
+    where: 'p. 291'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'la reste'
+    corrected: 'le reste'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "One finding: the differential in the worn integral on PDF 302. The full-size photograph clearly shows a misprinted dα, the same shape as the book's α on PDF 304. It is now transcribed as printed with a misprint comment, and the decision is fixed. There were no other questions and nothing else changed."
+corrections: "2026-12-28: 15 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

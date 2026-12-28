@@ -7,7 +7,7 @@
 
     <!-- page 289 (PDF 301) -->
     <p>
-        Le génie d'Abel se manifesta non seulement dans la force gigantique qu'il sût appliquer pour approfondir les problèmes qu'il prit pour objets de ses recherches, mais aussi bien dans l'intuition remarquable qui lui fit saisir précisement ces problèmes dont la solution devait conduire à des résultats féconds pour l'avenir. Il ne doit donc pas nous étonner de trouver Abel dans la liste des analystes qui ont préparé la terre pour la théorie de la fonction Zéta, une des plus remarquables acquisitions de l'analyse moderne.
+        Le génie d'Abel se manifesta non seulement dans la force gigantique qu'il sût appliquer pour approfondir les problèmes qu'il prit pour objets de ses recherches, mais aussi bien dans l'intuition remarquable qui lui fit saisir précisément<fn xml:id="gram-1903-corrected-1">The original prints <q>précisement</q>, an apparent typo.</fn> ces problèmes dont la solution devait conduire à des résultats féconds pour l'avenir. Il ne doit donc pas nous étonner de trouver Abel dans la liste des analystes qui ont préparé la terre pour la théorie de la fonction Zéta, une des plus remarquables acquisitions de l'analyse moderne.
     </p>
     <p>
         A la vérité les Oeuvres d'Abel renferment plusieurs mémoires concernant cette matière; surtout ceux qui portent les numéros II et IV du Tome 1, et I du Tome 2 de l'édition nouvelle contiennent assez de choses dignes d'intérêt. Sans entrer dans des détails je rappellerai particulièrement l'attention sur deux formules fondamentales qu'on y trouve.
@@ -21,29 +21,27 @@
         </md>
         sur laquelle Abel est conduit en cherchant une expression des nombres de Bernoulli au moyen d'intégrales définies. Comme on sait, c'est cette intégrale que Riemann a prise pour départ de sa théorie générale et plus
         <!-- page 290 (PDF 302) -->
-        tard feu M. Hermite<!-- Original: footnote 1, page 290 --><fn xml:id="gram-1903-fn-hermite"><pubtitle>Comptes rendus</pubtitle> 1885, p. 112.</fn> montra comment on en peut déduire une expression qui conserve sa validité sur le plan tout entier. Il suffit de faire la décomposition <m>\int_{0}^{\infty} = \int_{0}^{1} + \int_{1}^{\infty}</m> pour établir la formule générale:
+        tard feu M. Hermite<!-- Original: footnote 1, page 290 --><fn xml:id="gram-1903-fn-hermite"><pubtitle>Comptes rendus</pubtitle> 1885, p. 112.</fn> montra comment on en peut déduire une expression qui conserve sa validité sur le plan tout entier. Il suffit de faire la décomposition <m>\int_{0}^{\infty} = \int_{0}^{1} + \int_{1}^{\infty}</m> pour établir la formule générale:<fn xml:id="gram-1903-corrected-2">The original prints <m>dx</m> a second time at the end, an apparent misprint. The differential stands in the fraction already.</fn>
         <!-- The upper limit of the integral in the second line is faint; read as the infinity sign, after the decomposition just above. -->
         <md>
-            <mrow>\Gamma(s)\zeta(s) = \frac{1}{s-1} - \frac{1}{2s} + \frac{B_1}{2} \cdot \frac{1}{s+1} - \frac{B_3}{4} \cdot \frac{1}{s+3} + \ldots</mrow>
-            <mrow>+ \int_{1}^{\infty} \frac{dx}{x(e^{x} - 1)} \left(1 + \frac{s}{1}\, lx + \frac{s^2}{2} (lx)^2 + \ldots\right) dx = I_1 + I_2,</mrow>
+            <mrow>\Gamma(s)\zeta(s) = \frac{1}{s-1} - \frac{1}{2s} + \frac{B_1}{\lfact{2}} \cdot \frac{1}{s+1} - \frac{B_3}{\lfact{4}} \cdot \frac{1}{s+3} + \ldots</mrow>
+            <mrow>+ \int_{1}^{\infty} \frac{dx}{x(e^{x} - 1)} \left(1 + \frac{s}{1}\, lx + \frac{s^2}{\lfact{2}} (lx)^2 + \ldots\right) = I_1 + I_2,</mrow>
         </md>
         <m>B_1, B_3, \ldots</m> désignant les nombres de Bernoulli, <m>I_1</m> et <m>I_2</m> les parties correspondantes à chaque intégrale respectivement.
     </p>
     <p>
-        L'integrale <xref ref="gram-1903-eq-I" text="custom">(I)</xref> n'a aucun sens que quand la partie réelle de <m>s</m> surpasse l'unité positive. Quand <m>0 \lt R(s) \lt 1</m> l'intégrale
-        <!-- As printed: the differential is d alpha, though the variable is x. -->
+        L'intégrale<fn xml:id="gram-1903-corrected-3">The original prints <q>L'integrale</q>, an apparent typo.</fn> <xref ref="gram-1903-eq-I" text="custom">(I)</xref> n'a aucun sens que quand la partie réelle de <m>s</m> surpasse l'unité positive. Quand <m>0 \lt R(s) \lt 1</m> l'intégrale<fn xml:id="gram-1903-corrected-4">The original prints <m>d\alpha</m>, an apparent misprint.</fn>
         <md>
-            <mrow>\int_{0}^{1} \left(\frac{1}{e^{x} - 1} - \frac{1}{x}\right) x^{s-1}\, d\alpha</mrow>
+            <mrow>\int_{0}^{1} \left(\frac{1}{e^{x} - 1} - \frac{1}{x}\right) x^{s-1}\, dx</mrow>
         </md>
         reste finie et a la valeur <m>I_1 - \frac{1}{s-1}</m>. En même temps <m>I_2 + \frac{1}{s-1}</m> peut s'écrire
         <md>
             <mrow>\int_{1}^{\infty} \left(\frac{1}{e^{x} - 1} - \frac{1}{x}\right) x^{s-1}\, dx,</mrow>
         </md>
-        donc
+        donc<fn xml:id="gram-1903-corrected-5">The original prints <m>dt</m>, an apparent misprint.</fn>
         <!-- Original: (I') -->
-        <!-- As printed: the differential is dt, though the variable is x. -->
         <md>
-            <mrow xml:id="gram-1903-eq-Ip">\Gamma(s)\zeta(s) = \int_{0}^{\infty} \left(\frac{1}{e^{x} - 1} - \frac{1}{x}\right) x^{s-1}\, dt, \quad \text{pour } 0 \lt R(s) \lt 1. \tag{I'}</mrow>
+            <mrow xml:id="gram-1903-eq-Ip">\Gamma(s)\zeta(s) = \int_{0}^{\infty} \left(\frac{1}{e^{x} - 1} - \frac{1}{x}\right) x^{s-1}\, dx, \quad \text{pour } 0 \lt R(s) \lt 1. \tag{I'}</mrow>
         </md>
         Également
         <!-- The limits of this integral are faint; read 0 and the infinity sign. -->
@@ -66,10 +64,10 @@
         et ainsi de suite.
     </p>
     <p>
-        Une autre formule de grande valeur pour la théorie de la fonction Zéta et qui tout-à-fait appartient à Abel est la formule remarquable de sommation qu'il écrit ainsi:
+        Une autre formule de grande valeur pour la théorie de la fonction Zéta et qui tout-à-fait appartient à Abel est la formule remarquable de sommation qu'il écrit ainsi:<fn xml:id="gram-1903-corrected-6">The original prints no <m>dx</m> in the first integral, an apparent misprint.</fn>
         <!-- Original: (II) -->
         <md>
-            <mrow xml:id="gram-1903-eq-II">\sum \varphi(x) = \int \varphi(x) - \frac{1}{2} \varphi(x) + 2 \int_{0}^{\infty} \frac{dt}{e^{2\pi t} - 1} \, \frac{\varphi(x + ti) - \varphi(x - ti)}{2i}. \tag{II}</mrow>
+            <mrow xml:id="gram-1903-eq-II">\sum \varphi(x) = \int \varphi(x)\,dx - \frac{1}{2} \varphi(x) + 2 \int_{0}^{\infty} \frac{dt}{e^{2\pi t} - 1} \, \frac{\varphi(x + ti) - \varphi(x - ti)}{2i}. \tag{II}</mrow>
         </md>
     </p>
     <p>
@@ -79,12 +77,12 @@
             <mrow>(n + 1)^{-s} + (n + 2)^{-s} + \ldots</mrow>
             <mrow>= \int_{n}^{\infty} x^{-s}\, dx - \frac{1}{2} n^{-s} + 2 \int_{0}^{\infty} \frac{dt}{e^{2\pi t} - 1} \, \frac{(n + ti)^{-s} - (n - ti)^{-s}}{2i},</mrow>
         </md>
-        la forme particulière de <xref ref="gram-1903-eq-II" text="custom">(II)</xref> qu'il faut appliquer dans la recherche de <m>\zeta(s)</m>. En outre, la valeur principale de cette formule consiste en ce qu'elle donne le moyen pour évaluer la reste dans la formule générale de sommation de Euler et Maclaurin, qui fournit le procédé le plus expéditif pour le calcul de <m>\zeta(s)</m>.
+        la forme particulière de <xref ref="gram-1903-eq-II" text="custom">(II)</xref> qu'il faut appliquer dans la recherche de <m>\zeta(s)</m>. En outre, la valeur principale de cette formule consiste en ce qu'elle donne le moyen pour évaluer le reste<fn xml:id="gram-1903-corrected-7">The original prints <q>la reste</q>, an apparent typo.</fn> dans la formule générale de sommation de Euler et Maclaurin, qui fournit le procédé le plus expéditif pour le calcul de <m>\zeta(s)</m>.
     </p>
     <p>
-        Il ne semble donc pas mal à propos dans ce volume des <pubtitle>Acta Mathematica</pubtitle>, déstiné à honorer le nom immortel de Abel, d'insérer la note suivante qui certainement touche un des problèmes les plus intricats du jour mais dont la méthode se rattache assez étroitement aux recherches
+        Il ne semble donc pas mal à propos dans ce volume des <pubtitle>Acta Mathematica</pubtitle>, destiné<fn xml:id="gram-1903-corrected-8">The original prints <q>déstiné</q>, an apparent typo.</fn> à honorer le nom immortel de Abel, d'insérer la note suivante qui certainement touche un des problèmes les plus intricats du jour mais dont la méthode se rattache assez étroitement aux recherches
         <!-- page 292 (PDF 304) -->
-        d'Abel lui-même. Le mémoire qui suit a été présenté a l'Académie de Copenhague le 7 février de cette année et est inséré dans le premier fascicule du Bulletin de cette Académie pour 1902.
+        d'Abel lui-même. Le mémoire qui suit a été présenté à l'Académie<fn xml:id="gram-1903-corrected-9">The original prints <q>a</q>, an apparent typo.</fn> de Copenhague le 7 février de cette année et est inséré dans le premier fascicule du Bulletin de cette Académie pour 1902.
     </p>
 
     <!-- A short centred rule separates the introduction above from the memoir below. -->
@@ -267,7 +265,7 @@
         Mais le résultat le plus intéressant qu'ait donné ce calcul consiste en ce qu'il révèle l'irrégularité qui se trouve dans la série des <m>\alpha</m>. Il est très probable que ces racines sont liées intimement aux nombres premiers. La recherche de cette dépendance, c'est-à-dire de la manière dont une <m>\alpha</m> donnée est exprimée au moyen des nombres premiers, sera l'objet d'études ultérieures.
     </p>
     <p>
-        A côté des valeurs des <m>\alpha</m>, mon calcul m'a fournis des renseignements sur un autre point digne d'intérêt. C'est qu'il se trouve aussi des valeurs réelles de <m>t</m> qui font annuler soit la partie réelle soit la partie imaginaire de <m>\zeta\left(\frac{1}{2} + ti\right)</m>, mais différentes des <m>\alpha</m> qui font annuler simultanément les deux parties.
+        A côté des valeurs des <m>\alpha</m>, mon calcul m'a fourni<fn xml:id="gram-1903-corrected-10">The original prints <q>fournis</q>, an apparent typo.</fn> des renseignements sur un autre point digne d'intérêt. C'est qu'il se trouve aussi des valeurs réelles de <m>t</m> qui font annuler soit la partie réelle soit la partie imaginaire de <m>\zeta\left(\frac{1}{2} + ti\right)</m>, mais différentes des <m>\alpha</m> qui font annuler simultanément les deux parties.
     </p>
     <p>
         Posons
@@ -278,7 +276,7 @@
         <m>m</m> étant le module pris avec un signe convenable, <m>C(t)</m> et <m>S(t)</m> des fonctions réelles de <m>t</m>. Pour avoir simultanément <m>C = 0</m> et <m>S = 0</m>, il faut que <m>m = 0</m>. En outre <m>C = 0</m> quand <m>\cos \varphi = 0</m>, <m>S = 0</m> quand <m>\sin \varphi = 0</m>. Il n'est pas difficile d'exprimer <m>\varphi</m> en fonction de <m>t</m>.
     </p>
     <p>
-        L'équation fonctionelle de Riemann
+        L'équation fonctionnelle<fn xml:id="gram-1903-corrected-11">The original prints <q>fonctionelle</q>, an apparent typo.</fn> de Riemann
         <!-- The parentheses of the last factor are faint. -->
         <md>
             <mrow>\pi^{-\frac{s}{2}} \Gamma\left(\frac{s}{2}\right) \zeta(s) = \pi^{-\frac{1-s}{2}} \Gamma\left(\frac{1 - s}{2}\right) \zeta(1 - s)</mrow>
@@ -359,7 +357,7 @@
             <mrow xml:id="gram-1903-eq-7" number="yes">-2\varphi(t) = \frac{t}{2} \log\left(t^2 + \frac{1}{4}\right) - t(1 + \log 2\pi) + \operatorname{arctg} e^{-\pi t} - \frac{\pi}{4} - \frac{1}{12} \, \frac{t}{\left(t^2 + \frac{1}{4}\right)},</mrow>
         </md>
         <!-- The denominator of 1/t is worn to a fragment and the fraction bar does not show; read t, as in "de l'ordre 1/t" on the next page. -->
-        en négligeant les termes d'ordres inférieures à <m>\frac{1}{t}</m>.
+        en négligeant les termes d'ordres inférieurs<fn xml:id="gram-1903-corrected-12">The original prints <q>inférieures</q>, an apparent typo.</fn> à <m>\frac{1}{t}</m>.
     </p>
     <p>
         On voit que <m>\varphi(t) = -\varphi(-t)</m>, <m>\varphi(0) = 0</m>. Du reste la petite table suivante donne les meilleurs renseignements sur la variation de <m>\varphi(t)</m>:
@@ -394,7 +392,7 @@
         l'erreur commise étant de l'ordre <m>\frac{1}{t}</m>.
     </p>
     <p>
-        Cela suffit pour déterminer les racines propres de <m>C(t) = 0</m> et de <m>S(t) = 0</m>. En rappellant que
+        Cela suffit pour déterminer les racines propres de <m>C(t) = 0</m> et de <m>S(t) = 0</m>. En rappelant<fn xml:id="gram-1903-corrected-13">The original prints <q>rappellant</q>, an apparent typo.</fn> que
         <md>
             <mrow>\zeta\left(\frac{1}{2} + ti\right) = C(t) + iS(t) = me^{i\varphi(t)},</mrow>
         </md>
@@ -439,13 +437,12 @@
         <md>
             <mrow>\frac{N}{2\pi} \left(\log \frac{N}{2\pi} - 1\right) + \frac{5}{4} \pm \varepsilon,</mrow>
         </md>
-        <!-- As printed: "ou" without accent. -->
-        ou <m>\varepsilon \lt 0.34 (\log N)^2 + 1.34 \log N + 1.33</m>; il suit de là que les <m>\gamma</m> et les <m>\alpha</m> (ou les parties réelles de celles-ci) se suivent de très près. <mdash/> Pour les quinze premières <m>\alpha</m> il arrive que toutes les <m>\alpha</m> sont séparées par les valeurs des <m>\gamma</m>, mais non par les valeurs des <m>\beta</m>. Il va sans dire que les <m>\beta</m> et les <m>\gamma</m> se suivent alternativement.
+        où <m>\varepsilon \lt 0.34 (\log N)^2 + 1.34 \log N + 1.33</m>; il suit de là que les <m>\gamma</m> et les <m>\alpha</m> (ou les parties réelles de celles-ci) se suivent de très près. <mdash/> Pour les quinze premières <m>\alpha</m> il arrive que toutes les <m>\alpha</m> sont séparées par les valeurs des <m>\gamma</m>, mais non par les valeurs des <m>\beta</m>. Il va sans dire que les <m>\beta</m> et les <m>\gamma</m> se suivent alternativement.
     </p>
 
     <!-- page 303 (PDF 315) -->
     <p>
-        Après avoir ainsi trouvé toutes les valeurs de <m>t</m> qui annulent une des fonctions <m>C(t)</m> et <m>S(t)</m> seulement, il est clair que toute autre valeur de <m>t</m> qui fait annuler ou <m>C(t)</m> ou <m>S(t)</m> doit annuler <m>m</m> et sera donc une racine <m>\alpha</m> qui donne aussi bien <m>C(\alpha) = 0</m> que <m>S(\alpha) = 0</m>. Notre calcul prouve sans contredit qu'il y à<!-- As printed: "à" for "a". --> des valeurs de <m>t</m> réelles différentes des <m>\gamma</m> et qui font changer le signe de <m>S(t)</m>. Ces valeurs font donc annuler <m>S(t)</m> et seront des racines véritables de <m>\xi(t) = 0</m>. Il est donc certain que les premières <m>\alpha</m> sont réelles.
+        Après avoir ainsi trouvé toutes les valeurs de <m>t</m> qui annulent une des fonctions <m>C(t)</m> et <m>S(t)</m> seulement, il est clair que toute autre valeur de <m>t</m> qui fait annuler ou <m>C(t)</m> ou <m>S(t)</m> doit annuler <m>m</m> et sera donc une racine <m>\alpha</m> qui donne aussi bien <m>C(\alpha) = 0</m> que <m>S(\alpha) = 0</m>. Notre calcul prouve sans contredit qu'il y a<fn xml:id="gram-1903-corrected-14">The original prints <q>à</q>, an apparent typo.</fn> des valeurs de <m>t</m> réelles différentes des <m>\gamma</m> et qui font changer le signe de <m>S(t)</m>. Ces valeurs font donc annuler <m>S(t)</m> et seront des racines véritables de <m>\xi(t) = 0</m>. Il est donc certain que les premières <m>\alpha</m> sont réelles.
     </p>
     <p>
         De l'identité
@@ -494,8 +491,7 @@
         </statement>
     </theorem>
     <p>
-        <!-- The last S'(gamma) of this sentence shows no subscript; kept as printed. -->
-        Si donc <m>C(\gamma)</m> conserve le même signe pour deux valeurs consécutives de <m>\gamma</m>, savoir <m>\gamma_\nu</m> et <m>\gamma_{\nu+1}</m>, <m>S'(\gamma_{\nu+1})</m> aura elle-même le même signe que <m>S'(\gamma)</m>. Mais comme <m>S(\gamma_\nu) = S(\gamma_{\nu+1}) = 0</m>, il faut donc que <m>S(t)</m> ait passé par la valeur zéro
+        Si donc <m>C(\gamma)</m> conserve le même signe pour deux valeurs consécutives de <m>\gamma</m>, savoir <m>\gamma_\nu</m> et <m>\gamma_{\nu+1}</m>, <m>S'(\gamma_{\nu+1})</m> aura elle-même le même signe que <m>S'(\gamma_\nu)</m><fn xml:id="gram-1903-corrected-15">The original prints <m>\gamma</m> without a subscript, an apparent misprint.</fn>. Mais comme <m>S(\gamma_\nu) = S(\gamma_{\nu+1}) = 0</m>, il faut donc que <m>S(t)</m> ait passé par la valeur zéro
         <!-- page 304 (PDF 316) -->
         un nombre impair de fois dans cet intervalle. Autrement dit il se trouvera alors un nombre impair de racines réelles <m>\alpha</m> entre <m>\gamma_\nu</m> et <m>\gamma_{\nu+1}</m>; il y en aura donc au moins une comprise dans ces limites.
     </p>

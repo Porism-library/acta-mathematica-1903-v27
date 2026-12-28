@@ -50,10 +50,9 @@
                 <mrow>f(x)^q F(x) \amp = B(x - a_1)^{\alpha_1} (x - a_2)^{\alpha_2} \ldots (x - a_l)^{\alpha_l}</mrow>
                 <mrow>\amp = \prod_{1}^{i=l} (x - a_i)^{\alpha_i}</mrow>
             </md>
-            où <m>B , a_1 , a_2 , \ldots , a_l</m> représentent des constantes arbitraires et <m>\alpha_1 , \alpha_2 , \ldots , \alpha_l</m> des nombres entiers positifs ou négatifs. En substituant cette valeur dans l'équation <xref ref="kapteyn-1903-eq-3"/> celle-ci se réduira à
-            <!-- As printed (PDF 342): the numerator of the first sum has the shape of italic a (a_i), the same glyph as in its denominator, where alpha_i is expected. In the last fraction the subscript of a in the denominator does not show (faded); read a_i. -->
+            où <m>B , a_1 , a_2 , \ldots , a_l</m> représentent des constantes arbitraires et <m>\alpha_1 , \alpha_2 , \ldots , \alpha_l</m> des nombres entiers positifs ou négatifs. En substituant cette valeur dans l'équation <xref ref="kapteyn-1903-eq-3"/> celle-ci se réduira à<fn xml:id="kapteyn-1903-corrected-1">The original prints a Latin <m>a_i</m> in the numerator of the first sum, an apparent misprint.</fn>
             <md>
-                <mrow>\frac{1}{f(x)} = \frac{1}{q} \sum_{i=1}^{i=l} \frac{a_i}{x - a_i} = \sum_{i=1}^{i=l} \frac{A_i}{x - a_i}</mrow>
+                <mrow>\frac{1}{f(x)} = \frac{1}{q} \sum_{i=1}^{i=l} \frac{\alpha_i}{x - a_i} = \sum_{i=1}^{i=l} \frac{A_i}{x - a_i}</mrow>
             </md>
             qui fera connaître la forme la plus générale de <m>f(x)</m> s'accordant avec la forme adoptée pour <m>f(x)^q F(x)</m>. Cela posé, l'équation <xref ref="kapteyn-1903-eq-3"/> donne la forme cherchée de la fonction <m>F(x)</m>.
         </p>
@@ -141,10 +140,9 @@
             <md>
                 <mrow>\beta + \gamma x + \ldots + \lambda x^n = \lambda(x - a_1)(x - a_2) \ldots (x - a_n)</mrow>
             </md>
-            on aura
-            <!-- As printed (PDF 344): the last term inside the logarithm is gamma x^n, where lambda x^n is expected. -->
+            on aura<fn xml:id="kapteyn-1903-corrected-2">The original prints <m>\gamma</m> in the last term, an apparent misprint.</fn>
             <md>
-                <mrow>\frac{1}{x - a_1} + \frac{1}{x - a_2} + \ldots + \frac{1}{x - a_n} = \frac{d}{dx} \lg (\beta + \gamma x + \ldots + \gamma x^n);</mrow>
+                <mrow>\frac{1}{x - a_1} + \frac{1}{x - a_2} + \ldots + \frac{1}{x - a_n} = \frac{d}{dx} \lg (\beta + \gamma x + \ldots + \lambda x^n);</mrow>
             </md>
             par suite la forme précédente se réduira à
             <!-- delta: the coefficient of x^2 (beta + gamma x + delta x^2 + ...); conventions leave delta / partial to be flagged. -->
@@ -160,16 +158,15 @@
             </md>
         </p>
         <p>
-            En effet, on voit d'abord que <m>A_1</m> doit être différent de zéro, parce que dans le cas contraire les deux membres de l'identité supposée ne présenteraient pas les mêmes points critiques. On trouvera donc
+            En effet, on voit d'abord que <m>A_1</m> doit être différent de zéro, parce que dans le cas contraire les deux membres de l'identité supposée ne présenteraient pas les mêmes points critiques. On trouvera donc<fn xml:id="kapteyn-1903-corrected-3">The original prints <m>A_1 - p - 1</m> in the second line, an apparent misprint. The polynomial stands once in a denominator within the brackets, so that the order of the zeros is <m>A_1 - p - 1</m>, as the text says, and the next equation agrees.</fn>
             <!-- delta (PDF 344): same curled-top glyph, the coefficient of x^2; conventions leave delta / partial to be flagged. -->
             <md>
                 <mrow>(x - \alpha)^m = \frac{C}{\lambda^{A_1}} \biggl[A_1 \frac{\gamma + 2\delta x + \ldots + n\lambda x^{n-1}}{\beta + \gamma x + \ldots + \lambda x^n} + \frac{A_{n+1}}{x - a_{n+1}} + \ldots + \frac{A_l}{x - a_l}\biggr]</mrow>
-                <mrow>\times (\beta + \gamma x + \ldots + \lambda x^n)^{A_1 - p - 1} (x - a_{n+1})^{A_{n+1}} \ldots (x - a_l)^{A_l}.</mrow>
+                <mrow>\times (\beta + \gamma x + \ldots + \lambda x^n)^{A_1 - p} (x - a_{n+1})^{A_{n+1}} \ldots (x - a_l)^{A_l}.</mrow>
             </md>
         </p>
         <p>
-            Remarquons ensuite, que le premier membre de cette équation est indépendant de <m>a_1 , a_2 , \ldots , a_n</m>; il faut donc que l'ordre <m>A_1 - p - 1</m> des zéros ou des poles <m>a_1 , a_2 , \ldots , a_n</m> du second membre soit aussi zéro. En introduisant cette égalité, l'équation précédente s'écrit
-            <!-- The dot after (1 + p) is printed on the line, as a multiplication sign; written \cdot. As printed (PDF 344), the factor (beta + gamma x + ... + lambda x^n) of the second line has no exponent. -->
+            Remarquons ensuite, que le premier membre de cette équation est indépendant de <m>a_1 , a_2 , \ldots , a_n</m>; il faut donc que l'ordre <m>A_1 - p - 1</m> des zéros ou des pôles<fn xml:id="kapteyn-1903-corrected-4">The original prints <q>poles</q>, an apparent typo.</fn> <m>a_1 , a_2 , \ldots , a_n</m> du second membre soit aussi zéro. En introduisant cette égalité, l'équation précédente s'écrit
             <!-- delta (PDF 344): same curled-top glyph, the coefficient of x^2; conventions leave delta / partial to be flagged. -->
             <md>
                 <mrow>(x - \alpha)^m = \frac{C}{\lambda^{1+p}} \biggl[(1 + p) \cdot \frac{\gamma + 2\delta x + \ldots + n\lambda x^{n-1}}{\beta + \gamma x + \ldots + \lambda x^n} + \frac{A_{n+1}}{x - a_{n+1}} + \ldots + \frac{A_l}{x - a_l}\biggr]</mrow>
@@ -197,12 +194,11 @@
             </md>
         </p>
         <p>
-            Si, au contraire <m>A_{n+1} = 0</m>, le second membre ne saurait admettre le point <m>\alpha</m> comme pôle, tandis qu'un zéro d'ordre <m>m</m> ne serait pas impossible. Il faut donc distinguer deux cas et examiner sous quelles conditions les identités suivantes peuvent exister.
+            Si, au contraire <m>A_{n+1} = 0</m>, le second membre ne saurait admettre le point <m>\alpha</m> comme pôle, tandis qu'un zéro d'ordre <m>m</m> ne serait pas impossible. Il faut donc distinguer deux cas et examiner sous quelles conditions les identités suivantes peuvent exister.<fn xml:id="kapteyn-1903-corrected-5">The original prints a Latin <m>a</m> in the first line, an apparent misprint.</fn>
             <!-- Original: (I) -->
-            <!-- As printed (PDF 345): the denominator of (1 + m)/(x - a) has the shape of italic a, where the second line prints alpha in (x - alpha). -->
             <!-- delta (PDF 345): same curled-top glyph, the coefficient of x^2; conventions leave delta / partial to be flagged. -->
             <md>
-                <mrow xml:id="kapteyn-1903-eq-I">1 = \frac{C}{\lambda^{1+p}} \biggl[(1 + p) \frac{\gamma + 2\delta x + \ldots + n\lambda x^{n-1}}{\beta + \gamma x + \ldots + \lambda x^n} + \frac{1 + m}{x - a} + \frac{A_{n+2}}{x - a_{n+2}} + \ldots + \frac{A_l}{x - a_l}\biggr] \tag{I}</mrow>
+                <mrow xml:id="kapteyn-1903-eq-I">1 = \frac{C}{\lambda^{1+p}} \biggl[(1 + p) \frac{\gamma + 2\delta x + \ldots + n\lambda x^{n-1}}{\beta + \gamma x + \ldots + \lambda x^n} + \frac{1 + m}{x - \alpha} + \frac{A_{n+2}}{x - a_{n+2}} + \ldots + \frac{A_l}{x - a_l}\biggr] \tag{I}</mrow>
                 <mrow>\times (\beta + \gamma x + \ldots + \lambda x^n)(x - \alpha)(x - a_{n+2})^{A_{n+2}} \ldots (x - a_l)^{A_l}</mrow>
             </md>
             et
@@ -215,10 +211,9 @@
             <m>m</m> étant un nombre positif dans la dernière de ces équations. Comme les premiers membres de ces équations ne présentent plus de zéros ou de pôles dans les points <m>a_{n+2} , \ldots , a_l</m>, il faut que l'ordre des zéros ou des pôles <m>a_{n+2} , \ldots , a_l</m> dans les seconds membres soit aussi zéro.
         </p>
         <p>
-            Par suite
-            <!-- As printed (PDF 345): the last member is A_{l-1}, with l-1 as its subscript. -->
+            Par suite<fn xml:id="kapteyn-1903-corrected-6">The original prints <m>A_{l-1}</m>, an apparent misprint.</fn>
             <md>
-                <mrow>A_{n+2} - 1 = \ldots = A_{l-1} = 0.</mrow>
+                <mrow>A_{n+2} - 1 = \ldots = A_l - 1 = 0.</mrow>
             </md>
             Si donc on pose
             <!-- The subscript of the last A is worn (PDF 345): a single low mark, read as i, as in the same polynomial on the next page. -->
@@ -226,22 +221,20 @@
                 <mrow>(x - a_{n+2}) \ldots (x - a_l) = x^i + A_1 x^{i-1} + \ldots + A_i</mrow>
             </md>
             <!-- page 334 (PDF 346) -->
-            les équations <xref ref="kapteyn-1903-eq-I" text="custom">(I)</xref> et <xref ref="kapteyn-1903-eq-II" text="custom">(II)</xref> se réduisent aux suivantes
+            les équations <xref ref="kapteyn-1903-eq-I" text="custom">(I)</xref> et <xref ref="kapteyn-1903-eq-II" text="custom">(II)</xref> se réduisent aux suivantes<fn xml:id="kapteyn-1903-corrected-7">The original prints a Latin <m>a</m> in the first line, an apparent misprint.</fn>
             <!-- Original: (8) -->
-            <!-- As printed (PDF 346): the denominator of (1 + m)/(x - a) has the shape of italic a, where the third line prints alpha in (x - alpha). -->
             <!-- delta (PDF 346): same curled-top glyph, the coefficient of x^2; conventions leave delta / partial to be flagged. -->
             <md>
-                <mrow xml:id="kapteyn-1903-eq-8" number="yes">1 = \frac{C}{\lambda^{1+p}} \biggl[(1 + p) \frac{\gamma + 2\delta x + \ldots + n\lambda x^{n-1}}{\beta + \gamma x + \ldots + \lambda x^n} + \frac{1 + m}{x - a}</mrow>
+                <mrow xml:id="kapteyn-1903-eq-8" number="yes">1 = \frac{C}{\lambda^{1+p}} \biggl[(1 + p) \frac{\gamma + 2\delta x + \ldots + n\lambda x^{n-1}}{\beta + \gamma x + \ldots + \lambda x^n} + \frac{1 + m}{x - \alpha}</mrow>
                 <mrow>\qquad + \frac{i x^{i-1} + (i - 1) A_1 x^{i-2} + \ldots + A_{i-1}}{x^i + A_1 x^{i-1} + \ldots + A_i}\biggr]</mrow>
                 <mrow>\times (\beta + \gamma x + \ldots + \lambda x^n)(x - \alpha)(x^i + A_1 x^{i-1} + \ldots + A_i)</mrow>
             </md>
-            et
+            et<fn xml:id="kapteyn-1903-corrected-8">The original prints <m>A_i</m> in the second line, an apparent misprint. It is the derivative of the denominator, as in the equation above.</fn><fn xml:id="kapteyn-1903-corrected-9">The original prints a Latin <m>a</m> in the left side, an apparent misprint. Equation (II) has <m>\alpha</m>.</fn>
             <!-- Original: (9) -->
-            <!-- As printed (PDF 346): the left member is (x - a)^m, with the shape of italic a, where (II) prints (x - alpha)^m. The last term of the numerator is A_i, as printed. -->
             <!-- delta (PDF 346): same curled-top glyph, the coefficient of x^2; conventions leave delta / partial to be flagged. -->
             <md>
-                <mrow xml:id="kapteyn-1903-eq-9" number="yes">(x - a)^m = \frac{C}{\lambda^{1+p}} \biggl[(1 + p) \frac{\gamma + 2\delta x + \ldots + n\lambda x^{n-1}}{\beta + \gamma x + \ldots + \lambda x^n}</mrow>
-                <mrow>\qquad + \frac{i x^{i-1} + (i - 1) A_1 x^{i-2} + \ldots + A_i}{x^i + A_1 x^{i-1} + \ldots + A_i}\biggr]</mrow>
+                <mrow xml:id="kapteyn-1903-eq-9" number="yes">(x - \alpha)^m = \frac{C}{\lambda^{1+p}} \biggl[(1 + p) \frac{\gamma + 2\delta x + \ldots + n\lambda x^{n-1}}{\beta + \gamma x + \ldots + \lambda x^n}</mrow>
+                <mrow>\qquad + \frac{i x^{i-1} + (i - 1) A_1 x^{i-2} + \ldots + A_{i-1}}{x^i + A_1 x^{i-1} + \ldots + A_i}\biggr]</mrow>
                 <mrow>\times (\beta + \gamma x + \ldots + \lambda x^n)(x^i + A_1 x^{i-1} + \ldots + A_i).</mrow>
             </md>
         </p>
@@ -259,18 +252,16 @@
             On conclura donc que l'intégrale <m>\int y dx</m> étant algébrique, il doit être possible de satisfaire à une des équations <xref ref="kapteyn-1903-eq-8"/> ou <xref ref="kapteyn-1903-eq-9"/> par un polynôme <m>x^i + A_1 x^{i-1} + \ldots + A_i</m> ne contenant point de racine <m>\alpha</m>.
         </p>
         <p>
-            Réciproquement, si la condition <xref ref="kapteyn-1903-eq-8"/> est vérifiée, l'intégrale s'écrit d'après <xref ref="kapteyn-1903-eq-5"/>
+            Réciproquement, si la condition <xref ref="kapteyn-1903-eq-8"/> est vérifiée, l'intégrale s'écrit d'après <xref ref="kapteyn-1903-eq-5"/><fn xml:id="kapteyn-1903-corrected-10">The original prints a Latin <m>a</m>, an apparent misprint.</fn>
             <!-- Original: (10) -->
-            <!-- As printed (PDF 346): (x - a)^{1+m}, with the shape of italic a, where alpha is expected. -->
             <md>
-                <mrow xml:id="kapteyn-1903-eq-10" number="yes">\int y dx = \frac{C}{\lambda^{1+p}} (\beta + \gamma x + \ldots + \lambda x^n)^{1+p} (x - a)^{1+m} (x^i + A_1 x^{i-1} + \ldots + A_i)</mrow>
+                <mrow xml:id="kapteyn-1903-eq-10" number="yes">\int y dx = \frac{C}{\lambda^{1+p}} (\beta + \gamma x + \ldots + \lambda x^n)^{1+p} (x - \alpha)^{1+m} (x^i + A_1 x^{i-1} + \ldots + A_i)</mrow>
             </md>
             <!-- page 335 (PDF 347) -->
-            et, si la condition <xref ref="kapteyn-1903-eq-9"/> est remplie
+            et, si la condition <xref ref="kapteyn-1903-eq-9"/> est remplie<fn xml:id="kapteyn-1903-corrected-11">The original prints <m>\gamma</m> in the first parenthesis, an apparent misprint.</fn>
             <!-- Original: (11) -->
-            <!-- As printed (PDF 347): the last term of the first parenthesis is gamma x^n, where lambda x^n is expected. -->
             <md>
-                <mrow xml:id="kapteyn-1903-eq-11" number="yes">\int y dx = \frac{C}{\lambda^{1+p}} (\beta + \gamma x + \ldots + \gamma x^n)^{1+p} (x^i + A_1 x^{i-1} + \ldots + A_i).</mrow>
+                <mrow xml:id="kapteyn-1903-eq-11" number="yes">\int y dx = \frac{C}{\lambda^{1+p}} (\beta + \gamma x + \ldots + \lambda x^n)^{1+p} (x^i + A_1 x^{i-1} + \ldots + A_i).</mrow>
             </md>
         </p>
     </section>
@@ -293,11 +284,10 @@
             <md>
                 <mrow>\frac{m + 1}{n} + p = -1 - r \qquad (r = 0 , 1 , 2 , \ldots)</mrow>
             </md>
-            et alors
-            <!-- As printed (PDF 347): the first denominator of the second line is m + 1 + (x - 1)n, where the first line has (r - 1)n. -->
+            et alors<fn xml:id="kapteyn-1903-corrected-12">The original prints <m>x</m> in the second line, an apparent misprint.</fn>
             <md>
                 <mrow>\int y dx = \frac{x^{1+m}}{(1 + m) a} (a + b x^n)^{1+p} \biggl[\frac{n}{m + 1 + rn} \cdot \frac{2n}{m + 1 + (r - 1)n} \cdot \frac{rn}{m + 1 + n} \frac{b^r}{a^r} x^{nr}</mrow>
-                <mrow>\qquad + \frac{2n}{m + 1 + (x - 1)n} \cdot \frac{rn}{m + 1 + n} \frac{b^{r-1}}{a^{r-1}} x^{n(r-1)} + \ldots + 1\biggr]</mrow>
+                <mrow>\qquad + \frac{2n}{m + 1 + (r - 1)n} \cdot \frac{rn}{m + 1 + n} \frac{b^{r-1}}{a^{r-1}} x^{n(r-1)} + \ldots + 1\biggr]</mrow>
             </md>
         </p>
         <p>
@@ -375,12 +365,12 @@
             <md>
                 <mrow>\int y dx = \frac{C}{c^{1+p}} (a + b x^n + c x^{2n})^{1+p} (x^{rn} + A_n x^{(r-1)n} + \ldots + A_{rn})</mrow>
             </md>
-            où les quantités <m>\frac{C}{c^{1+p}} , A_n , A_{2n} , \ldots , A_{rn}</m> satisfont aux <m>r + 1</m> équations linéaires, dont tous les seconds membres à l'exception d'un seul, sont zéro
+            où les quantités <m>\frac{C}{c^{1+p}} , A_n , A_{2n} , \ldots , A_{rn}</m> satisfont aux <m>r + 1</m> équations linéaires, dont tous les seconds membres à l'exception d'un seul, sont zéro<fn xml:id="kapteyn-1903-corrected-13">The original prints <m>x</m> in the third equation, an apparent misprint.</fn>
             <!-- As printed (PDF 349): the third equation has x/2, where the others have r/2. -->
             <md>
                 <mrow>\amp - cA_n + \frac{r}{2} b = 0,</mrow>
                 <mrow>\amp - 2cA_{2n} + \left(\frac{r}{2} - 1\right) bA_n + ra = 0,</mrow>
-                <mrow>\amp - 3cA_{3n} + \left(\frac{x}{2} - 2\right) bA_{2n} + (r - 1) aA_n = 0,</mrow>
+                <mrow>\amp - 3cA_{3n} + \left(\frac{r}{2} - 2\right) bA_{2n} + (r - 1) aA_n = 0,</mrow>
                 <mrow>\amp \cdots\cdots\cdots\cdots\cdots\cdots\cdots\cdots\cdots\cdots</mrow>
                 <mrow>\amp - (r - k_1 + 2) cA_{(r-k_1+2)n} + \left(-\frac{r}{2} + k_1 - 1\right) bA_{(r-k_1+1)n} + k_1 aA_{(r-k_1)n} = \frac{c^{1+p}}{nC},</mrow>
                 <mrow>\amp \cdots\cdots\cdots\cdots\cdots\cdots\cdots\cdots\cdots\cdots</mrow>

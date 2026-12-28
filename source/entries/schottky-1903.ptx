@@ -213,20 +213,18 @@
             <md>
                 <mrow>(\omega , \kappa_\nu) = \varepsilon_\nu \amp\amp (\nu = 1, 2, \ldots , n)</mrow>
             </md>
-            genügt. Alsdann ist der Quotient
-            <!-- UNREADABLE: PDF page 254, the subscripts of the numerator are barely printed ("\theta \theta_{..\nu}"); supplied as \theta_\alpha\theta_{\alpha\kappa_\nu}, as the text forces it.  The range is printed "(\nu = 1, 2, ..., \nu)", kept as printed. -->
+            genügt. Alsdann ist der Quotient<fn xml:id="schottky-1903-corrected-1">The original prints <m>\nu</m>, an apparent misprint.</fn>
             <md>
-                <mrow>\frac{\theta_\alpha\theta_{\alpha\kappa_\nu}}{\theta_{\alpha\omega}\theta_{\alpha\omega\kappa_\nu}} \amp\amp (\nu = 1, 2, \ldots , \nu)</mrow>
+                <mrow>\frac{\theta_\alpha\theta_{\alpha\kappa_\nu}}{\theta_{\alpha\omega}\theta_{\alpha\omega\kappa_\nu}} \amp\amp (\nu = 1, 2, \ldots , n)</mrow>
             </md>
             gerade oder ungerade, jenachdem <m>\varepsilon_\nu</m> gleich <m>+ 1</m> oder <m>- 1</m> ist. Deshalb muss <m>\theta_{\alpha\omega\kappa_\nu}</m> in jedem Falle denselben Charakter haben wie <m>\theta_{\alpha\omega}</m>.
         </p>
         <p>
             Ist <m>\kappa_1 , \kappa_2 , \ldots , \kappa_n</m> eine geschlossene Reihe von Permutationen, und <m>n</m> eine ungerade Zahl, so nennen wir auch die Reihe der <m>n + 1</m> Functionen:
-            <!-- Misprint kept as printed: the page shows \theta_{\alpha\kappa} for \theta_{\alpha\kappa_n} (the subscript n of the last kappa is not printed). -->
             <md>
-                <mrow>\theta_\alpha , \theta_{\alpha\kappa_1} , \ldots , \theta_{\alpha\kappa}</mrow>
+                <mrow>\theta_\alpha , \theta_{\alpha\kappa_1} , \ldots , \theta_{\alpha\kappa_n}</mrow>
             </md>
-            eine geschlossene. Sie ist dadurch charakterisirt, dass der Quotient den wir enthalten, wenn wir die Hälfte dieser Functionen als Faktoren in den Zähler, die andere Hälfte in den Nenner aufnehmen, immer eine Abel'sche Function der Klasse ist.
+            eine geschlossene. Sie ist dadurch charakterisirt, dass der Quotient den wir erhalten, wenn<fn xml:id="schottky-1903-corrected-2">The original prints <q>enthalten</q>, an apparent typo.</fn> wir die Hälfte dieser Functionen als Faktoren in den Zähler, die andere Hälfte in den Nenner aufnehmen, immer eine Abel'sche Function der Klasse ist.
         </p>
         <!-- page 243 (PDF 255) -->
         <p>
@@ -273,10 +271,9 @@
         <p>
             Es kann allerdings auch in diesem letzteren Falle die volle Symmetrie in Bezug auf die Indices <m>1 , 2 , \ldots , 2\rho + 2</m> gewahrt werden, wenn man eine leichte Modification der Bezeichnung eintreten lässt. Durch die Reihe <m>\theta_1 , \theta_2 , \ldots , \theta_{2\rho+2}</m> ist die Bezeichnung der Permutationen festgelegt; jeder Permutation entsprechen zwei complementäre Combinationen gerader Ordnung der Zahlen <m>1 , 2 , \ldots , 2\rho + 2</m>. Nun bevorzugen wir die Function <m>\theta_{2\rho+2}</m>, indem wir sie ohne Index lassen, und allen übrigen geben wir den Index derjenigen Permutation, durch die sie aus <m>\theta</m> hervorgehen. Dann ist leicht zu sehen, dass Combinationen derselben Ordnung auch wieder Functionen von gleichem Charakter bezeichnen. Nehmen wir z. B. <m>\rho = 1</m>. Die geraden elliptischen Theta würden bei dieser Festsetzung zu bezeichnen
             <!-- page 245 (PDF 257) -->
-            sein als <m>\theta_{12}</m> oder <m>\theta_{34}</m>, <m>\theta_{13}</m> oder <m>\theta_{24}</m>, etc., während <m>\theta = \theta_{1234}</m> das ungerade Theta ist. Für <m>\rho = 3</m> würden
-            <!-- The second term is printed \theta_{12} again (perhaps for \theta_{13}); kept as printed.  The last subscript (78) is faint. -->
+            sein als <m>\theta_{12}</m> oder <m>\theta_{34}</m>, <m>\theta_{13}</m> oder <m>\theta_{24}</m>, etc., während <m>\theta = \theta_{1234}</m> das ungerade Theta ist. Für <m>\rho = 3</m> würden<fn xml:id="schottky-1903-corrected-3">The original prints <m>\theta_{12}</m> in the second term, an apparent misprint.</fn>
             <md>
-                <mrow>\theta_{12} , \theta_{12} , \ldots , \theta_{78}</mrow>
+                <mrow>\theta_{12} , \theta_{13} , \ldots , \theta_{78}</mrow>
             </md>
             die 28 ungeraden, <m>\theta</m> und <m>\theta_{1234} = \theta_{5678}</m> etc. die geraden Functionen sein.
         </p>
@@ -387,7 +384,7 @@
         </p>
         <!-- page 248 (PDF 260) -->
         <p>
-            Zwischen den Quadraten von je drei der Theta besteht eine lineare Relation, deren Coefficienten sicht leicht bestimmen lassen. Nehmen wir z. B.:
+            Zwischen den Quadraten von je drei der Theta besteht eine lineare Relation, deren Coefficienten sich<fn xml:id="schottky-1903-corrected-4">The original prints <q>sicht</q>, an apparent typo.</fn> leicht bestimmen lassen. Nehmen wir z. B.:
             <md>
                 <mrow>A_1\theta_1^2 + A_2\theta_2^2 + A_3\theta_3^2 = 0.</mrow>
             </md>
@@ -527,7 +524,7 @@
             <md>
                 <mrow>c_8^2\theta_{678}^2 = \sum_{\alpha=1}^{5}(\pm c_{\alpha 67}^2\theta_\alpha^2),</mrow>
             </md>
-            und dies ist in Übereinstimmung mit dem aufgestellten Satze. Denn <m>\theta_1 , \theta_2 , \ldots , \theta_5</m> und <m>\theta_{678} = \theta_{12345}</m> bilden eine geschlossene azygetische Reihe, und 67 ist diejenigen Permutation, die alle sechs Functionen in gerade überführt.
+            und dies ist in Übereinstimmung mit dem aufgestellten Satze. Denn <m>\theta_1 , \theta_2 , \ldots , \theta_5</m> und <m>\theta_{678} = \theta_{12345}</m> bilden eine geschlossene azygetische Reihe, und 67 ist diejenige<fn xml:id="schottky-1903-corrected-5">The original prints <q>diejenigen</q>, an apparent typo.</fn> Permutation, die alle sechs Functionen in gerade überführt.
         </p>
         <!-- page 252 (PDF 264) -->
         <p>
@@ -694,10 +691,9 @@
                 <mrow>w_\alpha = u_\alpha u_{\alpha\kappa}</mrow>
             </md>
             <!-- page 257 (PDF 269) -->
-            ist, und <m>w'_\alpha</m> dieselbe Function von <m>x' , y'</m> bedeutet. Dies giebt:
-            <!-- Misprint kept as printed: the page has no opening parenthesis (the display is cleanly printed). -->
+            ist, und <m>w'_\alpha</m> dieselbe Function von <m>x' , y'</m> bedeutet. Dies giebt:<fn xml:id="schottky-1903-corrected-6">The original prints no opening parenthesis, an apparent typo.</fn>
             <md>
-                <mrow>\sum_{\alpha=1}^{4}\pm p_{\alpha 56}\sqrt{w_\alpha}\sqrt{w'_\alpha}) = 0.</mrow>
+                <mrow>\sum_{\alpha=1}^{4}(\pm p_{\alpha 56}\sqrt{w_\alpha}\sqrt{w'_\alpha}) = 0.</mrow>
             </md>
             Hieraus folgt, dass die vier Grössen <m>\sqrt{w_1} , \sqrt{w_2} , \sqrt{w_3} , \sqrt{w_4}</m> durch zwei lineare Gleichungen verbunden sind, und dass, wenn wir
             <md>
@@ -716,9 +712,8 @@
             </md>
             <!-- The footnote sets its two formulas as displays; a footnote holds no display in PreTeXt, so they are inline here. -->
             annimmt;<!-- Original: footnote 1, page 257 --><fn xml:id="schottky-1903-fn-vorzeichen">Eigentlich folgt aus unsern Formeln nur, dass diese Produkte proportional <m>\pm A_\alpha^2</m> sind. Dass <m>A_\alpha^2 = + p_{\alpha 45}p_{\alpha 46}p_{\alpha 56}</m> gesetzt werden darf, ergiebt sich daraus, dass die Vorzeichen in der Gleichung <m>\displaystyle\sum_{\alpha=1}^{3}(\pm p_{\alpha 45}p_{\alpha 46}) = 0</m> übereinstimmen mit den drei ersten Vorzeichen der Gleichung <m>\displaystyle\sum_{\alpha=1}^{4}(\pm p_{\alpha 56}P_\alpha) = 0</m>, was leicht zu beweisen ist.</fn> denn es besteht die Gleichung:
-            <!-- Misprint kept as printed: the lower limit reads "=1", with no \alpha (cleanly printed). -->
             <md>
-                <mrow>\sum_{=1}^{3}(\pm p_{\alpha 45}p_{\alpha 46}) = 0,</mrow>
+                <mrow>\sum_{\alpha=1}^{3}(\pm p_{\alpha 45}p_{\alpha 46}) = 0,</mrow>
             </md>
             die zur Kategorie der Formeln <m>\sum(\pm q_\alpha) = 0</m> gehört. Wir erhalten demnach:
             <!-- Original: (12) -->
@@ -950,10 +945,9 @@
                 <mrow>\sum_{\alpha=1}^{3}(\pm p_\alpha^2) = 0 \amp\quad \text{für}\quad \rho = 2,</mrow>
                 <mrow>\sum_{\alpha=1}^{3}(\pm c_\alpha^4) = 0 \amp\quad \text{für}\quad \rho = 1.</mrow>
             </md>
-            Wir wollen die vier Gleichungen zusammenfassen. Bezeichnen wir die vierten Potenzen der Moduln durchweg mit <m>C_\alpha</m>. Es sei jetzt, bei beliebigem <m>\rho</m>, eine Göpel'sche Gruppe von der Ordnung <m>\rho - 1</m> gegeben. Wenn wir uns dann die Produkte gebildet denken
-            <!-- The subscript \alpha\lambda is as printed (the products elsewhere are over \theta_{\alpha\kappa}). -->
+            Wir wollen die vier Gleichungen zusammenfassen. Bezeichnen wir die vierten Potenzen der Moduln durchweg mit <m>C_\alpha</m>. Es sei jetzt, bei beliebigem <m>\rho</m>, eine Göpel'sche Gruppe von der Ordnung <m>\rho - 1</m> gegeben. Wenn wir uns dann die Produkte gebildet denken<fn xml:id="schottky-1903-corrected-7">The original prints <m>\lambda</m>, an apparent misprint. The product is over <m>\kappa</m>.</fn>
             <md>
-                <mrow>\prod_{\kappa}(\theta_{\alpha\lambda})</mrow>
+                <mrow>\prod_{\kappa}(\theta_{\alpha\kappa})</mrow>
             </md>
             erstreckt über die <m>2^{\rho-1}</m> Elemente von <m>G</m>, so giebt es darunter genau drei, die aus lauter geraden Faktoren bestehn. Diesen entsprechen drei Constanten:
             <md>
@@ -973,7 +967,7 @@
                 <mrow>\sum_{\alpha=1}^{3}(\pm\sqrt{p_{\alpha 45}p_{\alpha 46}p_{\alpha 56}w_\alpha}) = 0.</mrow>
             </md>
             <!-- page 265 (PDF 277) -->
-            Dies sind <m>20 \cdot 63</m> Gleichungen, da wir einerseits die Indices <m>1 , 2 , \ldots , 6</m> beliebig vertauschen können, andrerseits <m>\kappa</m> eine beliebige von 63 Permutationen bedeutet. Aber alle diesen Formeln stellen, wenn wir uns die linearen Beziehungen zwischen den <m>u_\alpha</m> gegeben denken, im Wesentlichen nur eine hinzutretende neue Beziehung dar; eine einzige zieht alle übrigen mit Nothwendigkeit nach sich.
+            Dies sind <m>20 \cdot 63</m> Gleichungen, da wir einerseits die Indices <m>1 , 2 , \ldots , 6</m> beliebig vertauschen können, andrerseits <m>\kappa</m> eine beliebige von 63 Permutationen bedeutet. Aber alle diese Formeln<fn xml:id="schottky-1903-corrected-8">The original prints <q>diesen</q>, an apparent typo.</fn> stellen, wenn wir uns die linearen Beziehungen zwischen den <m>u_\alpha</m> gegeben denken, im Wesentlichen nur eine hinzutretende neue Beziehung dar; eine einzige zieht alle übrigen mit Nothwendigkeit nach sich.
         </p>
         <p>
             Stellen wir nun die entsprechende Formel auf für <m>\rho = 4</m>. Wir wählen eine Permutation <m>\lambda</m>, die zu <m>\kappa</m> syzygetisch ist, und setzen
@@ -1095,10 +1089,9 @@
             <md>
                 <mrow>\pi_m = \Pi(C_{m\kappa}), \qquad \pi_n = \Pi(C_{n\kappa}),</mrow>
             </md>
-            erstreckt über die Gruppe derjenigen Permutationen <m>\kappa</m>, die zu <m>\mu</m> syzygetisch sind. Diese Gruppe ist von der Ordnung <m>2\rho - 1</m>. Kritisch für sämmtliche Functionen <m>\theta_{m\kappa}</m> oder sämmtliche <m>\theta_{n\kappa}</m> kann nur eine Permutation sein, die zur ganzen Gruppe syzygetisch ist, also nur <m>\mu</m>; nun ist <m>\mu</m> kritisch für <m>\theta_m</m>, aber nicht für <m>\theta_n</m>; folglich erhalten wir:
-            <!-- The factor on the right is printed \rho in both formulas (R, the factor just defined, seems to be meant); kept as printed. -->
+            erstreckt über die Gruppe derjenigen Permutationen <m>\kappa</m>, die zu <m>\mu</m> syzygetisch sind. Diese Gruppe ist von der Ordnung <m>2\rho - 1</m>. Kritisch für sämmtliche Functionen <m>\theta_{m\kappa}</m> oder sämmtliche <m>\theta_{n\kappa}</m> kann nur eine Permutation sein, die zur ganzen Gruppe syzygetisch ist, also nur <m>\mu</m>; nun ist <m>\mu</m> kritisch für <m>\theta_m</m>, aber nicht für <m>\theta_n</m>; folglich erhalten wir:<fn xml:id="schottky-1903-corrected-9">The original prints <m>\rho</m> on both right sides, an apparent misprint. It is the factor that has just been defined.</fn>
             <md>
-                <mrow>\sqrt[2^{2\rho-1}]{\pi_m} = \rho e_\mu , \qquad \sqrt[2^{2\rho-1}]{\pi_n} = \rho ,</mrow>
+                <mrow>\sqrt[2^{2\rho-1}]{\pi_m} = R e_\mu , \qquad \sqrt[2^{2\rho-1}]{\pi_n} = R ,</mrow>
             </md>
             <!-- page 269 (PDF 281) -->
             oder:
@@ -1269,10 +1262,9 @@
                 <mrow>D_{\kappa\lambda\mu} = \begin{vmatrix} A_\kappa \amp B_\kappa \amp C_\kappa \\ A_\lambda \amp B_\lambda \amp C_\lambda \\ A_\mu \amp B_\mu \amp C_\mu \end{vmatrix} .</mrow>
             </md>
             <!-- page 273 (PDF 285) -->
-            ist. Damit wir es nur mit unabhängigen Grössen zu thun haben, sondern wir von jedem Werthsystem <m>(A_\alpha , B_\alpha , C_\alpha)</m> einen Faktor <m>l_\alpha</m> ab und schreiben demnach:
-            <!-- The factor l_\lambda is printed twice (l_\kappa l_\lambda l_\lambda; l_\mu seems to be meant), and the last entry is printed with a subscript that looks like \alpha (c_\mu seems to be meant); both kept as printed.  The first row is faint. -->
+            ist. Damit wir es nur mit unabhängigen Grössen zu thun haben, sondern wir von jedem Werthsystem <m>(A_\alpha , B_\alpha , C_\alpha)</m> einen Faktor <m>l_\alpha</m> ab und schreiben demnach:<fn xml:id="schottky-1903-corrected-10">The original prints <m>l_\lambda</m> twice, and <m>c_\alpha</m> in the last place, an apparent misprint.</fn>
             <md>
-                <mrow>D_{\kappa\lambda\mu} = \pm l_\kappa l_\lambda l_\lambda \begin{vmatrix} a_\kappa \amp b_\kappa \amp c_\kappa \\ a_\lambda \amp b_\lambda \amp c_\lambda \\ a_\mu \amp b_\mu \amp c_\alpha \end{vmatrix} .</mrow>
+                <mrow>D_{\kappa\lambda\mu} = \pm l_\kappa l_\lambda l_\mu \begin{vmatrix} a_\kappa \amp b_\kappa \amp c_\kappa \\ a_\lambda \amp b_\lambda \amp c_\lambda \\ a_\mu \amp b_\mu \amp c_\mu \end{vmatrix} .</mrow>
             </md>
             Wir stellen uns die Aufgabe, sämmtliche Grössen <m>c</m> auszudrücken als Functionen der Werthsysteme <m>(a , b , c)</m>, die wir als homogene Coordinaten von sieben Punkten der Ebene auffassen können.
         </p>
@@ -1341,7 +1333,7 @@
             <md>
                 <mrow>\theta_{\alpha 46}\theta_{\alpha 56}\theta_{\alpha 47}\theta_{\alpha 57} . \amp\amp (\alpha = 1, 2, 3)</mrow>
             </md>
-            Die Permutationen die das zweite Produkt in das dritte überfahren sind:
+            Die Permutationen die das zweite Produkt in das dritte überführen<fn xml:id="schottky-1903-corrected-11">The original prints <q>überfahren</q>, an apparent typo.</fn> sind:
             <md>
                 <mrow>23 , \ 2345 = 167 , \ 2367 = 145 , \ 1.</mrow>
             </md>
@@ -1705,10 +1697,9 @@
             </md>
         </p>
         <p>
-            Die dritte Gruppe liefert drei verschiedne Typen, je nachdem wir aus der Reihe der sechs Functionen <m>Q</m> auswählen:
-            <!-- The first term is printed Q_{157} (Q_{156} seems to be meant); kept as printed. -->
+            Die dritte Gruppe liefert drei verschiedne Typen, je nachdem wir aus der Reihe der sechs Functionen <m>Q</m> auswählen:<fn xml:id="schottky-1903-corrected-12">The original prints <m>Q_{157}</m> in the first term, an apparent misprint.</fn>
             <md>
-                <mrow>Q_{157} , Q_{256} , Q_{356} ,</mrow>
+                <mrow>Q_{156} , Q_{256} , Q_{356} ,</mrow>
             </md>
             oder:
             <md>
@@ -1751,7 +1742,7 @@
             <md>
                 <mrow>D_{\alpha\beta\gamma\delta} = \pm l_\alpha l_\beta l_\gamma l_\delta\begin{vmatrix} a_\alpha \amp b_\alpha \amp c_\alpha \amp d_\alpha \\ a_\beta \amp b_\beta \amp c_\beta \amp d_\beta \\ a_\gamma \amp b_\gamma \amp c_\gamma \amp d_\gamma \\ a_\delta \amp b_\delta \amp c_\delta \amp d_\delta \end{vmatrix}</mrow>
             </md>
-            ist. Die 10 Werthsysteme <m>(a_\alpha , b_\alpha , e_\alpha , d_\alpha)</m><!-- The third letter is printed e (c seems to be meant); kept as printed. --> fassen wir auf als die Coordinaten von 10 Punkten im Raume, und setzen jetzt:
+            ist. Die 10 Werthsysteme <m>(a_\alpha , b_\alpha , c_\alpha , d_\alpha)</m><fn xml:id="schottky-1903-corrected-13">The original prints <m>e_\alpha</m>, an apparent misprint.</fn> fassen wir auf als die Coordinaten von 10 Punkten im Raume, und setzen jetzt:
             <md>
                 <mrow>e_{\alpha\beta}e_{\alpha\gamma} \ldots e_{\gamma\delta}e_{\alpha\beta\gamma\delta} = l_\alpha l_\beta l_\gamma l_\delta f_{\alpha\beta\gamma\delta} .</mrow>
             </md>
@@ -1794,10 +1785,9 @@
         </p>
         <!-- page 286 (PDF 298) -->
         <p>
-            Die letztere Gleichung ist leicht zu deuten. Wir können sie zunächst so schreiben:
-            <!-- The last subscript is read \sigma\nu as printed (it looks like \nu, not \tau). -->
+            Die letztere Gleichung ist leicht zu deuten. Wir können sie zunächst so schreiben:<fn xml:id="schottky-1903-corrected-14">The original prints <m>\nu</m> in the last factor, an apparent misprint.</fn>
             <md>
-                <mrow>\sum_{1,2,\ldots,0}(\pm\xi_\alpha^2 f_{\alpha\kappa}f_{\alpha\kappa\lambda\mu}f_{\alpha\kappa\nu\rho}f_{\alpha\kappa\sigma\nu}) = 0,</mrow>
+                <mrow>\sum_{1,2,\ldots,0}(\pm\xi_\alpha^2 f_{\alpha\kappa}f_{\alpha\kappa\lambda\mu}f_{\alpha\kappa\nu\rho}f_{\alpha\kappa\sigma\tau}) = 0,</mrow>
             </md>
             indem wir berücksichtigen, dass <m>f_{\alpha\kappa\lambda\mu}</m> eine lineare Function der Coordinaten des Punktes <m>(\alpha)</m> ist, welche verschwindet, wenn dieser Punkt mit <m>(\kappa) , (\lambda)</m> oder <m>(\mu)</m> zusammenfällt. Alle diese Gleichungen haben die Form:
             <md>

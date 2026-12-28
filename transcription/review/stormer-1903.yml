@@ -28,4 +28,68 @@ decisions:
     verdict: rejected
     cause: already-right
     note: "At 300 dpi there are two clear primes, and a third mark may be a speck. Either way the mathematics needs F'' (the double zero and formula (30,2)). The transcription reads F'', and its comment already describes the mark, so nothing changes."
+  - pdf_page: 199
+    where: 'p. 187, the last equation'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '- 2g_2g_3p - g_3^2 - 2{g''_2}^3'
+    corrected: '- 2g''_2g_3p - g_3^2 + 2{g''_2}^3'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 205
+    where: 'p. 193, the third line'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{1}{M}(N^{(i)} + N^{(i)}_1'
+    corrected: '\frac{1}{M}(N^{(i)}_0 + N^{(i)}_1'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 206
+    where: 'p. 194'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'différent de zero'
+    corrected: 'différent de zéro'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 207
+    where: 'p. 195'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'n_2u_2 + \dots n_\nu u_\nu)| \lt'
+    corrected: 'n_2u_2 + \dots + n_\nu u_\nu)| \lt'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 208
+    where: 'p. 196'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'point <m>z</m> a l''infini'
+    corrected: 'point <m>z</m> à l''infini'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 216
+    where: 'p. 204'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'posons <m>a_n| = r_n</m>'
+    corrected: 'posons <m>|a_n| = r_n</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 203
+    where: 'p. 191'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'nombres algébriques données'
+    corrected: 'nombres algébriques donnés'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "Four findings checked on the scan. Two are fixed: the circumflex in entraîneraient (p. 210), and the misprint Q_n a on p. 201 (PDF 213), which had been silently mended and is now kept as printed with a comment. Two are rejected: the worn < on p. 189 and the possible third prime on F'' on p. 204 already match the page, and their comments already record the doubt."
+corrections: "2026-12-28: 7 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

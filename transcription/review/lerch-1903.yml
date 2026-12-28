@@ -36,4 +36,41 @@ decisions:
     verdict: rejected
     cause: already-right
     note: "Every occurrence is an arbitrarily small constant in inequalities (|f − G| < δ, G = χ − ϑδ), where ∂ cannot make sense. δ is certain here, and the comment at the head of the chapter records the curled-back shape. The book-wide δ/∂ rule in conventions.md stays open; settling it is for a person and was not changed here."
+  - pdf_page: 353
+    where: 'p. 341'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'arrêtes'
+    corrected: 'arêtes'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 353
+    where: 'p. 341'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'aujourdhui'
+    corrected: 'aujourd''hui'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 360
+    where: 'p. 348'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'plusieures'
+    corrected: 'plusieurs'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 358
+    where: 'p. 346'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'e^{\frac{b-c}{a}\log z}\psi\left( \frac{1}{a}\log'
+    corrected: 'e^{\frac{b-c}{\alpha}\log z}\psi\left( \frac{1}{\alpha}\log'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "One certain departure was fixed: the closing parenthesis in display (3), which the page does not print, is now kept as printed. The a/α question on PDF 358 was settled on the 400-dpi photograph. The χ(z) display prints a, a misprint for α, and is now kept as printed with a comment. The substitution prints α. No questions remain. The two faint reconstructed displays and the δ readings were checked on the scan and kept, because the mathematics forces them."
+corrections: "2026-12-28: 4 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

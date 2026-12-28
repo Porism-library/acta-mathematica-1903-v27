@@ -18,7 +18,7 @@
         </p>
         <p>
             <!-- page 354 (PDF 366) -->
-            Nous nous proposons de montrer, dans cette Note<!-- Original: footnote 1, page 354 --><fn xml:id="mansion-1903-fn-2">Nous avons donné une esquisse du présent travail (nº <xref ref="mansion-1903-art-2" text="custom">2</xref> et <xref ref="mansion-1903-art-3" text="custom">3</xref>, premiers alinéas et les remarques du nº <xref ref="mansion-1903-remarques" text="custom">4</xref>) dans les <pubtitle>Annales de la société scientifique de Bruxelles</pubtitle>, 1898, t. XXI, 1ère partie, pp. 90<ndash/>91, mais sans prouver que sn, cn, dn sont des fonctions bien déterminées. <mdash/> Dans le même recueil, 1900, t. XXIII, 1ère partie, pp. 55<ndash/>57, nous avons traité le cas où <m>k^2</m> est réel, mais non compris entre <m>0</m> et <m>1</m>. <mdash/> Nous avons annoncé les résultats établis ici dans les thèses 16, 17 et 18 annexées à notre dissertation inaugurale: <pubtitle>Théorie de la multiplication et de la transformation des fonctions elliptiques</pubtitle> (Paris, Gauthier-Villars, 1870).</fn>, que l'on peut étendre, d'une manière naturelle, la méthode d'exposition des principes de la théorie des fonctions elliptiques d'Abel au cas où le module est une quantité imaginaire complexe. Pour abréger, nous supposerons le module <m>k^2</m> de la forme <m>\rho e^{\alpha i}</m>, <m>\rho</m> étant positif et <m>\alpha</m> compris entre <m>0</m> et <m>\pi</m>. Si <m>\alpha</m> était compris entre <m>\pi</m> et <m>2\pi</m>, le module complémentaire <m>k'^2 = 1 - k^2</m> serait de la forme <m>\rho' e^{\alpha' i}</m>, <m>\rho'</m> étant positif et <m>\alpha'</m> compris entre <m>0</m> et <m>\pi</m>. On peut donc faire, par rapport à <m>k'^2</m>, tous les raisonnements que nous allons faire par rapport à <m>k^2</m>, dans les intégrales dont il est question dans les nºs <xref ref="mansion-1903-art-2" text="custom">2</xref> et <xref ref="mansion-1903-art-3" text="custom">3</xref>. On trouve, en effet, en posant <m>t_2 = [s^2 : (1 + s^2)]</m><!-- As printed: t with a subscript 2 (for t², as the substitution requires). -->,
+            Nous nous proposons de montrer, dans cette Note<!-- Original: footnote 1, page 354 --><fn xml:id="mansion-1903-fn-2">Nous avons donné une esquisse du présent travail (nº <xref ref="mansion-1903-art-2" text="custom">2</xref> et <xref ref="mansion-1903-art-3" text="custom">3</xref>, premiers alinéas et les remarques du nº <xref ref="mansion-1903-remarques" text="custom">4</xref>) dans les <pubtitle>Annales de la société scientifique de Bruxelles</pubtitle>, 1898, t. XXI, 1ère partie, pp. 90<ndash/>91, mais sans prouver que sn, cn, dn sont des fonctions bien déterminées. <mdash/> Dans le même recueil, 1900, t. XXIII, 1ère partie, pp. 55<ndash/>57, nous avons traité le cas où <m>k^2</m> est réel, mais non compris entre <m>0</m> et <m>1</m>. <mdash/> Nous avons annoncé les résultats établis ici dans les thèses 16, 17 et 18 annexées à notre dissertation inaugurale: <pubtitle>Théorie de la multiplication et de la transformation des fonctions elliptiques</pubtitle> (Paris, Gauthier-Villars, 1870).</fn>, que l'on peut étendre, d'une manière naturelle, la méthode d'exposition des principes de la théorie des fonctions elliptiques d'Abel au cas où le module est une quantité imaginaire complexe. Pour abréger, nous supposerons le module <m>k^2</m> de la forme <m>\rho e^{\alpha i}</m>, <m>\rho</m> étant positif et <m>\alpha</m> compris entre <m>0</m> et <m>\pi</m>. Si <m>\alpha</m> était compris entre <m>\pi</m> et <m>2\pi</m>, le module complémentaire <m>k'^2 = 1 - k^2</m> serait de la forme <m>\rho' e^{\alpha' i}</m>, <m>\rho'</m> étant positif et <m>\alpha'</m> compris entre <m>0</m> et <m>\pi</m>. On peut donc faire, par rapport à <m>k'^2</m>, tous les raisonnements que nous allons faire par rapport à <m>k^2</m>, dans les intégrales dont il est question dans les nºs <xref ref="mansion-1903-art-2" text="custom">2</xref> et <xref ref="mansion-1903-art-3" text="custom">3</xref>. On trouve, en effet, en posant <m>t^2 = [s^2 : (1 + s^2)]</m><fn xml:id="mansion-1903-corrected-1">The original prints <m>t_2</m>, an apparent misprint.</fn>,
             <md>
                 <mrow>\int_0^t \frac{dt}{\sqrt{1 - t^2}\sqrt{1 - k^2 t^2}} = \int_0^s \frac{ds}{\sqrt{1 + s^2}\sqrt{1 + k'^2 s^2}} ,</mrow>
             </md>
@@ -51,7 +51,7 @@
             </statement>
         </theorem>
         <p>
-            L'argument de <m>k^2</m> et, par suite, celui de <m>k^2 t^2</m> étant <m>\alpha</m>, celui de <m>-k^2 t^2</m> sera <m>-\pi + \alpha</m>; celui de <m>1 - k^2 t^2</m> sera compris entre <m>0</m> et <m>-\pi + \alpha</m><!-- UNREADABLE: PDF page 367, the minus sign before π is not inked (a blank space stands in its place); supplied, as the preceding -π + α and the following -½π + ½α require. -->. L'argument de <m>\sqrt{1 - k^2 t^2}</m> sera compris entre <m>0</m> et <m>-\frac{1}{2}\pi + \frac{1}{2}\alpha</m>, ou entre ces mêmes quantitées augmentées de <m>\pi</m>; mais on devra choisir la première valeur, car pour <m>t</m> tendant vers zéro, l'argument de <m>\sqrt{1 - k^2 t^2}</m> doit tendre vers l'argument de <m>1</m>; or, dans la seconde hypothèse, l'argument de <m>\sqrt{1 - k^2 t^2}</m> tendrait vers <m>\pi</m>, c'est-à-dire vers l'argument de <m>-1</m>. L'argument de <m>\sqrt{1 - k^2 t^2}</m> étant compris entre <m>0</m> et <m>-\frac{1}{2}\pi + \frac{1}{2}\alpha</m>, celui de <m>(1 : \sqrt{1 - k^2 t^2})</m> est compris entre <m>0</m> et <m>\frac{1}{2}\pi - \frac{1}{2}\alpha</m>.
+            L'argument de <m>k^2</m> et, par suite, celui de <m>k^2 t^2</m> étant <m>\alpha</m>, celui de <m>-k^2 t^2</m> sera <m>-\pi + \alpha</m>; celui de <m>1 - k^2 t^2</m> sera compris entre <m>0</m> et <m>-\pi + \alpha</m><!-- UNREADABLE: PDF page 367, the minus sign before π is not inked (a blank space stands in its place); supplied, as the preceding -π + α and the following -½π + ½α require. -->. L'argument de <m>\sqrt{1 - k^2 t^2}</m> sera compris entre <m>0</m> et <m>-\frac{1}{2}\pi + \frac{1}{2}\alpha</m>, ou entre ces mêmes quantités<fn xml:id="mansion-1903-corrected-2">The original prints <q>quantitées</q>, an apparent typo.</fn> augmentées de <m>\pi</m>; mais on devra choisir la première valeur, car pour <m>t</m> tendant vers zéro, l'argument de <m>\sqrt{1 - k^2 t^2}</m> doit tendre vers l'argument de <m>1</m>; or, dans la seconde hypothèse, l'argument de <m>\sqrt{1 - k^2 t^2}</m> tendrait vers <m>\pi</m>, c'est-à-dire vers l'argument de <m>-1</m>. L'argument de <m>\sqrt{1 - k^2 t^2}</m> étant compris entre <m>0</m> et <m>-\frac{1}{2}\pi + \frac{1}{2}\alpha</m>, celui de <m>(1 : \sqrt{1 - k^2 t^2})</m> est compris entre <m>0</m> et <m>\frac{1}{2}\pi - \frac{1}{2}\alpha</m>.
         </p>
         <p>
             L'intégrale <m>x + yi</m> est la limite de la somme d'expressions <m>(1 : \sqrt{1 - k^2 t^2})</m>, multipliées par des quantités positives <m>(dt : \sqrt{1 - t^2})</m>; l'argument de cette somme et, par suite, de l'intégrale est donc aussi compris entre <m>0</m> et <m>\frac{1}{2}\pi - \frac{1}{2}\alpha</m>. La courbe est donc comprise toute entière dans l'angle <m>\frac{1}{2}(\pi - \alpha)</m> compté à partir de l'axe des <m>x</m>.
@@ -78,7 +78,7 @@
                 <mrow>x + yi = \int_0^t \frac{m - ni}{\sqrt{1 - t^2}(m^2 + n^2)}\, dt , \qquad \frac{dx}{dt} + i\frac{dy}{dt} = \frac{m - ni}{\sqrt{1 - t^2}(m^2 + n^2)} ,</mrow>
                 <mrow>\frac{dx}{dy} = -\frac{m}{n} = \frac{\rho t^2 \sin\alpha}{2n^2} \gt 0 .</mrow>
             </md>
-            Donc <m>x</m> croît en même que <m>y = r\sin\beta</m>, quand <m>t</m> croît de <m>0</m> à <m>1</m>.
+            Donc <m>x</m> croît en même temps que<fn xml:id="mansion-1903-corrected-3">The original prints <q>en même que</q>, an apparent typo.</fn> <m>y = r\sin\beta</m>, quand <m>t</m> croît de <m>0</m> à <m>1</m>.
         </p>
         <p>
             La courbe <m>x + yi = re^{\beta i}</m> est donc telle que <m>x , y , r , \beta</m> croissent avec <m>t</m> et cette courbe n'a aucun point double quand <m>t</m> varie de zéro à l'unité.
@@ -288,15 +288,13 @@
                 <md>
                     <mrow>z'i = x' + y'i , \qquad s^2 = \frac{u^2}{1 - u^2} , \qquad u = \sin\psi ,</mrow>
                 </md>
-                il viendra
-                <!-- As printed: no factor i before the first integral (read at 600 dpi). -->
+                il viendra<fn xml:id="mansion-1903-corrected-4">The original prints no factor <m>i</m> before the first integral, an apparent misprint. Théorème II has it, and so have the other members.</fn>
                 <md>
-                    <mrow>z'i = \int_0^s \frac{ds}{\sqrt{1 + s^2}\sqrt{1 + k^2 s^2}} = i\int_0^u \frac{du}{\sqrt{1 - u^2}\sqrt{1 - k'^2 u^2}} = i\int_0^\psi \frac{d\psi}{\sqrt{1 - k'^2 \sin^2\psi}} .</mrow>
+                    <mrow>z'i = i\int_0^s \frac{ds}{\sqrt{1 + s^2}\sqrt{1 + k^2 s^2}} = i\int_0^u \frac{du}{\sqrt{1 - u^2}\sqrt{1 - k'^2 u^2}} = i\int_0^\psi \frac{d\psi}{\sqrt{1 - k'^2 \sin^2\psi}} .</mrow>
                 </md>
-                On a immédiatement, d'après <xref ref="mansion-1903-art-5-i" text="custom">5, I</xref>, en mettant le module <m>k'</m> en évidence,
-                <!-- As printed: dn(z', k), with k unprimed (read at 600 dpi). -->
+                On a immédiatement, d'après <xref ref="mansion-1903-art-5-i" text="custom">5, I</xref>, en mettant le module <m>k'</m> en évidence,<fn xml:id="mansion-1903-corrected-5">The original prints <m>k</m>, an apparent misprint.</fn>
                 <md>
-                    <mrow>\sin\psi = \sn(z' , k') , \qquad \cos\psi = \cn(z' , k') , \qquad \sqrt{1 - k'^2 \sin^2\psi} = \dn(z' , k) .</mrow>
+                    <mrow>\sin\psi = \sn(z' , k') , \qquad \cos\psi = \cn(z' , k') , \qquad \sqrt{1 - k'^2 \sin^2\psi} = \dn(z' , k') .</mrow>
                 </md>
                 On a aussi
                 <!-- Original: (8) -->
@@ -308,7 +306,7 @@
                 <md>
                     <mrow>t = \sn(z'i , k) , \qquad \sqrt{1 - t^2} = \cn(z'i , k) , \qquad \sqrt{1 - k^2 t^2} = \dn(z'i , k) ,</mrow>
                 </md>
-                les fonctions <m>\sn(z'i , k) , \cn(z'i , k) , \dn(z'i , k)</m> seront des fonctions bien déterminées de <m>z'i</m>, puisque la courbe <m>(x' , y')</m> n'a pas de point double, pour toutes les valeurs de <m>s</m> de <m>0</m> à <m>\infty</m>, ou de <m>\varphi</m><!-- As printed: φ (curly phi, read at 600 dpi), where the variable of this paragraph is ψ. --> de <m>0</m> à <m>\frac{1}{2}\pi</m>.
+                les fonctions <m>\sn(z'i , k) , \cn(z'i , k) , \dn(z'i , k)</m> seront des fonctions bien déterminées de <m>z'i</m>, puisque la courbe <m>(x' , y')</m> n'a pas de point double, pour toutes les valeurs de <m>s</m> de <m>0</m> à <m>\infty</m>, ou de <m>\psi</m><fn xml:id="mansion-1903-corrected-6">The original prints <m>\varphi</m>, an apparent misprint. The variable here is <m>\psi</m>.</fn> de <m>0</m> à <m>\frac{1}{2}\pi</m>.
             </p>
             <p>
                 Les relations <xref ref="mansion-1903-eq-8" text="custom">(8)</xref> donneront d'ailleurs, comme dans le cas où <m>k^2</m> est positif et inférieur à l'unité, les formules de la transformation imaginaire d'Abel et de Jacobi:
@@ -319,7 +317,7 @@
                 </md>
             </p>
             <p>
-                Rien n'empêche de faire croitre <m>\psi</m> indéfiniment ou de lui donner des valeurs négatives, les radicaux <m>\sqrt{1 - t^2} , \sqrt{1 - k^2 t^2}</m> ayant toujours le signe de <m>\cos\psi</m>. La variable <m>z'i</m> prendra des valeurs bien déterminées de <m>0</m> à <m>K'i</m> d'abord, de <m>K'i</m> à <m>2K'i</m>, de <m>2K'i</m> à <m>3K'i</m>, etc., et, de même, de zéro à <m>-nK'i</m>,
+                Rien n'empêche de faire croître<fn xml:id="mansion-1903-corrected-7">The original prints <q>croitre</q>, an apparent typo.</fn> <m>\psi</m> indéfiniment ou de lui donner des valeurs négatives, les radicaux <m>\sqrt{1 - t^2} , \sqrt{1 - k^2 t^2}</m> ayant toujours le signe de <m>\cos\psi</m>. La variable <m>z'i</m> prendra des valeurs bien déterminées de <m>0</m> à <m>K'i</m> d'abord, de <m>K'i</m> à <m>2K'i</m>, de <m>2K'i</m> à <m>3K'i</m>, etc., et, de même, de zéro à <m>-nK'i</m>,
                 <!-- page 362 (PDF 374) -->
                 <m>n</m> étant aussi grand qu'on le veut; la courbe correspondante <m>(x' , y')</m> s'étendra de <m>0</m> à <m>\infty</m>, dans les deux sens, sans avoir de point double.
             </p>

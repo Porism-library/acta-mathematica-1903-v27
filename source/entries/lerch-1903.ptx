@@ -49,7 +49,7 @@
     <section xml:id="lerch-1903-sec-I">
         <title/>
         <p>
-            Je commence l'exposition des résultats annoncés par une démonstration élémentaire du théorème de Weierstrass. Celle que j'avais adoptée en 1892 consiste en ce qu'on inscrit à la courbe qui représente géométriquement la fonction <m>y = f(x)</m> une ligne brisée polygonale à des arrêtes<!-- As printed (PDF 353): "arrêtes" for "arêtes". --> suffisamment petites et qu'on développe la fonction définie par l'ordonnée de cette ligne polygonale d'après le théorème de Fourier. Mais le point de vue sous lequel je me place aujourdhui<!-- As printed (PDF 353), without apostrophe. --> est que le théorème de Weierstrass est d'une nature plus élémentaire que les raisonnements classiques par lesquels Lejeune-Dirichlet avait établi le développement de Fourier et que, dans un enseignement convenablement arrangé, on peut pour les applications analytiques les plus élégantes substituer au théorème de Fourier un autre plus particulier et plus facile à établir. L'espace me manque pour en parler davantage et je me borne à indiquer succinctement la démonstration que j'ai en vue.
+            Je commence l'exposition des résultats annoncés par une démonstration élémentaire du théorème de Weierstrass. Celle que j'avais adoptée en 1892 consiste en ce qu'on inscrit à la courbe qui représente géométriquement la fonction <m>y = f(x)</m> une ligne brisée polygonale à des arêtes<fn xml:id="lerch-1903-corrected-1">The original prints <q>arrêtes</q>, an apparent typo.</fn> suffisamment petites et qu'on développe la fonction définie par l'ordonnée de cette ligne polygonale d'après le théorème de Fourier. Mais le point de vue sous lequel je me place aujourd'hui<fn xml:id="lerch-1903-corrected-2">The original prints <q>aujourdhui</q>, an apparent typo.</fn> est que le théorème de Weierstrass est d'une nature plus élémentaire que les raisonnements classiques par lesquels Lejeune-Dirichlet avait établi le développement de Fourier et que, dans un enseignement convenablement arrangé, on peut pour les applications analytiques les plus élégantes substituer au théorème de Fourier un autre plus particulier et plus facile à établir. L'espace me manque pour en parler davantage et je me borne à indiquer succinctement la démonstration que j'ai en vue.
         </p>
         <p>
             Au moyen des formules
@@ -64,8 +64,7 @@
             on vérifie aisément que sous les hypothèses <m>0 \leq x_1 \lt x_2 \leq 1</m> l'expression suivante
             <md>
                 <!-- Original: (3) -->
-                <!-- As printed (PDF 353): the closing parenthesis after x_2 at the end of the first line is not printed (the line runs to the edge of the type); read sin 2νπ(x - x_2). -->
-                <mrow xml:id="lerch-1903-eq-3" number="yes">L\left( x \,\middle|\, \begin{matrix} x_1 x_2 \\ y_1 y_2 \end{matrix} \right) \amp = \frac{1}{2}(x_2 - x_1)(y_1 + y_2) + \sum_{\nu=1}^\infty \frac{y_1 \sin 2\nu\pi(x - x_1) - y_2 \sin 2\nu\pi(x - x_2}{\nu\pi}</mrow>
+                <mrow xml:id="lerch-1903-eq-3" number="yes">L\left( x \,\middle|\, \begin{matrix} x_1 x_2 \\ y_1 y_2 \end{matrix} \right) \amp = \frac{1}{2}(x_2 - x_1)(y_1 + y_2) + \sum_{\nu=1}^\infty \frac{y_1 \sin 2\nu\pi(x - x_1) - y_2 \sin 2\nu\pi(x - x_2)}{\nu\pi}</mrow>
                 <mrow>\amp \quad - \frac{1}{2} \frac{y_2 - y_1}{x_2 - x_1} \sum_{\nu=1}^\infty \frac{\cos 2\nu\pi(x - x_1) - \cos 2\nu\pi(x - x_2)}{\nu^2\pi^2}</mrow>
             </md>
             représente la fonction linéaire
@@ -189,9 +188,9 @@
                 <!-- Original: (6) -->
                 <mrow xml:id="lerch-1903-eq-6" number="yes">\int_0^1 z^{\mu-1}\chi(z)dz = 0 , \qquad {\scriptstyle(\mu = 1 , 2 , 3 , \ldots)}</mrow>
             </md>
-            en posant pour abréger
-            <md>                <!-- Misprint kept as printed: both denominators are the italic a (as in a', a_0, a_1 on this page), not the α of μα; the substitution e^{-αx} = z requires α. -->
-                <mrow>\chi(z) = e^{\frac{b-c}{a}\log z}\psi\left( \frac{1}{a}\log\frac{1}{z} \right) .</mrow>
+            en posant pour abréger<fn xml:id="lerch-1903-corrected-3">The original prints a Latin <m>a</m> in both denominators, an apparent misprint. The substitution <m>e^{-\alpha x} = z</m> gives it.</fn>
+            <md>                
+                <mrow>\chi(z) = e^{\frac{b-c}{\alpha}\log z}\psi\left( \frac{1}{\alpha}\log\frac{1}{z} \right) .</mrow>
             </md>
             Cette fonction est évidemment finie et continue dans l'intervalle <m>(0 \ldots 1)</m> puisqu'elle est infiniment petite avec <m>z</m>, c'est à dire pour <m>x</m> infini, si l'on suppose, ce qui est permis, que <m>b > c</m>.
         </p>
@@ -279,7 +278,7 @@
             <md>
                 <mrow>(a^2 + b^2)J(a) , \qquad \left( a + \frac{b}{a} \right) J(a)</mrow>
             </md>
-            et plusieures<!-- As printed (PDF 360): "plusieures". --> autres.
+            et plusieurs<fn xml:id="lerch-1903-corrected-4">The original prints <q>plusieures</q>, an apparent typo.</fn> autres.
         </p>
     </section>
 

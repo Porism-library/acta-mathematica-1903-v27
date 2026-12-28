@@ -1,3 +1,13 @@
 entry: burnside-1903
-decisions: []
+decisions:
+  - pdf_page: 231
+    where: 'p. 219'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'no linear functions'
+    corrected: 'no linear function'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The single reviewer (claude) reported no findings, and I found nothing to add. The faintly printed displays on PDF 230 and 232–234 were filled in from context. Each carries a comment, and the surrounding text determines it: on PDF 232, for example, the cyclic operation S and its normalized form are fixed by the sentence that follows them. So none needs a question, and the transcription is unchanged."
+corrections: "2026-12-28: 1 apparent misprint, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

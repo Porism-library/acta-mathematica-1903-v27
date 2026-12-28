@@ -14,4 +14,50 @@ decisions:
     verdict: rejected
     cause: already-right
     note: "The page image shows a plain >, with no visible bar under it, the same as the > in 'is > an assigned number' a few lines above. The reviewer was not sure either (low confidence). Whether the sign is > or ≥ makes no difference to the argument: Στ' is made arbitrarily small either way. I could not run ./scan zoom (the shell is blocked in this session), so I judged this on the 150 dpi page alone."
+  - pdf_page: 223
+    where: 'p. 211'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'differrent'
+    corrected: 'different'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 226
+    where: 'p. 214'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'devided'
+    corrected: 'divided'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 224
+    where: 'p. 212'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'can be found such that <m>\beta_\sigma</m>'
+    corrected: 'can be found such that <m>\alpha_\sigma</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 224
+    where: 'p. 212'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'the minimum of <m>\beta_\sigma</m> at'
+    corrected: 'the minimum of <m>\alpha_\sigma</m> at'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 227
+    where: 'p. 215'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'the smaller of the numbers <m>y_1</m>, <m>y</m>'
+    corrected: 'the smaller of the numbers <m>y_1</m>, <m>\bar{y}</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "Two findings from one reviewer. On PDF 226 the transcription had filled in a lower limit x_0 without saying so; it is now marked with a comment. On PDF 227 the reported possible ≥ is rejected, because the page shows > and the difference does not affect the argument."
+corrections: "2026-12-28: 5 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

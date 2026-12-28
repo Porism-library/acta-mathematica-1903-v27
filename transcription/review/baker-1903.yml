@@ -23,4 +23,104 @@ decisions:
     verdict: fixed
     cause: mended
     note: "At 300 dpi the last factor prints (e_1 — c_2): the second letter has no crossbar, unlike every other e in the line. The transcription had quietly set it right as e_2. It is now kept as printed, c_2, with a comment saying e_2 is meant and that the letter may be a worn e."
+  - pdf_page: 151
+    where: 'p. 139, the left side'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\delta_3 \Delta_{13} = \frac{1}{2}'
+    corrected: '\delta_3 \Delta_{12} = \frac{1}{2}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 151
+    where: 'p. 139, the third sum'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\sum_{\mu=1}^{p} \sum_{\mu=1}^{p} \wp_{\lambda\mu\nu}(u) e_1^{\lambda-1} e_2^{\mu-1} e_3^{\nu-1}</mrow>'
+    corrected: '\sum_{\mu=1}^{p} \sum_{\nu=1}^{p} \wp_{\lambda\mu\nu}(u) e_1^{\lambda-1} e_2^{\mu-1} e_3^{\nu-1}</mrow>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 153
+    where: 'p. 141, the second fraction of the second line'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{f(x_k)}{(e - x_k)^2 (e_3 - x_k)'
+    corrected: '\frac{f(x_k)}{(e_1 - x_k)^2 (e_3 - x_k)'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 155
+    where: 'p. 143, the second sum of the first line'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\varphi_1 (e_2 - e_2)\Delta_{23}\Delta_{14}'
+    corrected: '\varphi_1 (e_2 - e_3)\Delta_{23}\Delta_{14}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 156
+    where: 'p. 144, the fifth line'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '(e_1 - e_2)^2 \sum_{\lambda=1}^{p} \sum_{\mu=1}^{p} \wp_{\lambda\mu}(u) e_1^{\lambda-1} e_1^{\mu-1}'
+    corrected: '(e_1 - e_2)^2 \sum_{\lambda=1}^{p} \sum_{\mu=1}^{p} \wp_{\lambda\mu}(u) e_1^{\lambda-1} e_2^{\mu-1}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 159
+    where: 'p. 147'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'in the writers <pubtitle>Abelian'
+    corrected: 'in the writer''s <pubtitle>Abelian'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 161
+    where: 'p. 149'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<m>(\alpha\beta) = 0</m>; and shall'
+    corrected: '<m>(\alpha\alpha) = 0</m>; and shall'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 163
+    where: 'p. 151, the first product'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '2(\wp_{\mu\lambda}\wp_{\rho\lambda} +'
+    corrected: '2(\wp_{\mu\nu}\wp_{\rho\lambda} +'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 163
+    where: 'p. 151'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'permissable'
+    corrected: 'permissible'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 164
+    where: 'p. 152'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'greater then <m>p_1 + 1</m>'
+    corrected: 'greater than <m>p_1 + 1</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 164
+    where: 'p. 152'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'greater then <m>p_1</m>.'
+    corrected: 'greater than <m>p_1</m>.'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "Three findings checked on the page. One is fixed: the misprint (e_1 - c_2) on PDF 151 is now kept as printed, with a comment. Two are rejected: 'hyperelliptic' is printed correctly (the OCR misread it), and the δ_i operator glyph differs from the adjacent ∂, so it stays δ."
+corrections: "2026-12-28: 11 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

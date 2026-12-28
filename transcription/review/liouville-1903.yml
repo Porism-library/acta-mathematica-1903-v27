@@ -49,4 +49,140 @@ decisions:
     verdict: rejected
     cause: already-right
     note: "Zoomed: ∂λ_1/∂x … ∂λ_7/∂x and the determinant in 'le déterminant, δ', 'd log δ' (91) and 'dδ' use one and the same curled-top glyph. The book uses this shape both for ∂ and for δ (conventions.md: Baker's δ, PDF 161). The reading follows the role: \\partial in the derivatives and \\delta for the letter naming the determinant, as in Baker. Neither choice changes the mathematics. The existing XML comment at (91) records this and is left as it is."
+  - pdf_page: 70
+    where: 'p. 58'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'peut être adoptée; il'
+    corrected: 'peut être adoptée; ils'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 72
+    where: 'p. 60, the second equation'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'P = \frac{4(x^3 - 2)'
+    corrected: 'T = \frac{4(x^3 - 2)'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 72
+    where: 'p. 60'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{da_3}{dx} = 0, \qquad \frac{da_2}{dx} + 3\alpha_3 = 0, \qquad \frac{da_1}{dx} + 2\alpha_2 - 3p\alpha_3 = 0,\\ \amp \qquad\qquad \frac{da}{dx}'
+    corrected: '\frac{d\alpha_3}{dx} = 0, \qquad \frac{d\alpha_2}{dx} + 3\alpha_3 = 0, \qquad \frac{d\alpha_1}{dx} + 2\alpha_2 - 3p\alpha_3 = 0,\\ \amp \qquad\qquad \frac{d\alpha}{dx}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 73
+    where: 'p. 61, the second equation'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '- cx^4], \tag{26}'
+    corrected: '- cx^4] = 0, \tag{26}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 78
+    where: 'p. 66'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'S_0 = z^N(z - 1). \tag{49}'
+    corrected: 'S_0 = z^N(z - 1)^N. \tag{49}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 78
+    where: 'p. 66, the second term'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{\partial R_0}{\partial x}[2n_2^2xy^3'
+    corrected: '\frac{\partial R_0}{\partial y}[2n_2^2xy^3'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 79
+    where: 'p. 67'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{\partial R_1}{dz}'
+    corrected: '\frac{\partial R_1}{\partial z}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 81
+    where: 'p. 69'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'terme de l''équation précédent'
+    corrected: 'terme de l''équation précédente'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 86
+    where: 'p. 74'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\alpha_2d^2z^{(0.1)} + \beta dz^{(1.0)}'
+    corrected: '\alpha_2d^2z^{(0.1)} + \beta_1 dz^{(1.0)}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 88
+    where: 'p. 76'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'qui est algebrique'
+    corrected: 'qui est algébrique'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 88
+    where: 'p. 76'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'des sept premiers'
+    corrected: 'des sept premières'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 88
+    where: 'p. 76'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'd''int''grabilité'
+    corrected: 'd''intégrabilité'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 88
+    where: 'p. 76'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'Mais cells-ci'
+    corrected: 'Mais celles-ci'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 89
+    where: 'p. 77'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'dont l''agissait'
+    corrected: 'dont il s''agissait'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 90
+    where: 'p. 78'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'communes distinces'
+    corrected: 'communes distinctes'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The only reviewer found no transcription errors. Its findings are the δ/∂ occurrences that conventions.md asks to have flagged. Zoomed on PDF 78 and 88, the glyph is a single curled-top shape, and the transcription reads it by role: ∂ in derivatives, δ for the determinant. That is right on every page, so all seven findings are rejected and the entry is unchanged. Book-wide, the δ/∂ rule in conventions.md could now be closed: this shape is ∂ in derivatives and δ when it names a quantity."
+corrections: "2026-12-28: 15 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

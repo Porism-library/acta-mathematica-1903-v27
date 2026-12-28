@@ -7,4 +7,23 @@ decisions:
     verdict: fixed
     cause: mended
     note: "The page prints the misprint \"Bernouilli'schen\" in italics (checked at 300 dpi); the transcription had silently corrected it. Now kept as printed, with a comment."
+  - pdf_page: 241
+    where: 'p. 229, the third integral'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\int_c^b \frac{\varphi(x) dz}'
+    corrected: '\int_c^b \frac{\varphi(z) dz}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 245
+    where: 'p. 233'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'ein additive'
+    corrected: 'eine additive'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The single finding was real: the misprinted name \"Bernouilli'schen\" on PDF 243 had been silently corrected. It is now kept as printed, with a comment. No other changes."
+corrections: "2026-12-28: 2 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."
