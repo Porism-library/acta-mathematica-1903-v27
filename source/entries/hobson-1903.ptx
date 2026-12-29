@@ -63,8 +63,73 @@
     <figure xml:id="hobson-1903-figure-1">
         <!-- The original prints no number and no caption for this figure. -->
         <caption/>
-        <image source="hobson-1903-figure-1" width="60%">
+        <image width="60%">
+            <!-- Redrawn in PreFigure from the scan's crop, assets/hobson-1903-figure-1.pdf, which stays beside it. -->
             <description><p>A line diagram on a horizontal axis. Below the axis, from left to right, the labels O, a, p, P, m, m', p', b, and x at the right end of the axis. A vertical line rises at O. A large rectangle stands on the axis between a and b. A smaller rectangle stands on the axis between p and p', with a label (perhaps η) at its left side. Inside it, two vertical segments rise from m and m' to points labelled X and Y, the one at Y shorter.</p></description>
+            <prefigure xmlns="https://prefigure.org" label="hobson-1903-figure-1-diagram">
+                <diagram dimensions="(858,375)" margins="(0,0,0,0)">
+                  <coordinates bbox="(0,0,858,375)">
+                    <definition>O=(41,60.8)</definition>
+                    <definition>A=(157.8,60.5)</definition>
+                    <definition>B=(636.5,59.5)</definition>
+                    <definition>p=(348.5,60)</definition>
+                    <definition>pp=(520,59.5)</definition>
+                    <definition>P=(437.5,59.6)</definition>
+                    <definition>m=(459.5,59.5)</definition>
+                    <definition>mm=(503,59.5)</definition>
+                    <definition>X=(459.5,114)</definition>
+                    <definition>Y=(503,95)</definition>
+
+                    <line at="axis" endpoints="((43,60.8),(789,59.3))" thickness="3.5"/>
+                    <line at="O-line" endpoints="((41,47.5),(41.8,339))" thickness="3.5"/>
+
+                    <polygon at="big-rect" points="((157.5,46),(158.8,337.2),(636,336.5),(637,45.5))" stroke="black" thickness="3.5"/>
+                    <polygon at="small-rect" points="((348.3,46),(348.8,157),(519.8,156.5),(520,46))" stroke="black" thickness="3.5"/>
+                    <line at="P-tick" endpoints="((437.5,59.6),(437.5,46))" thickness="3.5"/>
+                    <line at="Xm" endpoints="(m,X)" thickness="3.5"/>
+                    <line at="Ym" endpoints="(mm,Y)" thickness="3.5"/>
+
+                    <label at="lab-O" anchor="(43.5,37)" alignment="c"><m>\mathrm{O}</m></label>
+                    <label at="lab-a" anchor="(155,35)" alignment="c"><m>a</m></label>
+                    <label at="lab-p" anchor="(345,32)" alignment="c"><m>p</m></label>
+                    <label at="lab-eta" anchor="(334,103)" alignment="c"><m>\eta</m></label>
+                    <label at="lab-P" anchor="(436,35)" alignment="c"><m>P</m></label>
+                    <label at="lab-m" anchor="(458,48)" alignment="c"><m>m</m></label>
+                    <label at="lab-mm" anchor="(496,48)" alignment="c"><m>m'</m></label>
+                    <label at="lab-pp" anchor="(515,33)" alignment="c"><m>p'</m></label>
+                    <label at="lab-X" anchor="(444,107)" alignment="c"><m>X</m></label>
+                    <label at="lab-Y" anchor="(493,107)" alignment="c"><m>Y</m></label>
+                    <label at="lab-b" anchor="(634,37)" alignment="c"><m>b</m></label>
+                    <label at="lab-x" anchor="(803,61)" alignment="c"><m>x</m></label>
+                  </coordinates>
+                  <annotations>
+                    <annotation ref="figure" text="The boundary y equals zero drawn as a horizontal line, with a large rectangle on the interval a b and, inside it, a smaller rectangle of base p p prime and height eta, holding two perpendiculars X m and Y m prime. Four parts.">
+                      <annotation ref="boundary" text="The boundary y equals zero, a horizontal line from O to x, with a tall vertical line rising at O.">
+                        <annotation ref="axis" text="The line y equals zero, running right to x. Below it, left to right: O, a, p, P, m, m prime, p prime, b."><annotation ref="lab-x"/></annotation>
+                        <annotation ref="O-line" text="The vertical line at O, rising high above the boundary."><annotation ref="lab-O"/></annotation>
+                      </annotation>
+                      <annotation ref="big-rect" text="The large rectangle on the interval a b of the boundary, its sides rising from a and from b.">
+                        <annotation ref="lab-a"/>
+                        <annotation ref="lab-b"/>
+                      </annotation>
+                      <annotation ref="P-tick" text="P, the point of the boundary, marked by a short stroke below the line, between p and p prime."><annotation ref="lab-P"/></annotation>
+                      <annotation ref="small-rect" text="The rectangle whose base is the neighbourhood p p prime of P and whose height is eta, inside the large rectangle.">
+                        <annotation ref="lab-p"/>
+                        <annotation ref="lab-pp"/>
+                        <annotation ref="lab-eta"/>
+                        <annotation ref="Xm" text="X m, perpendicular from the point X in the small rectangle down to m on the boundary.">
+                          <annotation ref="lab-X"/>
+                          <annotation ref="lab-m"/>
+                        </annotation>
+                        <annotation ref="Ym" text="Y m prime, perpendicular from the point Y down to m prime on the boundary, shorter than X m as drawn.">
+                          <annotation ref="lab-Y"/>
+                          <annotation ref="lab-mm"/>
+                        </annotation>
+                      </annotation>
+                    </annotation>
+                  </annotations>
+                </diagram>
+            </prefigure>
         </image>
     </figure>
     <p>

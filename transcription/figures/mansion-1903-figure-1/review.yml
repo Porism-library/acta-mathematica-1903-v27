@@ -1,0 +1,9 @@
+figure: mansion-1903-figure-1
+findings:
+  - kind: style
+    severity: minor
+    where: "the lower side, just right of O, near x = 82-84, y = 51"
+    scan_shows: "a very short break (about 2 units) in the lower side just right of the corner O; most likely a printing flaw rather than something drawn on purpose"
+    redraw_shows: "the lower side drawn unbroken from O to K"
+    confidence: low
+summary: "The redraw matches the scan closely. The four sides and how they bend, the corner marks (solid dots at O and K + K'i, small open circles at K and K'i), the labels, the broken hairline with its tick, and the two small nicks all sit where the scan has them. The annotations are correct and state every corner incidence. The only difference is a tiny, probably accidental break in the printed lower side."

@@ -1,0 +1,55 @@
+# The figures of this book: redrawn in PreFigure, or still the scan's crop.
+# Written by porism-worker's figures job; the catalog reads it.  A figure is settled
+# when it is redrawn, or after 2 jobs without a redraw that passed its review.
+count: 2
+settled: 2
+figures:
+  hobson-1903-figure-1:
+    entry: hobson-1903
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-29'
+      worker: porism-worker 2026.12.28.2021+g4dd01e4
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 0.52
+    review:
+      findings: 0
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.996
+      redraw_ink_matched: 0.997
+      renderer: rsvg-convert
+    note: "The redraw matches the scan: the axis ending near x = 789, the line at O, both rectangles with their side stubs below the axis, the P stroke, and the perpendiculars Xm (taller) and Ym' (shorter) all sit within a line's width of the scan, and all twelve labels are on the right sides. The annotations correctly state the incidences the text relies on (pp' is the neighbourhood of P, the rectangle has height eta, Xm and Ym' are perpendiculars to the boundary)."
+  mansion-1903-figure-1:
+    entry: mansion-1903
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-29'
+      worker: porism-worker 2026.12.28.2021+g4dd01e4
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 4
+      cost_usd: 1.12
+    review:
+      findings: 1
+      must_fix: 0
+      caught:
+        - job: 1
+          round: 1
+          kind: missing
+          where: inside the parallelogram, left of centre, x = 141 to 198, y = 108 to 112
+          what: "scan shows: A thin, nearly horizontal printed stroke in two pieces (x 141-165 and x 168-198), sloping very slightly down to the right, with a short vertical tick crossing it at about x = 163 (like a small '+' on the line). It is sharp ink, the same tone as the sides, and does not look like a smudge. redraw shows: Nothing; the inside of the parallelogram is empty."
+        - job: 1
+          round: 1
+          kind: missing
+          where: inside the parallelogram, near the right side, x = 356 to 383, y = 115 to 117
+          what: 'scan shows: A second thin, nearly horizontal stroke, rising slightly to the right and stopping about 3 units short of the right side (around y = 117). At about the same height as the first stroke, so the two may be pieces of one broken line across the figure. redraw shows: Nothing.'
+    match:
+      scan_ink_matched: 0.854
+      redraw_ink_matched: 0.989
+      renderer: rsvg-convert
+    note: The redraw matches the scan closely. The four sides and how they bend, the corner marks (solid dots at O and K + K'i, small open circles at K and K'i), the labels, the broken hairline with its tick, and the two small nicks all sit where the scan has them. The annotations are correct and state every corner incidence. The only difference is a tiny, probably accidental break in the printed lower side.
