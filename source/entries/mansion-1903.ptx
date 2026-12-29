@@ -162,8 +162,71 @@
         <figure xml:id="mansion-1903-fig-1">
             <!-- The original prints no number and no caption for this figure. -->
             <caption/>
-            <image source="mansion-1903-figure-1" width="40%">
+            <image width="40%">
+                <!-- Redrawn in PreFigure from the scan's crop, assets/mansion-1903-figure-1.pdf, which stays beside it. -->
                 <description><p>The curvilinear parallelogram. Four corners: O at the lower left, K at the lower right, K'i at the upper left, K + K'i at the upper right. The lower and upper sides are slightly curved, nearly horizontal; the left and right sides are curves rising to the right, so that the figure leans to the right.</p></description>
+                <prefigure xmlns="https://prefigure.org" label="mansion-1903-figure-1-diagram">
+                    <diagram dimensions="(617,333)" margins="(0,0,0,0)">
+                      <coordinates bbox="(0,0,617,333)">
+                        <definition>O=(62.5,53)</definition>
+                        <definition>K=(371.5,49)</definition>
+                        <definition>Ki=(152.5,268)</definition>
+                        <definition>KKi=(458,267)</definition>
+
+                        <spline at="bottom" stroke="black" thickness="3"
+                          points="(O,(70,51.5),(100,47.5),(150,43.5),(200,41.8),(250,42.2),(300,44),(340,46.8),K)"/>
+                        <spline at="top" stroke="black" thickness="3"
+                          points="(Ki,(160,268),(200,263.5),(250,259.8),(300,259),(350,259.8),(400,262.8),(440,265.8),KKi)"/>
+                        <spline at="left" stroke="black" thickness="2.5"
+                          points="(O,(64.5,60),(69.8,80),(82.5,120),(98,160),(115.2,200),(136,240),(147.5,260),Ki)"/>
+                        <spline at="right" stroke="black" thickness="3"
+                          points="(K,(373.5,60),(378.8,80),(390.2,120),(405.2,160),(422.5,200),(442.5,240),(453.8,260),KKi)"/>
+
+                        <group at="hairline">
+                          <polygon stroke="black" thickness="0.8" points="((141.5,113.5),(152,112.5),(165.4,111.9))"/>
+                          <polygon stroke="black" thickness="0.8" points="((169.4,111.9),(185,111),(198.4,110))"/>
+                          <line endpoints="((162.8,110),(162.8,115))" thickness="0.8"/>
+                          <polygon stroke="black" thickness="0.8" points="((356.3,114.8),(370,116.5),(383.1,117.1))"/>
+                        </group>
+                        <group at="nicks">
+                          <line endpoints="((145.6,45),(145.6,47))" thickness="1"/>
+                          <line endpoints="((230.4,259),(230.4,256.5))" thickness="1"/>
+                        </group>
+
+                        <point at="pt-O" p="O" size="3.5" fill="black"/>
+                        <point at="pt-K" p="K" size="3" fill="white"/>
+                        <point at="pt-Ki" p="Ki" size="3" fill="white"/>
+                        <point at="pt-KKi" p="KKi" size="4" fill="black"/>
+
+                        <label at="lab-O" anchor="(38,39)" alignment="c"><m>O</m></label>
+                        <label at="lab-K" anchor="(389,38)" alignment="c"><m>K</m></label>
+                        <label at="lab-Ki" anchor="(113,283)" alignment="c"><m>K'i</m></label>
+                        <label at="lab-KKi" anchor="(519,282)" alignment="c"><m>K + K'i</m></label>
+                      </coordinates>
+                      <annotations>
+                        <annotation ref="figure" text="The curvilinear parallelogram swept by the two curves: corners O, K, K prime i and K plus K prime i. The lower and upper sides are the first curve, the upper slid parallel to itself; the left and right sides are the second curve, likewise. Four sides follow, then two groups of small marks.">
+                          <annotation ref="bottom" text="The lower side, the first curve x plus y i from O to K, slightly curved and nearly horizontal.">
+                            <annotation ref="pt-O" text="O, the lower left corner, the initial point of both curves, printed as a dot."><annotation ref="lab-O"/></annotation>
+                            <annotation ref="pt-K" text="K, the lower right corner, end of the first curve, printed as a small circle."><annotation ref="lab-K"/></annotation>
+                          </annotation>
+                          <annotation ref="left" text="The left side, the second curve x prime plus y prime i from O to K prime i, rising to the right.">
+                            <annotation ref="pt-O" text="O, at the foot of the left side."/>
+                            <annotation ref="pt-Ki" text="K prime i, the upper left corner, end of the second curve, printed as a small circle."><annotation ref="lab-Ki"/></annotation>
+                          </annotation>
+                          <annotation ref="right" text="The right side, the second curve moved so that its initial point is at K, running from K to K plus K prime i.">
+                            <annotation ref="pt-K" text="K, at the foot of the right side."/>
+                            <annotation ref="pt-KKi" text="K plus K prime i, the upper right corner, printed as a dot."><annotation ref="lab-KKi"/></annotation>
+                          </annotation>
+                          <annotation ref="top" text="The upper side, the first curve moved so that its initial point is at K prime i, running from K prime i to K plus K prime i.">
+                            <annotation ref="pt-Ki" text="K prime i, at the left end of the upper side."/>
+                            <annotation ref="pt-KKi" text="K plus K prime i, at the right end of the upper side."/>
+                          </annotation>
+                          <annotation ref="hairline" text="A thin, nearly horizontal hairline across the inside at about a third of the height, printed broken in pieces, with a short vertical tick on its left piece. The text does not mention it."/>
+                          <annotation ref="nicks" text="Two tiny ticks pointing into the figure, one on the lower side left of centre, one on the upper side left of centre, as printed. The text does not mention them."/>
+                        </annotation>
+                      </annotations>
+                    </diagram>
+                </prefigure>
             </image>
         </figure>
         <p>
