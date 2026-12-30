@@ -1,4 +1,4 @@
-# Acta mathematica 27
+# Acta Mathematica, Volume 27
 
 1903
 
