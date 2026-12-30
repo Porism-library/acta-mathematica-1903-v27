@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Transcribed from: Acta mathematica, Stockholm, Beijers Bokförlagsaktiebolag, 1903. -->
+<!-- Transcribed from: Acta mathematica 27, Stockholm, Beijers Bokförlagsaktiebolag, 1903. -->
 <!-- Catalog record: books/acta-mathematica-1903-v27.yml.  Scan: internet-archive actamathematica27upps. -->
 <!-- Each entry is its own file in entries/, written by one entry job; the working papers are in ../transcription. -->
 <pretext xml:lang="fr-FR" xmlns:xi="http://www.w3.org/2001/XInclude">
@@ -16,7 +16,7 @@
     </docinfo>
 
     <book xml:id="book-acta-mathematica-1903-v27">
-        <title>Acta mathematica</title>
+        <title>Acta mathematica 27</title>
 
         <frontmatter>
             <!-- The authors and the colophon's text, kept up to date by the catalog. -->
