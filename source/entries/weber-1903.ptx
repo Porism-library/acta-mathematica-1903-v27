@@ -168,7 +168,7 @@
             Der Übergang zu unendlichen Grenzen, von dem im Vorhergehenden Gebrauch gemacht ist, ist in der Formel <xref ref="weber-1903-eq-3"/> nur unter ganz besonderen Voraussetzungen über die Function <m>\varphi(x)</m> gestattet, die in dem vorigen Beispiel erfüllt sind. Zu einer viel allgemeineren Anwendbarkeit dieses Verfahrens gelangt man aber durch eine kleine Umformung.
         </p>
         <p>
-            Ist wie früher <m>c</m> der Durchschnittspunkt des Integrationsweges mit der Linie <m>X</m>, so können wir den Ausdruck <xref ref="weber-1903-eq-3"/> so zerlegen:<fn xml:id="weber-1903-corrected-1">The original prints <m>x</m> in the third integral, an apparent misprint.</fn>
+            Ist wie früher <m>c</m> der Durchschnittspunkt des Integrationsweges mit der Linie <m>X</m>, so können wir den Ausdruck <xref ref="weber-1903-eq-3"/> so zerlegen:<fn xml:id="weber-1903-corrected-1">The original prints <m>x</m> in the third integral, an apparent misprint for <m>z</m>.</fn>
             <md>
                 <mrow>f(x) = \int_a^c \varphi(z) dz - \int_a^c \frac{\varphi(z) dz}{1 - e^{-2\pi i(x - z)}} + \int_c^b \frac{\varphi(z) dz}{1 - e^{2\pi i(x - z)}} ,</mrow>
             </md>
@@ -321,7 +321,7 @@
                 <mrow>f(x) = - \frac{1}{2} \log (x + c) + (x + c)\bigl(\log (x + c) - 1\bigr)</mrow>
                 <mrow>\qquad - \sum \frac{(- 1)^n}{n x^n} \Bigl(S_n(c) + \frac{c^n}{2} - \frac{c^{n+1}}{n + 1}\Bigr).</mrow>
             </md>
-            Wenn man aber noch <m>\log (x + c)</m> nach fallenden Potenzen von <m>x</m> entwickelt und eine additive<fn xml:id="weber-1903-corrected-2">The original prints <q>ein additive</q>, an apparent typo.</fn> Constante aus <m>x = \infty</m> bestimmt, so folgt endlich:
+            Wenn man aber noch <m>\log (x + c)</m> nach fallenden Potenzen von <m>x</m> entwickelt und eine additive<fn xml:id="weber-1903-corrected-2">The original prints <q>ein additive</q>, an apparent typo for <q>eine additive</q>.</fn> Constante aus <m>x = \infty</m> bestimmt, so folgt endlich:
             <!-- Original: (18) -->
             <md>
                 <mrow xml:id="weber-1903-eq-18" number="yes">\log \Gamma(x + c) = - \log \sqrt{\frac{x}{2\pi}} + (x + c) \log x - x - \sum \frac{(- 1)^n}{n x^n} S_n(c).</mrow>

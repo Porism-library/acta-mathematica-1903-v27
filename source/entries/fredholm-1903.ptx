@@ -72,10 +72,10 @@
         <subsection xml:id="fredholm-1903-art-1">
             <title/>
             <p>
-                Supposons que <m>f(x , y)</m> soit une fonction finie et intégrable soit par rapport à une seule ou par rapport aux deux variables réelles <m>x</m> et <m>y</m> qui, pour fixer les idées, seront supposées positives et moindres que l'unité.<fn xml:id="fredholm-1903-corrected-1">In the heading of this section the original prints <q>équaton</q>, an apparent typo.</fn>
+                Supposons que <m>f(x , y)</m> soit une fonction finie et intégrable soit par rapport à une seule ou par rapport aux deux variables réelles <m>x</m> et <m>y</m> qui, pour fixer les idées, seront supposées positives et moindres que l'unité.<fn xml:id="fredholm-1903-corrected-1">In the heading of this section the original prints <q>équaton</q>, an apparent typo for <q>équation</q>.</fn>
             </p>
             <p>
-                Dans ce cas il existe une quantité <m>D_f</m> qui joue par rapport à l'équation fonctionnelle <xref ref="fredholm-1903-eq-b" text="custom">(b)</xref> le même rôle que joue le déterminant par rapport à un système d'équations linéaires<fn xml:id="fredholm-1903-corrected-2">The original prints <q>d'équation</q>, an apparent typo.</fn>.
+                Dans ce cas il existe une quantité <m>D_f</m> qui joue par rapport à l'équation fonctionnelle <xref ref="fredholm-1903-eq-b" text="custom">(b)</xref> le même rôle que joue le déterminant par rapport à un système d'équations linéaires<fn xml:id="fredholm-1903-corrected-2">The original prints <q>d'équation</q>, an apparent typo for <q>d'équations</q>.</fn>.
             </p>
             <p>
                 Pour définir <m>D_f</m> j'introduis la notation abrégée
@@ -200,7 +200,7 @@
             </p>
             <!-- page 370 (PDF 382) -->
             <p>
-                Multiplions les deux membres de cette identité par <m>dx_1 \ldots dx_\nu</m> et intégrons entre les limites <m>0</m> et <m>1</m>, nous aurons la formule<fn xml:id="fredholm-1903-corrected-3">The original prints <m>\xi</m> in the second line, an apparent misprint.</fn>
+                Multiplions les deux membres de cette identité par <m>dx_1 \ldots dx_\nu</m> et intégrons entre les limites <m>0</m> et <m>1</m>, nous aurons la formule<fn xml:id="fredholm-1903-corrected-3">The original prints <m>\xi</m> in the second line, an apparent misprint for <m>\xi_1</m>.</fn>
                 <md>
                     <mrow>\amp \int_0^1 \ldots \int_0^1 f\begin{pmatrix} \xi_1 \ldots \xi_n , x_1 \ldots x_\nu \\ \eta_1 \ldots \eta_n , x_1 \ldots x_\nu \end{pmatrix}dx_1 \ldots dx_\nu</mrow>
                     <mrow>\amp = f(\xi_1 , \eta_1)\int_0^1 \ldots \int_0^1 f\begin{pmatrix} \xi_2 \ldots \xi_n , x_1 \ldots x_\nu \\ \eta_2 \ldots \eta_n , x_1 \ldots x_\nu \end{pmatrix}dx_1 \ldots dx_\nu</mrow>
@@ -295,7 +295,7 @@
                 et je dis que la transformation <m>S_f</m> appartient à la fonction <m>f(x , y)</m>.
             </p>
             <p>
-                <em>Les transformations</em> <xref ref="fredholm-1903-eq-7" text="custom">(7)</xref> <em>forment un groupe.</em><fn xml:id="fredholm-1903-corrected-4">The original prints <q>une</q>, an apparent typo.</fn> En effet, considérons une autre transformation <m>S_g</m> appartenant à la fonction <m>g(x , y)</m> qui remplit les mêmes conditions d'intégrabilité etc. que <m>f(x , y)</m>.
+                <em>Les transformations</em> <xref ref="fredholm-1903-eq-7" text="custom">(7)</xref> <em>forment un groupe.</em><fn xml:id="fredholm-1903-corrected-4">The original prints <q>une</q>, an apparent typo for <q>un</q>.</fn> En effet, considérons une autre transformation <m>S_g</m> appartenant à la fonction <m>g(x , y)</m> qui remplit les mêmes conditions d'intégrabilité etc. que <m>f(x , y)</m>.
             </p>
             <p>
                 Alors on trouve facilement qu'on peut poser
@@ -396,7 +396,7 @@
                 <md>
                     <mrow>S_f\varphi(x) = 0.</mrow>
                 </md>
-                Appelons<fn xml:id="fredholm-1903-corrected-5">The original prints <q>Apellons</q>, an apparent typo.</fn> <m>S_g</m> la transformation <em>pseudo-inverse</em> de <m>S_f</m>, si
+                Appelons<fn xml:id="fredholm-1903-corrected-5">The original prints <q>Apellons</q>, an apparent typo for <q>Appelons</q>.</fn> <m>S_g</m> la transformation <em>pseudo-inverse</em> de <m>S_f</m>, si
                 <md>
                     <mrow>g(x , y) = -\frac{D_f\begin{pmatrix} x , \xi_1 \ldots \xi_n \\ y , \eta_1 \ldots \eta_n \end{pmatrix}}{D_f\begin{pmatrix} \xi_1 \ldots \xi_n \\ \eta_1 \ldots \eta_n \end{pmatrix}},</mrow>
                 </md>
@@ -443,10 +443,10 @@
                 <md>
                     <mrow>S_f\varphi(x) = 0</mrow>
                 </md>
-                quels que soient les coefficients<fn xml:id="fredholm-1903-corrected-6">The original prints <q>quelles</q>, an apparent typo.</fn> <m>A_\nu</m>.
+                quels que soient les coefficients<fn xml:id="fredholm-1903-corrected-6">The original prints <q>quelles</q>, an apparent typo for <q>quels</q>.</fn> <m>A_\nu</m>.
             </p>
             <p>
-                Les <m>n</m> fonctions <m>\Phi_1 \ldots \Phi_n</m> sont linéairement indépendantes, car la formule <xref ref="fredholm-1903-eq-4" text="custom">(4)</xref> nous apprend que<fn xml:id="fredholm-1903-corrected-7">The original prints <m>\lambda \neq 0</m> in the first case, an apparent misprint.</fn>
+                Les <m>n</m> fonctions <m>\Phi_1 \ldots \Phi_n</m> sont linéairement indépendantes, car la formule <xref ref="fredholm-1903-eq-4" text="custom">(4)</xref> nous apprend que<fn xml:id="fredholm-1903-corrected-7">The original prints <m>\lambda \neq 0</m> in the first case, an apparent misprint for <m>\lambda \neq \mu</m>.</fn>
                 <md>
                     <mrow>\int_0^1 f(\xi_\lambda , x)\Phi_\mu(x)dx = \begin{cases} 0 \amp \text{si} \quad \lambda \neq \mu, \\ 1 \amp \text{si} \quad \lambda = \mu. \end{cases}</mrow>
                 </md>
@@ -540,7 +540,7 @@
                 Or, à cause de l'équation <xref ref="fredholm-1903-eq-4" text="custom">(4)</xref> on trouve que le premier membre est nul quelle que soit la fonction <m>\varphi(x)</m>.
             </p>
             <p>
-                Par conséquent <m>\psi(x)</m> doit satisfaire à l'équation<fn xml:id="fredholm-1903-corrected-8">The original prints <m>b_1</m>, an apparent misprint. The upper row has the <m>a</m> from <m>a_1</m> to <m>a_n</m>, and <m>x</m> takes the first place below, as in the equation before.</fn>
+                Par conséquent <m>\psi(x)</m> doit satisfaire à l'équation<fn xml:id="fredholm-1903-corrected-8">The original prints <m>b_1</m>, an apparent misprint for <m>b_2</m>. The upper row has the <m>a</m> from <m>a_1</m> to <m>a_n</m>, and <m>x</m> takes the first place below, as in the equation before.</fn>
                 <!-- Original: (15); no display is labelled (14) in the article. The lower row b_1 \ldots b_n is as printed (b_2 \ldots b_n above). -->
                 <md>
                     <mrow xml:id="fredholm-1903-eq-15">\int_0^1 \psi(x)D_f\begin{pmatrix} a_1 , a_2 \ldots a_n \\ x , b_2 \ldots b_n \end{pmatrix}dx = 0 \tag{15}</mrow>
@@ -814,7 +814,7 @@
                 <md>
                     <mrow>\varphi(\xi , \eta) = \frac{D_f\begin{pmatrix} \xi \\ \eta \end{pmatrix}}{D_f}</mrow>
                 </md>
-                satisfait à l'équation<fn xml:id="fredholm-1903-corrected-9">The original prints <m>dt</m>, an apparent misprint.</fn>
+                satisfait à l'équation<fn xml:id="fredholm-1903-corrected-9">The original prints <m>dt</m>, an apparent misprint for <m>d\tau</m>.</fn>
                 <!-- Original: (4_1), the label printed a second time (the first is on page 371); "dt" as printed. -->
                 <md>
                     <mrow xml:id="fredholm-1903-eq-4-1-phi">\varphi(\xi , \eta) + \int_0^1 f(\xi , \tau)\varphi(\tau , \eta)d\tau = f(\xi , \eta). \tag{$4_1$}</mrow>
@@ -829,7 +829,7 @@
                 où <m>\varphi_n(\xi , \eta)</m> soit de dimension <m>n</m> par rapport à <m>f</m>.
             </p>
             <p>
-                Introduisant cette série dans l'équation <xref ref="fredholm-1903-eq-4-1-phi" text="custom"><m>(4_1)</m></xref> on trouve, en égalant à zéro la somme des termes de la même dimension par rapport à <m>f</m>, les équations<fn xml:id="fredholm-1903-corrected-10">The original prints <m>dt</m>, an apparent misprint.</fn>
+                Introduisant cette série dans l'équation <xref ref="fredholm-1903-eq-4-1-phi" text="custom"><m>(4_1)</m></xref> on trouve, en égalant à zéro la somme des termes de la même dimension par rapport à <m>f</m>, les équations<fn xml:id="fredholm-1903-corrected-10">The original prints <m>dt</m>, an apparent misprint for <m>d\tau</m>.</fn>
                 <md>
                     <mrow>\varphi_1(\xi , \eta) \amp = f(\xi , \eta),</mrow>
                     <mrow>\varphi_n(\xi , \eta) \amp = \int_0^1 f(\xi , \tau)\varphi_{n-1}(\tau , \eta)d\tau \qquad n = 2 , 3 , .</mrow>
@@ -973,7 +973,7 @@
                 <md>
                     <mrow>|i_\nu(x , y)| \lt \frac{a_\nu}{|x - y|^{\nu\alpha-\nu+1}}</mrow>
                 </md>
-                tant que<fn xml:id="fredholm-1903-corrected-11">The original prints the sign <m>\lt</m>, an apparent misprint. So it agrees with the condition that follows.</fn>
+                tant que<fn xml:id="fredholm-1903-corrected-11">The original prints the sign <m>\lt</m>, an apparent misprint for <m>\gt</m>. So it agrees with the condition that follows.</fn>
                 <md>
                     <mrow>\nu\alpha - \nu + 1 \gt 0</mrow>
                 </md>
@@ -998,7 +998,7 @@
         <subsection xml:id="fredholm-1903-art-16">
             <title/>
             <p>
-                Les résultats ainsi obtenus s'étendent presque<fn xml:id="fredholm-1903-corrected-12">The original prints <q>prèsque</q>, an apparent typo.</fn> immédiatement à des transformations plus générales
+                Les résultats ainsi obtenus s'étendent presque<fn xml:id="fredholm-1903-corrected-12">The original prints <q>prèsque</q>, an apparent typo for <q>presque</q>.</fn> immédiatement à des transformations plus générales
                 <md>
                     <mrow>S_i\varphi(x_1 \ldots x_n) = \varphi(x_1 \ldots x_n) + \int_0^1 \ldots \int_0^1 i(x_1 \ldots x_n ; y_1 \ldots y_n)\varphi(y_1 \ldots y_n)dy_1 \ldots dy_n</mrow>
                 </md>
@@ -1102,7 +1102,7 @@
             </p>
             <!-- page 389 (PDF 401) -->
             <p>
-                Par conséquent<fn xml:id="fredholm-1903-corrected-13">The original prints <m>n=1</m>, an apparent misprint.</fn>
+                Par conséquent<fn xml:id="fredholm-1903-corrected-13">The original prints <m>n=1</m>, an apparent misprint for <m>\mu=1</m>.</fn>
                 <md>
                     <mrow>S_i\Phi_\lambda(x) = \sum_{\mu=1}^{n} p_{\lambda\mu}\Phi_\mu(x)</mrow>
                 </md>
@@ -1128,12 +1128,12 @@
                 <md>
                     <mrow>\varphi_0(x) = S_g S_k\psi(x)</mrow>
                 </md>
-                nous aurons<fn xml:id="fredholm-1903-corrected-14">The original prints <m>\psi_\nu</m> in the second line, an apparent misprint.</fn>
+                nous aurons<fn xml:id="fredholm-1903-corrected-14">The original prints <m>\psi_\nu</m> in the second line, an apparent misprint for <m>\Psi_\nu</m>.</fn>
                 <md>
                     <mrow>S_f\varphi_0(x) \amp = S_f S_g S_k\psi(x) = S_G S_k\psi(x)</mrow>
                     <mrow>\amp = S_k\psi(x) - \sum_{\nu=1}^{n} f(x , \eta_\nu)\int_0^1 \Psi_\nu(x)S_k\psi(x)dx.</mrow>
                 </md>
-                Or on a identiquement<fn xml:id="fredholm-1903-corrected-15">The original prints <m>\psi_\nu</m> twice, an apparent misprint.</fn>
+                Or on a identiquement<fn xml:id="fredholm-1903-corrected-15">The original prints <m>\psi_\nu</m> twice, an apparent misprint for <m>\Psi_\nu</m>.</fn>
                 <md>
                     <mrow>\int_0^1 \Psi_\nu(x)S_k\psi(x)dx = \int_0^1 \psi(x)T_k\Psi_\nu(x)dx = 0.</mrow>
                 </md>

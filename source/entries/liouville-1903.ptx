@@ -126,7 +126,7 @@
             est un invariant absolu. L'équation <xref ref="liouville-1903-eq-10" text="custom">(10)</xref> est canonique, puisque ses coefficients sont des invariants absolus et il est clair qu'entre <m>T</m> et <m>t</m> il existe une relation, caractéristique pour chaque équation différentielle du type <xref ref="liouville-1903-eq-4"/>. A ce théorème, qui apparait d'abord sur l'équation <xref ref="liouville-1903-eq-10" text="custom">(10)</xref>, équivaut celui que Mr Appell a démontré dans son Mémoire déjà cité.
         </p>
         <p>
-            Il y a des cas où la forme <xref ref="liouville-1903-eq-10" text="custom">(10)</xref> ne peut être adoptée; ils<fn xml:id="liouville-1903-corrected-1">The original prints <q>il</q>, an apparent typo.</fn> se présentent si <m>t = 0</m>, <m>t = \infty</m> ou <m>T = 0</m>. Dans la dernière hypothèse,
+            Il y a des cas où la forme <xref ref="liouville-1903-eq-10" text="custom">(10)</xref> ne peut être adoptée; ils<fn xml:id="liouville-1903-corrected-1">The original prints <q>il</q>, an apparent typo for <q>ils</q>.</fn> se présentent si <m>t = 0</m>, <m>t = \infty</m> ou <m>T = 0</m>. Dans la dernière hypothèse,
             <md>
                 <!-- Original: (12) -->
                 <mrow xml:id="liouville-1903-eq-12">3s_3s_7 = 5s_5^2 \tag{12}</mrow>
@@ -171,7 +171,7 @@
                 <!-- Original: (17) -->
                 <mrow xml:id="liouville-1903-eq-17">y' + \frac{y^3}{x} + 3y^2 = 0. \tag{17}</mrow>
             </md>
-            Ses invariants <m>t</m> et <m>T</m> s'expriment ainsi,<fn xml:id="liouville-1903-corrected-2">The original prints <m>P</m> in the second equation, an apparent misprint. The text has <m>T</m>, and the first equation <m>x^2 - 2</m>.</fn>
+            Ses invariants <m>t</m> et <m>T</m> s'expriment ainsi,<fn xml:id="liouville-1903-corrected-2">The original prints <m>P</m> in the second equation, an apparent misprint for <m>T</m>. The text has <m>T</m>, and the first equation <m>x^2 - 2</m>.</fn>
             <md>
                 <!-- Original: (18) -->
                 <mrow xml:id="liouville-1903-eq-18">t = \frac{(1 - 3x^2 - 18x^4)^3}{x^2(x^2 - 2)^5}, \qquad T = \frac{4(x^3 - 2)(270x^6 - 45x^4 - 24x^2 + 1)}{(1 - 3x^2 - 18x^4)^2} - 5 \tag{18}</mrow>
@@ -184,7 +184,7 @@
                 <!-- Original: (19) -->
                 <mrow xml:id="liouville-1903-eq-19">\alpha + \alpha_1z + \alpha_2z^2 + \alpha_3z^3, \tag{19}</mrow>
             </md>
-            <m>\alpha , \alpha_1 , \ldots , \alpha_3</m>, sont définies par le système<fn xml:id="liouville-1903-corrected-3">The original prints a Latin <m>a</m> in the four derivatives, an apparent misprint. They are the coefficients of the polynomial.</fn>
+            <m>\alpha , \alpha_1 , \ldots , \alpha_3</m>, sont définies par le système<fn xml:id="liouville-1903-corrected-3">The original prints a Latin <m>a</m> in the four derivatives, an apparent misprint for a Greek <m>\alpha</m>. They are the coefficients of the polynomial.</fn>
             <md>
                 <!-- Original: (20) -->
                 <mrow xml:id="liouville-1903-eq-20">\left\lbrace\begin{aligned} \amp \frac{d\alpha_3}{dx} = 0, \qquad \frac{d\alpha_2}{dx} + 3\alpha_3 = 0, \qquad \frac{d\alpha_1}{dx} + 2\alpha_2 - 3p\alpha_3 = 0,\\ \amp \qquad\qquad \frac{d\alpha}{dx} + \alpha_1 - 2p\alpha_2 = 0, \end{aligned}\right. \tag{20}</mrow>
@@ -231,7 +231,7 @@
             Si l'on voulait poursuivre ces recherches, il faudrait d'abord imaginer que <m>\log\mu</m> est un polynôme du 4<degree/> degré en <m>z</m>; on trouverait alors, pour définir <m>p</m>, une équation différentielle, du second ordre, non linéaire et bien plus compliquée que l'équation <xref ref="liouville-1903-eq-16" text="custom">(16)</xref>. On ne peut donc obtenir explicitement aucune des équations du type <xref ref="liouville-1903-eq-16" text="custom">(16)</xref>, auxquelles appartient un multiplicateur de la nature indiquée. Les cas suivants sont plus complexes encore, en sorte que les équations différentielles <xref ref="liouville-1903-eq-17" text="custom">(17)</xref> et <xref ref="liouville-1903-eq-25" text="custom">(25)</xref> doivent être regardées comme représentant toutes celles qu'il est possible d'étudier dans la série indiquée.
         </p>
         <p>
-            Les autres hypothèses, faites par Abel au sujet du multiplicateur, lui donnent encore deux cas d'intégration; ils correspondent à ces équations,<fn xml:id="liouville-1903-corrected-4">The original prints nothing after the bracket in the second equation, an apparent typo.</fn>
+            Les autres hypothèses, faites par Abel au sujet du multiplicateur, lui donnent encore deux cas d'intégration; ils correspondent à ces équations,<fn xml:id="liouville-1903-corrected-4">The original prints nothing after the bracket in the second equation, an apparent typo: <m>= 0</m> is missing.</fn>
             <md>
                 <!-- Original: (26) -->
                 <mrow xml:id="liouville-1903-eq-26">y' - \frac{4y^2}{3} - \frac{4y^3(x^2 + 1)^2}{9x^3} = 0, \qquad y' - \frac{4y^2}{3} - \frac{4y^3}{9x^3}[(x^2 + 1)^2 - cx^4] = 0, \tag{26}</mrow>
@@ -417,7 +417,7 @@
                 <!-- Original: (48) -->
                 <mrow xml:id="liouville-1903-eq-48">\frac{R_0}{S_0} = \frac{x^N(2z - 1)^{2N}}{z^N(z - 1)^N}, \tag{48}</mrow>
             </md>
-            <m>N</m> étant un nombre entier, qu'on peut toujours supposer positif. Mais <m>R_0 , S_0</m>, sont des polynômes entiers en <m>x</m> et <m>y</m>, de sorte que<fn xml:id="liouville-1903-corrected-5">The original prints <m>(z - 1)</m>, an apparent misprint. Equation (48) has the exponent.</fn>
+            <m>N</m> étant un nombre entier, qu'on peut toujours supposer positif. Mais <m>R_0 , S_0</m>, sont des polynômes entiers en <m>x</m> et <m>y</m>, de sorte que<fn xml:id="liouville-1903-corrected-5">The original prints <m>(z - 1)</m>, an apparent misprint for <m>(z - 1)^N</m>. Equation (48) has the exponent.</fn>
             <md>
                 <!-- Original: (49) -->
                 <mrow xml:id="liouville-1903-eq-49">R_0 = x^N(2z - 1)^{2N}, \qquad S_0 = z^N(z - 1)^N. \tag{49}</mrow>
@@ -436,7 +436,7 @@
             <md>
                 <mrow>\lambda = \lambda_0 + \lambda_1\mu + \ldots</mrow>
             </md>
-            se réduit à ses deux premiers termes, c'est à dire à <m>\lambda_0 + \lambda_1\mu</m>; de plus, <m>R</m> est homogène et du degré <m>N</m>; les deux membres de l'équation <xref ref="liouville-1903-eq-50" text="custom">(50)</xref> sont aussi homogènes et du degré <m>N + 1</m>; il en résulte que <m>\lambda</m> lui-même est homogène et du premier degré. Comme d'ailleurs<fn xml:id="liouville-1903-corrected-6">The original prints <m>\partial x</m> in the second term, an apparent misprint.</fn>
+            se réduit à ses deux premiers termes, c'est à dire à <m>\lambda_0 + \lambda_1\mu</m>; de plus, <m>R</m> est homogène et du degré <m>N</m>; les deux membres de l'équation <xref ref="liouville-1903-eq-50" text="custom">(50)</xref> sont aussi homogènes et du degré <m>N + 1</m>; il en résulte que <m>\lambda</m> lui-même est homogène et du premier degré. Comme d'ailleurs<fn xml:id="liouville-1903-corrected-6">The original prints <m>\partial x</m> in the second term, an apparent misprint for <m>\partial y</m>.</fn>
             <md>
                 <!-- Original: (51) -->
                 <mrow xml:id="liouville-1903-eq-51">\frac{\partial R_0}{\partial x} + \frac{\partial R_0}{\partial y}[2n_2^2xy^3 - 3n_2y^2] = \lambda_0R_0, \quad \text{avec} \quad R_0 = x^N(2z - 1)^{2N}, \tag{51}</mrow>
@@ -484,7 +484,7 @@
                 <!-- The exponent of z is printed faint; read as 2, as (57) and (70) give. -->
                 <mrow xml:id="liouville-1903-eq-58">A_1 = \frac{n'z^2}{n_2^2}. \tag{58}</mrow>
             </md>
-            Voici maintenant l'équation différentielle satisfaite par <m>R_1</m>,<fn xml:id="liouville-1903-corrected-7">The original prints <m>dz</m>, an apparent misprint.</fn>
+            Voici maintenant l'équation différentielle satisfaite par <m>R_1</m>,<fn xml:id="liouville-1903-corrected-7">The original prints <m>dz</m>, an apparent misprint for <m>\partial z</m>.</fn>
             <md>
                 <!-- Original: (59) -->
                 <mrow xml:id="liouville-1903-eq-59">\frac{\partial R_1}{\partial x} + \frac{z(z - 1)(2z - 1)}{x}\frac{\partial R_1}{\partial z} + \frac{xz^3}{n_2^2}\frac{\partial R_0}{\partial z} = \lambda_0R_1 + \lambda_1R_0. \tag{59}</mrow>
@@ -559,7 +559,7 @@
                 <!-- Original: (67) -->
                 <mrow xml:id="liouville-1903-eq-67">\int\left(A_1 - \frac{A_1''}{48}\right)\frac{dz'}{z'^3} = \left(\frac{A_1''}{48} - A_1\right)\frac{1}{2z'^2} + \left(A_1' - \frac{A_1'''}{48}\right)\frac{1}{2z'} + \frac{1}{2}\int\left(A_1'' - \frac{A_1^{\mathrm{iv}}}{48}\right)\frac{dz'}{z'}. \tag{67}</mrow>
             </md>
-            Le logarithme, s'il y en avait un dans <m>H</m>, proviendrait du dernier terme de l'équation précédente<fn xml:id="liouville-1903-corrected-8">The original prints <q>précédent</q>, an apparent typo.</fn>, où il aurait pour coefficient
+            Le logarithme, s'il y en avait un dans <m>H</m>, proviendrait du dernier terme de l'équation précédente<fn xml:id="liouville-1903-corrected-8">The original prints <q>précédent</q>, an apparent typo for <q>précédente</q>.</fn>, où il aurait pour coefficient
             <md>
                 <!-- Original: (68) -->
                 <mrow xml:id="liouville-1903-eq-68">\frac{1}{2^6}\left(A_1'' - \frac{A_1^{\mathrm{iv}}}{48}\right)_{(z'=0)} \tag{68}</mrow>
@@ -710,7 +710,7 @@
                 <mrow xml:id="liouville-1903-eq-80">\left\lbrace\begin{gathered} \alpha_1(S_{0.2} - d^2x) + \alpha_2R_{0.2} - \beta_1dx = 0,\\ \alpha_1(S_{1.1} - d^2y) + \alpha_2(R_{1.1} - d^2x) - \beta_1dy - \beta_2dx = 0,\\ \alpha_1S_{2.0} + \alpha_2(R_{2.0} - d^2y) - \beta_2dy = 0, \qquad \alpha_1S_{3.0} + \alpha_2R_{3.0} = 0, \end{gathered}\right. \tag{80}</mrow>
             </md>
             <!-- page 74 (PDF 86) -->
-            il est satisfait à cette équation,<fn xml:id="liouville-1903-corrected-9">The original prints <m>\beta</m> without a subscript, an apparent misprint.</fn>
+            il est satisfait à cette équation,<fn xml:id="liouville-1903-corrected-9">The original prints <m>\beta</m> without a subscript, an apparent misprint for <m>\beta_1</m>.</fn>
             <md>
                 <!-- Original: (81) -->
                 <mrow xml:id="liouville-1903-eq-81">\alpha_1d^2z^{(1.0)} + \alpha_2d^2z^{(0.1)} + \beta_1 dz^{(1.0)} + \beta_2dz^{(0.1)} + \sum_{(i+k\leq 1)}(\alpha_2R_{k.i} + \alpha_1S_{k.i})z^{(i.k)} = 0, \tag{81}</mrow>
@@ -780,7 +780,7 @@
                 <!-- Original: (89) -->
                 <mrow xml:id="liouville-1903-eq-89">\begin{vmatrix} M'' , \amp M' , \amp M\\ P_{0.2} , \amp p_{0.2}' + m , \amp p_{0.2}\\ mP_{1.1} + P_{0.1} , \amp mp_{1.1}' + p_{0.1}' , \amp m^2 + mp_{1.1} + p_{0.1} \end{vmatrix} = 0, \tag{89}</mrow>
             </md>
-            qui est algébrique<fn xml:id="liouville-1903-corrected-10">The original prints <q>algebrique</q>, an apparent typo.</fn> en <m>m</m> et du septième degré. Le coefficient de la puissance la plus élevée de <m>m</m> est l'unité; tous les autres doivent être aussi des constantes, d'ailleurs arbitraires, ce qui donne sept équations; sept autres s'obtiennent d'une façon semblable, en substituant, dans les relations <xref ref="liouville-1903-eq-86" text="custom">(86)</xref>, différentiées, les expressions <xref ref="liouville-1903-eq-88" text="custom">(88)</xref> de <m>\frac{\partial\lambda_1}{\partial x} , \ldots , \frac{\partial\lambda_7}{\partial x}</m>. Les nouvelles constantes qui s'introduisent ont les mêmes valeurs que les précédentes et l'on a par ce moyen toutes les conditions d'intégrabilité du système <xref ref="liouville-1903-eq-77" text="custom">(77)</xref>, sous une forme qui présente des avantages particuliers.
+            qui est algébrique<fn xml:id="liouville-1903-corrected-10">The original prints <q>algebrique</q>, an apparent typo for <q>algébrique</q>.</fn> en <m>m</m> et du septième degré. Le coefficient de la puissance la plus élevée de <m>m</m> est l'unité; tous les autres doivent être aussi des constantes, d'ailleurs arbitraires, ce qui donne sept équations; sept autres s'obtiennent d'une façon semblable, en substituant, dans les relations <xref ref="liouville-1903-eq-86" text="custom">(86)</xref>, différentiées, les expressions <xref ref="liouville-1903-eq-88" text="custom">(88)</xref> de <m>\frac{\partial\lambda_1}{\partial x} , \ldots , \frac{\partial\lambda_7}{\partial x}</m>. Les nouvelles constantes qui s'introduisent ont les mêmes valeurs que les précédentes et l'on a par ce moyen toutes les conditions d'intégrabilité du système <xref ref="liouville-1903-eq-77" text="custom">(77)</xref>, sous une forme qui présente des avantages particuliers.
         </p>
         <p>
             La conclusion de cette analyse est que l'inconnue <m>z</m> s'exprime par une formule de cette espèce,
@@ -799,7 +799,7 @@
                 <!-- Original: (92) -->
                 <mrow xml:id="liouville-1903-eq-92">P_{3.0}' + p_{2.0} + p_{1.1}' + p_{0.2}'' = 0, \qquad P_{3.0} + p_{1.1} + p_{0.2}' = 0; \tag{92}</mrow>
             </md>
-            elles remplacent, avec l'hypothèse d'après laquelle <m>d\delta</m> s'évanouit, l'une des sept premières<fn xml:id="liouville-1903-corrected-11">The original prints <q>premiers</q>, an apparent typo.</fn> conditions d'intégrabilité<fn xml:id="liouville-1903-corrected-12">The original prints <q>int'grabilité</q>, an apparent typo.</fn>. Mais celles-ci<fn xml:id="liouville-1903-corrected-13">The original prints <q>cells-ci</q>, an apparent typo.</fn>, jointes aux deux relations précédentes, permettent de calculer <m>P_{3.0} , P_{3.0}' , P_{3.0}''</m> et <m>p_{k.i} , p_{k.i}' , p_{k.i}''</m>, pour <m>i + k</m> inférieur ou égal à 2, étant donnés les coefficients qui figurent
+            elles remplacent, avec l'hypothèse d'après laquelle <m>d\delta</m> s'évanouit, l'une des sept premières<fn xml:id="liouville-1903-corrected-11">The original prints <q>premiers</q>, an apparent typo for <q>premières</q>.</fn> conditions d'intégrabilité<fn xml:id="liouville-1903-corrected-12">The original prints <q>int'grabilité</q>, an apparent typo for <q>intégrabilité</q>.</fn>. Mais celles-ci<fn xml:id="liouville-1903-corrected-13">The original prints <q>cells-ci</q>, an apparent typo for <q>celles-ci</q>.</fn>, jointes aux deux relations précédentes, permettent de calculer <m>P_{3.0} , P_{3.0}' , P_{3.0}''</m> et <m>p_{k.i} , p_{k.i}' , p_{k.i}''</m>, pour <m>i + k</m> inférieur ou égal à 2, étant donnés les coefficients qui figurent
             <!-- page 77 (PDF 89) -->
             dans l'équation <xref ref="liouville-1903-eq-82" text="custom">(82)</xref>, si par exemple <m>p_0 , p_0' , p_0''</m>, sont déjà nuls, ce que je vais supposer.
         </p>
@@ -807,7 +807,7 @@
             Il est ainsi associé, à l'équation <xref ref="liouville-1903-eq-82" text="custom">(82)</xref>, un système linéaire <xref ref="liouville-1903-eq-77" text="custom">(77)</xref>, dont la détermination est complète. Il reste à vérifier les dernières conditions d'intégrabilité, dont le nombre est réduit à six par les hypothèses faites sur <m>p_0 , p_0' , p_0''</m>.
         </p>
         <p>
-            Cela fait, je dis que l'équation <xref ref="liouville-1903-eq-82" text="custom">(82)</xref> peut être intégrée sans peine. Elle implique en effet la relation <xref ref="liouville-1903-eq-81" text="custom">(81)</xref>, dans laquelle <m>z^{(1.0)}</m>, <m>z^{(0.1)}</m> et <m>z</m> sont maintenant connues et représentées par des formules analogues à <xref ref="liouville-1903-eq-90" text="custom">(90)</xref>. Celle-ci constitue donc, entre <m>x , y</m> et ses deux premières dérivées, une équation contenant, d'une façon linéaire et homogène, sept constantes arbitraires. Elle comprend toutes les solutions de l'équation différentielle proposée et l'on peut d'abord, à l'aide de cette dernière, en éliminer <m>\frac{d^2y}{dx^2}</m>; elle reste ainsi rationnelle à l'égard de <m>\frac{dy}{dx}</m>; mais l'équation dont il s'agissait<fn xml:id="liouville-1903-corrected-14">The original prints <q>dont l'agissait</q>, an apparent typo.</fn> est celle, du premier ordre, qui se déduit de <xref ref="liouville-1903-eq-82" text="custom">(82)</xref> par la substitution <m>\frac{dy}{dx} = v</m>. L'intégrale de celle-ci résulte des considérations précédentes. Il suffit en effet de différentier cinq fois l'équation <xref ref="liouville-1903-eq-81" text="custom">(81)</xref> et d'en faire disparaitre les dérivées de <m>y</m>, d'ordre supérieur à l'unité, à l'aide de l'équation différentielle elle-même, <xref ref="liouville-1903-eq-82" text="custom">(82)</xref>. On a ainsi construit un système de six équations linéaires et homogènes entre les sept quantités <m>c_ie^{m_iy}</m>; leurs coefficients sont des fonctions de <m>x</m> et de <m>v</m>, rationnelles pour cette dernière variable et, comme l'expression
+            Cela fait, je dis que l'équation <xref ref="liouville-1903-eq-82" text="custom">(82)</xref> peut être intégrée sans peine. Elle implique en effet la relation <xref ref="liouville-1903-eq-81" text="custom">(81)</xref>, dans laquelle <m>z^{(1.0)}</m>, <m>z^{(0.1)}</m> et <m>z</m> sont maintenant connues et représentées par des formules analogues à <xref ref="liouville-1903-eq-90" text="custom">(90)</xref>. Celle-ci constitue donc, entre <m>x , y</m> et ses deux premières dérivées, une équation contenant, d'une façon linéaire et homogène, sept constantes arbitraires. Elle comprend toutes les solutions de l'équation différentielle proposée et l'on peut d'abord, à l'aide de cette dernière, en éliminer <m>\frac{d^2y}{dx^2}</m>; elle reste ainsi rationnelle à l'égard de <m>\frac{dy}{dx}</m>; mais l'équation dont il s'agissait<fn xml:id="liouville-1903-corrected-14">The original prints <q>dont l'agissait</q>, an apparent typo for <q>dont il s'agissait</q>.</fn> est celle, du premier ordre, qui se déduit de <xref ref="liouville-1903-eq-82" text="custom">(82)</xref> par la substitution <m>\frac{dy}{dx} = v</m>. L'intégrale de celle-ci résulte des considérations précédentes. Il suffit en effet de différentier cinq fois l'équation <xref ref="liouville-1903-eq-81" text="custom">(81)</xref> et d'en faire disparaitre les dérivées de <m>y</m>, d'ordre supérieur à l'unité, à l'aide de l'équation différentielle elle-même, <xref ref="liouville-1903-eq-82" text="custom">(82)</xref>. On a ainsi construit un système de six équations linéaires et homogènes entre les sept quantités <m>c_ie^{m_iy}</m>; leurs coefficients sont des fonctions de <m>x</m> et de <m>v</m>, rationnelles pour cette dernière variable et, comme l'expression
             <md>
                 <mrow>\left[c_ic_k^{-1}e^{(m_i-m_k)y}\right]^{m_{i'}-m_k}\left[c_{i'}c_k^{-1}e^{(m_{i'}-m_k)y}\right]^{m_k-m_i}</mrow>
             </md>
@@ -819,7 +819,7 @@
         <p>
             J'ajoute qu'il est facile de former effectivement des équations différentielles de l'espèce qui vient d'être étudiée, car il est visiblement possible
             <!-- page 78 (PDF 90) -->
-            de former des systèmes, tels que <xref ref="liouville-1903-eq-77" text="custom">(77)</xref>, ayant 7 solutions communes distinctes<fn xml:id="liouville-1903-corrected-15">The original prints <q>distinces</q>, an apparent typo.</fn> et nous avons montré comment s'en déduit l'équation <xref ref="liouville-1903-eq-82" text="custom">(82)</xref>.
+            de former des systèmes, tels que <xref ref="liouville-1903-eq-77" text="custom">(77)</xref>, ayant 7 solutions communes distinctes<fn xml:id="liouville-1903-corrected-15">The original prints <q>distinces</q>, an apparent typo for <q>distinctes</q>.</fn> et nous avons montré comment s'en déduit l'équation <xref ref="liouville-1903-eq-82" text="custom">(82)</xref>.
         </p>
         <p>
             Quant à celles du type proposé,

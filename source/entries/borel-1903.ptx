@@ -105,7 +105,7 @@
             Il en est de même pour certains procédés algébriques de nature bien plus compliquée; par exemple si un nombre entier est défini comme étant le quotient incomplet de rang déterminé du développement en fraction continue d'un nombre algébrique donné, on sait limiter ce nombre au moyen des données; à savoir: les coefficients de l'équation qui définit le nombre algébrique, le degré<!-- A stray speck stands before "de"; not transcribed. --> de cette équation et le rang du quotient incomplet.
         </p>
         <p>
-            Ceci peut être étendu, comme je l'ai montré, au cas où<fn xml:id="borel-1903-corrected-1">The original prints <q>au cas on</q>, an apparent typo.</fn> l'on adjoint le nombre <m>e</m> au domaine de rationalité.<!-- Original: footnote 1, page 316 --><fn xml:id="borel-1903-fn-comptes-rendus"><pubtitle>Comptes rendus</pubtitle>, t. CXXVIII, p. 596 (6 mars 1899).</fn>
+            Ceci peut être étendu, comme je l'ai montré, au cas où<fn xml:id="borel-1903-corrected-1">The original prints <q>au cas on</q>, an apparent typo for <q>au cas où</q>.</fn> l'on adjoint le nombre <m>e</m> au domaine de rationalité.<!-- Original: footnote 1, page 316 --><fn xml:id="borel-1903-fn-comptes-rendus"><pubtitle>Comptes rendus</pubtitle>, t. CXXVIII, p. 596 (6 mars 1899).</fn>
         </p>
         <p>
             Dans ces divers cas, il est d'ailleurs évident que l'on doit toujours s'arranger pour définir un nombre unique ou tout au moins des nombres en nombre limité; peu importe, d'ailleurs, le procédé plus ou moins artificiel par lequel cette limitation est obtenue.

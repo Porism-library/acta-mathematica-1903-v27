@@ -272,7 +272,7 @@
         <md>
             <mrow>\psi_1(t_1 , t , \theta_2 x_1) = \frac{1}{n_1} \big| R(\psi(t , x_1)) + R(\psi(t , \theta_1 x_1)) + \ldots + R(\psi(t , \theta_1^{n_1-1} x_1)) \big|</mrow>
         </md>
-        est une fonction symétrique de <m>\psi(t , x_1) , \psi(t , \theta_1 x_1) , \ldots , \psi(t , \theta_1^{n_1-1} x_1)</m><fn xml:id="bendixson-1903-corrected-2">The original prints <m>x</m>, an apparent misprint.</fn>, c'est à dire une fonction rationnelle de <m>\psi_1(t_1 , t , x_1)</m>. c. q. f. d.
+        est une fonction symétrique de <m>\psi(t , x_1) , \psi(t , \theta_1 x_1) , \ldots , \psi(t , \theta_1^{n_1-1} x_1)</m><fn xml:id="bendixson-1903-corrected-2">The original prints <m>x</m>, an apparent misprint for <m>x_1</m>.</fn>, c'est à dire une fonction rationnelle de <m>\psi_1(t_1 , t , x_1)</m>. c. q. f. d.
     </p>
     <p>
         En continuant ainsi on parvient au théorème que voici:
@@ -281,7 +281,7 @@
     <theorem xml:id="bendixson-1903-theorem">
         <statement>
             <p>
-                Etant donnée une équation dont chaque racine peut s'exprimer en fonction rationnelle <m>\theta_\nu x_1</m> de l'une d'entre elles <m>x_1</m>, si entre les fonctions <m>\theta_\nu x_1</m> les relations suivantes ont lieu<fn xml:id="bendixson-1903-corrected-3">The original prints <m>\theta_\alpha\theta_{\alpha-1}</m> in the last line, an apparent misprint.</fn><fn xml:id="bendixson-1903-corrected-4">The original prints <m>\theta_1 x_1</m> in the first line, an apparent misprint. The other lines, and equation (4), have the two functions.</fn>
+                Etant donnée une équation dont chaque racine peut s'exprimer en fonction rationnelle <m>\theta_\nu x_1</m> de l'une d'entre elles <m>x_1</m>, si entre les fonctions <m>\theta_\nu x_1</m> les relations suivantes ont lieu<fn xml:id="bendixson-1903-corrected-3">The original prints <m>\theta_\alpha\theta_{\alpha-1}</m> in the last line, an apparent misprint for <m>\theta_\nu\theta_{\nu-1}</m>.</fn><fn xml:id="bendixson-1903-corrected-4">The original prints <m>\theta_1 x_1</m> in the first line, an apparent misprint for <m>\theta_1\theta x_1</m>. The other lines, and equation (4), have the two functions.</fn>
                 <!-- Original: (7) -->
                 <!-- The subscripts of the two thetas on the left of the last line are not the nu of that line's right side: they have the shape of the alpha in the exponents, and are kept as alpha, alpha - 1 (PDF 335). -->
                 <md>
@@ -309,7 +309,7 @@
         <md>
             <mrow>x_1 = \varphi(R' , \ldots , R^s , V_1 , \ldots , V_q) ,</mrow>
         </md>
-        où <m>R' , \ldots , R^s</m> désignent les quantités qui définissent le domaine de rationalité donné, et où les quantités <m>V_\nu</m> satisfont aux équations suivantes<fn xml:id="bendixson-1903-corrected-5">The original prints <m>R'_1</m>, an apparent misprint. The argument is <m>R'</m> in the lines around it.</fn>
+        où <m>R' , \ldots , R^s</m> désignent les quantités qui définissent le domaine de rationalité donné, et où les quantités <m>V_\nu</m> satisfont aux équations suivantes<fn xml:id="bendixson-1903-corrected-5">The original prints <m>R'_1</m>, an apparent misprint for <m>R'</m>. The argument is <m>R'</m> in the lines around it.</fn>
         <md>
             <mrow>V_1^{p_1} - \varphi_1(R' , \ldots , R^s) = 0 ,</mrow>
             <mrow>V_2^{p_2} - \varphi_2(R' , \ldots , R^s , V_1) = 0 ,</mrow>
@@ -485,7 +485,7 @@
         <md>
             <mrow>\psi(t_1 , t , \theta_2^\nu x_1) = H_1(t_1 , t , R' , \ldots , R^s , V_1 , \ldots , \omega_{q-2}^\nu V_{q-2}) , \quad \nu = 0 , 1 , \ldots , p_{q-2} - 1 ,</mrow>
         </md>
-        on sait qu'une telle fonction est une fonction rationnelle de <m>R' , \ldots , R^s</m>, <m>V_1 , \ldots , V_{q-3}</m>, ce qui fait voir que les quantités <m>\psi(t_1 , t , \theta_2^\nu x_1)</m><fn xml:id="bendixson-1903-corrected-8">The original prints <q>quantites</q>, an apparent typo.</fn> sont les racines d'une équation abélienne à coefficients rationnels en <m>R' , \ldots , R^s</m>, <m>V_1 , \ldots , V_{q-3}</m>.<fn xml:id="bendixson-1903-corrected-9">The original prints <q>rationnelles</q>, an apparent typo.</fn>
+        on sait qu'une telle fonction est une fonction rationnelle de <m>R' , \ldots , R^s</m>, <m>V_1 , \ldots , V_{q-3}</m>, ce qui fait voir que les quantités <m>\psi(t_1 , t , \theta_2^\nu x_1)</m><fn xml:id="bendixson-1903-corrected-8">The original prints <q>quantites</q>, an apparent typo for <q>quantités</q>.</fn> sont les racines d'une équation abélienne à coefficients rationnels en <m>R' , \ldots , R^s</m>, <m>V_1 , \ldots , V_{q-3}</m>.<fn xml:id="bendixson-1903-corrected-9">The original prints <q>rationnelles</q>, an apparent typo for <q>rationnels</q>.</fn>
     </p>
     <p>
         On aura donc

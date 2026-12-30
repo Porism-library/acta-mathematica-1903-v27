@@ -158,7 +158,7 @@
                 <md>
                     <mrow>f(z) = G_k\left(\frac{1}{z - a_k}\right) + \mathfrak{P}_k(z - a_k),</mrow>
                 </md>
-                <m>G_k\left(\frac{1}{z - a_k}\right)</m> désignant un polynôme en <m>\frac{1}{z - a_k}</m><fn xml:id="koch-1903-corrected-1">The original prints <m>x</m>, an apparent misprint.</fn> et <m>\mathfrak{P}_k(z - a_k)</m> étant une série de Taylor en <m>z - a_k</m>, convergente dans le voisinage de <m>z = a_k</m>.
+                <m>G_k\left(\frac{1}{z - a_k}\right)</m> désignant un polynôme en <m>\frac{1}{z - a_k}</m><fn xml:id="koch-1903-corrected-1">The original prints <m>x</m>, an apparent misprint for <m>z</m>.</fn> et <m>\mathfrak{P}_k(z - a_k)</m> étant une série de Taylor en <m>z - a_k</m>, convergente dans le voisinage de <m>z = a_k</m>.
             </p>
         </subsection>
 
@@ -215,7 +215,7 @@
             </p>
             <!-- page 84 (PDF 96) -->
             <p>
-                Pour calculer le résidu correspondant à un pôle quelconque <m>z = a_k</m>, désignons pour abréger ce pôle par <m>a</m> et remarquons qu'on<fn xml:id="koch-1903-corrected-2">The original prints <q>q'on</q>, an apparent typo.</fn> peut écrire, dans un certain voisinage de <m>z = a_k</m>:
+                Pour calculer le résidu correspondant à un pôle quelconque <m>z = a_k</m>, désignons pour abréger ce pôle par <m>a</m> et remarquons qu'on<fn xml:id="koch-1903-corrected-2">The original prints <q>q'on</q>, an apparent typo for <q>qu'on</q>.</fn> peut écrire, dans un certain voisinage de <m>z = a_k</m>:
                 <md>
                     <mrow>\frac{f(z)}{z - x} = \frac{A_1}{z - a} + \frac{A_2}{(z - a)^2} + \ldots + \frac{A_\alpha}{(z - a)^\alpha} + \mathfrak{P}(z - a)</mrow>
                 </md>
@@ -393,7 +393,7 @@
                     <mrow>\mathit{Ass.}\, \frac{1}{1 - z} = \frac{1 - e z^{s^2} e^{-z^s}}{1 - z} ;</mrow>
                 </md>
                 <!-- page 88 (PDF 100) -->
-                si <m>k</m> est un entier positif on a<fn xml:id="koch-1903-corrected-3">The original prints <m>dx^k</m>, an apparent misprint.</fn>
+                si <m>k</m> est un entier positif on a<fn xml:id="koch-1903-corrected-3">The original prints <m>dx^k</m>, an apparent misprint for <m>dz^k</m>.</fn>
                 <md>
                     <mrow>\mathit{Ass.}\, \frac{1}{(1 - z)^{k+1}} = \frac{1}{k!} \frac{d^k}{dz^k} \frac{1 - e z^{k+s^2} e^{-z^s}}{1 - z} ;</mrow>
                 </md>
@@ -401,7 +401,7 @@
                 <md>
                     <!-- UNREADABLE: PDF page 100, the numerator is printed very faint: "1 - e(·/a)" with a faint exponent, then "e" and "( · )"; supplied as 1 - e(z/a)^{s^2} e^{-(z/a)^s}, as the next display has it with k = 0. -->
                     <mrow>\mathit{Ass.}\, \frac{1}{a - z} = \frac{1 - e\left(\frac{z}{a}\right)^{s^2} e^{-\left(\frac{z}{a}\right)^s}}{a - z}</mrow>
-                </md><fn xml:id="koch-1903-corrected-4">The original prints <m>dx^k</m>, an apparent misprint.</fn>
+                </md><fn xml:id="koch-1903-corrected-4">The original prints <m>dx^k</m>, an apparent misprint for <m>dz^k</m>.</fn>
                 <md>
                     <mrow>\mathit{Ass.}\, \frac{1}{(a - z)^{k+1}} = \frac{1}{k!} \frac{d^k}{dz^k} \frac{1 - e\left(\frac{z}{a}\right)^{k+s^2} e^{-\left(\frac{z}{a}\right)^s}}{a - z} .</mrow>
                 </md>
@@ -541,7 +541,7 @@
                 <m>n</m> étant un entier positif donné.
             </p>
             <p>
-                Les coupures définissant dans ce cas l'étoile principale de M. Mittag-Leffler sont des demi-droites issues des pôles les plus voisins de l'origine et faisant avec l'axe réel des angles respectivement égaux<fn xml:id="koch-1903-corrected-6">The original prints <q>egaux</q>, an apparent typo.</fn> à
+                Les coupures définissant dans ce cas l'étoile principale de M. Mittag-Leffler sont des demi-droites issues des pôles les plus voisins de l'origine et faisant avec l'axe réel des angles respectivement égaux<fn xml:id="koch-1903-corrected-6">The original prints <q>egaux</q>, an apparent typo for <q>égaux</q>.</fn> à
                 <md>
                     <mrow>0 , \frac{2\pi}{n} , 2 \cdot \frac{2\pi}{n} , \ldots , (n - 1)\frac{2\pi}{n} .</mrow>
                 </md>
@@ -586,7 +586,7 @@
                 Dans ce qui suit nous désignerons cette branche par <m>f(z)</m>.
             </p>
             <p>
-                Les points <m>P_\theta</m> sont appelés par M. Mittag-Leffler des <em>sommets</em> de l'étoile <m>A</m>. Le <em>sommet</em> correspondant à une valeur déterminée<fn xml:id="koch-1903-corrected-7">The original prints <q>déterminé</q>, an apparent typo.</fn> <m>\theta</m> n'est donc autre chose que le premier point singulier de la branche <m>f(z)</m> qu'on rencontre en parcourant la demi-droite <m>l_\theta</m>.
+                Les points <m>P_\theta</m> sont appelés par M. Mittag-Leffler des <em>sommets</em> de l'étoile <m>A</m>. Le <em>sommet</em> correspondant à une valeur déterminée<fn xml:id="koch-1903-corrected-7">The original prints <q>déterminé</q>, an apparent typo for <q>déterminée</q>.</fn> <m>\theta</m> n'est donc autre chose que le premier point singulier de la branche <m>f(z)</m> qu'on rencontre en parcourant la demi-droite <m>l_\theta</m>.
             </p>
             <p>
                 Les expressions découvertes par M. Mittag-Leffler fournissent, comme on sait, la valeur de <m>f(z)</m> dans tout le plan sauf sur les coupures <m>l'_\theta</m>. Ce qui reste à faire, c'est de chercher la valeur de <m>f(z)</m> quand la variable <m>z</m>, en suivant un chemin intérieur à l'étoile <m>A</m>, se rapproche d'un point appartenant à une coupure.
@@ -649,7 +649,7 @@
                 <md>
                     <mrow>\varphi = 0 , \varphi = 1</mrow>
                 </md>
-                et à une valeur réelle <m>u</m> entre 0 et 1 correspond une valeur de <m>\varphi</m> entre 0 et 1; pour <m>\beta = 0</m> le contour <m>S_\beta</m> se réduit<fn xml:id="koch-1903-corrected-8">The original prints <m>S</m> without a subscript, an apparent misprint.</fn> à une circonférence décrite de l'origine comme centre avec un rayon égal à un; enfin, quand <m>\beta</m> tend vers la valeur <em>un</em>, le contour <m>S_\beta</m> devient de plus en plus mince et se confond, à la limite, avec le segment <m>0</m><ndash/><m>1</m>.
+                et à une valeur réelle <m>u</m> entre 0 et 1 correspond une valeur de <m>\varphi</m> entre 0 et 1; pour <m>\beta = 0</m> le contour <m>S_\beta</m> se réduit<fn xml:id="koch-1903-corrected-8">The original prints <m>S</m> without a subscript, an apparent misprint for <m>S_\beta</m>.</fn> à une circonférence décrite de l'origine comme centre avec un rayon égal à un; enfin, quand <m>\beta</m> tend vers la valeur <em>un</em>, le contour <m>S_\beta</m> devient de plus en plus mince et se confond, à la limite, avec le segment <m>0</m><ndash/><m>1</m>.
             </p>
             <p>
                 Ceci rappelé, désignons par <m>x</m> un point à l'intérieur de l'étoile méromorphe <m>M</m> dans le voisinage duquel <m>f(z)</m> est holomorphe. Posons
@@ -772,7 +772,7 @@
                 de la manière suivante.
             </p>
             <p>
-                Soit <m>x</m> un point<fn xml:id="koch-1903-corrected-9">The original prints <q>en</q>, an apparent typo.</fn> régulier fixe de <m>f(z)</m> à l'intérieur de l'étoile méromorphe et soit <m>E</m> un nombre positif aussi petit qu'on le veut; d'après ce que nous avons vu, on peut faire correspondre à tout nombre <m>\beta</m> remplissant <xref ref="koch-1903-eq-27" text="custom">(27)</xref> un nombre positif <m>s'</m> tel que l'on ait
+                Soit <m>x</m> un point<fn xml:id="koch-1903-corrected-9">The original prints <q>en</q>, an apparent typo for <q>un</q>.</fn> régulier fixe de <m>f(z)</m> à l'intérieur de l'étoile méromorphe et soit <m>E</m> un nombre positif aussi petit qu'on le veut; d'après ce que nous avons vu, on peut faire correspondre à tout nombre <m>\beta</m> remplissant <xref ref="koch-1903-eq-27" text="custom">(27)</xref> un nombre positif <m>s'</m> tel que l'on ait
                 <md>
                     <mrow xml:id="koch-1903-eq-32">|f(x) - F(x , \beta , s)| \lt \frac{E}{2} \tag{32}</mrow>
                 </md>
@@ -847,7 +847,7 @@
                 où <m>s''</m> est un nombre positif suffisamment grand.
             </p>
             <p>
-                Il résulte alors des formules <xref ref="koch-1903-eq-32" text="custom">(32)</xref> et <xref ref="koch-1903-eq-36" text="custom">(36)</xref> que<fn xml:id="koch-1903-corrected-10">The original prints <q>(35)</q>, an apparent typo. Inequality (36) has just been proved for this.</fn> l'on a
+                Il résulte alors des formules <xref ref="koch-1903-eq-32" text="custom">(32)</xref> et <xref ref="koch-1903-eq-36" text="custom">(36)</xref> que<fn xml:id="koch-1903-corrected-10">The original prints <q>(35)</q>, an apparent typo for <q>(36)</q>. Inequality (36) has just been proved for this.</fn> l'on a
                 <md>
                     <mrow>|f(x) - P(x , \beta , s)| \lt E</mrow>
                 </md>
@@ -889,7 +889,7 @@
                 Soit <m>X</m> un domaine compris tout entier en dedans de <m>A</m>; il résulte facilement des formules précédentes que le développement <xref ref="koch-1903-eq-37" text="custom">(37)</xref> converge <em>uniformément</em> dans <m>X</m>.
             </p>
             <p>
-                Soit d'autre part<fn xml:id="koch-1903-corrected-11">The original prints <q>autré</q>, an apparent typo.</fn> <m>L_1</m> un segment d'une coupure quelconque appartenant à <m>L</m> tel qu'il n'y a sur ce segment (y compris les points qui le limitent) aucun point singulier de <m>f(x)</m>. La formule <xref ref="koch-1903-eq-37" text="custom">(37)</xref> non seulement a lieu le long de <m>L_1</m>, mais le second membre converge <em>uniformément</em> sur ce segment.
+                Soit d'autre part<fn xml:id="koch-1903-corrected-11">The original prints <q>autré</q>, an apparent typo for <q>autre</q>.</fn> <m>L_1</m> un segment d'une coupure quelconque appartenant à <m>L</m> tel qu'il n'y a sur ce segment (y compris les points qui le limitent) aucun point singulier de <m>f(x)</m>. La formule <xref ref="koch-1903-eq-37" text="custom">(37)</xref> non seulement a lieu le long de <m>L_1</m>, mais le second membre converge <em>uniformément</em> sur ce segment.
             </p>
             <p>
                 Au contraire, dans une aire embrassant un tel segment <m>L_1</m>, l'expression ne converge pas uniformément puisque le nombre <m>B</m> (n:o <xref ref="koch-1903-art-10" text="custom">10</xref>) tend vers <em>l'unité</em> quand <m>x</m> se rapproche de <m>L</m><!-- Original: footnote 1, page 99 --><fn xml:id="koch-1903-fn-phragmen">D'ailleurs, d'après une remarque que je dois à M. Phragmén, <em>aucune</em> série de polynômes représentant <m>f(x)</m> dans <m>M</m> ne saurait converger uniformément dans une telle aire.</fn>.

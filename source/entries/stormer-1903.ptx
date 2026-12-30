@@ -61,7 +61,7 @@
                 <mrow number="no">\psi_{2n} = -\frac{\psi_n}{p'}\left[\psi_{n+2}\psi_{n-1}^2 - \psi_{n-2}\psi_{n+1}^2\right]</mrow>
                 <mrow xml:id="stormer-1903-eq-3" number="yes">\psi_{2n+1} = \psi_{n+2}\psi_n^3 - \psi_{n-1}\psi_{n+1}^3</mrow>
             </md>
-            jointes aux relations initiales<fn xml:id="stormer-1903-corrected-1">The original prints <m>g_2</m> in the term with <m>g_3p</m>, and a minus sign before <m>2{g'_2}^3</m>, in the last equation, an apparent misprint. The doubling formula of <m>p</m> gives this polynomial.</fn>
+            jointes aux relations initiales<fn xml:id="stormer-1903-corrected-1">The original prints <m>g_2</m> in the term with <m>g_3p</m>, and a minus sign before <m>2{g'_2}^3</m>, in the last equation, an apparent misprint for <m>g'_2</m> and a plus sign. The doubling formula of <m>p</m> gives this polynomial.</fn>
             <md>
                 <mrow>\psi_1 = 1 , \psi_2 = -p'</mrow>
                 <mrow>\psi_3 = 3p^4 - 6g'_2p^2 - 3g_3p - {g'_2}^2</mrow>
@@ -232,7 +232,7 @@
             <md>
                 <mrow xml:id="stormer-1903-eq-11" number="yes">F_1(A(u) , \wp(u)) = 0</mrow>
             </md>
-            où <m>F_1</m> est un polynôme de <m>A(u)</m> et de <m>p(u)</m>, dont les coefficients sont des nombres algébriques donnés<fn xml:id="stormer-1903-corrected-2">The original prints <q>données</q>, an apparent typo.</fn>. En éliminant ces coefficients entre l'équation <xref ref="stormer-1903-eq-11"/> et les équations qui les définissent comme des nombres algébriques on en déduit une relation algébrique
+            où <m>F_1</m> est un polynôme de <m>A(u)</m> et de <m>p(u)</m>, dont les coefficients sont des nombres algébriques donnés<fn xml:id="stormer-1903-corrected-2">The original prints <q>données</q>, an apparent typo for <q>donnés</q>.</fn>. En éliminant ces coefficients entre l'équation <xref ref="stormer-1903-eq-11"/> et les équations qui les définissent comme des nombres algébriques on en déduit une relation algébrique
             <md>
                 <mrow xml:id="stormer-1903-eq-12" number="yes">F_2(A(u) , \wp(u)) = 0</mrow>
             </md>
@@ -286,7 +286,7 @@
         </p>
         <!-- page 193 (PDF 205) -->
         <p>
-            Supposons maintenant qu'on donne aux variables <m>u_1 , u_2 , \dots , u_\nu</m> de telles valeurs que <m>\wp(u_1) , \dots , \wp(u_\nu)</m> soient égaux à des nombres algébriques donnés. Comme il en est de même de <m>g_2</m> et <m>g_3</m> d'après l'hypothèse faite plus haut, on comprend qu'on peut supposer comme auparavant:<fn xml:id="stormer-1903-corrected-3">The original prints <m>N^{(i)}</m> without a subscript in the third line, an apparent misprint.</fn>
+            Supposons maintenant qu'on donne aux variables <m>u_1 , u_2 , \dots , u_\nu</m> de telles valeurs que <m>\wp(u_1) , \dots , \wp(u_\nu)</m> soient égaux à des nombres algébriques donnés. Comme il en est de même de <m>g_2</m> et <m>g_3</m> d'après l'hypothèse faite plus haut, on comprend qu'on peut supposer comme auparavant:<fn xml:id="stormer-1903-corrected-3">The original prints <m>N^{(i)}</m> without a subscript in the third line, an apparent misprint for <m>N^{(i)}_0</m>.</fn>
             <md>
                 <mrow xml:id="stormer-1903-eq-16" number="yes">\left\{\begin{aligned} g'_2 = \frac{g_2}{4} \amp= \frac{1}{M}(M_0 + M_1\rho + \dots + M_{r-1}\rho^{r-1})\\ g_3 \amp= \frac{1}{M}(M'_0 + M'_1\rho + \dots + M'_{r-1}\rho^{r-1})\\ \text{et}\qquad \wp(u_i) \amp= \frac{1}{M}(N^{(i)}_0 + N^{(i)}_1\rho + \dots + N^{(i)}_{r-1}\rho^{r-1})\\ \amp\qquad (i = 1 , 2 , 3 , \dots , v)\end{aligned}\right.</mrow>
             </md>
@@ -328,7 +328,7 @@
             <m>\mu</m> étant indépendant de <m>n</m> et de <m>s</m>.
         </p>
         <p>
-            Cela fait, il est facile de trouver une limite supérieure de <m>|A|</m>. En effet, comme <m>A</m>, qui est supposé fini, est racine de l'équation <xref ref="stormer-1903-eq-15"/>, il faut que l'un des coefficients <m>R_0 , R_1 , \dots , R_{q-1}</m> soit différent de zéro<fn xml:id="stormer-1903-corrected-4">The original prints <q>zero</q>, an apparent typo.</fn>; soit <m>R_\mu</m> le premier de ces coefficients qui n'est pas nul.
+            Cela fait, il est facile de trouver une limite supérieure de <m>|A|</m>. En effet, comme <m>A</m>, qui est supposé fini, est racine de l'équation <xref ref="stormer-1903-eq-15"/>, il faut que l'un des coefficients <m>R_0 , R_1 , \dots , R_{q-1}</m> soit différent de zéro<fn xml:id="stormer-1903-corrected-4">The original prints <q>zero</q>, an apparent typo for <q>zéro</q>.</fn>; soit <m>R_\mu</m> le premier de ces coefficients qui n'est pas nul.
         </p>
         <p>
             Alors une formule connue<!-- Original: footnote 1, page 194 --><fn>Voir p. ex. Serret: <pubtitle>Cours d'Algèbre supérieure</pubtitle> I, chapitre III.</fn> donne
@@ -412,7 +412,7 @@
                 <!-- UNREADABLE: PDF page 208, the limits of the integral are worn: the upper one shows as a small x-like mark, the lower one as a speck. z and infinity are supplied from the next sentence ("allant du point z à l'infini"). -->
                 <mrow>u = \int_z^\infty\frac{dy}{\sqrt{4y^3 - g_2y - g_3}},</mrow>
             </md>
-            l'intégrale étant prise le long d'un chemin d'intégration allant du point <m>z</m> à l'infini<fn xml:id="stormer-1903-corrected-6">The original prints <q>a</q>, an apparent typo.</fn> et évitant les points critiques, racines de l'équation <m>4y^3 - g_2y - g_3 = 0</m>. Supposons de plus que le chemin d'intégration n'entoure ces points critiques qu'un nombre fini de fois.
+            l'intégrale étant prise le long d'un chemin d'intégration allant du point <m>z</m> à l'infini<fn xml:id="stormer-1903-corrected-6">The original prints <q>a</q>, an apparent typo for <q>à</q>.</fn> et évitant les points critiques, racines de l'équation <m>4y^3 - g_2y - g_3 = 0</m>. Supposons de plus que le chemin d'intégration n'entoure ces points critiques qu'un nombre fini de fois.
         </p>
         <p>
             Alors, comme on le sait, l'intégrale sera <em>finie</em> pour toutes les valeurs de <m>z</m>.

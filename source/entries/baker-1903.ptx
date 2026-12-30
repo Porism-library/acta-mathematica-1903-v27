@@ -153,7 +153,7 @@
             <md>
                 <mrow>\frac{1}{F(e_3)} \delta_3 F(e_1) = - F(e_1)\Delta_{13}, \qquad \frac{1}{F(e_3)} \delta_3 \varphi_1 = 2\varphi_1 \Delta_{13};</mrow>
             </md>
-            with some calculation, of which the details are given below, we find<fn xml:id="baker-1903-corrected-1">The original prints <m>\Delta_{13}</m> in the left side, an apparent misprint. The same expression on the next pages has <m>\Delta_{12}</m>.</fn>
+            with some calculation, of which the details are given below, we find<fn xml:id="baker-1903-corrected-1">The original prints <m>\Delta_{13}</m> in the left side, an apparent misprint for <m>\Delta_{12}</m>. The same expression on the next pages has <m>\Delta_{12}</m>.</fn>
             <md>
                 <mrow>\frac{1}{F(e_3)} \delta_3 \Delta_{12} = \frac{1}{2} \frac{(e_1 - e_3)\Delta_{13}^2 - (e_2 - e_3)\Delta_{23}^2}{e_1 - e_2}</mrow>
                 <mrow>\qquad + \frac{\varphi_1}{2(e_1 - e_2)(e_1 - e_3)} + \frac{\varphi_2}{2(e_2 - e_3)(e_2 - e_1)} + \frac{\varphi_3}{2(e_3 - e_1)(e_3 - e_2)},</mrow>
@@ -180,7 +180,7 @@
             </md>
         </p>
         <p>
-            We thus deduce that the expression<fn xml:id="baker-1903-corrected-2">The original prints <m>\mu = 1</m> in the third sum, an apparent misprint.</fn>
+            We thus deduce that the expression<fn xml:id="baker-1903-corrected-2">The original prints <m>\mu = 1</m> in the third sum, an apparent misprint for <m>\nu=1</m>.</fn>
             <md>
                 <mrow>- \frac{4}{F(e_1)F(e_2)F(e_3)} \sum_{\lambda=1}^{p} \sum_{\mu=1}^{p} \sum_{\nu=1}^{p} \wp_{\lambda\mu\nu}(u) e_1^{\lambda-1} e_2^{\mu-1} e_3^{\nu-1}</mrow>
             </md>
@@ -227,7 +227,7 @@
             <md>
                 <mrow>\delta_3 \left[ \frac{y_k}{(e_1 - x_k)F'(x_k)} \right] = \frac{f(x_k)F(e_3)}{(e_1 - x_k)^2 (e_3 - x_k)[F'(x_k)]^2} + \frac{1}{e_1 - x_k} \delta_3 \left[ \frac{y_k}{F'(x_k)} \right],</mrow>
             </md>
-            wherefore<fn xml:id="baker-1903-corrected-3">The original prints <m>e</m> without a subscript in the second fraction of the second line, an apparent misprint.</fn>
+            wherefore<fn xml:id="baker-1903-corrected-3">The original prints <m>e</m> without a subscript in the second fraction of the second line, an apparent misprint for <m>e_1</m>.</fn>
             <md>
                 <mrow>\frac{1}{F(e_3)} \delta_3 \Delta_1 = \frac{1}{F(e_3)} \sum_{k=1}^{p} \delta_3 \left[ \frac{y_k}{(e_1 - x_k)F'(x_k)} \right]</mrow>
                 <mrow>= \sum_{k=1}^{p} \left\{ \frac{1}{2} \frac{f'(x_k)F'(x_k) - f(x_k)F''(x_k)}{(e_3 - x_k)(e_1 - x_k)[F'(x_k)]^3} + \frac{f(x_k)}{(e_1 - x_k)^2 (e_3 - x_k)[F'(x_k)]^2} \right\}</mrow>
@@ -298,7 +298,7 @@
             <md>
                 <mrow>- \frac{4}{F(e_1)F(e_2)F(e_3)F(e_4)} \sum_{\lambda=1}^{p} \sum_{\mu=1}^{p} \sum_{\nu=1}^{p} \sum_{\rho=1}^{p} \wp_{\lambda\mu\nu\rho}(u) e_1^{\lambda-1} e_2^{\mu-1} e_3^{\nu-1} e_4^{\rho-1}</mrow>
             </md>
-            is equal to<fn xml:id="baker-1903-corrected-4">The original prints <m>e_2 - e_2</m> in the second sum of the first line, an apparent misprint.</fn>
+            is equal to<fn xml:id="baker-1903-corrected-4">The original prints <m>e_2 - e_2</m> in the second sum of the first line, an apparent misprint for <m>e_2 - e_3</m>.</fn>
             <md>
                 <mrow>- (\Delta_{14} + \Delta_{24} + \Delta_{34}) \left[ \Delta_{23}\Delta_{31}\Delta_{12} + \frac{1}{\varpi_{123}} \sum^{1,2,3} \varphi_1 (e_2 - e_3)\Delta_{23} \right] + \frac{2}{\varpi_{123}} \sum^{1,2,3} \varphi_1 (e_2 - e_3)\Delta_{23}\Delta_{14}</mrow>
                 <mrow>+ \frac{1}{2} \left[ \Delta_{12}\Delta_{13} + \frac{1}{\varpi_{123}} \varphi_1 (e_2 - e_3) \right] \left[ \frac{(e_2 - e_4)\Delta_{24}^2 - (e_3 - e_4)\Delta_{34}^2}{e_2 - e_3} - \frac{1}{\varpi_{234}} \sum^{2,3,4} (e_2 - e_3)\varphi_4 \right]</mrow>
@@ -341,7 +341,7 @@
             <md>
                 <mrow>\Omega_{ij} = \lambda_{ij} - \varphi_i - \varphi_j ,</mrow>
             </md>
-            we finally have the formula<fn xml:id="baker-1903-corrected-5">The original prints <m>e_1^{\mu-1}</m> in the fifth line, an apparent misprint. The factor belongs to <m>e_1</m> and <m>e_2</m>.</fn>
+            we finally have the formula<fn xml:id="baker-1903-corrected-5">The original prints <m>e_1^{\mu-1}</m> in the fifth line, an apparent misprint for <m>e_2^{\mu-1}</m>. The factor belongs to <m>e_1</m> and <m>e_2</m>.</fn>
             <!-- PDF 156: the factor (e_1 - e_2)(e_4 - e_3) of the fifth line is faded (supplied by the pattern of the other two products). As printed: e_1^{lambda-1} e_1^{mu-1} at the end of the fifth line, read at 900 dpi. -->
             <md>
                 <mrow>8(e_2 - e_3)(e_3 - e_1)(e_1 - e_2)(e_4 - e_1)(e_4 - e_2)(e_4 - e_3) \sum_{\lambda=1}^{p} \sum_{\mu=1}^{p} \sum_{\nu=1}^{p} \sum_{\rho=1}^{p} \wp_{\lambda\mu\nu\rho}(u) \cdot e_1^{\lambda-1} e_2^{\mu-1} e_3^{\nu-1} e_4^{\rho-1}</mrow>
@@ -448,7 +448,7 @@
         <!-- Original: "Note." in italic as a run-in head; the note is set in small type. -->
         <note xml:id="baker-1903-note">
             <p>
-                The formula for the functions <m>\wp_{\lambda\mu}(u)</m> which is made the basis of this paper was first given by Bolza, <pubtitle>Gött. Nachr.</pubtitle>, 1894, p. 270. A deduction from the theory of algebraic integrals was given by him, <pubtitle>Amer. J. of Math.</pubtitle>, XVII (1895), and, independently, by the present writer (<pubtitle>Abel. Functions</pubtitle>, Cambridge, 1897, p. 329); see also Baker, <articletitle>On the hyperelliptic sigma functions</articletitle>, <pubtitle>Amer. J. of Math.</pubtitle>, XX, 1898, p. 378, and <pubtitle>Math. Annal.</pubtitle>, L, 1898, p. 462. For the equations of this paper, without demonstration, but with indications of their application, see <pubtitle>Camb. Phil. Proc.</pubtitle>, Vol. IX, Pt. IX, p. 513, September 1898. The expression for the functions <m>\zeta_\lambda(u)</m> in terms of algebraic integrals are given in the writer's <pubtitle>Abelian Functions</pubtitle><fn xml:id="baker-1903-corrected-6">The original prints <q>writers</q>, an apparent typo.</fn> (pp. 321 and 195). The present development is complete in itself, and requires no previous study of the associated Riemann surface, if the simple case of Jacobi's theorem of inversion which is utilised be assumed. But, if we allow the formula which expresses a theta function of any characteristic, not necessarily half-integral, by the addition of certain constants (parts of the period system) to the arguments of a theta function with zero characteristic, we see that the equations are satisfied by sigma functions of quite arbitrary characteristic.
+                The formula for the functions <m>\wp_{\lambda\mu}(u)</m> which is made the basis of this paper was first given by Bolza, <pubtitle>Gött. Nachr.</pubtitle>, 1894, p. 270. A deduction from the theory of algebraic integrals was given by him, <pubtitle>Amer. J. of Math.</pubtitle>, XVII (1895), and, independently, by the present writer (<pubtitle>Abel. Functions</pubtitle>, Cambridge, 1897, p. 329); see also Baker, <articletitle>On the hyperelliptic sigma functions</articletitle>, <pubtitle>Amer. J. of Math.</pubtitle>, XX, 1898, p. 378, and <pubtitle>Math. Annal.</pubtitle>, L, 1898, p. 462. For the equations of this paper, without demonstration, but with indications of their application, see <pubtitle>Camb. Phil. Proc.</pubtitle>, Vol. IX, Pt. IX, p. 513, September 1898. The expression for the functions <m>\zeta_\lambda(u)</m> in terms of algebraic integrals are given in the writer's <pubtitle>Abelian Functions</pubtitle><fn xml:id="baker-1903-corrected-6">The original prints <q>writers</q>, an apparent typo for <q>writer's</q>.</fn> (pp. 321 and 195). The present development is complete in itself, and requires no previous study of the associated Riemann surface, if the simple case of Jacobi's theorem of inversion which is utilised be assumed. But, if we allow the formula which expresses a theta function of any characteristic, not necessarily half-integral, by the addition of certain constants (parts of the period system) to the arguments of a theta function with zero characteristic, we see that the equations are satisfied by sigma functions of quite arbitrary characteristic.
             </p>
         </note>
     </section>
@@ -487,7 +487,7 @@
             <md>
                 <mrow>(\alpha\beta) = a_{\alpha,\beta-1} - a_{\alpha-1,\beta},</mrow>
             </md>
-            for which <m>(\alpha\beta) = -(\beta\alpha)</m>, <m>(\alpha\alpha) = 0</m>; and shall<fn xml:id="baker-1903-corrected-7">The original prints <m>(\alpha\beta)</m>, an apparent misprint. It follows from the first relation.</fn> meet with the Pfaffian forms
+            for which <m>(\alpha\beta) = -(\beta\alpha)</m>, <m>(\alpha\alpha) = 0</m>; and shall<fn xml:id="baker-1903-corrected-7">The original prints <m>(\alpha\beta)</m>, an apparent misprint for <m>(\alpha\alpha)</m>. It follows from the first relation.</fn> meet with the Pfaffian forms
             <md>
                 <mrow>\{\alpha\beta\gamma\delta\} = (\alpha\beta)(\gamma\delta) - (\alpha\gamma)(\beta\delta) + (\alpha\delta)(\beta\gamma);</mrow>
             </md>
@@ -558,7 +558,7 @@
                 <mrow>P_{12} = \sum_{\alpha=0}^{p-1} \sum_{\beta=0}^{p-1} \wp_{\alpha+1,\beta+1} x^\alpha y^\beta,</mrow>
             </md>
             <!-- page 151 (PDF 163) -->
-            the differential equations can be put into the form<fn xml:id="baker-1903-corrected-8">The original prints <m>\wp_{\mu\lambda}</m> in the first product, an apparent misprint. The three products are the three ways to pair the four subscripts.</fn>
+            the differential equations can be put into the form<fn xml:id="baker-1903-corrected-8">The original prints <m>\wp_{\mu\lambda}</m> in the first product, an apparent misprint for <m>\wp_{\mu\nu}</m>. The three products are the three ways to pair the four subscripts.</fn>
             <md>
                 <mrow>8 \sum_{\lambda,\mu,\nu,\rho}^{1 \ldots p} (\lambda - 1 , \mu - 1 , \nu - 1 , \rho - 1) [\wp_{\lambda\mu\nu\rho} - 2(\wp_{\mu\nu}\wp_{\rho\lambda} + \wp_{\nu\lambda}\wp_{\rho\mu} + \wp_{\lambda\mu}\wp_{\rho\nu})]</mrow>
                 <mrow>= \frac{1}{M} S(y - z)(t - x)f_{23}f_{41} - \frac{4}{M} S(y - z)(t - x)[f_{23}(t - x)^2 P_{41} + f_{41}(y - z)^2 P_{23}]</mrow>
@@ -577,7 +577,7 @@
             <md>
                 <mrow>Q_{\lambda\mu\nu\rho} = \wp_{\lambda\mu\nu\rho} - 2(\wp_{\mu\nu}\wp_{\lambda\rho} + \wp_{\nu\lambda}\wp_{\rho\mu} + \wp_{\lambda\mu}\wp_{\rho\nu}) = - \frac{1}{\sigma^2} \{\sigma\sigma_{\lambda\mu\nu\rho} - \sum \sigma_\rho \sigma_{\lambda\mu\nu} + \sum \sigma_{\mu\nu}\sigma_{\rho\lambda}\}</mrow>
             </md>
-            involves only <m>\sigma^2</m> in its denominator; when it is proved, as indeed follows from the differential equations, that <m>\sigma(u)</m> is an integral function, it will be permissible<fn xml:id="baker-1903-corrected-9">The original prints <q>permissable</q>, an apparent typo.</fn> to say that <m>Q_{\lambda\mu\nu\rho}</m> is a function whose (unessential) singularities are such that <m>\sigma^2(u)Q_{\lambda\mu\nu\rho}(u)</m> is an integral function. We remark moreover that if
+            involves only <m>\sigma^2</m> in its denominator; when it is proved, as indeed follows from the differential equations, that <m>\sigma(u)</m> is an integral function, it will be permissible<fn xml:id="baker-1903-corrected-9">The original prints <q>permissable</q>, an apparent typo for <q>permissible</q>.</fn> to say that <m>Q_{\lambda\mu\nu\rho}</m> is a function whose (unessential) singularities are such that <m>\sigma^2(u)Q_{\lambda\mu\nu\rho}(u)</m> is an integral function. We remark moreover that if
             <md>
                 <mrow>\Delta_\lambda = \frac{\partial}{\partial u_\lambda} - \frac{\partial}{\partial u'_\lambda},</mrow>
             </md>
@@ -594,7 +594,7 @@
             <md>
                 <mrow>f(x , y) = \sum_{0}^{p+1} \sum_{0}^{p+1} a_{\alpha\beta} x^\alpha y^\beta,</mrow>
             </md>
-            reckon <m>a_{\alpha\beta}</m> as of weight <m>\alpha + \beta</m>, then the coefficient of the symmetric function <m>(\alpha\beta\gamma\delta)</m> on each side of the formula is isobarically of weight <m>\alpha + \beta + \gamma + \delta + 4</m>. Thus the expression to be obtained for <m>\wp_{\lambda\mu\nu\rho}(u)</m> is isobarically of weight <m>\lambda + \mu + \nu + \rho</m>; for instance the function <m>\wp_{1111}(u)</m> can only contain terms of weight 4, and therefore, however great <m>p</m> may be, cannot have more than a limited number of terms. While further, the form of <m>\wp_{\lambda\mu\nu\rho}(u)</m> being obtained for any value of <m>p</m>, its form for any lower value, <m>p_1</m>, of <m>p</m>, is obtainable by the mere omission of coefficients <m>a_{\alpha\beta}</m> which contain suffixes <m>\alpha</m> or <m>\beta</m> greater than <m>p_1 + 1</m><fn xml:id="baker-1903-corrected-10">The original prints <q>then</q>, an apparent typo.</fn> and of functions <m>\wp_{\lambda\mu}(u)</m> which contain suffixes <m>\lambda</m> or <m>\mu</m> greater than <m>p_1</m>.<fn xml:id="baker-1903-corrected-11">The original prints <q>then</q>, an apparent typo.</fn> As before terms to which the general rules give negative suffixes are throughout to be omitted.
+            reckon <m>a_{\alpha\beta}</m> as of weight <m>\alpha + \beta</m>, then the coefficient of the symmetric function <m>(\alpha\beta\gamma\delta)</m> on each side of the formula is isobarically of weight <m>\alpha + \beta + \gamma + \delta + 4</m>. Thus the expression to be obtained for <m>\wp_{\lambda\mu\nu\rho}(u)</m> is isobarically of weight <m>\lambda + \mu + \nu + \rho</m>; for instance the function <m>\wp_{1111}(u)</m> can only contain terms of weight 4, and therefore, however great <m>p</m> may be, cannot have more than a limited number of terms. While further, the form of <m>\wp_{\lambda\mu\nu\rho}(u)</m> being obtained for any value of <m>p</m>, its form for any lower value, <m>p_1</m>, of <m>p</m>, is obtainable by the mere omission of coefficients <m>a_{\alpha\beta}</m> which contain suffixes <m>\alpha</m> or <m>\beta</m> greater than <m>p_1 + 1</m><fn xml:id="baker-1903-corrected-10">The original prints <q>then</q>, an apparent typo for <q>than</q>.</fn> and of functions <m>\wp_{\lambda\mu}(u)</m> which contain suffixes <m>\lambda</m> or <m>\mu</m> greater than <m>p_1</m>.<fn xml:id="baker-1903-corrected-11">The original prints <q>then</q>, an apparent typo for <q>than</q>.</fn> As before terms to which the general rules give negative suffixes are throughout to be omitted.
         </p>
         <p>
             We content ourselves here with forming the equations for <m>p = 3</m>. In every form <m>|\alpha\beta\gamma\delta|</m>, or <m>\{\alpha\beta\gamma\delta\}</m>, we suppose <m>\alpha \lt \beta \lt \gamma \lt \delta</m>; the only forms <m>|\alpha\beta\gamma\delta|</m> arising for <m>p = 3</m>, with their values in terms of the symmetric functions <m>(\alpha\beta\gamma\delta)</m>, are
