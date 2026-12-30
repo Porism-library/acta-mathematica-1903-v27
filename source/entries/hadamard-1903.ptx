@@ -22,7 +22,7 @@
                 <md>
                     <mrow xml:id="hadamard-1903-eq-1" number="yes">u_0 + u_1 + \dots + u_n + \dots</mrow>
                 </md>
-                à termes positifs et divergente<fn xml:id="hadamard-1903-corrected-1">The original prints <q>divergentee</q>, an apparent typo.</fn>, on peut toujours trouver une suite de nombres positifs
+                à termes positifs et divergente<fn xml:id="hadamard-1903-corrected-1">The original prints <q>divergentee</q>, an apparent typo for <q>divergente</q>.</fn>, on peut toujours trouver une suite de nombres positifs
                 <!-- Original: (2) -->
                 <md>
                     <mrow xml:id="hadamard-1903-eq-2" number="yes">\xi_0 , \xi_1 , \dots , \xi_n , \dots</mrow>
@@ -105,7 +105,7 @@
     </problem>
     <!-- page 179 (PDF 191) -->
     <p>
-        Or un autre théorème bien connu d'Abel, le théorème III<!-- XREF: Abel, Recherches sur la série 1 + m/1 x + ..., Théorème III, not in this book --> de ses <pubtitle>Recherches sur la série <m>1 + \frac{m}{1} x + \frac{m(m - 1)}{1 \cdot 2} x^2 + \frac{m(m - 1 \cdot m - 2)}{1 \cdot 2 \cdot 3} x^3 + \dots</m></pubtitle>,<!-- Original: footnote 1, page 179 --><fn xml:id="hadamard-1903-fn-recherches"><pubtitle>Oeuvres</pubtitle>, tome I, page 69 de la première édition; page 222 de l'édition Sylow et Lie.</fn> montre immédiatement la catégorie des suites <xref ref="hadamard-1903-eq-2"/> qui jouissent de la propriété en question comme bien plus étendue qu'on n'aurait pu le supposer au premier abord. Il fait voir, en effet, que la convergence est toujours conservée si les multiplicateurs <xref ref="hadamard-1903-eq-2"/> sont des nombres positifs décroissants; et la même transformation qui conduit Abel à ce<fn xml:id="hadamard-1903-corrected-2">The original prints <q>a</q>, an apparent typo.</fn> résultat montre<!-- Original: footnote 2, page 179 --><fn xml:id="hadamard-1903-fn-dirichlet">Dirichlet-Dedekind, <pubtitle>Vorlesungen über Zahlentheorie</pubtitle>, 3e édition, suppl. IX, § 143. <mdash/> Voir Pringsheim, <pubtitle>Encyclopädie der Mathem. Wissenschaften</pubtitle>, I A 3, p. 94.</fn> que cette propriété subsiste dès que la série
+        Or un autre théorème bien connu d'Abel, le théorème III<!-- XREF: Abel, Recherches sur la série 1 + m/1 x + ..., Théorème III, not in this book --> de ses <pubtitle>Recherches sur la série <m>1 + \frac{m}{1} x + \frac{m(m - 1)}{1 \cdot 2} x^2 + \frac{m(m - 1 \cdot m - 2)}{1 \cdot 2 \cdot 3} x^3 + \dots</m></pubtitle>,<!-- Original: footnote 1, page 179 --><fn xml:id="hadamard-1903-fn-recherches"><pubtitle>Oeuvres</pubtitle>, tome I, page 69 de la première édition; page 222 de l'édition Sylow et Lie.</fn> montre immédiatement la catégorie des suites <xref ref="hadamard-1903-eq-2"/> qui jouissent de la propriété en question comme bien plus étendue qu'on n'aurait pu le supposer au premier abord. Il fait voir, en effet, que la convergence est toujours conservée si les multiplicateurs <xref ref="hadamard-1903-eq-2"/> sont des nombres positifs décroissants; et la même transformation qui conduit Abel à ce<fn xml:id="hadamard-1903-corrected-2">The original prints <q>a</q>, an apparent typo for <q>à</q>.</fn> résultat montre<!-- Original: footnote 2, page 179 --><fn xml:id="hadamard-1903-fn-dirichlet">Dirichlet-Dedekind, <pubtitle>Vorlesungen über Zahlentheorie</pubtitle>, 3e édition, suppl. IX, § 143. <mdash/> Voir Pringsheim, <pubtitle>Encyclopädie der Mathem. Wissenschaften</pubtitle>, I A 3, p. 94.</fn> que cette propriété subsiste dès que la série
         <!-- Original: (3) -->
         <md>
             <mrow xml:id="hadamard-1903-eq-3" number="yes">\xi_0 + (\xi_1 - \xi_0) + (\xi_2 - \xi_1) + \dots + (\xi_{n+1} - \xi_n) + \dots</mrow>
@@ -121,7 +121,7 @@
         où <m>\xi'_n</m> d'une part, <m>\xi''_n</m> de l'autre, désignent des nombres positifs décroissants pendant que <m>A</m> est une constante.
     </p>
     <p>
-        Je dis que <em>la condition ainsi trouvée comme suffisante est en même temps nécessaire</em><fn xml:id="hadamard-1903-corrected-3">The original prints <q>méme</q>, an apparent typo.</fn>.
+        Je dis que <em>la condition ainsi trouvée comme suffisante est en même temps nécessaire</em><fn xml:id="hadamard-1903-corrected-3">The original prints <q>méme</q>, an apparent typo for <q>même</q>.</fn>.
     </p>
     <p>
         Supposons, en effet, qu'elle ne soit pas remplie et que la série <xref ref="hadamard-1903-eq-3"/> ne soit pas absolument convergente. Nous pouvons, néanmoins, admettre que <m>\xi_n</m> reste fini (sans quoi nous savons que la suite <xref ref="hadamard-1903-eq-2"/> ne possèderait pas la propriété qui nous intéresse, même pour les séries à termes positifs). Alors, si nous désignons par <m>i</m>, d'une manière générale, les valeurs de <m>n</m> pour lesquelles <m>\xi_{n+1} - \xi_n</m> est positif, et par <m>k</m> celles pour lesquelles cette même quantité est négative, la série à termes positifs
@@ -133,7 +133,7 @@
             <mrow>\sum (\xi_{k+1} - \xi_k)</mrow>
         </md>
         <!-- page 180 (PDF 192) -->
-        seront divergentes. D'après le théorème <xref ref="hadamard-1903-thm-I" text="custom">I</xref>, nous pourrons, sans les rendre convergentes, multiplier les termes de la première par des quantités positives <m>t_i</m> qui tendent vers zéro, et les termes de la seconde par des quantités négatives <m>t_k</m> qui tendent également vers zéro. Dans ces conditions, la somme<fn xml:id="hadamard-1903-corrected-4">The original prints <m>\xi_1 - \xi_2</m> in the second term, an apparent misprint. The general term is <m>(\xi_{n+1} - \xi_n) t_n</m>.</fn>
+        seront divergentes. D'après le théorème <xref ref="hadamard-1903-thm-I" text="custom">I</xref>, nous pourrons, sans les rendre convergentes, multiplier les termes de la première par des quantités positives <m>t_i</m> qui tendent vers zéro, et les termes de la seconde par des quantités négatives <m>t_k</m> qui tendent également vers zéro. Dans ces conditions, la somme<fn xml:id="hadamard-1903-corrected-4">The original prints <m>\xi_1 - \xi_2</m> in the second term, an apparent misprint for <m>\xi_2 - \xi_1</m>. The general term is <m>(\xi_{n+1} - \xi_n) t_n</m>.</fn>
         <md>
             <mrow>(\xi_1 - \xi_0) t_0 + (\xi_2 - \xi_1) t_1 + \dots + (\xi_{n+1} - \xi_n) t_n</mrow>
         </md>

@@ -49,7 +49,7 @@
     <section xml:id="lerch-1903-sec-I">
         <title/>
         <p>
-            Je commence l'exposition des résultats annoncés par une démonstration élémentaire du théorème de Weierstrass. Celle que j'avais adoptée en 1892 consiste en ce qu'on inscrit à la courbe qui représente géométriquement la fonction <m>y = f(x)</m> une ligne brisée polygonale à des arêtes<fn xml:id="lerch-1903-corrected-1">The original prints <q>arrêtes</q>, an apparent typo.</fn> suffisamment petites et qu'on développe la fonction définie par l'ordonnée de cette ligne polygonale d'après le théorème de Fourier. Mais le point de vue sous lequel je me place aujourd'hui<fn xml:id="lerch-1903-corrected-2">The original prints <q>aujourdhui</q>, an apparent typo.</fn> est que le théorème de Weierstrass est d'une nature plus élémentaire que les raisonnements classiques par lesquels Lejeune-Dirichlet avait établi le développement de Fourier et que, dans un enseignement convenablement arrangé, on peut pour les applications analytiques les plus élégantes substituer au théorème de Fourier un autre plus particulier et plus facile à établir. L'espace me manque pour en parler davantage et je me borne à indiquer succinctement la démonstration que j'ai en vue.
+            Je commence l'exposition des résultats annoncés par une démonstration élémentaire du théorème de Weierstrass. Celle que j'avais adoptée en 1892 consiste en ce qu'on inscrit à la courbe qui représente géométriquement la fonction <m>y = f(x)</m> une ligne brisée polygonale à des arêtes<fn xml:id="lerch-1903-corrected-1">The original prints <q>arrêtes</q>, an apparent typo for <q>arêtes</q>.</fn> suffisamment petites et qu'on développe la fonction définie par l'ordonnée de cette ligne polygonale d'après le théorème de Fourier. Mais le point de vue sous lequel je me place aujourd'hui<fn xml:id="lerch-1903-corrected-2">The original prints <q>aujourdhui</q>, an apparent typo for <q>aujourd'hui</q>.</fn> est que le théorème de Weierstrass est d'une nature plus élémentaire que les raisonnements classiques par lesquels Lejeune-Dirichlet avait établi le développement de Fourier et que, dans un enseignement convenablement arrangé, on peut pour les applications analytiques les plus élégantes substituer au théorème de Fourier un autre plus particulier et plus facile à établir. L'espace me manque pour en parler davantage et je me borne à indiquer succinctement la démonstration que j'ai en vue.
         </p>
         <p>
             Au moyen des formules
@@ -188,7 +188,7 @@
                 <!-- Original: (6) -->
                 <mrow xml:id="lerch-1903-eq-6" number="yes">\int_0^1 z^{\mu-1}\chi(z)dz = 0 , \qquad {\scriptstyle(\mu = 1 , 2 , 3 , \ldots)}</mrow>
             </md>
-            en posant pour abréger<fn xml:id="lerch-1903-corrected-3">The original prints a Latin <m>a</m> in both denominators, an apparent misprint. The substitution <m>e^{-\alpha x} = z</m> gives it.</fn>
+            en posant pour abréger<fn xml:id="lerch-1903-corrected-3">The original prints a Latin <m>a</m> in both denominators, an apparent misprint for a Greek <m>\alpha</m>. The substitution <m>e^{-\alpha x} = z</m> gives it.</fn>
             <md>                
                 <mrow>\chi(z) = e^{\frac{b-c}{\alpha}\log z}\psi\left( \frac{1}{\alpha}\log\frac{1}{z} \right) .</mrow>
             </md>
@@ -278,7 +278,7 @@
             <md>
                 <mrow>(a^2 + b^2)J(a) , \qquad \left( a + \frac{b}{a} \right) J(a)</mrow>
             </md>
-            et plusieurs<fn xml:id="lerch-1903-corrected-4">The original prints <q>plusieures</q>, an apparent typo.</fn> autres.
+            et plusieurs<fn xml:id="lerch-1903-corrected-4">The original prints <q>plusieures</q>, an apparent typo for <q>plusieurs</q>.</fn> autres.
         </p>
     </section>
 
