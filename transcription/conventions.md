@@ -17,8 +17,8 @@ The places in the scan these rules were read from are pictured in the catalog: `
 - **Quoted statements (» … «)**: The book prints quotations between guillemets » … «. A quotation inside running text, with no display in it, is `<q>…</q>` (the marks are not typed). A quoted statement set off as its own block (a theorem, proposition or problem), or one that spans a display, is that block element with no `q` and no typed marks: `q` cannot hold a display. Put an XML comment over the block saying that the original prints it between guillemets. (see PDF 23, 63; `<q>` on PDF 60)
 - **Φ (italic capital)**: Capital phi is set slanted, like a Ф with an oval bowl crossed by a vertical stroke (Baker's Φ(x, y), Fredholm's Φ_λ); write \Phi. Do not read it as a Cyrillic letter or an O with a bar. Write: `\Phi`. (see PDF 161, 401)
 
-- The old factorial sign (a stroke at the left of the number and one below it, Gram, PDF 302) is the macro `\lfact{n}`;
-  a factorial printed with an exclamation mark stays `n!`.
+- The old factorial sign (a stroke at the left of the number and one below it; Gram, PDF 302, von Koch, PDF 96,
+  Fredholm, PDF 392, Lerch, PDF 362) is written `n!` everywhere, for the modern reader (decided in issue 19).
 
 ## Corrected misprints
 

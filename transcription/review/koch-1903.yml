@@ -4,8 +4,9 @@ decisions:
     where: "n:o 3 and throughout the entry: every factorial (1/(α-1)!, 1/(ν-1)!, (-1)^ν/ν!, m!, etc.)"
     reviewers: [claude]
     severity: minor
-    verdict: question
-    note: "The angle factorial is clear in the photograph: a stroke at the left of the number and a rule under it. No ! is printed. Gram has the printed sign; von Koch and Fredholm have n!. The mathematics is the same either way."
+    verdict: rejected
+    cause: settled
+    note: "The angle factorial is clear in the photograph: a stroke at the left of the number and a rule under it. No ! is printed. Gram has the printed sign; von Koch and Fredholm have n!. The mathematics is the same either way. Decided in issue 19: n! everywhere in this volume, so this entry stays as it is."
     about: rule
     rule: old factorial sign
     number: 1
