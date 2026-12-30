@@ -24,8 +24,9 @@ decisions:
     where: "§ 4, display defining K_0(ρ_1), first exponent q_{p-1-e_2}"
     reviewers: [claude]
     severity: minor
-    verdict: question
-    note: "There is no full-size photograph of this page, only the 150-dpi PDF. There the letter looks like an r with no descender (q183-r-2), as on PDF 182, where the photograph shows a printed r misprint. That makes a printed r likely here too, but this scan does not show it. The mathematics needs p (the next factor q_{p-1-2e_2}, and (10)), so the meaning is certain. The text keeps p with the existing comment, on the strength of the mathematics alone. Someone with a sharper image must decide whether it is a worn p (keep it) or a printed r (keep r as printed, with a misprint comment)."
+    verdict: rejected
+    cause: already-right
+    note: "A worn p. On the archive's full-size photograph the stem runs below the line as far as in the other p's of this display and of (10), which the stem of an r does not; part of the bowl is worn away."
   - pdf_page: 186
     where: "§ 4, last paragraph: 'für δ < e_1', '(ρ_1 : ρ_{g^δ})', '(ε : ε^{g^δ})'"
     reviewers: [claude]

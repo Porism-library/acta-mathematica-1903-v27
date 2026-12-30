@@ -22,10 +22,11 @@
         sur laquelle Abel est conduit en cherchant une expression des nombres de Bernoulli au moyen d'intégrales définies. Comme on sait, c'est cette intégrale que Riemann a prise pour départ de sa théorie générale et plus
         <!-- page 290 (PDF 302) -->
         tard feu M. Hermite<!-- Original: footnote 1, page 290 --><fn xml:id="gram-1903-fn-hermite"><pubtitle>Comptes rendus</pubtitle> 1885, p. 112.</fn> montra comment on en peut déduire une expression qui conserve sa validité sur le plan tout entier. Il suffit de faire la décomposition <m>\int_{0}^{\infty} = \int_{0}^{1} + \int_{1}^{\infty}</m> pour établir la formule générale:<fn xml:id="gram-1903-corrected-2">The original prints <m>dx</m> a second time at the end, an apparent misprint. The differential stands in the fraction already.</fn>
+        <!-- The page prints the old factorial sign (a stroke at the left of the number and one below it), written n! (see the conventions). -->
         <!-- The upper limit of the integral in the second line is faint; read as the infinity sign, after the decomposition just above. -->
         <md>
-            <mrow>\Gamma(s)\zeta(s) = \frac{1}{s-1} - \frac{1}{2s} + \frac{B_1}{\lfact{2}} \cdot \frac{1}{s+1} - \frac{B_3}{\lfact{4}} \cdot \frac{1}{s+3} + \ldots</mrow>
-            <mrow>+ \int_{1}^{\infty} \frac{dx}{x(e^{x} - 1)} \left(1 + \frac{s}{1}\, lx + \frac{s^2}{\lfact{2}} (lx)^2 + \ldots\right) = I_1 + I_2,</mrow>
+            <mrow>\Gamma(s)\zeta(s) = \frac{1}{s-1} - \frac{1}{2s} + \frac{B_1}{2!} \cdot \frac{1}{s+1} - \frac{B_3}{4!} \cdot \frac{1}{s+3} + \ldots</mrow>
+            <mrow>+ \int_{1}^{\infty} \frac{dx}{x(e^{x} - 1)} \left(1 + \frac{s}{1}\, lx + \frac{s^2}{2!} (lx)^2 + \ldots\right) = I_1 + I_2,</mrow>
         </md>
         <m>B_1, B_3, \ldots</m> désignant les nombres de Bernoulli, <m>I_1</m> et <m>I_2</m> les parties correspondantes à chaque intégrale respectivement.
     </p>

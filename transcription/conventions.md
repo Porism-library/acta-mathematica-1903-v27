@@ -13,12 +13,12 @@ The places in the scan these rules were read from are pictured in the catalog: `
 - **φ (curly) / ψ**: Two letters are paired as function names: a curly open φ (write \varphi) and ψ. At 300 dpi the ψ has two arms curving up on either side of a long vertical stem, open at the top (a trident, not a closed bowl crossed by a stem); at 150 dpi it can look like an upright \phi. It is ψ: Fredholm's equation (a) and Painlevé's x = φ(u,v), y = ψ(u,v). Write \psi for the stemmed glyph throughout. Write: `\varphi, \psi`. (see PDF 14, 377)
 - **u / μ**: μ is like an italic u but has a long descender at the left; u sits wholly on the baseline. Write: `u, \mu`. (see PDF 401, 14)
 - **γ / r, y**: γ is a v-shaped letter whose stroke loops and runs below the baseline; r never descends, and y has a straight tail with no loop. Kapteyn writes β + γx + ... + λxⁿ. Write: `\gamma`. (see PDF 344, 161)
-- **δ / ∂**: In Baker's Pfaffian {αβγδ} the δ has a curled-back top, much like a ∂. In that formula it is δ by context. No ∂ was set beside it for comparison, so other occurrences of this shape (for example in differential equations) need checking against context. Write: `\delta, \partial`. (see PDF 161) **Not settled: a reviewer decides; until then, flag each occurrence.**
+- **δ / ∂**: Two distinct sorts, printed on one line by Baker (PDF 149): ∂ is upright, and its stroke closes round in one heavy curve; δ leans, and its thin stem curls back over the bowl, so it can look like a ∂ on its own. The sign of variation in Fredholm, §§ 3–4 is δ; the derivatives in Volterra and Liouville are ∂. Write: `\delta, \partial`. (see PDF 149, 161, 391, 123, 88)
 - **Quoted statements (» … «)**: The book prints quotations between guillemets » … «. A quotation inside running text, with no display in it, is `<q>…</q>` (the marks are not typed). A quoted statement set off as its own block (a theorem, proposition or problem), or one that spans a display, is that block element with no `q` and no typed marks: `q` cannot hold a display. Put an XML comment over the block saying that the original prints it between guillemets. (see PDF 23, 63; `<q>` on PDF 60)
 - **Φ (italic capital)**: Capital phi is set slanted, like a Ф with an oval bowl crossed by a vertical stroke (Baker's Φ(x, y), Fredholm's Φ_λ); write \Phi. Do not read it as a Cyrillic letter or an O with a bar. Write: `\Phi`. (see PDF 161, 401)
 
-- The old factorial sign (a stroke at the left of the number and one below it, Gram, PDF 302) is the macro `\lfact{n}`;
-  a factorial printed with an exclamation mark stays `n!`.
+- The old factorial sign (a stroke at the left of the number and one below it; Gram, PDF 302, von Koch, PDF 96,
+  Fredholm, PDF 392, Lerch, PDF 362) is written `n!` everywhere, for the modern reader (decided in issue 19).
 
 ## Corrected misprints
 
