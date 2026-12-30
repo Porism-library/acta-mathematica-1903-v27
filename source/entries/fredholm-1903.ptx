@@ -648,7 +648,7 @@
     <section xml:id="fredholm-1903-section-3">
         <title>Sur la première variation du déterminant <m>D_f</m></title>
 
-        <!-- The sign of variation in §§ 3-4 has the curled-back, ∂-like shape that conventions.md describes for δ; it is written \delta here by context (a first variation). -->
+        <!-- The sign of variation in §§ 3-4 is a δ whose stem curls back over the bowl (see the conventions: δ / ∂). -->
         <!-- Original: 11. -->
         <subsection xml:id="fredholm-1903-art-11">
             <title/>

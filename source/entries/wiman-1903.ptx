@@ -223,7 +223,7 @@
                 <mrow>1 - g^{p-1} = p - hp^2;\ g^\nu = pq_\nu + r_\nu,\ 0 \lt r_\nu \lt p \qquad (\nu = 0, 1, \ldots, p-1)</mrow>
             </md>
             die ganzen Zahlen <m>h, q_\nu</m> und <m>r_\nu</m> ermittelt haben, setzen wir
-            <!-- The p of the first subscript p-1-e_2 prints broken, like an r; read p, as in the second factor and in (10). -->
+            <!-- The p of the first subscript p-1-e_2 is worn and looks like an r; its stem runs below the line like the other p's. -->
             <md>
                 <mrow>(\varepsilon, x)^{hp}k_0^{q_{p-1-e_2}}k_1^{q_{p-1-2e_2}} \ldots = K_0(\rho_1).</mrow>
             </md>

@@ -214,7 +214,7 @@
                     <mrow>\mu = 1 - \xi</mrow>
                 </md>
                 <md>
-                    <!-- The partial-derivative sign here and below: a ∂ by context (conventions: δ / ∂ not settled). -->
+                    <!-- The partial-derivative sign here and below: a ∂ by its shape (see the conventions: δ / ∂). -->
                     <mrow xml:id="volterra-1903-eq-II-5">\frac{\partial \lambda}{\partial \xi} = - \frac{1}{\theta}, \qquad \frac{\partial \lambda}{\partial r^2} = \frac{1}{(a^2 + \lambda)\theta}, \qquad \frac{\partial \lambda}{\partial z^2} = \frac{1}{(c^2 + \lambda)\theta} . \tag{5}</mrow>
                 </md>
             </p>

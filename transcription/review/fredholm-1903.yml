@@ -19,8 +19,9 @@ decisions:
     where: "§§ 3–4, every sign of variation (art. 11, (18), (18 bis), art. 12, (19), (20) and the displays around them)"
     reviewers: [claude]
     severity: minor
-    verdict: question
-    note: "The sign of variation has the curled-back ∂-like shape that conventions.md describes under δ / ∂, which is marked 'Not settled: a reviewer decides'. The 400 dpi photograph of PDF 391 (zooms p391-var-left-close, p391-var-right3) shows both signs in the art. 11 display clearly: a round bowl, with the top stroke curling back to the left over it. This is the ∂ form, with no hooked-forward top like a Greek δ. No other δ or ∂ is printed in this entry or on PDFs 370–420 to compare it with, so the photograph cannot tell whether this is the fount's δ or a ∂ sort used for variation. PDFs 392–394 have no photograph. The transcription keeps \\delta everywhere on the strength of the mathematics alone (these are first variations: δD_f, δ log D_f), not on evidence of the printed glyph, and an entry comment says so. A person must settle the δ / ∂ rule in conventions.md."
+    verdict: rejected
+    cause: settled
+    note: "The sign is δ. The volume has two distinct sorts, and Baker prints both on one line (PDF 149): the ∂ is upright and closes round in one heavy stroke; the δ leans, and its thin stem curls back over the bowl. Fredholm's sign has the shape of Baker's δ, there and in {αβγδ} (PDF 161). The rule is now in conventions.md."
   - pdf_page: 397
     where: "art. 15, display \"n > 1/(1 − a)\""
     reviewers: [claude]

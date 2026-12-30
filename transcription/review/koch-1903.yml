@@ -5,7 +5,63 @@ decisions:
     reviewers: [claude]
     severity: minor
     verdict: question
-    note: "The full-size photograph of PDF 96 (zooms koch-angle-fact-alpha3, koch-angle-fact-nu2) shows the angle factorial clearly: a vertical bar on the left and a rule under the number, under 1 in 1/|α-1 and 1/|ν-1. No ! is printed. So the photograph settles what is printed, but not how to write it: that is a book-wide convention conventions.md does not settle, so this stays a question. The transcription writes n! everywhere, and so do other entries of this volume (fredholm-1903 reads n!). conventions.md has no rule on it. Someone must decide, for the whole book, whether n! is the accepted rendering of the angle factorial and add that rule to conventions.md. The text keeps n!; the mathematics is the same either way."
+    note: "The angle factorial is clear in the photograph: a stroke at the left of the number and a rule under it. No ! is printed. Gram has the printed sign; von Koch and Fredholm have n!. The mathematics is the same either way."
+    about: rule
+    rule: old factorial sign
+    number: 1
+    printed_page: '84'
+    card:
+      ask: How should the old factorial sign be written?
+      place: von Koch, n:o 3, second display
+      after: égal à
+      box:
+        - 340.3
+        - 350.5
+        - 333.5
+        - 51.0
+      marks:
+        -   - 509.6
+            - 372.7
+            - 51.0
+            - 27.2
+      compare:
+        - pdf_page: 302
+          box:
+            - 420.3
+            - 262.1
+            - 222.9
+            - 45.9
+          marks:
+            -   - 425.4
+                - 285.9
+                - 17.0
+                - 21.3
+            -   - 525.8
+                - 285.9
+                - 17.0
+                - 21.3
+          shows: same sign
+          place: p. 290 (Gram)
+        - pdf_page: 392
+          box:
+            - 126.1
+            - 495.0
+            - 232.0
+            - 40.2
+          marks:
+            -   - 265.3
+                - 510.5
+                - 15.5
+                - 24.8
+          shows: same sign
+          place: p. 380 (Fredholm)
+      ours: $(\alpha-1)!$ in von Koch and $n!$ in Fredholm, but the printed sign in Gram
+      choices:
+        - The printed sign everywhere in this volume. Von Koch and Fredholm change.
+        - The modern $n!$ everywhere in this volume. Gram changes.
+        - Leave each article as it is.
+      suggest: A
+      why: Gram’s article already has it, and the volume’s own rules name it for this sign.
   - pdf_page: 96
     where: "n:o 3, 'Il reste à considérer l'intégrale', inline [F(z)]_{z^{-1}}"
     reviewers: [claude]
